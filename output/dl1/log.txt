@@ -1,0 +1,17 @@
+DOWNLOAD exit 0
+.100
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      TITLE           : Popeye for President
+      ARTIST          : Seymour Kneitel
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      DATE            : 1956
+      ORGANIZATION    : Famous Studios
+      LOCATION        : http://www.archive.org/details/Popeye_forPresident
+      encoder         : Lavf62.3.100
+Press [q] to stop, [?] for help
+[ogg @ 0x5b8121e9e180] Broken file, keyframe not correctly marked.
+    Last message repeated 30 times
+[out#0/ogg @ 0x5b8121ffdfc0] video:7610KiB audio:549KiB subtitle:0KiB other streams:0KiB global headers:6KiB muxing overhead: 0.640123%
+frame= 3597 fps=0.0 q=-1.0 Lsize=    8211KiB time=00:02:00.00 bitrate= 560.5kbits/s speed= 272x elapsed=0:00:00.44    
+
