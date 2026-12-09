@@ -16,11 +16,31 @@ if r.get("download_only") and r.get("url"):
     d = subprocess.run(cmd + [r["url"]], capture_output=True, text=True)
     L("DOWNLOAD exit", d.returncode); L((d.stdout + d.stderr)[-800:])
     vid = os.path.join(out, "video.mp4")
-    if os.path.exists(vid) and os.path.getsize(vid) > 90 * 1024 * 1024:
+    got = sorted(f for f in os.listdir(out) if f.startswith("video.") and not f.endswith((".part", ".ytdl")))
+    src = os.path.join(out, got[0]) if got else None
+    if src and src != vid:
+        # Archive.org often gives .ogv/.ogg/.webm: convert to a normal H.264 MP4
+        c = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-c:v", "libx264", "-preset", "veryfast",
+                            "-crf", "23", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
+                            "-movflags", "+faststart", vid], capture_output=True, text=True)
+        L("CONVERT", os.path.basename(src), "-> video.mp4 exit", c.returncode, c.stderr[-400:])
+        if c.returncode == 0:
+            os.remove(src)
+    LIMIT = 85 * 1024 * 1024  # stay under GitHub's 100 MB file limit
+    if os.path.exists(vid) and os.path.getsize(vid) > LIMIT:
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", vid],
+                                   capture_output=True, text=True).stdout.strip() or 0)
+        part = r.get("part_seconds")
+        if not part:  # pick a part length so each part is about 80 MB
+            part = max(60, int(dur * (80 * 1024 * 1024) / os.path.getsize(vid))) if dur else 300
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-c", "copy", "-map", "0", "-f", "segment",
-                        "-segment_time", str(r.get("part_seconds", 600)), "-reset_timestamps", "1",
+                        "-segment_time", str(part), "-reset_timestamps", "1",
                         os.path.join(out, "part_%03d.mp4")])
-        os.remove(vid); L("split into parts")
+        os.remove(vid)
+        big = [f for f in os.listdir(out) if f.startswith("part_") and os.path.getsize(os.path.join(out, f)) > 95 * 1024 * 1024]
+        L(f"split into {part}s parts" + (f"; WARNING too big for GitHub: {big}" if big else ""))
+    files = [f for f in sorted(os.listdir(out)) if f.endswith(".mp4")]
+    L("FILES", files if files else "none")
 elif r.get("url"):
     json.dump(r["segments"], open("segments.json", "w"))
     env = dict(os.environ, CLIP_SECTION=r.get("section", ""), CLIP_LIVE_SECONDS=str(r.get("live_seconds", "")))
