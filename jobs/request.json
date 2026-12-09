@@ -1,7 +1,34 @@
 {
- "id": "pd1",
+ "id": "pentagon1",
+ "transcribe": true,
  "items": [
-  {"name": "wagon", "url": "https://archive.org/details/silent-the-covered-wagon"},
-  {"name": "intol", "url": "https://archive.org/details/Intolerance"}
+  {
+   "name": "ne_sep11_p1",
+   "url": "https://www.dvidshub.net/video/122342"
+  },
+  {
+   "name": "ne_sep11_p2",
+   "url": "https://www.dvidshub.net/video/122343"
+  },
+  {
+   "name": "ne_p1",
+   "url": "https://www.dvidshub.net/video/122344"
+  },
+  {
+   "name": "ne_p2",
+   "url": "https://www.dvidshub.net/video/122345"
+  },
+  {
+   "name": "ne_p3",
+   "url": "https://www.dvidshub.net/video/122346"
+  },
+  {
+   "name": "ne_aerial",
+   "url": "https://www.dvidshub.net/video/122347"
+  },
+  {
+   "name": "briefing",
+   "url": "https://www.dvidshub.net/video/154917"
+  }
  ]
 }
