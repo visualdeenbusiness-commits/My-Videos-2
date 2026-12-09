@@ -1,25 +1,15 @@
 {
- "id": "da08demo",
+ "id": "vo3a",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "Speak slowly and softly, calm and warm, like a gentle late-night history documentary narrator.",
  "lines": [
-  "You crawl to the back of the wagon and look out.",
-  "The morning is grey and misty. A thin fog lies over the ground. And through it, as far as you can see, there are wagons.",
-  "Dozens of them, maybe hundreds, scattered across the muddy fields outside town, each one with its white canvas top, like a little ship on a brown sea. Smoke rises from campfires between them. Oxen stand in groups, their breath steaming.",
-  "People move back and forth, carrying water, loading boxes, checking wheels.",
-  "Saint Joseph sits on the Missouri River, at the very edge of the settled country. Beyond the river, there are no towns, no farms, no roads. Only the open land, stretching west for two thousand miles.",
-  "And every spring, people come here from all over the country, from Ohio and Illinois, from Kentucky and Tennessee, from New York and even from Europe, to gather their wagons, buy their last supplies, and wait for the grass to grow tall enough on the prairie to feed their animals.",
-  "You climb down from the wagon. The ground is soft and damp under your feet, and the grass is wet with dew. You stretch, and breathe in the cold morning air. It smells of wood smoke, wet grass, and animals.",
-  "Your family is already up. Your father is out with the oxen, checking each one, running his hands along their legs and backs. Your mother is crouched by a small fire, frying bacon in an iron pan.",
-  "Your older brother is carrying a bucket of water from the river. Your little sister is sitting on an upturned crate, wrapped in a shawl, still rubbing the sleep from her eyes.",
-  "Everything your family owns is packed into this one wagon. Everything you will need for the next five or six months, and everything you hope to start a new life with at the end of it.",
-  "Flour and bacon and coffee. Tools and cooking pots. Clothes and blankets. A few precious things that your mother could not bear to leave behind. A clock. A family Bible.",
-  "A small box of seeds for the new garden in Oregon.",
-  "You stand by the fire and hold out your hands to the warmth. The bacon sizzles and spits. The coffee pot begins to bubble.",
-  "Your mother looks up at you and smiles. It is a tired smile, and a little nervous. But it is also excited.",
-  "Well, she says. Here we go.",
-  "Somewhere across the camp, a man shouts. Another answers. A bugle sounds, thin and high in the morning air. And all around you, the great camp begins to move."
+  "It is nine thirty-seven on the morning of September eleventh, two thousand one.",
+  "Flight Seventy-Seven, a hijacked airliner, slams into the Pentagon at five hundred and thirty miles per hour.",
+  "One hundred eighty-four people are killed. Inside, workers run through halls filled with smoke, and many of them run back in to pull others out.",
+  "By a strange twist of fate, the section that was hit had just been renovated, with stronger construction.",
+  "That night, with the building still burning, the Secretary of Defense walks into the briefing room.",
+  "The rebuild was called the Phoenix Project. Crews finished it in less than a year, a month ahead of schedule.",
+  "On the first anniversary, at nine thirty-seven, the Pentagon stood whole again."
  ]
 }
