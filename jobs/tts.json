@@ -1,15 +1,15 @@
 {
- "id": "vo1",
+ "id": "vo2",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "lines": [
-  "July twentieth, nineteen sixty-nine. The lunar module Eagle is falling toward the Moon, when its computer flashes an alarm nobody expected.",
-  "Twelve oh two. Then twelve oh one. In Houston, a twenty-six-year-old engineer has seconds to decide. Abort, or keep going.",
-  "Keep going.",
-  "Then Neil Armstrong looks out the window. The computer is steering them straight into a crater full of boulders.",
-  "He takes manual control and flies the ship himself, hunting for flat ground, while the fuel keeps falling. Sixty seconds. Thirty seconds.",
-  "Six and a half hours later, Armstrong climbs down the ladder, with hundreds of millions of people watching.",
-  "Two men, one fragile ship, and almost no fuel to spare."
+  "September eleventh, two thousand one. Nine thirty-seven in the morning.",
+  "A hijacked airliner, American Airlines Flight Seventy-Seven, slams into the west side of the Pentagon, at five hundred and thirty miles per hour.",
+  "One hundred eighty-four people are killed. Inside, workers run through halls filled with smoke. And many of them run back in, to pull others out.",
+  "By a strange twist of fate, the section that was hit had just been renovated, with stronger construction.",
+  "That night, with the building still burning, the Secretary of Defense walks into the briefing room.",
+  "The rebuild was called the Phoenix Project. Crews finished it in less than a year, a month ahead of schedule.",
+  "On the first anniversary, at nine thirty-seven, the Pentagon stood whole again."
  ]
 }
