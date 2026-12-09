@@ -1,6 +1,1 @@
-{
-  "id": "kicktest1",
-  "url": "https://kick.com/xqc",
-  "live_seconds": 150,
-  "segments": [{"title": "Kick Stream Test", "start": "0:10", "end": "2:00"}]
-}
+{"id":"dl1","url":"https://archive.org/details/Popeye_forPresident","download_only":true,"section":"0:00-2:00"}
