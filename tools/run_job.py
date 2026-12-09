@@ -47,7 +47,10 @@ def download(url, out, section=None, part_seconds=None, transcribe=False):
         m = WhisperModel(os.environ.get("CLIP_MODEL", "small.en"), device="cpu", compute_type="int8")
         res = []
         for f in files:
-            segs, _ = m.transcribe(os.path.join(out, f), word_timestamps=True, vad_filter=True)
+            try:
+                segs, _ = m.transcribe(os.path.join(out, f), word_timestamps=True, vad_filter=True)
+            except Exception as e:  # silent film / no audio track
+                L("NO TRANSCRIPT", f, repr(e)); continue
             res.append({"file": f, "segments": [{"start": round(x.start, 2), "end": round(x.end, 2), "text": x.text.strip()} for x in segs]})
         _j.dump(res, open(os.path.join(out, "transcript.json"), "w"), indent=1)
         L("TRANSCRIBED", len(res), "files")
