@@ -1,15 +1,12 @@
 {
- "id": "vo2",
+ "id": "vo2b",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "lines": [
-  "September eleventh, two thousand one. Nine thirty-seven in the morning.",
-  "A hijacked airliner, American Airlines Flight Seventy-Seven, slams into the west side of the Pentagon, at five hundred and thirty miles per hour.",
-  "One hundred eighty-four people are killed. Inside, workers run through halls filled with smoke. And many of them run back in, to pull others out.",
-  "By a strange twist of fate, the section that was hit had just been renovated, with stronger construction.",
-  "That night, with the building still burning, the Secretary of Defense walks into the briefing room.",
-  "The rebuild was called the Phoenix Project. Crews finished it in less than a year, a month ahead of schedule.",
-  "On the first anniversary, at nine thirty-seven, the Pentagon stood whole again."
+  "Flight Seventy-Seven, a hijacked airliner, slams into the Pentagon.",
+  "It hits the west side at five hundred and thirty miles per hour.",
+  "Flight Seventy-Seven, a hijacked airliner, slams into the Pentagon.",
+  "It hits the west side at five hundred and thirty miles per hour."
  ]
 }
