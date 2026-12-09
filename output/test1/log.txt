@@ -1,0 +1,18 @@
+[youtube] Extracting URL: https://www.youtube.com/live/DsT5ukdmwcs
+[youtube] DsT5ukdmwcs: Downloading webpage
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+[youtube] DsT5ukdmwcs: Downloading visionos player API JSON
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] DsT5ukdmwcs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+Traceback (most recent call last):
+  File "/home/runner/work/My-Videos-2/My-Videos-2/tools/clipper.py", line 116, in <module>
+    main()
+  File "/home/runner/work/My-Videos-2/My-Videos-2/tools/clipper.py", line 104, in main
+    src = get_source(src_arg, work)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/My-Videos-2/My-Videos-2/tools/clipper.py", line 37, in get_source
+    subprocess.run(cmd + [src], check=True)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['yt-dlp', '-f', 'bv*[height<=720]+ba/b[height<=720]/b', '--merge-output-format', 'mp4', '-o', 'output/test1/_work/source.mp4', '--download-sections', '*0:00-1:00', '--force-keyframes-at-cuts', 'https://www.youtube.com/live/DsT5ukdmwcs']' returned non-zero exit status 1.
+FAILED (see log above)
