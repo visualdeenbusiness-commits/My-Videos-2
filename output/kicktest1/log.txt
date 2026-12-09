@@ -1,0 +1,12 @@
+DOWNLOAD exit 0
+tZWPHerH5ytIJFL8B94ukgZSAVmASGgwQ4x2O6QMoVRi8WJcgASoJdXMtd2VzdC0yMOAQ.m3u8' for reading
+[https @ 0x55dbabe8f940] Opening 'https://fa723fc1b171.9d777d9c8578.j.cloudfront.hls.live-video.net/v1/segment/CvQCnci2gcHw3O3LIcuXUThz4VFtsUnDwa22dVgA9FuA-L19VBIQHctq7FKD1X3_Dw2Kc-qvHY5DDciBFIJMJqFNskguzzYPzXqhNrw_ABIaSZ_Iyp6TGnalw2mCpBEQ96aifegNMXSx256LnvfLqJuEERoPP8ycradjP1SDofP6OyrX9WEiVpbb2cvPJosPMw10RSrv_8enZAJaVNWrLdavwtHLbz7DYOzydD8kQT0x8XkaTKiu21K2s5s7PcGV9LTBVkh21LXwzieuOEQjvkQ8CtsRECIJbKaX0Tr7Qf0llpd1SUrzk_LtNFd1cKWqSDvGTvzEHAQhn6MWnXS2mTb7fYeHSW0MjhD3-NDnCFeJcg1kp2iStdsX55HTmMsx-t1iYqEedUpNk7YTLsjRDCs6FlUHgNbemp-Z5H6yQFbITk7hGk5XhTBbeENWUl1uTogA7Q4rN5al_OT-m08E60gCxj1kz95YBcLOtkS7-923qG__JLOuGgxd9AkX4HKSqz17GiggASoJdXMtd2VzdC0yMOEQ.ts?dna=CmY-nwxetO7URbmLtpq4uxeu5fz6zrTavNpcrhGufSI5QCLFElBeLCJVw1JCDx7pFEgMeCbzkRHiz6asoVdBCOhDFkw_piFH3Nyl4uM-7oQ26zI59ot7sc3Q3V5H2sTr3e-ehJOuzZQaDOyLziTeprtG39ot_yABKgl1cy13ZXN0LTIw4RA' for reading
+[out#0/mpegts @ 0x55dbabb90a80] video:56904KiB audio:3022KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 5.016315%
+frame= 9000 fps= 62 q=-1.0 Lsize=   62932KiB time=00:02:30.01 bitrate=3436.5kbits/s speed=1.03x elapsed=0:02:25.52    
+
+JOB exit 0
+making output/kicktest1/01_Kick_Stream_Test.mp4
+done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-09 06:22:38.537629913 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
