@@ -19,18 +19,8 @@ jobs:
           mkdir -p fonts && wget -q -O fonts/Poppins-Bold.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf
       - name: run job
         run: |
-          JOB=$(python3 -c "import json;print(json.load(open('jobs/request.json'))['id'])")
-          mkdir -p output/$JOB
-          python3 - <<'PY'
-          import json
-          r=json.load(open('jobs/request.json'))
-          json.dump(r['segments'],open('segments.json','w'))
-          open('url.txt','w').write(r['url'])
-          open('section.txt','w').write(r.get('section',''))
-          PY
-          export CLIP_FONTDIR=$PWD/fonts CLIP_MODEL=small.en CLIP_SECTION=$(cat section.txt)
-          python3 tools/clipper.py "$(cat url.txt)" segments.json output/$JOB > output/$JOB/log.txt 2>&1 || echo "FAILED (see log above)" >> output/$JOB/log.txt
-          tail -c 3000 output/$JOB/log.txt
+          export CLIP_FONTDIR=$PWD/fonts CLIP_MODEL=small.en
+          python3 tools/run_job.py || true
       - name: save results
         if: always()
         run: |

@@ -1,6 +1,18 @@
 {
-  "id": "test1",
-  "url": "https://www.youtube.com/live/DsT5ukdmwcs",
-  "section": "0:00-1:00",
-  "segments": [{"title": "Test Clip", "start": "0:03", "end": "0:50"}]
+  "id": "probe1",
+  "probe": [
+    "https://www.twitch.tv/twitch",
+    "https://kick.com/xqc",
+    "https://rumble.com/",
+    "https://vimeo.com/76979871",
+    "https://www.dailymotion.com/video/x2jvvep",
+    "https://archive.org/details/Popeye_forPresident",
+    "https://x.com/NASA/status/1",
+    "https://www.facebook.com/watch/?v=10153231379946729",
+    "https://www.tiktok.com/@tiktok/video/6584647400055377158",
+    "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+  ],
+  "url": "https://archive.org/details/Popeye_forPresident",
+  "section": "0:00-1:10",
+  "segments": [{"title": "Pipeline Test", "start": "0:05", "end": "1:00"}]
 }
