@@ -1,1 +1,9 @@
-{"id": "pd1", "url": "https://archive.org/details/silent-the-covered-wagon", "download_only": true, "section": "0:00-24:00", "part_seconds": 240}
+{
+ "id": "sfx1",
+ "items": [
+  {
+   "name": "siren",
+   "url": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-SirenGRTE.mp3"
+  }
+ ]
+}
