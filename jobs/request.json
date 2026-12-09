@@ -1,9 +1,1 @@
-{
- "id": "sfx2",
- "items": [
-  {
-   "name": "music",
-   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/80ce3162-175c-49ce-a035-ac9ef5a4d9f3.mp3"
-  }
- ]
-}
+{"id": "da08music", "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/deb890cf-10f1-4531-969f-8928971913b4.mp3", "download_only": true}
