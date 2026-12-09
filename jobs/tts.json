@@ -1,15 +1,26 @@
 {
- "id": "vo3c",
+ "id": "da08demo2",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "instruct": "Speak slowly and softly, calm and warm, like a gentle late-night history documentary narrator.",
  "lines": [
-  "It is nine thirty-seven on the morning of September eleventh, two thousand one.",
-  "Flight Seventy-Seven, a hijacked airliner, slams into the Pentagon at five hundred and thirty miles per hour.",
-  "One hundred eighty-four people are killed. Inside, workers run through halls filled with smoke, and many of them run back in to pull others out.",
-  "By a strange twist of fate, the section that was hit had just been renovated, with stronger construction.",
-  "That night, with the building still burning, the Secretary of Defense walks into the briefing room.",
-  "The rebuild was called the Phoenix Project. Crews finished it in less than a year, a month ahead of schedule.",
-  "On the first anniversary, at nine thirty-seven, the Pentagon stood whole again."
+  "Sixteen wagons, all getting ready to cross the creek. Hurrah and bustle to get breakfast over. Feed the cattle. Hurrah boys, all ready, we will be the first to cross the creek this morning.",
+  "Gee up Tip and Tyler, and away we go, the sun just rising.",
+  "Tip and Tyler were her oxen.",
+  "If you are listening to this somewhere far from Missouri, I would love to know where. Leave a word in the comments, the name of your town, or what the weather is doing outside your window tonight.",
+  "Then come back to the wagon. It will still be here.",
+  "You push back the quilt and climb down over the tailgate. The grass is soaking wet with dew, and cold enough to make you gasp.",
+  "A thin mist lies over the whole field, and through it, in every direction, there are wagons. Dozens of them. Hundreds. White canvas tops, one behind another, fading away into the fog like a herd of sleeping animals.",
+  "Saint Joseph sits on the bank of the Missouri River. Every spring, the town fills up with families like yours, from Ohio and Illinois, from Kentucky and Tennessee, from New York and Pennsylvania, and even from across the ocean.",
+  "They buy their oxen here, and their flour and their bacon, and they wait for the grass on the prairie to grow tall enough to feed their animals. And then they cross the river, and go.",
+  "Your father is out with the oxen already, checking their feet one by one, talking to them in a low voice. Your mother is crouched by a small fire, with a frying pan.",
+  "The bacon is sizzling, and the coffee pot is beginning to rattle on the coals. Your older brother is carrying water up from the creek, two buckets, spilling half of it.",
+  "And your little sister is sitting on the wagon tongue, wrapped in a shawl, still more than half asleep.",
+  "You stand by the fire and hold your hands out to it. The smoke drifts up and joins the mist. The bacon spits. The sky in the east is turning from grey to the palest gold.",
+  "Your mother looks up at you, and smiles, and hands you a tin cup of coffee, more milk than coffee really, and very sweet.",
+  "Well, she says. Here we go.",
+  "Somewhere across the field, a man is shouting. Then another. A whip cracks, not hard, just a signal. Chains rattle. Wheels creak as they begin to turn, slowly, slowly, on their wooden axles.",
+  "And all around you, in the mist, the great camp begins to move."
  ]
 }
