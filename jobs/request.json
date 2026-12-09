@@ -1,22 +1,7 @@
 {
- "id": "apollo1",
- "transcribe": true,
+ "id": "pd1",
  "items": [
-  {
-   "name": "restored",
-   "url": "https://archive.org/details/PartiallyRestoredVideoEventsFromTheApollo11Mission"
-  },
-  {
-   "name": "onboard",
-   "url": "https://archive.org/details/Apollo1116mmOnboardFilm"
-  },
-  {
-   "name": "flight",
-   "url": "https://archive.org/details/flight_of_apollo_11"
-  },
-  {
-   "name": "launchpad",
-   "url": "https://archive.org/details/NASA_Launchpad_Apollo_11_HD"
-  }
+  {"name": "wagon", "url": "https://archive.org/details/silent-the-covered-wagon"},
+  {"name": "intol", "url": "https://archive.org/details/Intolerance"}
  ]
 }
