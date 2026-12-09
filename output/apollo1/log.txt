@@ -1,0 +1,82 @@
+=== ITEM restored https://archive.org/details/PartiallyRestoredVideoEventsFromTheApollo11Mission
+DOWNLOAD exit 0
+47.3% of   84.48MiB at   79.22MiB/s ETA 00:00
+[download]  52.1% of   84.48MiB at   82.04MiB/s ETA 00:00
+[download]  56.8% of   84.48MiB at   81.30MiB/s ETA 00:00
+[download]  61.6% of   84.48MiB at   84.07MiB/s ETA 00:00
+[download]  66.3% of   84.48MiB at   86.66MiB/s ETA 00:00
+[download]  71.0% of   84.48MiB at   86.06MiB/s ETA 00:00
+[download]  75.8% of   84.48MiB at   88.52MiB/s ETA 00:00
+[download]  80.5% of   84.48MiB at   90.18MiB/s ETA 00:00
+[download]  85.2% of   84.48MiB at   91.56MiB/s ETA 00:00
+[download]  90.0% of   84.48MiB at   93.64MiB/s ETA 00:00
+[download]  94.7% of   84.48MiB at   92.65MiB/s ETA 00:00
+[download]  99.4% of   84.48MiB at   92.66MiB/s ETA 00:00
+[download] 100.0% of   84.48MiB at   91.09MiB/s ETA 00:00
+[download] 100% of   84.48MiB in 00:00:01 at 44.12MiB/s  
+
+CONVERT video.mov -> video.mp4 exit 0 
+FILES ['video.mp4']
+TRANSCRIBED 1 files
+=== ITEM onboard https://archive.org/details/Apollo1116mmOnboardFilm
+DOWNLOAD exit 0
+98.8% of    4.00GiB at   26.01MiB/s ETA 00:01
+[download]  98.9% of    4.00GiB at   26.02MiB/s ETA 00:01
+[download]  99.0% of    4.00GiB at   26.04MiB/s ETA 00:01
+[download]  99.1% of    4.00GiB at   26.05MiB/s ETA 00:01
+[download]  99.2% of    4.00GiB at   26.05MiB/s ETA 00:01
+[download]  99.3% of    4.00GiB at   26.06MiB/s ETA 00:01
+[download]  99.4% of    4.00GiB at   26.07MiB/s ETA 00:00
+[download]  99.5% of    4.00GiB at   26.08MiB/s ETA 00:00
+[download]  99.6% of    4.00GiB at   26.09MiB/s ETA 00:00
+[download]  99.7% of    4.00GiB at   26.10MiB/s ETA 00:00
+[download]  99.8% of    4.00GiB at   26.11MiB/s ETA 00:00
+[download]  99.9% of    4.00GiB at   26.11MiB/s ETA 00:00
+[download] 100.0% of    4.00GiB at   26.12MiB/s ETA 00:00
+[download] 100% of    4.00GiB in 00:02:39 at 25.75MiB/s  
+
+CONVERT video.mpg -> video.mp4 exit 0 
+split into 1049s parts
+FILES ['part_000.mp4', 'part_001.mp4', 'part_002.mp4', 'part_003.mp4', 'part_004.mp4', 'part_005.mp4']
+ITEM FAILED onboard IndexError('tuple index out of range')
+=== ITEM flight https://archive.org/details/flight_of_apollo_11
+DOWNLOAD exit 0
+83.6% of  282.30MiB at   82.66MiB/s ETA 00:00
+[download]  85.0% of  282.30MiB at   82.56MiB/s ETA 00:00
+[download]  86.4% of  282.30MiB at   82.91MiB/s ETA 00:00
+[download]  87.9% of  282.30MiB at   81.84MiB/s ETA 00:00
+[download]  89.3% of  282.30MiB at   82.33MiB/s ETA 00:00
+[download]  90.7% of  282.30MiB at   82.74MiB/s ETA 00:00
+[download]  92.1% of  282.30MiB at   82.95MiB/s ETA 00:00
+[download]  93.5% of  282.30MiB at   83.40MiB/s ETA 00:00
+[download]  94.9% of  282.30MiB at   83.84MiB/s ETA 00:00
+[download]  96.4% of  282.30MiB at   84.24MiB/s ETA 00:00
+[download]  97.8% of  282.30MiB at   83.11MiB/s ETA 00:00
+[download]  99.2% of  282.30MiB at   82.83MiB/s ETA 00:00
+[download] 100.0% of  282.30MiB at   83.10MiB/s ETA 00:00
+[download] 100% of  282.30MiB in 00:00:05 at 51.23MiB/s  
+
+CONVERT video.mpg -> video.mp4 exit 0 [aist#0:1/mp2 @ 0x5c3a248d3480] [dec:mp2 @ 0x5c3a248d42c0] Error submitting packet to decoder: Invalid data found when processing input
+
+FILES ['video.mp4']
+TRANSCRIBED 1 files
+=== ITEM launchpad https://archive.org/details/NASA_Launchpad_Apollo_11_HD
+DOWNLOAD exit 0
+76.4% of  188.57MiB at   86.93MiB/s ETA 00:00
+[download]  78.5% of  188.57MiB at   88.20MiB/s ETA 00:00
+[download]  80.6% of  188.57MiB at   89.41MiB/s ETA 00:00
+[download]  82.7% of  188.57MiB at   90.43MiB/s ETA 00:00
+[download]  84.8% of  188.57MiB at   91.43MiB/s ETA 00:00
+[download]  87.0% of  188.57MiB at   92.50MiB/s ETA 00:00
+[download]  89.1% of  188.57MiB at   93.64MiB/s ETA 00:00
+[download]  91.2% of  188.57MiB at   94.64MiB/s ETA 00:00
+[download]  93.3% of  188.57MiB at   95.43MiB/s ETA 00:00
+[download]  95.5% of  188.57MiB at   96.39MiB/s ETA 00:00
+[download]  97.6% of  188.57MiB at   97.10MiB/s ETA 00:00
+[download]  99.7% of  188.57MiB at   97.77MiB/s ETA 00:00
+[download] 100.0% of  188.57MiB at   97.79MiB/s ETA 00:00
+[download] 100% of  188.57MiB in 00:00:03 at 49.87MiB/s  
+
+CONVERT video.mov -> video.mp4 exit 0 
+FILES ['video.mp4']
+TRANSCRIBED 1 files
