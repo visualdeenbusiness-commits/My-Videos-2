@@ -32,7 +32,9 @@ def get_source(src, workdir):
         return src
     out = os.path.join(workdir, "source.mp4")
     cmd = ["yt-dlp", "-f", "bv*[height<=720]+ba/b[height<=720]/b", "--merge-output-format", "mp4", "-o", out]
-    if os.environ.get("CLIP_SECTION"):
+    if os.environ.get("CLIP_LIVE_SECONDS"):
+        cmd += ["--downloader", "ffmpeg", "--downloader-args", "ffmpeg:-t " + os.environ["CLIP_LIVE_SECONDS"]]
+    elif os.environ.get("CLIP_SECTION"):
         cmd += ["--download-sections", "*" + os.environ["CLIP_SECTION"], "--force-keyframes-at-cuts"]
     subprocess.run(cmd + [src], check=True)
     return out

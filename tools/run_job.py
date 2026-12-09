@@ -11,6 +11,9 @@ for u in r.get("probe", []):
     L("PROBE", u, "->", "OK (can download)" if p.returncode == 0 else (msg[-1][:220] if msg else "FAILED"))
 if r.get("url"):
     json.dump(r["segments"], open("segments.json", "w"))
-    env = dict(os.environ, CLIP_SECTION=r.get("section", ""))
-    p = subprocess.run(["python3", "tools/clipper.py", r["url"], "segments.json", out], env=env, capture_output=True, text=True)
+    env = dict(os.environ, CLIP_SECTION=r.get("section", ""), CLIP_LIVE_SECONDS=str(r.get("live_seconds", "")))
+    src = os.path.join(out, "source.mp4")
+    d = subprocess.run(["python3", "-c", "import sys; sys.path.insert(0,'tools'); import clipper, shutil, os; p=clipper.get_source(sys.argv[1], sys.argv[2]); print(p)", r["url"], out], env=env, capture_output=True, text=True)
+    L("DOWNLOAD exit", d.returncode); L((d.stdout + d.stderr)[-1200:])
+    p = subprocess.run(["python3", "tools/clipper.py", src if os.path.exists(src) else r["url"], "segments.json", out], env=env, capture_output=True, text=True)
     L("JOB exit", p.returncode); L((p.stdout + p.stderr)[-1500:])
