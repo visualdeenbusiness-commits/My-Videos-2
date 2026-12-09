@@ -1,0 +1,19 @@
+DOWNLOAD exit 0
+tination: output/da08music/video.mp3
+
+[download]   0.0% of    3.96MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    3.96MiB at  Unknown B/s ETA Unknown
+[download]   0.2% of    3.96MiB at  Unknown B/s ETA Unknown
+[download]   0.4% of    3.96MiB at   14.12MiB/s ETA 00:00  
+[download]   0.8% of    3.96MiB at  489.65KiB/s ETA 00:08
+[download]   1.6% of    3.96MiB at  988.09KiB/s ETA 00:04
+[download]   3.1% of    3.96MiB at  996.41KiB/s ETA 00:03
+[download]   6.3% of    3.96MiB at 1001.77KiB/s ETA 00:03
+[download]  12.6% of    3.96MiB at    1.31MiB/s ETA 00:02
+[download]  25.2% of    3.96MiB at    1.96MiB/s ETA 00:01
+[download]  50.5% of    3.96MiB at    3.49MiB/s ETA 00:00
+[download] 100.0% of    3.96MiB at    6.20MiB/s ETA 00:00
+[download] 100% of    3.96MiB in 00:00:00 at 4.41MiB/s   
+
+CONVERT video.mp3 -> video.mp4 exit 0 
+FILES ['video.mp4']
