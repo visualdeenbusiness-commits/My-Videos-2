@@ -9,11 +9,11 @@ for u in r.get("probe", []):
     last = (p.stdout + p.stderr).strip().splitlines()
     msg = [x for x in last if x.startswith("ERROR")]
     L("PROBE", u, "->", "OK (can download)" if p.returncode == 0 else (msg[-1][:220] if msg else "FAILED"))
-if r.get("download_only") and r.get("url"):
+def download(url, out, section=None, part_seconds=None, transcribe=False):
     cmd = ["yt-dlp", "-f", "bv*[height<=720]+ba/b[height<=720]/b", "--merge-output-format", "mp4", "-o", os.path.join(out, "video.%(ext)s")]
-    if r.get("section"):
-        cmd += ["--download-sections", "*" + r["section"]]
-    d = subprocess.run(cmd + [r["url"]], capture_output=True, text=True)
+    if section:
+        cmd += ["--download-sections", "*" + section]
+    d = subprocess.run(cmd + [url], capture_output=True, text=True)
     L("DOWNLOAD exit", d.returncode); L((d.stdout + d.stderr)[-800:])
     vid = os.path.join(out, "video.mp4")
     got = sorted(f for f in os.listdir(out) if f.startswith("video.") and not f.endswith((".part", ".ytdl")))
@@ -30,7 +30,7 @@ if r.get("download_only") and r.get("url"):
     if os.path.exists(vid) and os.path.getsize(vid) > LIMIT:
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", vid],
                                    capture_output=True, text=True).stdout.strip() or 0)
-        part = r.get("part_seconds")
+        part = part_seconds
         if not part:  # pick a part length so each part is about 80 MB
             part = max(60, int(dur * (80 * 1024 * 1024) / os.path.getsize(vid))) if dur else 300
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-c", "copy", "-map", "0", "-f", "segment",
@@ -41,6 +41,27 @@ if r.get("download_only") and r.get("url"):
         L(f"split into {part}s parts" + (f"; WARNING too big for GitHub: {big}" if big else ""))
     files = [f for f in sorted(os.listdir(out)) if f.endswith(".mp4")]
     L("FILES", files if files else "none")
+    if transcribe:
+        import json as _j
+        from faster_whisper import WhisperModel
+        m = WhisperModel(os.environ.get("CLIP_MODEL", "small.en"), device="cpu", compute_type="int8")
+        res = []
+        for f in files:
+            segs, _ = m.transcribe(os.path.join(out, f), word_timestamps=True, vad_filter=True)
+            res.append({"file": f, "segments": [{"start": round(x.start, 2), "end": round(x.end, 2), "text": x.text.strip()} for x in segs]})
+        _j.dump(res, open(os.path.join(out, "transcript.json"), "w"), indent=1)
+        L("TRANSCRIBED", len(res), "files")
+if r.get("items"):
+    # several downloads in one job: [{"name":"x","url":"...","section":"0:00-1:00"}]
+    for it in r["items"]:
+        sub = os.path.join(out, it["name"]); os.makedirs(sub, exist_ok=True)
+        L("=== ITEM", it["name"], it["url"])
+        try:
+            download(it["url"], sub, it.get("section"), it.get("part_seconds"), r.get("transcribe", False))
+        except Exception as e:
+            L("ITEM FAILED", it["name"], repr(e))
+elif r.get("download_only") and r.get("url"):
+    download(r["url"], out, r.get("section"), r.get("part_seconds"), r.get("transcribe", False))
 elif r.get("url"):
     json.dump(r["segments"], open("segments.json", "w"))
     env = dict(os.environ, CLIP_SECTION=r.get("section", ""), CLIP_LIVE_SECONDS=str(r.get("live_seconds", "")))

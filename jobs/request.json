@@ -1,1 +1,22 @@
-{"id":"dl1","url":"https://archive.org/details/Popeye_forPresident","download_only":true,"section":"0:00-2:00"}
+{
+ "id": "apollo1",
+ "transcribe": true,
+ "items": [
+  {
+   "name": "restored",
+   "url": "https://archive.org/details/PartiallyRestoredVideoEventsFromTheApollo11Mission"
+  },
+  {
+   "name": "onboard",
+   "url": "https://archive.org/details/Apollo1116mmOnboardFilm"
+  },
+  {
+   "name": "flight",
+   "url": "https://archive.org/details/flight_of_apollo_11"
+  },
+  {
+   "name": "launchpad",
+   "url": "https://archive.org/details/NASA_Launchpad_Apollo_11_HD"
+  }
+ ]
+}

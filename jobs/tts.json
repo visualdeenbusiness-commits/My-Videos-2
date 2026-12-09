@@ -1,0 +1,15 @@
+{
+ "id": "vo1",
+ "speaker": "Ryan",
+ "language": "English",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "lines": [
+  "July twentieth, nineteen sixty-nine. The lunar module Eagle is falling toward the Moon, when its computer flashes an alarm nobody expected.",
+  "Twelve oh two. Then twelve oh one. In Houston, a twenty-six-year-old engineer has seconds to decide. Abort, or keep going.",
+  "Keep going.",
+  "Then Neil Armstrong looks out the window. The computer is steering them straight into a crater full of boulders.",
+  "He takes manual control and flies the ship himself, hunting for flat ground, while the fuel keeps falling. Sixty seconds. Thirty seconds.",
+  "Six and a half hours later, Armstrong climbs down the ladder, with hundreds of millions of people watching.",
+  "Two men, one fragile ship, and almost no fuel to spare."
+ ]
+}
