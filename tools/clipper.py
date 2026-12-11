@@ -134,10 +134,10 @@ def build_ass_ref(words, seg, dur, path):
         "[V4+ Styles]",
         "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
         f"Style: Hook,{FM},58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1",
-        f"Style: Cap,{FM},60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,40,40,0,1",
+        f"Style: Cap,{FM},76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,40,40,0,1",
         "", "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",
     ]
-    hook = f"{{\\fnPJS Medium\\fs58}}{l1}\\N{{\\fn{FK}\\fs84}}{l2}"
+    hook = f"{{\\fnPJS Medium\\fs76}}{l1}\\N{{\\fn{FK}\\fs112}}{l2}"
     lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},{BOX_Y//2 + 20})}}{hook}")
     clean = lambda w: re.sub(r"[,.;:!?\"]+$", "", w.replace("{", "(").replace("}", ")"))
     # phrases: up to 3 words, break on pauses / sentence ends
@@ -159,7 +159,7 @@ def build_ass_ref(words, seg, dur, path):
             emph = (not done) and (re.search(r"\d", t) or t.lower() in EMPH)
             if emph:
                 done = True
-                parts.append(f"{{\\fn{FK}\\fs104}}{t}{{\\fn{FM}\\fs60}}")
+                parts.append(f"{{\\fn{FK}\\fs132}}{t}{{\\fn{FM}\\fs76}}")
             else:
                 parts.append(t)
         txt = " ".join(parts)
