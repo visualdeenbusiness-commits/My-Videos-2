@@ -87,7 +87,7 @@ def build_ass(words, title, dur, path, group=3):
 
 YEL = "&H0000E6FF&"; WHT = "&H00FFFFFF&"
 EMPH = {"rip", "hell", "reverse", "please", "up", "highs", "no", "down", "bro"}
-BOX_Y, BOX_H = 420, 690
+BOX_Y, BOX_H = 1000, 600
 
 
 def smooth(keys, t):
@@ -127,9 +127,12 @@ def camera_pass(raw, out, keys, work):
 def build_ass_ref(words, seg, dur, path):
     FM, FB, FK = "PJS Medium", "PJS Bold", "PJS Black"
     l1 = seg.get("hook1", ""); l2 = seg.get("hook2", ""); hl = seg.get("hl", "")
-    if hl and hl in l2:
-        a, b = l2.split(hl, 1)
-        l2 = a + "{\\c" + YEL + "}" + hl + "{\\c" + WHT + "}" + b
+    def paint(t):
+        if hl and hl in t:
+            a, b = t.split(hl, 1)
+            return a + "{\\c" + YEL + "}" + hl + "{\\c" + WHT + "}" + b
+        return t
+    l1, l2 = paint(l1), paint(l2)
     lines = [
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "",
         "[V4+ Styles]",
@@ -138,8 +141,8 @@ def build_ass_ref(words, seg, dur, path):
         f"Style: Cap,{FM},76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,40,40,0,1",
         "", "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",
     ]
-    hook = f"{{\\fnPJS Bold\\fs90}}{l1}\\N{{\\fn{FK}\\fs150}}{l2}"
-    lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},{225})}}{hook}")
+    hook = f"{{\\fn{FK}\\fs100}}{l1}\\N{l2}"
+    lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},{215})}}{hook}")
     clean = lambda w: re.sub(r"[,.;:!?\"]+$", "", w.replace("{", "(").replace("}", ")"))
     # phrases: up to 3 words, break on pauses / sentence ends
     ph, cur = [], []
@@ -149,7 +152,7 @@ def build_ass_ref(words, seg, dur, path):
         if len(cur) >= 3 or gap > 0.35 or re.search(r"[.?!]$", w[0]):
             ph.append(cur); cur = []
     if cur: ph.append(cur)
-    cy = 1730
+    cy = 1770
     for k, g in enumerate(ph):
         st = g[0][1]
         en = ph[k + 1][0][1] if k + 1 < len(ph) else g[-1][2] + 0.4
@@ -182,8 +185,8 @@ def make_reel(src, seg, out, work, fake=False):
         keys = [tuple(k) for k in seg["camera"]]
         cam = os.path.join(work, "cam.mp4")
         camera_pass(raw, cam, keys, work)
-        fc = (f"[1:v]crop=iw*0.3125:ih*0.3083:0:ih*0.6917,scale=720:400[f];"
-              f"[0:v]pad={W}:{H}:0:{BOX_Y}:color=0x0d0d0d[bg];[bg][f]overlay=180:1150,ass={ass}:fontsdir={fonts}[v]")
+        fc = (f"[1:v]crop=iw*0.2656:ih*0.2625:iw*0.0234:ih*0.722,scale=1080:600:flags=lanczos,unsharp=5:5:0.8[f];"
+              f"[0:v]pad={W}:{H}:0:{BOX_Y}:color=black[bg];[bg][f]overlay=0:400,ass={ass}:fontsdir={fonts}[v]")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", cam, "-i", raw, "-filter_complex", fc, "-map", "[v]", "-map", "1:a?",
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac",
                         "-b:a", "160k", "-shortest", "-movflags", "+faststart", out], check=True)
