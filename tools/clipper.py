@@ -105,7 +105,7 @@ def camera_pass(raw, out, keys, work):
     cap = cv2.VideoCapture(raw)
     fps = cap.get(cv2.CAP_PROP_FPS) or 30
     SW = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)); SH = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
-    WH = SH * 500 / 720  # screen part only (facecam sits below this line)
+    WH = SH * 486 / 720  # screen part only (facecam sits below this line)
     ww = WH * 1080 / BOX_H
     pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"1080x{BOX_H}",
                            "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
