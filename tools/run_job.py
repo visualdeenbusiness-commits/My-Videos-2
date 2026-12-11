@@ -1,3 +1,4 @@
+import shutil
 import json, os, subprocess, sys
 r = json.load(open("jobs/request.json"))
 out = os.path.join("output", r["id"]); os.makedirs(out, exist_ok=True)
@@ -89,6 +90,14 @@ elif r.get("transcribe_only"):
         os.remove(ap); L("TRANSCRIPT DONE")
 elif r.get("download_only") and r.get("url"):
     download(r["url"], out, r.get("section"), r.get("part_seconds"), r.get("transcribe", False))
+elif r.get("gdrive_folder"):
+    d = subprocess.run(["gdown", "--folder", "https://drive.google.com/drive/folders/" + r["gdrive_folder"], "-O", "/tmp/gd", "--remaining-ok"], capture_output=True, text=True)
+    L("GDOWN exit", d.returncode); L((d.stdout + d.stderr)[-1500:])
+    for root, _, fs in os.walk("/tmp/gd"):
+        for f in fs:
+            fp = os.path.join(root, f); L("FILE", fp, os.path.getsize(fp))
+            if r.get("copy_small") and os.path.getsize(fp) < 5_000_000:
+                os.makedirs(os.path.join(out, "files"), exist_ok=True); shutil.copy(fp, os.path.join(out, "files", f))
 elif r.get("frames") and r.get("url"):
     os.makedirs("/tmp/src", exist_ok=True)
     d = subprocess.run(["yt-dlp", "-f", "bv*[height<=720]+ba/b[height<=720]", "--merge-output-format", "mp4", "--download-sections", "*" + r["section"],
