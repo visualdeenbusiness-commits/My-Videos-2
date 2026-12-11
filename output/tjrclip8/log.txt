@@ -1,0 +1,24 @@
+DOWNLOAD exit 0
+649cd26ab500] frame B:2677  Avg QP:32.72  size:   219
+[libx264 @ 0x649cd26ab500] consecutive B-frames:  5.1%  8.4%  5.4% 81.1%
+[libx264 @ 0x649cd26ab500] mb I  I16..4: 28.6% 37.6% 33.9%
+[libx264 @ 0x649cd26ab500] mb P  I16..4:  1.1%  0.7%  0.3%  P16..4:  4.4%  1.3%  1.0%  0.0%  0.0%    skip:91.4%
+[libx264 @ 0x649cd26ab500] mb B  I16..4:  0.1%  0.1%  0.0%  B16..8:  3.9%  0.1%  0.0%  direct: 0.0%  skip:95.7%  L0:40.1% L1:58.5% BI: 1.5%
+[libx264 @ 0x649cd26ab500] 8x8 transform intra:35.5% inter:52.6%
+[libx264 @ 0x649cd26ab500] coded y,uvDC,uvAC intra: 17.7% 13.9% 10.8% inter: 0.7% 0.7% 0.1%
+[libx264 @ 0x649cd26ab500] i16 v,h,dc,p: 31% 68%  1%  1%
+[libx264 @ 0x649cd26ab500] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 37% 10% 49%  1%  0%  0%  0%  0%  1%
+[libx264 @ 0x649cd26ab500] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 41% 29% 13%  2%  3%  3%  3%  3%  3%
+[libx264 @ 0x649cd26ab500] i8c dc,h,v,p: 78% 14%  7%  1%
+[libx264 @ 0x649cd26ab500] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x649cd26ab500] ref P L0: 75.3% 10.5% 10.3%  3.9%
+[libx264 @ 0x649cd26ab500] ref B L0: 81.5% 16.5%  2.0%
+[libx264 @ 0x649cd26ab500] ref B L1: 95.0%  5.0%
+[libx264 @ 0x649cd26ab500] kb/s:537.65
+[aac @ 0x649cd2e20640] Qavg: 1631.062
+
+JOB exit 0
+making output/tjrclip8/01_tjr_v3.mp4
+done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
