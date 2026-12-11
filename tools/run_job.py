@@ -89,6 +89,14 @@ elif r.get("transcribe_only"):
         os.remove(ap); L("TRANSCRIPT DONE")
 elif r.get("download_only") and r.get("url"):
     download(r["url"], out, r.get("section"), r.get("part_seconds"), r.get("transcribe", False))
+elif r.get("frames") and r.get("url"):
+    os.makedirs("/tmp/src", exist_ok=True)
+    d = subprocess.run(["yt-dlp", "-f", "bv*[height<=720]+ba/b[height<=720]", "--merge-output-format", "mp4", "--download-sections", "*" + r["section"],
+                        "--force-keyframes-at-cuts", "-o", "/tmp/src/f.mp4", r["url"]], capture_output=True, text=True)
+    L("DOWNLOAD exit", d.returncode)
+    fr = os.path.join(out, "frames"); os.makedirs(fr, exist_ok=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "/tmp/src/f.mp4", "-vf", f"fps=1/{r.get('every', 4)},scale=640:-1", "-q:v", "5", os.path.join(fr, "f_%03d.jpg")])
+    L("FRAMES", len(os.listdir(fr)))
 elif r.get("url"):
     json.dump(r["segments"], open("segments.json", "w"))
     env = dict(os.environ, CLIP_SECTION=r.get("section", ""), CLIP_LIVE_SECONDS=str(r.get("live_seconds", "")))
