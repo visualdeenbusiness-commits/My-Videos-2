@@ -1,17 +1,12 @@
 {
- "id": "da09fix1",
+ "id": "da09fix2",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak slowly and softly, calm and warm, like a gentle late-night history documentary narrator.",
  "lines": [
-  "The years go by.",
-  "The years go by.",
-  "It is the thirtieth of August, in the year eighteen fifty six, and we begin in Saint Louis.",
-  "It is the thirtieth of August, in the year eighteen fifty six, and we begin in Saint Louis.",
-  "There are men everywhere, loading and unloading, shouting, swearing, laughing, rolling barrels up and down the planks.",
-  "There are men everywhere, loading and unloading, shouting, swearing, laughing, rolling barrels up and down the planks.",
-  "There is only the sound of the river, rushing past the sunken hull, and the creaking of the timbers, and somewhere, a child crying.",
-  "There is only the sound of the river, rushing past the sunken hull, and the creaking of the timbers, and somewhere, a child crying."
+  "Toward the sea.",
+  "Toward the sea.",
+  "Toward the sea."
  ]
 }
