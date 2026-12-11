@@ -63,6 +63,30 @@ if r.get("items"):
             download(it["url"], sub, it.get("section"), it.get("part_seconds"), r.get("transcribe", False))
         except Exception as e:
             L("ITEM FAILED", it["name"], repr(e))
+elif r.get("transcribe_only"):
+    import json as _j
+    u = r["url"]
+    i = subprocess.run(["yt-dlp", "-J", "--no-download", u], capture_output=True, text=True)
+    try:
+        info = _j.loads(i.stdout); L("TITLE", info.get("title"), "DURATION", info.get("duration"), "UPLOADER", info.get("uploader"))
+    except Exception:
+        info = {}; L("INFO FAILED", (i.stderr or "")[-400:])
+    d = subprocess.run(["yt-dlp", "-f", "ba/worst", "-o", os.path.join(out, "audio.%(ext)s"), u], capture_output=True, text=True)
+    L("AUDIO exit", d.returncode, (d.stderr or "")[-300:])
+    aud = [f for f in os.listdir(out) if f.startswith("audio.")]
+    if aud:
+        ap = os.path.join(out, aud[0])
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", ap, "-ac", "1", "-ar", "16000", "-f", "f32le", "/tmp/a.raw"])
+        import numpy as np
+        from faster_whisper import WhisperModel
+        a = np.fromfile("/tmp/a.raw", dtype=np.float32)
+        L("AUDIO SECONDS", len(a) / 16000)
+        m = WhisperModel(r.get("model", "base.en"), device="cpu", compute_type="int8")
+        segs, _ = m.transcribe(a, vad_filter=True)
+        with open(os.path.join(out, "transcript.txt"), "w") as f:
+            for sg in segs:
+                t = int(sg.start); f.write(f"[{t//3600}:{t%3600//60:02d}:{t%60:02d}] {sg.text.strip()}\n")
+        os.remove(ap); L("TRANSCRIPT DONE")
 elif r.get("download_only") and r.get("url"):
     download(r["url"], out, r.get("section"), r.get("part_seconds"), r.get("transcribe", False))
 elif r.get("url"):
