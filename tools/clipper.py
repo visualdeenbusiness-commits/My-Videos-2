@@ -127,12 +127,13 @@ def camera_pass(raw, out, keys, work):
 def build_ass_ref(words, seg, dur, path):
     FM, FB, FK = "PJS Medium", "PJS Bold", "PJS Black"
     l1 = seg.get("hook1", ""); l2 = seg.get("hook2", ""); hl = seg.get("hl", "")
-    def paint(t):
+    IM, IB = "Inter Display Medium", "Inter Display ExtraBold"
+    def paint(t, back):
         if hl and hl in t:
-            a, b = t.split(hl, 1)
-            return a + "{\\c" + YEL + "}" + hl + "{\\c" + WHT + "}" + b
+            x, y = t.split(hl, 1)
+            return x + "{\\c" + YEL + "\\fn" + IB + "}" + hl + "{\\c" + WHT + "\\fn" + back + "}" + y
         return t
-    l1, l2 = paint(l1), paint(l2)
+    l1, l2 = paint(l1, IM), paint(l2, IB)
     lines = [
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "",
         "[V4+ Styles]",
@@ -141,8 +142,8 @@ def build_ass_ref(words, seg, dur, path):
         f"Style: Cap,{FM},90,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,40,40,0,1",
         "", "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",
     ]
-    for yy, tx in ((128, l1), (252, l2)):
-        lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},{yy})\\fn{FK}\\fs140}}{tx}")
+    lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},150)\\fn{IM}\\fs84\\fsp-1.5}}{l1}")
+    lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},246)\\fn{IB}\\fs118\\fsp-3.5}}{l2}")
     clean = lambda w: re.sub(r"[,.;:!?\"]+$", "", w.replace("{", "(").replace("}", ")"))
     # phrases: up to 3 words, break on pauses / sentence ends
     ph, cur = [], []
