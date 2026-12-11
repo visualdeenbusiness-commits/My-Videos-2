@@ -64,6 +64,29 @@ if r.get("items"):
             download(it["url"], sub, it.get("section"), it.get("part_seconds"), r.get("transcribe", False))
         except Exception as e:
             L("ITEM FAILED", it["name"], repr(e))
+elif r.get("phone_src"):
+    src = r["phone_src"]
+    if not os.path.exists(src):
+        L("NO PHONE FILE", src)
+    elif r.get("transcribe_only"):
+        import numpy as np
+        from faster_whisper import WhisperModel
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "16000", "-f", "f32le", "/tmp/a.raw"])
+        a = np.fromfile("/tmp/a.raw", dtype=np.float32); L("AUDIO SECONDS", len(a) / 16000)
+        m = WhisperModel(r.get("model", "small.en"), device="cpu", compute_type="int8")
+        segs, _ = m.transcribe(a, vad_filter=True, word_timestamps=False)
+        with open(os.path.join(out, "transcript.txt"), "w") as f:
+            for sg in segs:
+                t = int(sg.start); f.write(f"[{t//60}:{t%60:02d}] {sg.text.strip()}\n")
+        L("TRANSCRIPT DONE")
+    elif r.get("frames"):
+        fr = os.path.join(out, "frames"); os.makedirs(fr, exist_ok=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"fps=1/{r.get('every', 3)},scale=640:-1", "-q:v", "5", os.path.join(fr, "f_%03d.jpg")])
+        L("FRAMES", len(os.listdir(fr)))
+    else:
+        json.dump(r["segments"], open("segments.json", "w"))
+        p = subprocess.run(["python3", "tools/clipper.py", src, "segments.json", out], capture_output=True, text=True)
+        L("JOB exit", p.returncode); L((p.stdout + p.stderr)[-1500:])
 elif r.get("transcribe_only"):
     import json as _j
     u = r["url"]
