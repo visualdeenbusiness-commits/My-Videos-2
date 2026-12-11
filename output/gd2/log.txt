@@ -1,0 +1,5 @@
+GDOWN exit 1
+warning: `--folder` is no longer required for folder URLs and will be removed in a future release
+Retrieving folder contents
+Failed to retrieve folder contents for folder ID: 1vpwA5_0wbOPfBlOHfeCFwp87Eq4eMQ7Z (status code 404). You may need to change the permission to 'Anyone with the link', or have had many accesses. Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq.
+
