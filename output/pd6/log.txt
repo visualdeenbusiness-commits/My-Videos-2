@@ -1,0 +1,17 @@
+DOWNLOAD exit 0
+TA 00:01  
+[download]   0.2% of   15.46MiB at   21.00MiB/s ETA 00:00
+[download]   0.4% of   15.46MiB at    1.26MiB/s ETA 00:12
+[download]   0.8% of   15.46MiB at    1.30MiB/s ETA 00:11
+[download]   1.6% of   15.46MiB at    1.75MiB/s ETA 00:08
+[download]   3.2% of   15.46MiB at    2.60MiB/s ETA 00:05
+[download]   6.5% of   15.46MiB at    4.05MiB/s ETA 00:03
+[download]  12.9% of   15.46MiB at    6.56MiB/s ETA 00:02
+[download]  25.9% of   15.46MiB at    5.86MiB/s ETA 00:01
+[download]  51.7% of   15.46MiB at    7.46MiB/s ETA 00:00
+[download]  77.6% of   15.46MiB at    9.93MiB/s ETA 00:00
+[download] 100.0% of   15.46MiB at   10.19MiB/s ETA 00:00
+[download] 100% of   15.46MiB in 00:00:02 at 6.03MiB/s   
+WARNING: "asr" field is not numeric - forcing int conversion, there is an error in extractor
+
+FILES ['video.mp4']
