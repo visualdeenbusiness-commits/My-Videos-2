@@ -1,12 +1,12 @@
 {
- "id": "da09fix2",
+ "id": "da09fix3",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak slowly and softly, calm and warm, like a gentle late-night history documentary narrator.",
  "lines": [
-  "Toward the sea.",
-  "Toward the sea.",
-  "Toward the sea."
+  "A heron stands on one leg at the edge of a sandbar, perfectly still, watching for fish.",
+  "A heron stands on one leg at the edge of a sandbar, perfectly still, watching for fish.",
+  "A heron stands on one leg at the edge of a sandbar, perfectly still, watching for fish."
  ]
 }
