@@ -10,15 +10,21 @@ while true; do
     python - <<'PY' > /tmp/job.env
 import json, shlex
 r = json.load(open('phone/request.json'))
-print('ID=%s URL=%s SEC=%s H=%s' % (shlex.quote(str(r['id'])), shlex.quote(r['url']), shlex.quote(r.get('section', '')), int(r.get('height', 480))))
+print('ID=%s URL=%s SEC=%s H=%s MODE=%s' % (shlex.quote(str(r['id'])), shlex.quote(r['url']), shlex.quote(r.get('section', '')), int(r.get('height', 720)), shlex.quote(r.get('mode', 'video'))))
 PY
     . /tmp/job.env
     if [ "$ID" != "$(cat $HOME/.last_id 2>/dev/null)" ]; then
       echo "new job $ID"
       D=phone_out/$ID; mkdir -p "$D"
-      ARGS=(-f "bv*[height<=$H]+ba/b[height<=$H]" --merge-output-format mp4 --js-runtimes node -o "$D/source.%(ext)s")
-      [ -n "$SEC" ] && ARGS+=(--download-sections "*$SEC" --force-keyframes-at-cuts)
-      yt-dlp "${ARGS[@]}" "$URL" > "$D/log.txt" 2>&1
+      if [ "$MODE" = "audio" ]; then
+        yt-dlp -f "ba[abr<=64]/ba/worst" --js-runtimes node -o "$D/raw.%(ext)s" "$URL" > "$D/log.txt" 2>&1
+        ffmpeg -y -loglevel error -i "$D"/raw.* -ac 1 -ar 16000 -b:a 32k "$D/audio.mp3" >> "$D/log.txt" 2>&1
+        rm -f "$D"/raw.*
+      else
+        ARGS=(-f "bv*[height<=$H]+ba/b[height<=$H]" --merge-output-format mp4 --js-runtimes node -o "$D/source.%(ext)s")
+        [ -n "$SEC" ] && ARGS+=(--download-sections "*$SEC" --force-keyframes-at-cuts)
+        yt-dlp "${ARGS[@]}" "$URL" > "$D/log.txt" 2>&1
+      fi
       ls -la "$D" >> "$D/log.txt"
       echo "$ID" > $HOME/.last_id
       git add -A phone_out && git commit -qm "phone job $ID" && git pull -q --rebase origin main && git push -q origin main

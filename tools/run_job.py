@@ -77,7 +77,7 @@ elif r.get("phone_src"):
         segs, _ = m.transcribe(a, vad_filter=True, word_timestamps=False)
         with open(os.path.join(out, "transcript.txt"), "w") as f:
             for sg in segs:
-                t = int(sg.start); f.write(f"[{t//60}:{t%60:02d}] {sg.text.strip()}\n")
+                t = int(sg.start); f.write(f"[{t//3600}:{t%3600//60:02d}:{t%60:02d}] {sg.text.strip()}\n")
         L("TRANSCRIPT DONE")
     elif r.get("frames"):
         fr = os.path.join(out, "frames"); os.makedirs(fr, exist_ok=True)
