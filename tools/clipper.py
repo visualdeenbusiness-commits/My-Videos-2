@@ -85,6 +85,43 @@ def build_ass(words, title, dur, path, group=3):
     open(path, "w", encoding="utf-8").write("\n".join(lines))
 
 
+def build_ass_ref(words, seg, dur, path):
+    """Reference style: 2-line hook on top (light line + bold line with yellow keyword),
+    square close-up video, word-by-word captions on the video: current word in a blue box, previous words small."""
+    F = os.environ.get("CLIP_FONT_REF", "Inter")
+    YEL = "&H0007C1FF&"; WHT = "&H00FFFFFF&"
+    l1 = seg.get("hook1", ""); l2 = seg.get("hook2", ""); hl = seg.get("hl", "")
+    if hl and hl in l2:
+        a, b = l2.split(hl, 1)
+        l2 = a + "{\\c" + YEL + "}" + hl + "{\\c" + WHT + "}" + b
+    sq_top = 420; sq_bot = sq_top + 1080
+    cur_y = sq_bot - 120; prev_y = cur_y - 100
+    lines = [
+        "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "",
+        "[V4+ Styles]",
+        "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
+        f"Style: Hook,{F},52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1",
+        f"Style: Cur,{F},86,&H00FFFFFF,&H00FFFFFF,&H00FF4F1F,&H00000000,-1,0,0,0,100,100,0,0,3,16,0,5,40,40,0,1",
+        f"Style: Prev,{F},58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,3,3,5,40,40,0,1",
+        "", "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",
+    ]
+    hook = "{\\fs52\\b0}" + l1 + "\\N{\\fs66\\b1}" + l2
+    lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},300)}}{hook}")
+    clean = lambda w: re.sub(r"[,.;:!?\"]+$", "", w.replace("{", "(").replace("}", ")"))
+    for i, (w, st, en) in enumerate(words):
+        nxt = words[i + 1][1] if i + 1 < len(words) else en + 0.3
+        end = nxt if nxt - en < 0.5 else en + 0.15
+        lines.append(f"Dialogue: 1,{ass_time(st)},{ass_time(end)},Cur,,0,0,0,,{{\\an5\\pos({W//2},{cur_y})}}{clean(w)}")
+        prev = []
+        j = i - 1
+        while j >= 0 and len(prev) < 2 and words[j + 1][1] - words[j][2] < 0.8:
+            prev.insert(0, clean(words[j][0])); j -= 1
+            if re.search(r"[.?!]$", words[j + 1][0]): break
+        if prev:
+            lines.append(f"Dialogue: 0,{ass_time(st)},{ass_time(end)},Prev,,0,0,0,,{{\\an5\\pos({W//2},{prev_y})}}{' '.join(prev)}")
+    open(path, "w", encoding="utf-8").write("\n".join(lines))
+
+
 def make_reel(src, seg, out, work, fake=False):
     st, en = secs(seg["start"]), secs(seg["end"])
     dur = en - st
@@ -93,9 +130,18 @@ def make_reel(src, seg, out, work, fake=False):
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", raw], check=True)
     words = transcribe(raw, fake)
     ass = os.path.join(work, "cap.ass")
+    fonts = os.environ.get("CLIP_FONTDIR", "/usr/share/fonts/truetype/google-fonts")
+    if seg.get("style") == "ref":
+        build_ass_ref(words, seg, dur, ass)
+        cx = seg.get("cropx", 0)
+        vf = (f"crop=ih:ih:{cx}:0,scale=1080:1080,pad={W}:{H}:0:420:color=0x0d0d0d,"
+              f"ass={ass}:fontsdir=/usr/share/fonts:fontsdir={fonts}")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-vf", vf, "-c:v", "libx264",
+                        "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+                        "-movflags", "+faststart", out], check=True)
+        return
     build_ass(words, seg["title"], dur, ass, group=3)
     top_y = (H - VIDEO_H) // 2
-    fonts = os.environ.get("CLIP_FONTDIR", "/usr/share/fonts/truetype/google-fonts")
     vf = (f"scale={W}:{VIDEO_H}:force_original_aspect_ratio=decrease,"
           f"pad={W}:{H}:(ow-iw)/2:{top_y}:color=0x0b0b10,"
           f"ass={ass}:fontsdir={fonts}")
