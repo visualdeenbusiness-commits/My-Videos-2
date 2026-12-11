@@ -87,7 +87,7 @@ def build_ass(words, title, dur, path, group=3):
 
 YEL = "&H0000E6FF&"; WHT = "&H00FFFFFF&"
 EMPH = {"rip", "hell", "reverse", "please", "up", "highs", "no", "down", "bro"}
-BOX_Y, BOX_H = 900, 540
+BOX_Y, BOX_H = 870, 540
 
 
 def smooth(keys, t):
@@ -138,11 +138,11 @@ def build_ass_ref(words, seg, dur, path):
         "[V4+ Styles]",
         "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
         f"Style: Hook,{FM},58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1",
-        f"Style: Cap,{FM},76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,40,40,0,1",
+        f"Style: Cap,{FM},90,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,40,40,0,1",
         "", "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",
     ]
-    hook = f"{{\\fn{FK}\\fs120}}{l1}\\N{l2}"
-    lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},{185})}}{hook}")
+    for yy, tx in ((128, l1), (252, l2)):
+        lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},{yy})\\fn{FK}\\fs140}}{tx}")
     clean = lambda w: re.sub(r"[,.;:!?\"]+$", "", w.replace("{", "(").replace("}", ")"))
     # phrases: up to 3 words, break on pauses / sentence ends
     ph, cur = [], []
@@ -152,7 +152,7 @@ def build_ass_ref(words, seg, dur, path):
         if len(cur) >= 3 or gap > 0.35 or re.search(r"[.?!]$", w[0]):
             ph.append(cur); cur = []
     if cur: ph.append(cur)
-    cy = 1600
+    cy = 1500
     for k, g in enumerate(ph):
         st = g[0][1]
         en = ph[k + 1][0][1] if k + 1 < len(ph) else g[-1][2] + 0.4
@@ -163,7 +163,7 @@ def build_ass_ref(words, seg, dur, path):
             emph = (not done) and (re.search(r"\d", t) or t.lower() in EMPH)
             if emph:
                 done = True
-                parts.append(f"{{\\fn{FK}\\fs132}}{t}{{\\fn{FM}\\fs76}}")
+                parts.append(f"{{\\fn{FK}\\fs156}}{t}{{\\fn{FM}\\fs90}}")
             else:
                 parts.append(t)
         txt = " ".join(parts)
@@ -186,7 +186,7 @@ def make_reel(src, seg, out, work, fake=False):
         cam = os.path.join(work, "cam.mp4")
         camera_pass(raw, cam, keys, work)
         fc = (f"[1:v]crop=iw*0.2656:ih*0.236:iw*0.0234:ih*0.735,scale=1080:540:flags=lanczos,unsharp=5:5:0.8[f];"
-              f"[0:v]pad={W}:{H}:0:{BOX_Y}:color=black[bg];[bg][f]overlay=0:360,ass={ass}:fontsdir={fonts}[v]")
+              f"[0:v]pad={W}:{H}:0:{BOX_Y}:color=black[bg];[bg][f]overlay=0:330,ass={ass}:fontsdir={fonts}[v]")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", cam, "-i", raw, "-filter_complex", fc, "-map", "[v]", "-map", "1:a?",
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac",
                         "-b:a", "160k", "-shortest", "-movflags", "+faststart", out], check=True)
