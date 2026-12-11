@@ -85,40 +85,85 @@ def build_ass(words, title, dur, path, group=3):
     open(path, "w", encoding="utf-8").write("\n".join(lines))
 
 
+YEL = "&H0000E6FF&"; WHT = "&H00FFFFFF&"
+EMPH = {"rip", "hell", "reverse", "please", "up", "highs", "no", "down", "bro"}
+BOX_Y, BOX_H = 520, 810
+
+
+def smooth(keys, t):
+    """keys: [(t, cx, cy, z)] -> smoothstep interpolation"""
+    if t <= keys[0][0]: return keys[0][1:]
+    for (t0, *a), (t1, *b) in zip(keys, keys[1:]):
+        if t <= t1:
+            p = (t - t0) / (t1 - t0); p = p * p * (3 - 2 * p)
+            return tuple(x + (y - x) * p for x, y in zip(a, b))
+    return keys[-1][1:]
+
+
+def camera_pass(raw, out, keys, work):
+    import cv2, numpy as np
+    cap = cv2.VideoCapture(raw)
+    fps = cap.get(cv2.CAP_PROP_FPS) or 30
+    SW = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)); SH = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+    ww = SH * 4 / 3  # window at zoom 1: 4:3 of full height
+    pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"1080x{BOX_H}",
+                           "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
+                           "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    i = 0
+    while True:
+        ok, fr = cap.read()
+        if not ok: break
+        cx, cy, z = smooth(keys, i / fps)
+        w = ww / z; h = SH / z
+        x = min(max(cx - w / 2, 0), SW - w); y = min(max(cy - h / 2, 0), SH - h)
+        sc = 1080 / w
+        M = np.float32([[sc, 0, -x * sc], [0, sc, -y * sc]])
+        pr.stdin.write(cv2.warpAffine(fr, M, (1080, BOX_H), flags=cv2.INTER_CUBIC).tobytes())
+        i += 1
+    pr.stdin.close(); pr.wait()
+
+
 def build_ass_ref(words, seg, dur, path):
-    """Reference style: 2-line hook on top (light line + bold line with yellow keyword),
-    square close-up video, word-by-word captions on the video: current word in a blue box, previous words small."""
-    F = os.environ.get("CLIP_FONT_REF", "Inter")
-    YEL = "&H0007C1FF&"; WHT = "&H00FFFFFF&"
+    FM, FB, FK = "PJS Medium", "PJS Bold", "PJS Black"
     l1 = seg.get("hook1", ""); l2 = seg.get("hook2", ""); hl = seg.get("hl", "")
     if hl and hl in l2:
         a, b = l2.split(hl, 1)
         l2 = a + "{\\c" + YEL + "}" + hl + "{\\c" + WHT + "}" + b
-    sq_top = 420; sq_bot = sq_top + 1080
-    cur_y = sq_bot - 120; prev_y = cur_y - 100
     lines = [
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "",
         "[V4+ Styles]",
         "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
-        f"Style: Hook,{F},52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1",
-        f"Style: Cur,{F},86,&H00FFFFFF,&H00FFFFFF,&H00FF4F1F,&H00000000,-1,0,0,0,100,100,0,0,3,16,0,5,40,40,0,1",
-        f"Style: Prev,{F},58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,3,3,5,40,40,0,1",
+        f"Style: Hook,{FM},58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1",
+        f"Style: Cap,{FM},60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,40,40,0,1",
         "", "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",
     ]
-    hook = "{\\fs52\\b0}" + l1 + "\\N{\\fs66\\b1}" + l2
-    lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},300)}}{hook}")
+    hook = f"{{\\fnPJS Medium\\fs58}}{l1}\\N{{\\fn{FK}\\fs84}}{l2}"
+    lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},{BOX_Y//2 + 20})}}{hook}")
     clean = lambda w: re.sub(r"[,.;:!?\"]+$", "", w.replace("{", "(").replace("}", ")"))
-    for i, (w, st, en) in enumerate(words):
-        nxt = words[i + 1][1] if i + 1 < len(words) else en + 0.3
-        end = nxt if nxt - en < 0.5 else en + 0.15
-        lines.append(f"Dialogue: 1,{ass_time(st)},{ass_time(end)},Cur,,0,0,0,,{{\\an5\\pos({W//2},{cur_y})}}{clean(w)}")
-        prev = []
-        j = i - 1
-        while j >= 0 and len(prev) < 2 and words[j + 1][1] - words[j][2] < 0.8:
-            prev.insert(0, clean(words[j][0])); j -= 1
-            if re.search(r"[.?!]$", words[j + 1][0]): break
-        if prev:
-            lines.append(f"Dialogue: 0,{ass_time(st)},{ass_time(end)},Prev,,0,0,0,,{{\\an5\\pos({W//2},{prev_y})}}{' '.join(prev)}")
+    # phrases: up to 3 words, break on pauses / sentence ends
+    ph, cur = [], []
+    for k, w in enumerate(words):
+        cur.append(w)
+        gap = (words[k + 1][1] - w[2]) if k + 1 < len(words) else 9
+        if len(cur) >= 3 or gap > 0.35 or re.search(r"[.?!]$", w[0]):
+            ph.append(cur); cur = []
+    if cur: ph.append(cur)
+    cy = BOX_Y + BOX_H + 230
+    for k, g in enumerate(ph):
+        st = g[0][1]
+        en = ph[k + 1][0][1] if k + 1 < len(ph) else g[-1][2] + 0.4
+        en = min(en, g[-1][2] + 0.6)
+        done = False; parts = []
+        for w in g:
+            t = clean(w[0])
+            emph = (not done) and (re.search(r"\d", t) or t.lower() in EMPH)
+            if emph:
+                done = True
+                parts.append(f"{{\\fn{FK}\\fs104}}{t}{{\\fn{FM}\\fs60}}")
+            else:
+                parts.append(t)
+        txt = " ".join(parts)
+        lines.append(f"Dialogue: 0,{ass_time(st)},{ass_time(en)},Cap,,0,0,0,,{{\\an5\\pos({W//2},{cy})\\fad(60,0)\\fscx92\\fscy92\\t(0,140,\\fscx100\\fscy100)}}{txt}")
     open(path, "w", encoding="utf-8").write("\n".join(lines))
 
 
@@ -133,12 +178,13 @@ def make_reel(src, seg, out, work, fake=False):
     fonts = os.environ.get("CLIP_FONTDIR", "/usr/share/fonts/truetype/google-fonts")
     if seg.get("style") == "ref":
         build_ass_ref(words, seg, dur, ass)
-        cx = seg.get("cropx", 0)
-        vf = (f"crop=ih:ih:{cx}:0,scale=1080:1080,pad={W}:{H}:0:420:color=0x0d0d0d,"
-              f"ass={ass}:fontsdir=/usr/share/fonts:fontsdir={fonts}")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-vf", vf, "-c:v", "libx264",
-                        "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
-                        "-movflags", "+faststart", out], check=True)
+        keys = [tuple(k) for k in seg["camera"]]
+        cam = os.path.join(work, "cam.mp4")
+        camera_pass(raw, cam, keys, work)
+        vf = (f"pad={W}:{H}:0:{BOX_Y}:color=0x0d0d0d,ass={ass}:fontsdir={fonts}")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", cam, "-i", raw, "-map", "0:v", "-map", "1:a?", "-vf", vf,
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac",
+                        "-b:a", "160k", "-shortest", "-movflags", "+faststart", out], check=True)
         return
     build_ass(words, seg["title"], dur, ass, group=3)
     top_y = (H - VIDEO_H) // 2
