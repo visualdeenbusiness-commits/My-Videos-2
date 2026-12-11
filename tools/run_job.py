@@ -91,7 +91,7 @@ elif r.get("transcribe_only"):
 elif r.get("download_only") and r.get("url"):
     download(r["url"], out, r.get("section"), r.get("part_seconds"), r.get("transcribe", False))
 elif r.get("gdrive_folder"):
-    d = subprocess.run(["gdown", "--folder", "https://drive.google.com/drive/folders/" + r["gdrive_folder"], "-O", "/tmp/gd", "--remaining-ok"], capture_output=True, text=True)
+    d = subprocess.run(["gdown", "--folder", "https://drive.google.com/drive/folders/" + r["gdrive_folder"], "-O", "/tmp/gd"], capture_output=True, text=True)
     L("GDOWN exit", d.returncode); L((d.stdout + d.stderr)[-1500:])
     for root, _, fs in os.walk("/tmp/gd"):
         for f in fs:
