@@ -87,7 +87,7 @@ def build_ass(words, title, dur, path, group=3):
 
 YEL = "&H0000E6FF&"; WHT = "&H00FFFFFF&"
 EMPH = {"rip", "hell", "reverse", "please", "up", "highs", "no", "down", "bro"}
-BOX_Y, BOX_H = 520, 810
+BOX_Y, BOX_H = 420, 690
 
 
 def smooth(keys, t):
@@ -105,7 +105,8 @@ def camera_pass(raw, out, keys, work):
     cap = cv2.VideoCapture(raw)
     fps = cap.get(cv2.CAP_PROP_FPS) or 30
     SW = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)); SH = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
-    ww = SH * 4 / 3  # window at zoom 1: 4:3 of full height
+    WH = SH * 500 / 720  # screen part only (facecam sits below this line)
+    ww = WH * 1080 / BOX_H
     pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"1080x{BOX_H}",
                            "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
                            "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
@@ -114,8 +115,8 @@ def camera_pass(raw, out, keys, work):
         ok, fr = cap.read()
         if not ok: break
         cx, cy, z = smooth(keys, i / fps)
-        w = ww / z; h = SH / z
-        x = min(max(cx - w / 2, 0), SW - w); y = min(max(cy - h / 2, 0), SH - h)
+        w = ww / z; h = WH / z
+        x = min(max(cx - w / 2, 0), SW - w); y = min(max(cy - h / 2, 0), WH - h)
         sc = 1080 / w
         M = np.float32([[sc, 0, -x * sc], [0, sc, -y * sc]])
         pr.stdin.write(cv2.warpAffine(fr, M, (1080, BOX_H), flags=cv2.INTER_CUBIC).tobytes())
@@ -137,8 +138,8 @@ def build_ass_ref(words, seg, dur, path):
         f"Style: Cap,{FM},76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,3,5,40,40,0,1",
         "", "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",
     ]
-    hook = f"{{\\fnPJS Medium\\fs76}}{l1}\\N{{\\fn{FK}\\fs112}}{l2}"
-    lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},{BOX_Y//2 + 20})}}{hook}")
+    hook = f"{{\\fnPJS Bold\\fs90}}{l1}\\N{{\\fn{FK}\\fs150}}{l2}"
+    lines.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},{225})}}{hook}")
     clean = lambda w: re.sub(r"[,.;:!?\"]+$", "", w.replace("{", "(").replace("}", ")"))
     # phrases: up to 3 words, break on pauses / sentence ends
     ph, cur = [], []
@@ -148,7 +149,7 @@ def build_ass_ref(words, seg, dur, path):
         if len(cur) >= 3 or gap > 0.35 or re.search(r"[.?!]$", w[0]):
             ph.append(cur); cur = []
     if cur: ph.append(cur)
-    cy = BOX_Y + BOX_H + 230
+    cy = 1730
     for k, g in enumerate(ph):
         st = g[0][1]
         en = ph[k + 1][0][1] if k + 1 < len(ph) else g[-1][2] + 0.4
@@ -181,8 +182,9 @@ def make_reel(src, seg, out, work, fake=False):
         keys = [tuple(k) for k in seg["camera"]]
         cam = os.path.join(work, "cam.mp4")
         camera_pass(raw, cam, keys, work)
-        vf = (f"pad={W}:{H}:0:{BOX_Y}:color=0x0d0d0d,ass={ass}:fontsdir={fonts}")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", cam, "-i", raw, "-map", "0:v", "-map", "1:a?", "-vf", vf,
+        fc = (f"[1:v]crop=iw*0.3125:ih*0.3083:0:ih*0.6917,scale=720:400[f];"
+              f"[0:v]pad={W}:{H}:0:{BOX_Y}:color=0x0d0d0d[bg];[bg][f]overlay=180:1150,ass={ass}:fontsdir={fonts}[v]")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", cam, "-i", raw, "-filter_complex", fc, "-map", "[v]", "-map", "1:a?",
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac",
                         "-b:a", "160k", "-shortest", "-movflags", "+faststart", out], check=True)
         return
