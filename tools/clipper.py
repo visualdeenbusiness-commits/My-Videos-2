@@ -52,7 +52,13 @@ def transcribe(path, fake=False):
     for s in segs:
         for w in s.words:
             words.append((w.word.strip(), w.start, w.end))
-    return words
+    return [(censor(w), a, b) for (w, a, b) in words]
+
+
+def censor(w):
+    import re
+    return re.sub(r"(?i)(f)u(c)k", r"\1**\2k", re.sub(r"(?i)(s)h(i)t", r"\1**\2t", re.sub(r"(?i)(b)it(c)h", r"\1**\2h",
+           re.sub(r"(?i)(a)ss", r"\1**", w))))
 
 
 def build_ass(words, title, dur, path, group=3):
@@ -61,7 +67,7 @@ def build_ass(words, title, dur, path, group=3):
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "",
         "[V4+ Styles]",
         "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
-        f"Style: Title,{FONT},84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,2,0,1,0,0,8,70,70,0,1",
+        f"Style: Title,{FONT},70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,2,0,1,0,0,8,70,70,0,1",
         f"Style: Cap,{FONT},76,&H0000E0FF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,8,60,60,0,1",
         "", "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",
     ]
