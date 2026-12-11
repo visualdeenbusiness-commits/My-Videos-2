@@ -1,0 +1,17 @@
+DOWNLOAD exit 0
+15.9% of   50.44MiB at    5.91MiB/s ETA 00:07
+[download]  23.8% of   50.44MiB at    6.51MiB/s ETA 00:05
+[download]  31.7% of   50.44MiB at    6.93MiB/s ETA 00:04
+[download]  39.6% of   50.44MiB at    6.45MiB/s ETA 00:04
+[download]  47.6% of   50.44MiB at    6.33MiB/s ETA 00:04
+[download]  55.5% of   50.44MiB at    4.60MiB/s ETA 00:04
+[download]  59.5% of   50.44MiB at    4.93MiB/s ETA 00:04
+[download]  67.4% of   50.44MiB at    4.72MiB/s ETA 00:03
+[download]  74.5% of   50.44MiB at    4.85MiB/s ETA 00:02
+[download]  82.4% of   50.44MiB at    5.09MiB/s ETA 00:01
+[download]  90.4% of   50.44MiB at    5.37MiB/s ETA 00:00
+[download]  98.3% of   50.44MiB at    5.66MiB/s ETA 00:00
+[download] 100.0% of   50.44MiB at    5.73MiB/s ETA 00:00
+[download] 100% of   50.44MiB in 00:00:09 at 5.23MiB/s   
+
+FILES ['video.mp4']
