@@ -1,0 +1,14 @@
+DOWNLOAD exit 0
+lt)
+    Metadata:
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+Press [q] to stop, [?] for help
+frame=    0 fps=0.0 q=-1.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.50    
+frame=    0 fps=0.0 q=-1.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.00    
+frame=   23 fps= 15 q=-1.0 size=       0KiB time=-00:00:03.23 bitrate=N/A speed=N/A elapsed=0:00:01.50    
+frame=  197 fps= 98 q=-1.0 size=     512KiB time=00:00:02.58 bitrate=1625.8kbits/s speed=1.29x elapsed=0:00:02.00    
+[out#0/mp4 @ 0x5917915e6c00] video:1132KiB audio:186KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.871050%
+frame=  360 fps=154 q=-1.0 Lsize=    1329KiB time=00:00:08.00 bitrate=1360.9kbits/s speed=3.42x elapsed=0:00:02.33    
+
+FILES ['video.mp4']
