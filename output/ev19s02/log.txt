@@ -1,0 +1,41 @@
+MODEL Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice loaded in 21 s
+SPEAKERS dict_keys(['serena', 'vivian', 'uncle_fu', 'ryan', 'aiden', 'ono_anna', 'sohee', 'eric', 'dylan'])
+line 1: 10.3s audio in 73s
+line 2: 13.4s audio in 95s
+line 3: 11.3s audio in 80s
+line 4: 9.9s audio in 70s
+line 5: 8.9s audio in 62s
+line 6: 10.4s audio in 74s
+line 7: 13.3s audio in 94s
+line 8: 8.5s audio in 61s
+line 9: 15.3s audio in 109s
+line 10: 10.5s audio in 74s
+line 11: 12.9s audio in 90s
+line 12: 6.6s audio in 47s
+line 13: 13.7s audio in 99s
+line 14: 10.2s audio in 74s
+line 15: 3.5s audio in 25s
+line 16: 10.2s audio in 72s
+line 17: 18.8s audio in 133s
+line 18: 14.6s audio in 103s
+line 19: 4.2s audio in 29s
+line 20: 11.8s audio in 83s
+line 21: 12.8s audio in 90s
+line 22: 11.2s audio in 79s
+line 23: 9.0s audio in 63s
+line 24: 7.9s audio in 56s
+line 25: 9.5s audio in 68s
+line 26: 9.7s audio in 69s
+line 27: 12.8s audio in 92s
+line 28: 12.7s audio in 91s
+line 29: 11.7s audio in 83s
+line 30: 10.4s audio in 74s
+line 31: 4.6s audio in 32s
+line 32: 13.7s audio in 98s
+line 33: 11.1s audio in 81s
+line 34: 5.3s audio in 38s
+line 35: 16.8s audio in 124s
+line 36: 2.0s audio in 15s
+line 37: 8.7s audio in 64s
+TOTAL audio 387.8 s; time 2786 s
+WORDS done
