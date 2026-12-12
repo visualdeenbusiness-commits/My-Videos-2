@@ -10,6 +10,10 @@ for u in r.get("probe", []):
     last = (p.stdout + p.stderr).strip().splitlines()
     msg = [x for x in last if x.startswith("ERROR")]
     L("PROBE", u, "->", "OK (can download)" if p.returncode == 0 else (msg[-1][:220] if msg else "FAILED"))
+for u in r.get("list", []):
+    p = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "25", "--no-warnings", "--print",
+                        "%(id)s | %(upload_date)s | %(duration)s | %(title)s", u], capture_output=True, text=True, timeout=300)
+    L("LIST", u, "exit", p.returncode); L(p.stdout[-6000:]); L(p.stderr[-800:])
 def download(url, out, section=None, part_seconds=None, transcribe=False):
     cmd = ["yt-dlp", "-f", "bv*[height<=720]+ba/b[height<=720]/b", "--merge-output-format", "mp4", "-o", os.path.join(out, "video.%(ext)s")]
     if section:
