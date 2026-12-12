@@ -1,0 +1,14 @@
+DOWNLOAD exit 0
+), 48000 Hz, stereo, fltp, 187 kb/s (default)
+    Metadata:
+      creation_time   : 2016-08-02T22:11:50.000000Z
+      handler_name    : Apple Sound Media Handler
+      vendor_id       : [0][0][0][0]
+Press [q] to stop, [?] for help
+frame=    0 fps=0.0 q=-1.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.50    
+frame=    0 fps=0.0 q=-1.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.00    
+frame=  221 fps=147 q=-1.0 size=     768KiB time=00:00:03.66 bitrate=1716.0kbits/s speed=2.44x elapsed=0:00:01.50    
+[out#0/mp4 @ 0x5c0109543480] video:3794KiB audio:370KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.629865%
+frame=  961 fps=584 q=-1.0 Lsize=    4191KiB time=00:00:16.00 bitrate=2145.7kbits/s speed=9.73x elapsed=0:00:01.64    
+
+FILES ['video.mp4']
