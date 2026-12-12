@@ -228,6 +228,15 @@ def build_ass_speed(words, seg, dur, path):
         f"Dialogue: 0,{ass_time(0)},{ass_time(dur)},Hook,,0,0,0,,{{\\an5\\pos({W//2},246)\\fn{IB}\\fs118\\fsp-3.5}}{paint(l2, IB)}",
     ]
     words = merge_tokens(words)
+    # "ten thousand" -> "$10,000"
+    fixed = []
+    for w in words:
+        if fixed and fixed[-1][0].lower().strip(",.") == "ten" and w[0].lower().startswith("thousand"):
+            fixed[-1] = ("$10,000" + w[0][8:], fixed[-1][1], w[2]); continue
+        if re.fullmatch(r"10,000[,.!?]?", w[0]): w = ("$" + w[0], w[1], w[2])
+        fixed.append(tuple(w))
+    words = fixed
+    emph = set(seg.get("emph", ["hong", "kong", "japan", "travel", "dreams", "winner", "packing", "congratulations"]))
     clean = lambda w: re.sub(r"[,;:!?\"]+$|\.$", "", w.replace("{", "(").replace("}", ")"))
     ph, cur = [], []
     for k, w in enumerate(words):
@@ -248,7 +257,7 @@ def build_ass_speed(words, seg, dur, path):
             low = re.sub(r"[^a-z0-9$]", "", t.lower())
             if low in brand:
                 parts.append(f"{{\\fn{FK}\\fs120\\c{YEL}}}{t}{{\\fn{FM}\\fs86\\c{WHT}}}"); done = True
-            elif (not done) and (re.search(r"\d", t) or low in EMPH):
+            elif (not done) and (re.search(r"\d", t) or low in emph):
                 done = True
                 parts.append(f"{{\\fn{FK}\\fs150}}{t}{{\\fn{FM}\\fs86}}")
             else:
