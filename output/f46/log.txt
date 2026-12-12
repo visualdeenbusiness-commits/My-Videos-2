@@ -1,0 +1,23 @@
+DOWNLOAD exit 0
+59.94 fps, 59.94 tbr, 59.94 tbn
+    Metadata:
+      encoder         : Lavf62.3.100
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp, 128 kb/s
+    Metadata:
+      encoder         : Lavc52.79.1
+      TITLE           : The Navigators
+      LICENSE         : http://creativecommons.org/publicdomain/zero/1.0/
+      DATE            : 1975
+      LOCATION        : http://www.archive.org/details/gov.dod.dimoc.11178
+Press [q] to stop, [?] for help
+[ogg @ 0x5ba5633a91c0] Broken file, keyframe not correctly marked.
+    Last message repeated 7 times
+[out#0/ogg @ 0x5ba563666f40] video:485KiB audio:119KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.813558%
+frame=  455 fps=0.0 q=-1.0 Lsize=     614KiB time=00:00:07.00 bitrate= 718.1kbits/s speed=79.7x elapsed=0:00:00.08    
+
+CONVERT video.ogv -> video.mp4 exit 0 [ogg @ 0x5f2656d98f80] invalid pts -79488
+[ogg @ 0x5f2656d98f80] invalid pts -34432
+[ogg @ 0x5f2656d98f80] invalid pts -79488
+[ogg @ 0x5f2656d98f80] invalid pts -34432
+
+FILES ['video.mp4']
