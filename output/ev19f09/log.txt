@@ -1,0 +1,10 @@
+DOWNLOAD exit 0
+e=00:04:01.13 bitrate= 843.6kbits/s speed=7.78x elapsed=0:00:31.00    
+frame= 7642 fps=243 q=-1.0 size=   26112KiB time=00:04:12.97 bitrate= 845.6kbits/s speed=8.03x elapsed=0:00:31.50    
+frame= 8515 fps=266 q=-1.0 size=   29440KiB time=00:04:42.10 bitrate= 854.9kbits/s speed=8.81x elapsed=0:00:32.00    
+frame= 8943 fps=275 q=-1.0 size=   30976KiB time=00:04:56.38 bitrate= 856.2kbits/s speed=9.12x elapsed=0:00:32.50    
+frame= 9028 fps=273 q=-1.0 size=   31232KiB time=00:04:59.22 bitrate= 855.1kbits/s speed=9.06x elapsed=0:00:33.00    
+[out#0/mp4 @ 0x56e8d6d5e6c0] video:26687KiB audio:4733KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.799899%
+frame= 9052 fps=274 q=-1.0 Lsize=   31672KiB time=00:05:00.00 bitrate= 864.8kbits/s speed=9.07x elapsed=0:00:33.06    
+
+FILES ['video.mp4']
