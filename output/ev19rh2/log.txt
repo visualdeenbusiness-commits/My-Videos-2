@@ -1,0 +1,18 @@
+DOWNLOAD exit 0
+95.8% of    1.11GiB at   40.57MiB/s ETA 00:01
+[download]  96.1% of    1.11GiB at   40.59MiB/s ETA 00:01
+[download]  96.5% of    1.11GiB at   40.61MiB/s ETA 00:00
+[download]  96.8% of    1.11GiB at   40.63MiB/s ETA 00:00
+[download]  97.2% of    1.11GiB at   40.64MiB/s ETA 00:00
+[download]  97.5% of    1.11GiB at   40.66MiB/s ETA 00:00
+[download]  97.9% of    1.11GiB at   40.68MiB/s ETA 00:00
+[download]  98.3% of    1.11GiB at   40.70MiB/s ETA 00:00
+[download]  98.6% of    1.11GiB at   40.73MiB/s ETA 00:00
+[download]  99.0% of    1.11GiB at   40.66MiB/s ETA 00:00
+[download]  99.3% of    1.11GiB at   40.64MiB/s ETA 00:00
+[download]  99.7% of    1.11GiB at   40.60MiB/s ETA 00:00
+[download] 100.0% of    1.11GiB at   40.61MiB/s ETA 00:00
+[download] 100% of    1.11GiB in 00:00:34 at 32.53MiB/s  
+
+split into 150s parts
+FILES ['part_000.mp4', 'part_001.mp4', 'part_002.mp4', 'part_003.mp4', 'part_004.mp4', 'part_005.mp4', 'part_006.mp4', 'part_007.mp4', 'part_008.mp4', 'part_009.mp4', 'part_010.mp4', 'part_011.mp4', 'part_012.mp4', 'part_013.mp4', 'part_014.mp4', 'part_015.mp4', 'part_016.mp4', 'part_017.mp4', 'part_018.mp4', 'part_019.mp4', 'part_020.mp4', 'part_021.mp4', 'part_022.mp4', 'part_023.mp4', 'part_024.mp4', 'part_025.mp4', 'part_026.mp4', 'part_027.mp4', 'part_028.mp4', 'part_029.mp4', 'part_030.mp4', 'part_031.mp4', 'part_032.mp4', 'part_033.mp4', 'part_034.mp4', 'part_035.mp4', 'part_036.mp4', 'part_037.mp4', 'part_038.mp4', 'part_039.mp4', 'part_040.mp4', 'part_041.mp4', 'part_042.mp4', 'part_043.mp4', 'part_044.mp4', 'part_045.mp4', 'part_046.mp4', 'part_047.mp4', 'part_048.mp4', 'part_049.mp4', 'part_050.mp4', 'part_051.mp4', 'part_052.mp4', 'part_053.mp4']
