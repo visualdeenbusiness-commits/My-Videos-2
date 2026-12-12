@@ -1,0 +1,11 @@
+=== ITEM expedia https://www.twitch.tv/videos/2921253522
+DOWNLOAD exit 0
+6trrdongqn.cloudfront.net/d956f606fb3f804a2661_ishowspeed_321208758112_1793984472/720p60/1098.ts' for reading
+frame=22198 fps=4035 q=-1.0 size=  147200KiB time=00:05:59.98 bitrate=3349.8kbits/s speed=65.4x elapsed=0:00:05.50    
+[https @ 0x7dbd0c021500] Opening 'https://d2vi6trrdongqn.cloudfront.net/d956f606fb3f804a2661_ishowspeed_321208758112_1793984472/720p60/1099.ts' for reading
+[https @ 0x7dbd0c001300] Opening 'https://d2vi6trrdongqn.cloudfront.net/d956f606fb3f804a2661_ishowspeed_321208758112_1793984472/720p60/1100.ts' for reading
+[out#0/mp4 @ 0x60e1487d3340] video:147982KiB audio:7544KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.305309%
+frame=23400 fps=4038 q=-1.0 Lsize=  156000KiB time=00:06:20.00 bitrate=3363.0kbits/s speed=65.6x elapsed=0:00:05.79    
+
+split into 199s parts
+FILES ['part_000.mp4', 'part_001.mp4']
