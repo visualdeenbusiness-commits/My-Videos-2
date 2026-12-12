@@ -1,0 +1,14 @@
+DOWNLOAD exit 0
+, stereo, fltp, 189 kb/s (default)
+    Metadata:
+      creation_time   : 2018-11-26T15:24:10.000000Z
+      handler_name    : #Mainconcept MP4 Sound Media Handler
+      vendor_id       : [0][0][0][0]
+Press [q] to stop, [?] for help
+frame=    0 fps=0.0 q=-1.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.50    
+frame=    0 fps=0.0 q=-1.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.00    
+frame=  136 fps= 91 q=-1.0 size=    1280KiB time=00:00:05.40 bitrate=1938.8kbits/s speed= 3.6x elapsed=0:00:01.50    
+[out#0/mp4 @ 0x556d9f32bc80] video:2485KiB audio:238KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.294633%
+frame=  247 fps=159 q=-1.0 Lsize=    2731KiB time=00:00:10.01 bitrate=2234.9kbits/s speed=6.45x elapsed=0:00:01.55    
+
+FILES ['video.mp4']
