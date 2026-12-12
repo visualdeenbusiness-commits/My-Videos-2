@@ -1,0 +1,14 @@
+DOWNLOAD exit 0
+][0][0][0]
+  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+Press [q] to stop, [?] for help
+frame=    0 fps=0.0 q=-1.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.50    
+frame=    0 fps=0.0 q=-1.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.00    
+frame=  646 fps=431 q=-1.0 size=    2304KiB time=00:00:15.05 bitrate=1253.3kbits/s speed=  10x elapsed=0:00:01.50    
+[out#0/mp4 @ 0x5575828f8840] video:2432KiB audio:399KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.798176%
+frame=  764 fps=504 q=-1.0 Lsize=    2854KiB time=00:00:19.00 bitrate=1230.2kbits/s speed=12.5x elapsed=0:00:01.51    
+
+FILES ['video.mp4']
