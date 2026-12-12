@@ -1,0 +1,18 @@
+DOWNLOAD exit 1
+[archive.org] Extracting URL: https://archive.org/details/BirdsofP1938
+[archive.org] BirdsofP1938: Downloading webpage
+[archive.org] BirdsofP1938: Downloading JSON metadata
+[info] BirdsofP1938: Downloading 1 format(s): 3
+[info] BirdsofP1938: Downloading 1 time ranges: 172.0-183.0
+[download] Destination: output/ev19f24/video.mp4
+
+WARNING: "asr" field is not numeric - forcing int conversion, there is an error in extractor
+[tcp @ 0x584c93bab680] Connection to tcp://dn801200.us.archive.org:443 failed: Connection timed out
+[in#0 @ 0x584c938c8f00] Error opening input: Connection timed out
+Error opening input file https://archive.org/download/BirdsofP1938/BirdsofP1938.mp4.
+Error opening input files: Connection timed out
+
+
+ERROR: ffmpeg exited with code 146
+
+FILES none
