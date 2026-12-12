@@ -1,0 +1,14 @@
+DOWNLOAD exit 0
+/s (default)
+    Metadata:
+      creation_time   : 2014-12-08T21:33:38.000000Z
+      handler_name    : #Mainconcept MP4 Sound Media Handler
+      vendor_id       : [0][0][0][0]
+Press [q] to stop, [?] for help
+frame=    0 fps=0.0 q=-1.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.50    
+frame=   55 fps= 55 q=-1.0 size=       0KiB time=00:00:00.55 bitrate=   0.7kbits/s speed=0.56x elapsed=0:00:01.00    
+frame= 1539 fps=1026 q=-1.0 size=    6656KiB time=00:00:25.34 bitrate=2151.0kbits/s speed=16.9x elapsed=0:00:01.50    
+[out#0/mp4 @ 0x63c94e36ed40] video:8260KiB audio:793KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.468921%
+frame= 2057 fps=1206 q=-1.0 Lsize=    9095KiB time=00:00:34.01 bitrate=2190.6kbits/s speed=19.9x elapsed=0:00:01.70    
+
+FILES ['video.mp4']
