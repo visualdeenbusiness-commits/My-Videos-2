@@ -234,6 +234,8 @@ def build_ass_speed(words, seg, dur, path):
         if fixed and fixed[-1][0].lower().strip(",.") == "ten" and w[0].lower().startswith("thousand"):
             fixed[-1] = ("$10,000" + w[0][8:], fixed[-1][1], w[2]); continue
         if re.fullmatch(r"10,000[,.!?]?", w[0]): w = ("$" + w[0], w[1], w[2])
+        if fixed and fixed[-1][0].startswith("$") and w[0].lower().startswith("dollar"):
+            fixed[-1] = (fixed[-1][0], fixed[-1][1], w[2]); continue
         fixed.append(tuple(w))
     words = fixed
     emph = set(seg.get("emph", ["hong", "kong", "japan", "travel", "dreams", "winner", "packing", "congratulations"]))
