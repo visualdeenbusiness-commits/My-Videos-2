@@ -1,0 +1,18 @@
+DOWNLOAD  exit 0
+76.7% of  192.85MiB at   52.96MiB/s ETA 00:00
+[download]  78.8% of  192.85MiB at   53.22MiB/s ETA 00:00
+[download]  80.9% of  192.85MiB at   53.42MiB/s ETA 00:00
+[download]  83.0% of  192.85MiB at   53.64MiB/s ETA 00:00
+[download]  85.0% of  192.85MiB at   53.85MiB/s ETA 00:00
+[download]  87.1% of  192.85MiB at   53.65MiB/s ETA 00:00
+[download]  89.2% of  192.85MiB at   53.88MiB/s ETA 00:00
+[download]  91.3% of  192.85MiB at   54.08MiB/s ETA 00:00
+[download]  93.3% of  192.85MiB at   54.27MiB/s ETA 00:00
+[download]  95.4% of  192.85MiB at   54.51MiB/s ETA 00:00
+[download]  97.5% of  192.85MiB at   54.73MiB/s ETA 00:00
+[download]  99.6% of  192.85MiB at   54.92MiB/s ETA 00:00
+[download] 100.0% of  192.85MiB at   54.48MiB/s ETA 00:00
+[download] 100% of  192.85MiB in 00:00:04 at 45.13MiB/s  
+
+split into 308s parts
+FILES ['part_000.mp4', 'part_001.mp4', 'part_002.mp4']
