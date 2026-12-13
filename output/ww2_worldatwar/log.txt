@@ -1,0 +1,18 @@
+DOWNLOAD  exit 0
+ ETA 00:05
+[download]  81.9% of  157.31MiB at    5.96MiB/s ETA 00:04
+[download]  84.1% of  157.31MiB at    5.81MiB/s ETA 00:04
+[download]  86.0% of  157.31MiB at    5.68MiB/s ETA 00:03
+[download]  87.9% of  157.31MiB at    5.56MiB/s ETA 00:03
+[download]  89.6% of  157.31MiB at    5.42MiB/s ETA 00:03
+[download]  91.1% of  157.31MiB at    5.32MiB/s ETA 00:02
+[download]  92.8% of  157.31MiB at    5.23MiB/s ETA 00:02
+[download]  94.5% of  157.31MiB at    5.15MiB/s ETA 00:01
+[download]  96.3% of  157.31MiB at    5.08MiB/s ETA 00:01
+[download]  98.2% of  157.31MiB at    5.02MiB/s ETA 00:00
+[download] 100.0% of  157.31MiB at    4.98MiB/s ETA 00:00
+[download] 100% of  157.31MiB in 00:00:33 at 4.73MiB/s   
+WARNING: "asr" field is not numeric - forcing int conversion, there is an error in extractor
+
+split into 806s parts
+FILES ['part_000.mp4', 'part_001.mp4']
