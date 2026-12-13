@@ -1,0 +1,44 @@
+DOWNLOAD --extractor-args youtube:player_client=default exit 1
+nloading webpage
+[youtube] OD8Cno2lyJo: Downloading tv samsung client config
+[youtube] OD8Cno2lyJo: Downloading player b6fad11a-tcl
+[youtube] OD8Cno2lyJo: Downloading tv samsung player API JSON
+[youtube] OD8Cno2lyJo: Downloading visionos player API JSON
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] OD8Cno2lyJo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+DOWNLOAD --extractor-args youtube:player_client=tv exit 1
+ URL: https://www.youtube.com/watch?v=OD8Cno2lyJo
+[youtube] OD8Cno2lyJo: Downloading webpage
+[youtube] OD8Cno2lyJo: Downloading tv client config
+[youtube] OD8Cno2lyJo: Downloading player b6fad11a-tcl
+[youtube] OD8Cno2lyJo: Downloading tv player API JSON
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] OD8Cno2lyJo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+DOWNLOAD --extractor-args youtube:player_client=web_safari exit 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=OD8Cno2lyJo
+[youtube] OD8Cno2lyJo: Downloading webpage
+[youtube] OD8Cno2lyJo: Downloading web safari client config
+[youtube] OD8Cno2lyJo: Downloading web safari player API JSON
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] OD8Cno2lyJo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+DOWNLOAD --extractor-args youtube:player_client=mweb exit 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=OD8Cno2lyJo
+[youtube] OD8Cno2lyJo: Downloading webpage
+[youtube] OD8Cno2lyJo: Downloading mweb client config
+[youtube] OD8Cno2lyJo: Downloading mweb player API JSON
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] OD8Cno2lyJo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+DOWNLOAD --extractor-args youtube:player_client=tv_embedded,web_embedded exit 1
+ing webpage
+[youtube] OD8Cno2lyJo: Downloading web embedded client config
+[youtube] OD8Cno2lyJo: Downloading player b6fad11a-tcl
+[youtube] OD8Cno2lyJo: Downloading web embedded player API JSON
+WARNING: [youtube] Skipping unsupported client "tv_embedded"
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] OD8Cno2lyJo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+FILES none
