@@ -15,11 +15,18 @@ for u in r.get("list", []):
                         "%(id)s | %(upload_date)s | %(duration)s | %(title)s", u], capture_output=True, text=True, timeout=300)
     L("LIST", u, "exit", p.returncode); L(p.stdout[-6000:]); L(p.stderr[-800:])
 def download(url, out, section=None, part_seconds=None, transcribe=False):
-    cmd = ["yt-dlp", "-f", "bv*[height<=720]+ba/b[height<=720]/b", "--merge-output-format", "mp4", "-o", os.path.join(out, "video.%(ext)s")]
+    h = os.environ.get("DL_HEIGHT", "720")
+    cmd = ["yt-dlp", "-f", f"bv*[height<={h}]+ba/b[height<={h}]/b", "--merge-output-format", "mp4", "-o", os.path.join(out, "video.%(ext)s")]
     if section:
         cmd += ["--download-sections", "*" + section]
-    d = subprocess.run(cmd + [url], capture_output=True, text=True)
-    L("DOWNLOAD exit", d.returncode); L((d.stdout + d.stderr)[-800:])
+    yt = ("youtube.com" in url) or ("youtu.be" in url)
+    # YouTube blocks datacenter IPs: try several player clients (PO tokens come from the bgutil service in the workflow)
+    tries = [["--extractor-args", "youtube:player_client=" + c] for c in ("default", "tv", "web_safari", "mweb", "tv_embedded,web_embedded")] if yt else [[]]
+    for extra in tries:
+        d = subprocess.run(cmd + extra + [url], capture_output=True, text=True)
+        L("DOWNLOAD", " ".join(extra), "exit", d.returncode); L((d.stdout + d.stderr)[-800:])
+        if d.returncode == 0:
+            break
     vid = os.path.join(out, "video.mp4")
     got = sorted(f for f in os.listdir(out) if f.startswith("video.") and not f.endswith((".part", ".ytdl")))
     src = os.path.join(out, got[0]) if got else None
@@ -116,6 +123,7 @@ elif r.get("transcribe_only"):
                 t = int(sg.start); f.write(f"[{t//3600}:{t%3600//60:02d}:{t%60:02d}] {sg.text.strip()}\n")
         os.remove(ap); L("TRANSCRIPT DONE")
 elif r.get("download_only") and r.get("url"):
+    os.environ["DL_HEIGHT"] = str(r.get("height", 720))
     download(r["url"], out, r.get("section"), r.get("part_seconds"), r.get("transcribe", False))
 elif r.get("gdrive_folder"):
     d = subprocess.run(["gdown", "--folder", "https://drive.google.com/drive/folders/" + r["gdrive_folder"], "-O", "/tmp/gd"], capture_output=True, text=True)
