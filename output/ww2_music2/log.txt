@@ -1,0 +1,18 @@
+DOWNLOAD  exit 0
+.1% of   18.36MiB at   13.46MiB/s ETA 00:01  
+[download]   0.2% of   18.36MiB at   23.10MiB/s ETA 00:00
+[download]   0.3% of   18.36MiB at  806.77KiB/s ETA 00:23
+[download]   0.7% of   18.36MiB at  810.64KiB/s ETA 00:23
+[download]   1.4% of   18.36MiB at    1.06MiB/s ETA 00:17
+[download]   2.7% of   18.36MiB at    1.58MiB/s ETA 00:11
+[download]   5.4% of   18.36MiB at    2.54MiB/s ETA 00:06
+[download]  10.9% of   18.36MiB at    4.23MiB/s ETA 00:03
+[download]  21.8% of   18.36MiB at    7.24MiB/s ETA 00:01
+[download]  43.6% of   18.36MiB at   12.55MiB/s ETA 00:00
+[download]  65.3% of   18.36MiB at   15.63MiB/s ETA 00:00
+[download]  87.1% of   18.36MiB at   18.66MiB/s ETA 00:00
+[download] 100.0% of   18.36MiB at   20.46MiB/s ETA 00:00
+[download] 100% of   18.36MiB in 00:00:01 at 11.98MiB/s  
+
+CONVERT video.mp3 -> video.mp4 exit 0 
+FILES ['video.mp4']
