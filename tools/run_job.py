@@ -20,6 +20,8 @@ def download(url, out, section=None, part_seconds=None, transcribe=False):
     if section:
         cmd += ["--download-sections", "*" + section]
     yt = ("youtube.com" in url) or ("youtu.be" in url)
+    if yt and os.path.exists("/tmp/yt_cookies.txt"):
+        cmd += ["--cookies", "/tmp/yt_cookies.txt"]
     # YouTube blocks datacenter IPs: try several player clients (PO tokens come from the bgutil service in the workflow)
     tries = [["--extractor-args", "youtube:player_client=" + c] for c in ("default", "tv", "web_safari", "mweb", "tv_embedded,web_embedded")] if yt else [[]]
     for extra in tries:

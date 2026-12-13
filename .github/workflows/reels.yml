@@ -25,7 +25,10 @@ jobs:
           python3 tools/getfonts.py fonts || true
           mkdir -p fonts && wget -q -O fonts/Poppins-Bold.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf
       - name: run job
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
+          if [ -n "$YT_COOKIES" ]; then printf '%s\n' "$YT_COOKIES" > /tmp/yt_cookies.txt; fi
           export CLIP_FONTDIR=$PWD/fonts CLIP_MODEL=small.en
           python3 tools/run_job.py || true
       - name: save results
