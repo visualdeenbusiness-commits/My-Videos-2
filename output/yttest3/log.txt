@@ -1,0 +1,10 @@
+DOWNLOAD --extractor-args youtube:player_client=default exit 0
+me=00:01:56.76 bitrate= 574.7kbits/s speed=1.84x elapsed=0:01:03.51    
+frame= 3515 fps= 55 q=-1.0 size=    8448KiB time=00:01:57.16 bitrate= 590.7kbits/s speed=1.83x elapsed=0:01:04.01    
+frame= 3527 fps= 55 q=-1.0 size=    8448KiB time=00:01:57.56 bitrate= 588.7kbits/s speed=1.82x elapsed=0:01:04.51    
+frame= 3551 fps= 55 q=-1.0 size=    8448KiB time=00:01:58.36 bitrate= 584.7kbits/s speed=1.82x elapsed=0:01:05.01    
+frame= 3577 fps= 55 q=-1.0 size=    8704KiB time=00:01:59.23 bitrate= 598.0kbits/s speed=1.82x elapsed=0:01:05.51    
+[out#0/mp4 @ 0x61b5dadd4bc0] video:6733KiB audio:2066KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.002693%
+frame= 3600 fps= 55 q=-1.0 Lsize=    8887KiB time=00:02:00.00 bitrate= 606.7kbits/s speed=1.82x elapsed=0:01:05.78    
+
+FILES ['video.mp4']
