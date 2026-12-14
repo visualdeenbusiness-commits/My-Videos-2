@@ -1,1 +1,51 @@
-{"id":"qabas_names"}
+{
+ "id": "ww1_ft",
+ "height": 720,
+ "items": [
+  {
+   "name": "adv",
+   "url": "https://archive.org/details/AmericaG1918_3",
+   "section": "9:04-9:14"
+  },
+  {
+   "name": "trench",
+   "url": "https://archive.org/details/AmericaG1918_3",
+   "section": "8:02-8:11"
+  },
+  {
+   "name": "trench2",
+   "url": "https://archive.org/details/AmericaG1918_3",
+   "section": "6:19-6:26"
+  },
+  {
+   "name": "french",
+   "url": "https://archive.org/details/AmericaG1918_2",
+   "section": "2:37-2:49"
+  },
+  {
+   "name": "mud",
+   "url": "https://archive.org/details/111-m-99-r1_HD_2Mbps",
+   "section": "2:55-3:42"
+  },
+  {
+   "name": "cem",
+   "url": "https://archive.org/details/111-adc-7477",
+   "section": "3:17-3:59"
+  },
+  {
+   "name": "crater",
+   "url": "https://archive.org/details/AmericaG1918",
+   "section": "5:40-6:04"
+  },
+  {
+   "name": "march",
+   "url": "https://archive.org/details/AmericaG1918",
+   "section": "11:27-11:50"
+  },
+  {
+   "name": "russia",
+   "url": "https://archive.org/details/gov.archives.arc.23995",
+   "section": "2:11-2:23"
+  }
+ ]
+}
