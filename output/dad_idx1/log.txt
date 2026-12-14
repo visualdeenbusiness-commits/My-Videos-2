@@ -1,0 +1,20 @@
+OK gov_fdr_257 3353 s 1677 frames 176 cuts
+OK sIvanBes1938_2 1149 s 575 frames 129 cuts
+OK ToConser1940 1061 s 530 frames 101 cuts
+OK 33-496-r1-2 986 s 493 frames 82 cuts
+OK sIvanBes1938_5 968 s 484 frames 63 cuts
+OK RiverThe1937 915 s 458 frames 79 cuts
+OK 0927_HM_California_1936_-_1940_14_04_31_28 781 s 391 frames 57 cuts
+OK 0878_National_Hunger_March_1931_The_02_50_11_26 708 s 354 frames 116 cuts
+OK 33-500-r1 652 s 326 frames 34 cuts
+OK Rainfort1937 596 s 298 frames 71 cuts
+OK america_marching_on 524 s 262 frames 45 cuts
+OK fc-fc-1160 465 s 233 frames 80 cuts
+OK 33-585-r2 444 s 222 frames 50 cuts
+OK GoldenGa1936 275 s 138 frames 33 cuts
+OK 1936-11-07_Roosevelt_Landslide 213 s 107 frames 10 cuts
+OK 1935-04-29_FDR_Sees_Fear_Vanishing 110 s 55 frames 0 cuts
+OK 1933-08-14_President_Visits_Foresters 70 s 35 frames 5 cuts
+OK CEP527 35 s 17 frames 3 cuts
+OK CEP516 2 s 1 frames 0 cuts
+DONE
