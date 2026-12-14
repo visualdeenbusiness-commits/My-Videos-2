@@ -11,9 +11,12 @@ if os.path.exists("/tmp/yt_cookies.txt"):
 else:
     L("COOKIES file missing (secret YT_COOKIES empty or not set)")
 for u in r.get("probe", []):
-    p = subprocess.run(["yt-dlp", "-s", "--no-warnings", "-f", "b", u], capture_output=True, text=True, timeout=120)
+    ck = ["--cookies", "/tmp/yt_cookies.txt"] if os.path.exists("/tmp/yt_cookies.txt") else []
+    p = subprocess.run(["yt-dlp", "-s", "-f", "b"] + ck + [u], capture_output=True, text=True, timeout=120)
     last = (p.stdout + p.stderr).strip().splitlines()
     msg = [x for x in last if x.startswith("ERROR")]
+    for w in [x for x in last if "WARNING" in x][:6]:
+        L("  ", w[:300])
     L("PROBE", u, "->", "OK (can download)" if p.returncode == 0 else (msg[-1][:220] if msg else "FAILED"))
 for u in r.get("list", []):
     p = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "25", "--no-warnings", "--print",
