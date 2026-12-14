@@ -1,0 +1,19 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM sp0197 https://archive.org/download/48-73-r4_HD_2Mbps/48-73-r4_HD_2Mbps.mp4
+DOWNLOAD  exit 0
+4%  L0:50.8% L1:44.1% BI: 5.2%
+[libx264 @ 0x598852a68ec0] 8x8 transform intra:63.9% inter:87.0%
+[libx264 @ 0x598852a68ec0] coded y,uvDC,uvAC intra: 26.4% 0.0% 0.0% inter: 18.2% 0.0% 0.0%
+[libx264 @ 0x598852a68ec0] i16 v,h,dc,p: 54% 19%  8% 19%
+[libx264 @ 0x598852a68ec0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 17% 31%  2%  4%  4%  4%  3%  3%
+[libx264 @ 0x598852a68ec0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 35% 21% 16%  3%  7%  6%  5%  4%  3%
+[libx264 @ 0x598852a68ec0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x598852a68ec0] Weighted P-Frames: Y:60.2% UV:0.0%
+[libx264 @ 0x598852a68ec0] ref P L0: 46.8% 17.1% 17.3% 12.3%  6.4%
+[libx264 @ 0x598852a68ec0] ref B L0: 74.6% 19.1%  6.3%
+[libx264 @ 0x598852a68ec0] ref B L1: 91.9%  8.1%
+[libx264 @ 0x598852a68ec0] kb/s:3347.13
+[aac @ 0x598852d85400] Qavg: 966.852
+
+FILES ['video.mp4']
