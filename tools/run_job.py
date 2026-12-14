@@ -8,6 +8,7 @@ def L(*a):
 if os.path.exists("/tmp/yt_cookies.txt"):
     _c = open("/tmp/yt_cookies.txt", errors="ignore").read().splitlines()
     L("COOKIES file present:", len(_c), "lines,", sum(".youtube.com" in x for x in _c), "youtube lines, header ok:", bool(_c) and _c[0].startswith("#"))
+    L("COOKIE NAMES (no values):", sorted(set(x.split("\t")[5] for x in _c if x.count("\t") >= 6)))
 else:
     L("COOKIES file missing (secret YT_COOKIES empty or not set)")
 for u in r.get("probe", []):
