@@ -1,0 +1,31 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM sp0363 https://archive.org/download/Children1940/Children1940.mpeg
+DOWNLOAD  exit 0
+   
+frame=  270 fps=8.8 q=31.0 size=     768KiB time=00:00:08.68 bitrate= 724.2kbits/s dup=7 drop=0 speed=0.285x elapsed=0:00:30.51    
+frame=  270 fps=8.7 q=31.0 size=     768KiB time=00:00:08.68 bitrate= 724.2kbits/s dup=7 drop=0 speed=0.28x elapsed=0:00:31.01    
+frame=  270 fps=8.6 q=31.0 size=     768KiB time=00:00:08.68 bitrate= 724.2kbits/s dup=7 drop=0 speed=0.276x elapsed=0:00:31.51    
+frame=  286 fps=8.9 q=31.0 size=     768KiB time=00:00:09.26 bitrate= 679.2kbits/s dup=7 drop=0 speed=0.289x elapsed=0:00:32.01    
+[out#0/mpeg @ 0x5f7bddf8ae00] video:501KiB audio:457KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.026334%
+frame=  299 fps=7.3 q=31.0 Lsize=     968KiB time=00:00:09.71 bitrate= 815.9kbits/s dup=7 drop=0 speed=0.237x elapsed=0:00:41.00    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM sp0035 https://archive.org/download/gov.archives.arc.100578/gov.archives.arc.100578_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:54.3% L1:40.1% BI: 5.5%
+[libx264 @ 0x5f1b3e488dc0] 8x8 transform intra:41.5% inter:62.5%
+[libx264 @ 0x5f1b3e488dc0] coded y,uvDC,uvAC intra: 53.1% 47.1% 12.6% inter: 11.1% 4.9% 0.1%
+[libx264 @ 0x5f1b3e488dc0] i16 v,h,dc,p: 39% 28%  4% 29%
+[libx264 @ 0x5f1b3e488dc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 19% 24%  4%  7%  7%  7%  6%  7%
+[libx264 @ 0x5f1b3e488dc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 20% 11%  6%  9%  8%  9%  7%  7%
+[libx264 @ 0x5f1b3e488dc0] i8c dc,h,v,p: 63% 15% 20%  2%
+[libx264 @ 0x5f1b3e488dc0] Weighted P-Frames: Y:34.8% UV:2.0%
+[libx264 @ 0x5f1b3e488dc0] ref P L0: 49.5% 14.8% 21.6% 10.1%  4.1%
+[libx264 @ 0x5f1b3e488dc0] ref B L0: 87.0%  9.3%  3.7%
+[libx264 @ 0x5f1b3e488dc0] ref B L1: 98.9%  1.1%
+[libx264 @ 0x5f1b3e488dc0] kb/s:326.74
+[aac @ 0x5f1b3e4a4500] Qavg: 7832.751
+
+FILES ['video.mp4']
