@@ -1,12 +1,27 @@
 {
-"id": "dad_fix3",
+"id": "dad_open",
 "speaker": "Ryan",
 "language": "English",
 "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
 "instruct": "Speak clearly in a calm, engaging history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names and dates.",
 "lines": [
-"The period from March the ninth to June the sixteenth, 1933, became known as the Hundred Days.",
-"The period from March the ninth to June the sixteenth, 1933, became known as the Hundred Days.",
-"The period from March the ninth to June the sixteenth, 1933, became known as the Hundred Days."
+"On the afternoon of April 14, 1935, the sky over the Oklahoma Panhandle was clear and blue.",
+"Then, in the small town of Boise City, families looked north and saw a black wall rising on the horizon, thousands of feet high, rolling toward them at more than sixty miles an hour.",
+"Within minutes, day turned into night, and people could not see their own hands in front of their faces.",
+"That storm was made of soil, the topsoil of the Great Plains, plowed up in a boom and left bare in a drought.",
+"And it struck a country that was already on its knees, where one worker in four had no job and thousands of banks had locked their doors.",
+"This is the story of how it happened: the crash of 1929, the black blizzards, the families who drove west on Route 66, and the dams, roads and forests that millions of Americans built to climb out.",
+"Before we begin, tell me in the comments where you are in the world, and what time it is for you right now.",
+"Now, get comfortable, and let's go back to where it all began.",
+"Long before the dust, the southern plains were covered by a sea of grass, in the middle of North America.",
+"On the afternoon of April 14, 1935, the sky over the Oklahoma Panhandle was clear and blue.",
+"Then, in the small town of Boise City, families looked north and saw a black wall rising on the horizon, thousands of feet high, rolling toward them at more than sixty miles an hour.",
+"Within minutes, day turned into night, and people could not see their own hands in front of their faces.",
+"That storm was made of soil, the topsoil of the Great Plains, plowed up in a boom and left bare in a drought.",
+"And it struck a country that was already on its knees, where one worker in four had no job and thousands of banks had locked their doors.",
+"This is the story of how it happened: the crash of 1929, the black blizzards, the families who drove west on Route 66, and the dams, roads and forests that millions of Americans built to climb out.",
+"Before we begin, tell me in the comments where you are in the world, and what time it is for you right now.",
+"Now, get comfortable, and let's go back to where it all began.",
+"Long before the dust, the southern plains were covered by a sea of grass, in the middle of North America."
 ]
 }
