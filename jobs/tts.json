@@ -1,12 +1,34 @@
 {
- "id": "ww2demo_fix",
+ "id": "ww1demo",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak clearly in a serious, engaging history documentary narrator voice, steady medium pace, with natural emphasis on names and dates.",
  "lines": [
-  "It would begin in Poland.",
-  "Poland fought back.",
-  "Poland, fought back."
+  "On the twenty-eighth of June, nineteen fourteen, two shots were fired in the city of Sarajevo.",
+  "Within six weeks, five of Europe's great powers were at war.",
+  "In nineteen fourteen, Europe was split into two armed camps.",
+  "Germany, Austria-Hungary and Italy had signed the Triple Alliance.",
+  "France, Russia and Britain stood together in the Triple Entente.",
+  "Each side had promised to defend its partners if they were attacked.",
+  "In nineteen oh eight, Austria-Hungary annexed Bosnia, and many Bosnian Serbs wanted it joined to Serbia instead.",
+  "On that June morning, the heir to the Austrian throne, Archduke Franz Ferdinand, drove through Sarajevo with his wife Sophie.",
+  "A nineteen-year-old Bosnian Serb, Gavrilo Princip, stepped up to their open car and fired twice.",
+  "Within the hour, the Archduke and his wife were both dead.",
+  "Austria-Hungary blamed Serbia, and Germany promised its full support.",
+  "Exactly one month later, on the twenty-eighth of July, Austria-Hungary declared war on Serbia.",
+  "Russia, Serbia's protector, began to mobilise an army of millions.",
+  "On the first of August, Germany declared war on Russia, and two days later on France.",
+  "Germany did not want to fight on two fronts at once.",
+  "Its plan was to defeat France in about six weeks, then turn east against Russia.",
+  "To get around the French forts, the German army marched through neutral Belgium.",
+  "Britain had promised to protect Belgium in a treaty signed in eighteen thirty-nine.",
+  "On the fourth of August, Britain declared war on Germany.",
+  "By September, German troops had reached the river Marne, about fifty kilometres from Paris.",
+  "There, French and British forces stopped them and pushed them back.",
+  "Both sides dug in, and by November a line of trenches ran from the North Sea to Switzerland.",
+  "For the next three and a half years, it would barely move.",
+  "The war that began with two shots in Sarajevo lasted until November nineteen eighteen.",
+  "It killed around twenty million people, and it brought down four empires."
  ]
 }
