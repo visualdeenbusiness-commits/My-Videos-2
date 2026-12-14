@@ -1,0 +1,32 @@
+[
+ {
+  "file": "video.mp4",
+  "segments": [
+   {
+    "start": 57.6,
+    "end": 108.51,
+    "text": "I want to tell you how much I appreciate your coming down."
+   },
+   {
+    "start": 108.75,
+    "end": 116.85,
+    "text": "I hope that in the next four years, the worst part of the emergency being over, I'll be"
+   },
+   {
+    "start": 116.85,
+    "end": 119.31,
+    "text": "able to spend a little more time in Hyde Park."
+   },
+   {
+    "start": 197.02,
+    "end": 201.78,
+    "text": "His mother, proud of her famous son, was a constant companion until her own death in"
+   },
+   {
+    "start": 201.78,
+    "end": 202.58,
+    "text": "1943."
+   }
+  ]
+ }
+]
