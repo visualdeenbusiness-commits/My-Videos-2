@@ -1,1 +1,66 @@
-{"id":"abraha_quran","items":[{"name":"fil1","url":"https://everyayah.com/data/Alafasy_128kbps/105001.mp3"}]}
+{
+ "id": "dad_speech",
+ "transcribe": true,
+ "items": [
+  {
+   "name": "inaug",
+   "url": "https://archive.org/download/1933-03-05_Extra_Special_Roosevelt_Inaugurated/1933-03-05_Extra_Special_Roosevelt_Inaugurated.mp4"
+  },
+  {
+   "name": "bankbill",
+   "url": "https://archive.org/download/1933-03-09_President_Roosevelts_Emergency_Bank_Bill/1933-03-09_President_Roosevelts_Emergency_Bank_Bill.mp4"
+  },
+  {
+   "name": "speaks",
+   "url": "https://archive.org/download/1933-05-08_President_Speaks_To_The_Nation/1933-05-08_President_Speaks_To_The_Nation.mp4"
+  },
+  {
+   "name": "fear35",
+   "url": "https://archive.org/download/1935-04-29_FDR_Sees_Fear_Vanishing/1935-04-29_FDR_Sees_Fear_Vanishing.mp4"
+  },
+  {
+   "name": "landslide",
+   "url": "https://archive.org/download/1936-11-07_Roosevelt_Landslide/1936-11-07_Roosevelt_Landslide.mp4"
+  },
+  {
+   "name": "ssa",
+   "url": "https://archive.org/download/fdrbig/fdrbig_512kb.mp4"
+  },
+  {
+   "name": "hinden",
+   "url": "https://archive.org/download/SF145/SF145_512kb.mp4"
+  },
+  {
+   "name": "fireside",
+   "url": "https://archive.org/download/FdrFiresideChat_740/FDR_First_Fireside_Chat_3-12-33-1.mp3"
+  },
+  {
+   "name": "hoover32",
+   "url": "https://archive.org/download/herbhoov1932/herbhoov1932.mp3"
+  },
+  {
+   "name": "hooverelko",
+   "url": "https://archive.org/download/HerbertHooverPreElectionAddress/DB3606.mp3"
+  },
+  {
+   "name": "recovery",
+   "url": "https://archive.org/download/1933-10-23_President_Outlines_Recovery_Progress/1933-10-23_President_Outlines_Recovery_Progress_512kb.mp4"
+  },
+  {
+   "name": "campaign32",
+   "url": "https://archive.org/download/gov.fdr.277/gov.fdr.277_512kb.mp4"
+  },
+  {
+   "name": "teachers",
+   "url": "https://archive.org/download/1933-04-17_Protest_By_School_Teachers/1933-04-17_Protest_By_School_Teachers.mp4"
+  },
+  {
+   "name": "drylaw",
+   "url": "https://archive.org/download/1933-11-13_Al_Smith_Hails_End_of_Dry_Law/1933-11-13_Al_Smith_Hails_End_of_Dry_Law_512kb.mp4"
+  },
+  {
+   "name": "firstlady",
+   "url": "https://archive.org/download/1933-11-01_Help_Needy_Says_First_Lady/1933-11-01_Help_Needy_Says_First_Lady.mp4"
+  }
+ ]
+}
