@@ -1,18 +1,12 @@
 {
-"id": "dad_fix2",
+"id": "dad_fix3",
 "speaker": "Ryan",
 "language": "English",
 "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
 "instruct": "Speak clearly in a calm, engaging history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names and dates.",
 "lines": [
-"Radio also carried news directly into homes.",
-"Food changed too.",
-"What finally ended the Great Depression was a matter of sad irony.",
-"Radio also carried news directly into homes.",
-"Food changed too.",
-"What finally ended the Great Depression was a matter of sad irony.",
-"Radio also carried news directly into homes.",
-"Food changed too.",
-"What finally ended the Great Depression was a matter of sad irony."
+"The period from March the ninth to June the sixteenth, 1933, became known as the Hundred Days.",
+"The period from March the ninth to June the sixteenth, 1933, became known as the Hundred Days.",
+"The period from March the ninth to June the sixteenth, 1933, became known as the Hundred Days."
 ]
 }
