@@ -5,6 +5,11 @@ out = os.path.join("output", r["id"]); os.makedirs(out, exist_ok=True)
 log = open(os.path.join(out, "log.txt"), "w")
 def L(*a):
     print(*a, flush=True); print(*a, file=log, flush=True)
+if os.path.exists("/tmp/yt_cookies.txt"):
+    _c = open("/tmp/yt_cookies.txt", errors="ignore").read().splitlines()
+    L("COOKIES file present:", len(_c), "lines,", sum(".youtube.com" in x for x in _c), "youtube lines, header ok:", bool(_c) and _c[0].startswith("#"))
+else:
+    L("COOKIES file missing (secret YT_COOKIES empty or not set)")
 for u in r.get("probe", []):
     p = subprocess.run(["yt-dlp", "-s", "--no-warnings", "-f", "b", u], capture_output=True, text=True, timeout=120)
     last = (p.stdout + p.stderr).strip().splitlines()
