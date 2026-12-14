@@ -1,0 +1,770 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM rp0063 https://archive.org/download/33-338-r2/33-338-r2.mp4
+DOWNLOAD  exit 0
+2.2%  L0:44.7% L1:53.5% BI: 1.8%
+[libx264 @ 0x5ed94d3b6900] 8x8 transform intra:41.8% inter:94.7%
+[libx264 @ 0x5ed94d3b6900] coded y,uvDC,uvAC intra: 15.4% 0.0% 0.0% inter: 6.6% 0.0% 0.0%
+[libx264 @ 0x5ed94d3b6900] i16 v,h,dc,p: 20% 47% 14% 19%
+[libx264 @ 0x5ed94d3b6900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 29% 36%  2%  2%  2%  3%  2%  3%
+[libx264 @ 0x5ed94d3b6900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 31% 22%  3%  5%  5%  7%  3%  3%
+[libx264 @ 0x5ed94d3b6900] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5ed94d3b6900] Weighted P-Frames: Y:33.8% UV:0.0%
+[libx264 @ 0x5ed94d3b6900] ref P L0: 63.0% 11.2% 17.1%  6.7%  2.0%
+[libx264 @ 0x5ed94d3b6900] ref B L0: 77.5% 20.8%  1.7%
+[libx264 @ 0x5ed94d3b6900] ref B L1: 96.7%  3.3%
+[libx264 @ 0x5ed94d3b6900] kb/s:759.37
+[aac @ 0x5ed94cbc7a00] Qavg: 421.456
+
+FILES ['video.mp4']
+=== ITEM rp0146 https://archive.org/download/gov.archives.arc.13595/gov.archives.arc.13595.mpeg
+DOWNLOAD  exit 0
+
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 48000 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+[aost#0:1/mp2 @ 0x56eda1c9cb40] Non-monotonic DTS; previous: 5578, current: 4858; changing to 5579. This may result in incorrect timestamps in the output file.
+frame=   88 fps=0.0 q=31.0 size=     256KiB time=00:00:02.90 bitrate= 722.4kbits/s speed= 5.8x elapsed=0:00:00.50    
+[out#0/mpeg @ 0x56eda19bc140] video:424KiB audio:312KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.080251%
+frame=  198 fps=193 q=31.0 Lsize=     744KiB time=00:00:06.57 bitrate= 927.2kbits/s speed=6.41x elapsed=0:00:01.02    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM rp0166 https://archive.org/download/CityTheP1939/CityTheP1939.mp4
+DOWNLOAD  exit 0
+.8%  L0:51.2% L1:46.1% BI: 2.7%
+[libx264 @ 0x5ef223490dc0] 8x8 transform intra:64.4% inter:83.8%
+[libx264 @ 0x5ef223490dc0] coded y,uvDC,uvAC intra: 49.4% 16.0% 0.1% inter: 14.0% 4.0% 0.0%
+[libx264 @ 0x5ef223490dc0] i16 v,h,dc,p: 23% 27%  6% 44%
+[libx264 @ 0x5ef223490dc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 23% 18%  5%  7%  6%  8%  6%  8%
+[libx264 @ 0x5ef223490dc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 20% 18%  4%  8%  8%  7%  5%  4%
+[libx264 @ 0x5ef223490dc0] i8c dc,h,v,p: 82% 10%  8%  0%
+[libx264 @ 0x5ef223490dc0] Weighted P-Frames: Y:21.9% UV:0.0%
+[libx264 @ 0x5ef223490dc0] ref P L0: 70.7% 10.8% 13.8%  3.8%  0.8%
+[libx264 @ 0x5ef223490dc0] ref B L0: 93.4%  5.7%  0.9%
+[libx264 @ 0x5ef223490dc0] ref B L1: 97.4%  2.6%
+[libx264 @ 0x5ef223490dc0] kb/s:658.01
+[aac @ 0x5ef2237548c0] Qavg: 624.390
+
+FILES ['video.mp4']
+=== ITEM rp0175 https://archive.org/download/Chevrole1937/Chevrole1937.mp4
+DOWNLOAD  exit 0
+.4%  L0:53.6% L1:44.2% BI: 2.3%
+[libx264 @ 0x557bbf4aaec0] 8x8 transform intra:59.3% inter:73.4%
+[libx264 @ 0x557bbf4aaec0] coded y,uvDC,uvAC intra: 30.2% 31.8% 0.1% inter: 11.7% 6.7% 0.0%
+[libx264 @ 0x557bbf4aaec0] i16 v,h,dc,p: 22% 37% 23% 19%
+[libx264 @ 0x557bbf4aaec0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 25% 37%  2%  2%  3%  4%  2%  4%
+[libx264 @ 0x557bbf4aaec0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 29% 15%  4%  6%  7%  7%  6%  8%
+[libx264 @ 0x557bbf4aaec0] i8c dc,h,v,p: 73% 14% 12%  1%
+[libx264 @ 0x557bbf4aaec0] Weighted P-Frames: Y:14.0% UV:0.0%
+[libx264 @ 0x557bbf4aaec0] ref P L0: 62.5% 15.2% 15.6%  5.8%  0.8%
+[libx264 @ 0x557bbf4aaec0] ref B L0: 92.6%  6.0%  1.4%
+[libx264 @ 0x557bbf4aaec0] ref B L1: 96.5%  3.5%
+[libx264 @ 0x557bbf4aaec0] kb/s:587.68
+[aac @ 0x557bbfaa1480] Qavg: 651.485
+
+FILES ['video.mp4']
+=== ITEM rp0179 https://archive.org/download/gov.archives.arc.100578/gov.archives.arc.100578.mpeg
+DOWNLOAD  exit 0
+.50    
+frame=  222 fps= 37 q=31.0 size=     768KiB time=00:00:07.28 bitrate= 863.5kbits/s dup=5 drop=0 speed=1.21x elapsed=0:00:06.00    
+frame=  231 fps= 36 q=31.0 size=     768KiB time=00:00:07.52 bitrate= 836.0kbits/s dup=5 drop=0 speed=1.16x elapsed=0:00:06.50    
+frame=  235 fps= 34 q=31.0 size=     768KiB time=00:00:07.71 bitrate= 815.2kbits/s dup=5 drop=0 speed= 1.1x elapsed=0:00:07.00    
+frame=  239 fps= 32 q=31.0 size=    1024KiB time=00:00:07.83 bitrate=1070.3kbits/s dup=5 drop=0 speed=1.04x elapsed=0:00:07.50    
+[out#0/mpeg @ 0x62a4e403b240] video:701KiB audio:369KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.107008%
+frame=  241 fps= 31 q=24.8 Lsize=    1082KiB time=00:00:07.84 bitrate=1129.1kbits/s dup=5 drop=0 speed=1.02x elapsed=0:00:07.71    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM rp0186 https://archive.org/download/america_marching_on/america_marching_on.mp4
+DOWNLOAD  exit 0
+.5%  L0:54.0% L1:39.9% BI: 6.1%
+[libx264 @ 0x62c3044c1dc0] 8x8 transform intra:65.4% inter:53.1%
+[libx264 @ 0x62c3044c1dc0] coded y,uvDC,uvAC intra: 75.4% 1.1% 0.0% inter: 24.2% 0.1% 0.0%
+[libx264 @ 0x62c3044c1dc0] i16 v,h,dc,p: 32% 37%  8% 23%
+[libx264 @ 0x62c3044c1dc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 18% 15%  4%  8%  9%  7%  7%  8%
+[libx264 @ 0x62c3044c1dc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 18% 13%  4% 10% 10%  8%  6%  5%
+[libx264 @ 0x62c3044c1dc0] i8c dc,h,v,p: 99%  1%  1%  0%
+[libx264 @ 0x62c3044c1dc0] Weighted P-Frames: Y:45.5% UV:0.0%
+[libx264 @ 0x62c3044c1dc0] ref P L0: 49.2% 20.4% 21.6%  6.8%  2.0%
+[libx264 @ 0x62c3044c1dc0] ref B L0: 95.8%  3.8%  0.4%
+[libx264 @ 0x62c3044c1dc0] ref B L1: 98.5%  1.5%
+[libx264 @ 0x62c3044c1dc0] kb/s:1284.15
+[aac @ 0x62c3044ae680] Qavg: 156.758
+
+FILES ['video.mp4']
+=== ITEM rp0211 https://archive.org/download/Chevrole1937/Chevrole1937.mp4
+DOWNLOAD  exit 0
+5%  L0:53.2% L1:41.0% BI: 5.8%
+[libx264 @ 0x5d6fb4003ec0] 8x8 transform intra:52.5% inter:57.5%
+[libx264 @ 0x5d6fb4003ec0] coded y,uvDC,uvAC intra: 42.3% 16.5% 0.0% inter: 19.8% 3.8% 0.0%
+[libx264 @ 0x5d6fb4003ec0] i16 v,h,dc,p: 22% 42% 11% 24%
+[libx264 @ 0x5d6fb4003ec0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 35% 20%  3%  3%  2%  3%  2%  3%
+[libx264 @ 0x5d6fb4003ec0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 29% 13%  4%  9%  5%  6%  3%  4%
+[libx264 @ 0x5d6fb4003ec0] i8c dc,h,v,p: 83%  9%  7%  0%
+[libx264 @ 0x5d6fb4003ec0] Weighted P-Frames: Y:17.5% UV:0.0%
+[libx264 @ 0x5d6fb4003ec0] ref P L0: 70.6% 16.7%  9.7%  2.7%  0.4%
+[libx264 @ 0x5d6fb4003ec0] ref B L0: 95.5%  3.9%  0.6%
+[libx264 @ 0x5d6fb4003ec0] ref B L1: 97.6%  2.4%
+[libx264 @ 0x5d6fb4003ec0] kb/s:1033.68
+[aac @ 0x5d6fb45fa480] Qavg: 383.821
+
+FILES ['video.mp4']
+=== ITEM rp0227 https://archive.org/download/0799_Chevrolet_Blankets_the_Nation_08_29_53_00/0799_Chevrolet_Blankets_the_Nation_08_29_53_00_3mb.mp4
+DOWNLOAD  exit 0
+8%  L0:47.4% L1:40.2% BI:12.4%
+[libx264 @ 0x5e5ef053cc00] 8x8 transform intra:50.1% inter:43.4%
+[libx264 @ 0x5e5ef053cc00] coded y,uvDC,uvAC intra: 89.8% 0.0% 0.0% inter: 33.6% 0.0% 0.0%
+[libx264 @ 0x5e5ef053cc00] i16 v,h,dc,p: 19% 32% 19% 31%
+[libx264 @ 0x5e5ef053cc00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 17% 17%  6%  8%  9%  8%  8% 12%
+[libx264 @ 0x5e5ef053cc00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 30% 13%  6%  8%  8%  7%  6%  7%
+[libx264 @ 0x5e5ef053cc00] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5e5ef053cc00] Weighted P-Frames: Y:60.7% UV:0.0%
+[libx264 @ 0x5e5ef053cc00] ref P L0: 51.0% 19.6% 16.3% 10.7%  2.5%
+[libx264 @ 0x5e5ef053cc00] ref B L0: 93.7%  5.0%  1.2%
+[libx264 @ 0x5e5ef053cc00] ref B L1: 97.8%  2.2%
+[libx264 @ 0x5e5ef053cc00] kb/s:2221.70
+[aac @ 0x5e5ef0d7c080] Qavg: 125.267
+
+FILES ['video.mp4']
+=== ITEM rp0252 https://archive.org/download/ValleyTo1940/ValleyTo1940.mp4
+DOWNLOAD  exit 0
+41.1%  L0:57.0% L1:39.7% BI: 3.3%
+[libx264 @ 0x592225006d00] 8x8 transform intra:62.9% inter:75.7%
+[libx264 @ 0x592225006d00] coded y,uvDC,uvAC intra: 60.9% 6.4% 0.0% inter: 14.7% 1.9% 0.0%
+[libx264 @ 0x592225006d00] i16 v,h,dc,p: 32% 20%  9% 40%
+[libx264 @ 0x592225006d00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 18% 14%  6%  9%  9%  9%  8%  8%
+[libx264 @ 0x592225006d00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 17% 16%  4% 11% 10%  9%  5%  4%
+[libx264 @ 0x592225006d00] i8c dc,h,v,p: 90%  6%  5%  0%
+[libx264 @ 0x592225006d00] Weighted P-Frames: Y:1.0% UV:0.0%
+[libx264 @ 0x592225006d00] ref P L0: 68.4% 11.4% 13.9%  6.2%  0.1%
+[libx264 @ 0x592225006d00] ref B L0: 91.4%  6.3%  2.3%
+[libx264 @ 0x592225006d00] ref B L1: 97.3%  2.7%
+[libx264 @ 0x592225006d00] kb/s:941.78
+[aac @ 0x59222510c100] Qavg: 377.312
+
+FILES ['video.mp4']
+=== ITEM rp0259 https://archive.org/download/0878_National_Hunger_March_1931_The_02_50_11_26/0878_National_Hunger_March_1931_The_02_50_11_26.mp4
+DOWNLOAD  exit 0
+8.7%  L0:43.1% L1:53.2% BI: 3.7%
+[libx264 @ 0x63dca93318c0] 8x8 transform intra:47.9% inter:56.6%
+[libx264 @ 0x63dca93318c0] coded y,uvDC,uvAC intra: 56.4% 1.1% 0.0% inter: 19.8% 0.1% 0.0%
+[libx264 @ 0x63dca93318c0] i16 v,h,dc,p: 39% 33%  5% 23%
+[libx264 @ 0x63dca93318c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 24% 17%  4%  4%  5%  5%  5%  7%
+[libx264 @ 0x63dca93318c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 26% 14%  5%  5%  6%  5%  6%  5%
+[libx264 @ 0x63dca93318c0] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x63dca93318c0] Weighted P-Frames: Y:9.0% UV:0.0%
+[libx264 @ 0x63dca93318c0] ref P L0: 79.6% 13.2%  6.0%  1.0%  0.2%
+[libx264 @ 0x63dca93318c0] ref B L0: 97.7%  2.1%  0.2%
+[libx264 @ 0x63dca93318c0] ref B L1: 99.7%  0.3%
+[libx264 @ 0x63dca93318c0] kb/s:1009.06
+[aac @ 0x63dca9747c00] Qavg: 349.324
+
+FILES ['video.mp4']
+=== ITEM rp0285 https://archive.org/download/valley_of_the_tennessee/valley_of_the_tennessee.mp4
+DOWNLOAD  exit 0
+4.6%  L0:53.1% L1:43.6% BI: 3.3%
+[libx264 @ 0x5fdaecfa43c0] 8x8 transform intra:54.6% inter:65.5%
+[libx264 @ 0x5fdaecfa43c0] coded y,uvDC,uvAC intra: 49.9% 7.1% 0.0% inter: 14.6% 0.7% 0.0%
+[libx264 @ 0x5fdaecfa43c0] i16 v,h,dc,p: 42% 31% 11% 16%
+[libx264 @ 0x5fdaecfa43c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 19% 23%  3%  4%  6%  4%  4%  4%
+[libx264 @ 0x5fdaecfa43c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 20% 13%  4%  8%  8%  7%  6%  5%
+[libx264 @ 0x5fdaecfa43c0] i8c dc,h,v,p: 91%  5%  4%  0%
+[libx264 @ 0x5fdaecfa43c0] Weighted P-Frames: Y:57.1% UV:0.0%
+[libx264 @ 0x5fdaecfa43c0] ref P L0: 55.7% 17.9% 18.8%  6.0%  1.6%
+[libx264 @ 0x5fdaecfa43c0] ref B L0: 94.4%  5.1%  0.5%
+[libx264 @ 0x5fdaecfa43c0] ref B L1: 97.5%  2.5%
+[libx264 @ 0x5fdaecfa43c0] kb/s:678.75
+[aac @ 0x5fdaed677c40] Qavg: 204.905
+
+FILES ['video.mp4']
+=== ITEM rp0323 https://archive.org/download/0799_Chevrolet_Blankets_the_Nation_08_29_53_00/0799_Chevrolet_Blankets_the_Nation_08_29_53_00_3mb.mp4
+DOWNLOAD  exit 0
+4%  L0:46.3% L1:38.1% BI:15.6%
+[libx264 @ 0x5ffbb0a98c00] 8x8 transform intra:46.3% inter:45.4%
+[libx264 @ 0x5ffbb0a98c00] coded y,uvDC,uvAC intra: 74.6% 0.0% 0.0% inter: 33.1% 0.0% 0.0%
+[libx264 @ 0x5ffbb0a98c00] i16 v,h,dc,p: 28% 36% 14% 22%
+[libx264 @ 0x5ffbb0a98c00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 14% 19%  6%  7%  9%  6%  7%  9%
+[libx264 @ 0x5ffbb0a98c00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 15% 16%  6%  6%  8%  5%  7%  6%
+[libx264 @ 0x5ffbb0a98c00] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5ffbb0a98c00] Weighted P-Frames: Y:92.7% UV:0.0%
+[libx264 @ 0x5ffbb0a98c00] ref P L0: 47.3% 22.4% 15.9% 10.4%  3.9%
+[libx264 @ 0x5ffbb0a98c00] ref B L0: 93.8%  5.0%  1.2%
+[libx264 @ 0x5ffbb0a98c00] ref B L1: 98.3%  1.7%
+[libx264 @ 0x5ffbb0a98c00] kb/s:1941.96
+[aac @ 0x5ffbb12d8080] Qavg: 130.418
+
+FILES ['video.mp4']
+=== ITEM rp0341 https://archive.org/download/0799_Chevrolet_Blankets_the_Nation_08_29_53_00/0799_Chevrolet_Blankets_the_Nation_08_29_53_00_3mb.mp4
+DOWNLOAD  exit 0
+2%  L0:46.1% L1:40.4% BI:13.5%
+[libx264 @ 0x5fc215aa7c00] 8x8 transform intra:48.4% inter:47.1%
+[libx264 @ 0x5fc215aa7c00] coded y,uvDC,uvAC intra: 83.9% 0.0% 0.0% inter: 27.8% 0.0% 0.0%
+[libx264 @ 0x5fc215aa7c00] i16 v,h,dc,p: 10% 53% 13% 24%
+[libx264 @ 0x5fc215aa7c00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 19% 18%  6%  8%  7%  8%  6% 12%
+[libx264 @ 0x5fc215aa7c00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 18% 13%  6%  8%  9%  8%  6%  8%
+[libx264 @ 0x5fc215aa7c00] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5fc215aa7c00] Weighted P-Frames: Y:83.1% UV:0.0%
+[libx264 @ 0x5fc215aa7c00] ref P L0: 47.1% 20.3% 16.3% 11.6%  4.6%
+[libx264 @ 0x5fc215aa7c00] ref B L0: 93.8%  5.0%  1.1%
+[libx264 @ 0x5fc215aa7c00] ref B L1: 97.6%  2.4%
+[libx264 @ 0x5fc215aa7c00] kb/s:1685.28
+[aac @ 0x5fc2162e7080] Qavg: 134.824
+
+FILES ['video.mp4']
+=== ITEM rp0368 https://archive.org/download/sIvanBes1938/sIvanBes1938.mp4
+DOWNLOAD  exit 0
+.3%  L0:56.2% L1:39.3% BI: 4.5%
+[libx264 @ 0x5cdf27e8fb40] 8x8 transform intra:54.1% inter:63.2%
+[libx264 @ 0x5cdf27e8fb40] coded y,uvDC,uvAC intra: 69.8% 4.0% 0.1% inter: 14.9% 1.0% 0.0%
+[libx264 @ 0x5cdf27e8fb40] i16 v,h,dc,p: 26% 43% 11% 19%
+[libx264 @ 0x5cdf27e8fb40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 19% 14%  4%  8%  8% 13%  7%  6%
+[libx264 @ 0x5cdf27e8fb40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 20% 13%  4% 10%  8% 13%  6%  4%
+[libx264 @ 0x5cdf27e8fb40] i8c dc,h,v,p: 95%  3%  2%  0%
+[libx264 @ 0x5cdf27e8fb40] Weighted P-Frames: Y:10.2% UV:0.0%
+[libx264 @ 0x5cdf27e8fb40] ref P L0: 65.8% 16.4% 12.8%  4.6%  0.4%
+[libx264 @ 0x5cdf27e8fb40] ref B L0: 93.8%  5.1%  1.1%
+[libx264 @ 0x5cdf27e8fb40] ref B L1: 98.3%  1.7%
+[libx264 @ 0x5cdf27e8fb40] kb/s:1019.84
+[aac @ 0x5cdf2801b240] Qavg: 392.903
+
+FILES ['video.mp4']
+=== ITEM rp0392 https://archive.org/download/WorkPays1937/WorkPays1937.mp4
+DOWNLOAD  exit 0
+3.0%  L0:48.7% L1:49.7% BI: 1.6%
+[libx264 @ 0x5ec4abb50280] 8x8 transform intra:66.0% inter:79.6%
+[libx264 @ 0x5ec4abb50280] coded y,uvDC,uvAC intra: 49.3% 31.3% 0.8% inter: 8.7% 3.4% 0.0%
+[libx264 @ 0x5ec4abb50280] i16 v,h,dc,p: 28% 33% 11% 28%
+[libx264 @ 0x5ec4abb50280] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 21% 20%  4%  6%  7%  7%  7%  6%
+[libx264 @ 0x5ec4abb50280] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 17% 11%  5% 10%  8%  8%  8%  4%
+[libx264 @ 0x5ec4abb50280] i8c dc,h,v,p: 72% 15% 13%  0%
+[libx264 @ 0x5ec4abb50280] Weighted P-Frames: Y:40.5% UV:0.0%
+[libx264 @ 0x5ec4abb50280] ref P L0: 56.3% 12.1% 21.5%  7.5%  2.5%
+[libx264 @ 0x5ec4abb50280] ref B L0: 91.8%  6.9%  1.2%
+[libx264 @ 0x5ec4abb50280] ref B L1: 96.8%  3.2%
+[libx264 @ 0x5ec4abb50280] kb/s:440.75
+[aac @ 0x5ec4abf68b40] Qavg: 343.855
+
+FILES ['video.mp4']
+=== ITEM rp0463 https://archive.org/download/202800_Golden_Gate_Bridge_Opens/202800_Golden_Gate_Bridge_Opens_master.intros.mp4
+DOWNLOAD  exit 0
+.9%  L0:46.5% L1:45.4% BI: 8.1%
+[libx264 @ 0x5cd06f90e700] 8x8 transform intra:53.0% inter:66.5%
+[libx264 @ 0x5cd06f90e700] coded y,uvDC,uvAC intra: 49.8% 0.0% 0.0% inter: 15.3% 0.0% 0.0%
+[libx264 @ 0x5cd06f90e700] i16 v,h,dc,p: 45% 29% 10% 15%
+[libx264 @ 0x5cd06f90e700] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 19% 25%  3%  5%  6%  5%  4%  5%
+[libx264 @ 0x5cd06f90e700] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 17% 18%  5%  8%  8%  7%  6%  5%
+[libx264 @ 0x5cd06f90e700] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5cd06f90e700] Weighted P-Frames: Y:27.3% UV:0.0%
+[libx264 @ 0x5cd06f90e700] ref P L0: 48.6% 19.5% 20.8%  9.4%  1.7%
+[libx264 @ 0x5cd06f90e700] ref B L0: 79.5% 15.2%  5.3%
+[libx264 @ 0x5cd06f90e700] ref B L1: 94.4%  5.6%
+[libx264 @ 0x5cd06f90e700] kb/s:697.89
+[aac @ 0x5cd06fdc0b40] Qavg: 381.155
+
+FILES ['video.mp4']
+=== ITEM rp0546 https://archive.org/download/sIvanBes1938_2/sIvanBes1938_2.mp4
+DOWNLOAD  exit 0
+0.4%  L0:44.7% L1:53.2% BI: 2.1%
+[libx264 @ 0x653304381400] 8x8 transform intra:57.8% inter:69.9%
+[libx264 @ 0x653304381400] coded y,uvDC,uvAC intra: 50.8% 14.4% 0.2% inter: 13.5% 4.0% 0.0%
+[libx264 @ 0x653304381400] i16 v,h,dc,p: 36% 33%  6% 24%
+[libx264 @ 0x653304381400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 22% 18%  4%  8%  8%  9%  5%  6%
+[libx264 @ 0x653304381400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 24% 13%  4% 10%  8%  9%  5%  4%
+[libx264 @ 0x653304381400] i8c dc,h,v,p: 84%  8%  7%  0%
+[libx264 @ 0x653304381400] Weighted P-Frames: Y:5.3% UV:0.0%
+[libx264 @ 0x653304381400] ref P L0: 74.4% 17.6%  6.2%  1.7%  0.1%
+[libx264 @ 0x653304381400] ref B L0: 94.8%  4.7%  0.5%
+[libx264 @ 0x653304381400] ref B L1: 99.4%  0.6%
+[libx264 @ 0x653304381400] kb/s:787.56
+[aac @ 0x653304712600] Qavg: 518.259
+
+FILES ['video.mp4']
+=== ITEM rp0605 https://archive.org/download/1933-03-05_Extra_Special_Roosevelt_Inaugurated/1933-03-05_Extra_Special_Roosevelt_Inaugurated.mp4
+DOWNLOAD  exit 0
+.1%  L0:42.3% L1:53.4% BI: 4.3%
+[libx264 @ 0x5ef278b66500] 8x8 transform intra:54.8% inter:67.9%
+[libx264 @ 0x5ef278b66500] coded y,uvDC,uvAC intra: 29.2% 0.0% 0.0% inter: 10.4% 0.0% 0.0%
+[libx264 @ 0x5ef278b66500] i16 v,h,dc,p: 17% 41% 26% 16%
+[libx264 @ 0x5ef278b66500] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 24% 43%  2%  3%  3%  3%  3%  3%
+[libx264 @ 0x5ef278b66500] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 26% 16%  5%  7%  6%  8%  6%  6%
+[libx264 @ 0x5ef278b66500] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5ef278b66500] Weighted P-Frames: Y:26.3% UV:0.0%
+[libx264 @ 0x5ef278b66500] ref P L0: 55.4% 14.4% 19.2%  9.0%  2.0%
+[libx264 @ 0x5ef278b66500] ref B L0: 83.9% 13.0%  3.1%
+[libx264 @ 0x5ef278b66500] ref B L1: 95.4%  4.6%
+[libx264 @ 0x5ef278b66500] kb/s:484.53
+[aac @ 0x5ef2790cdb80] Qavg: 618.235
+
+FILES ['video.mp4']
+=== ITEM rp0627 https://archive.org/download/WorkPays1937_2/WorkPays1937_2.mp4
+DOWNLOAD  exit 0
+.6%  L0:49.3% L1:47.0% BI: 3.7%
+[libx264 @ 0x585fec43dac0] 8x8 transform intra:69.8% inter:68.0%
+[libx264 @ 0x585fec43dac0] coded y,uvDC,uvAC intra: 86.0% 10.1% 0.0% inter: 17.1% 1.2% 0.0%
+[libx264 @ 0x585fec43dac0] i16 v,h,dc,p:  7% 41%  6% 46%
+[libx264 @ 0x585fec43dac0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 19% 10%  6%  8%  9%  8%  9% 12%
+[libx264 @ 0x585fec43dac0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 18% 10%  7%  9%  9%  8%  8%  6%
+[libx264 @ 0x585fec43dac0] i8c dc,h,v,p: 89%  6%  5%  0%
+[libx264 @ 0x585fec43dac0] Weighted P-Frames: Y:46.2% UV:0.0%
+[libx264 @ 0x585fec43dac0] ref P L0: 59.5% 21.2% 13.6%  4.3%  1.3%
+[libx264 @ 0x585fec43dac0] ref B L0: 94.5%  4.7%  0.8%
+[libx264 @ 0x585fec43dac0] ref B L1: 96.6%  3.4%
+[libx264 @ 0x585fec43dac0] kb/s:754.56
+[aac @ 0x585fec6fc140] Qavg: 383.788
+
+FILES ['video.mp4']
+=== ITEM rp0633 https://archive.org/download/33-471/33-471.mp4
+DOWNLOAD  exit 0
+%  L0:60.4% L1:35.0% BI: 4.6%
+[libx264 @ 0x5a9d183d4ac0] 8x8 transform intra:63.9% inter:80.0%
+[libx264 @ 0x5a9d183d4ac0] coded y,uvDC,uvAC intra: 45.5% 0.0% 0.0% inter: 12.2% 0.0% 0.0%
+[libx264 @ 0x5a9d183d4ac0] i16 v,h,dc,p: 41% 35%  5% 19%
+[libx264 @ 0x5a9d183d4ac0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 18% 16%  3%  8%  6% 11%  3%  6%
+[libx264 @ 0x5a9d183d4ac0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 24% 12%  4% 11%  7% 11%  4%  4%
+[libx264 @ 0x5a9d183d4ac0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5a9d183d4ac0] Weighted P-Frames: Y:72.1% UV:0.0%
+[libx264 @ 0x5a9d183d4ac0] ref P L0: 44.5% 20.2% 17.2% 14.5%  3.6%
+[libx264 @ 0x5a9d183d4ac0] ref B L0: 64.2% 20.3% 15.5%
+[libx264 @ 0x5a9d183d4ac0] ref B L1: 98.8%  1.2%
+[libx264 @ 0x5a9d183d4ac0] kb/s:942.36
+[aac @ 0x5a9d189ef100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM rp0682 https://archive.org/download/33-471/33-471.mp4
+DOWNLOAD  exit 0
+%  L0:54.8% L1:41.3% BI: 3.9%
+[libx264 @ 0x5febc98b3ac0] 8x8 transform intra:60.7% inter:80.0%
+[libx264 @ 0x5febc98b3ac0] coded y,uvDC,uvAC intra: 37.8% 0.0% 0.0% inter: 10.6% 0.0% 0.0%
+[libx264 @ 0x5febc98b3ac0] i16 v,h,dc,p: 38% 34%  7% 20%
+[libx264 @ 0x5febc98b3ac0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 18% 21%  4%  4%  6%  4%  4%  6%
+[libx264 @ 0x5febc98b3ac0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 34% 12%  5%  6%  6%  6%  4%  5%
+[libx264 @ 0x5febc98b3ac0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5febc98b3ac0] Weighted P-Frames: Y:72.0% UV:0.0%
+[libx264 @ 0x5febc98b3ac0] ref P L0: 42.8% 21.6% 19.7% 12.1%  3.7%
+[libx264 @ 0x5febc98b3ac0] ref B L0: 71.2% 16.9% 11.8%
+[libx264 @ 0x5febc98b3ac0] ref B L1: 98.2%  1.8%
+[libx264 @ 0x5febc98b3ac0] kb/s:814.76
+[aac @ 0x5febc9ece100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM rp0695 https://archive.org/download/gov.fdr.257/gov.fdr.257.mpeg
+DOWNLOAD  exit 0
+50    
+frame=  229 fps=7.9 q=24.8 size=     768KiB time=00:00:07.54 bitrate= 833.3kbits/s dup=9 drop=0 speed=0.26x elapsed=0:00:29.00    
+frame=  236 fps=8.0 q=31.0 size=     768KiB time=00:00:07.66 bitrate= 820.3kbits/s dup=9 drop=0 speed=0.26x elapsed=0:00:29.50    
+frame=  242 fps=8.1 q=31.0 size=     768KiB time=00:00:07.78 bitrate= 807.6kbits/s dup=9 drop=0 speed=0.26x elapsed=0:00:30.00    
+frame=  248 fps=8.1 q=31.0 size=     768KiB time=00:00:08.24 bitrate= 763.4kbits/s dup=9 drop=0 speed=0.27x elapsed=0:00:30.50    
+[out#0/mpeg @ 0x56944d2fb680] video:492KiB audio:375KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.080074%
+frame=  249 fps=8.1 q=31.0 Lsize=     876KiB time=00:00:07.96 bitrate= 900.4kbits/s dup=9 drop=0 speed=0.261x elapsed=0:00:30.57    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM rp0729 https://archive.org/download/48-73-r4_HD_2Mbps/48-73-r4_HD_2Mbps.mp4
+DOWNLOAD  exit 0
+6%  L0:50.2% L1:42.5% BI: 7.3%
+[libx264 @ 0x64dcb4795e40] 8x8 transform intra:69.2% inter:81.6%
+[libx264 @ 0x64dcb4795e40] coded y,uvDC,uvAC intra: 21.9% 0.0% 0.0% inter: 25.7% 0.0% 0.0%
+[libx264 @ 0x64dcb4795e40] i16 v,h,dc,p: 74% 12%  6%  8%
+[libx264 @ 0x64dcb4795e40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 12% 36%  2%  3%  3%  3%  3%  3%
+[libx264 @ 0x64dcb4795e40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 21% 11%  5%  8%  7%  7%  6%  5%
+[libx264 @ 0x64dcb4795e40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x64dcb4795e40] Weighted P-Frames: Y:75.0% UV:0.0%
+[libx264 @ 0x64dcb4795e40] ref P L0: 47.0% 21.1% 14.9% 10.6%  6.5%
+[libx264 @ 0x64dcb4795e40] ref B L0: 79.0% 15.2%  5.8%
+[libx264 @ 0x64dcb4795e40] ref B L1: 94.4%  5.6%
+[libx264 @ 0x64dcb4795e40] kb/s:4020.15
+[aac @ 0x64dcb4224fc0] Qavg: 387.306
+
+FILES ['video.mp4']
+=== ITEM rp0791 https://archive.org/download/gov.archives.arc.13595/gov.archives.arc.13595.mpeg
+DOWNLOAD  exit 0
+  
+frame=  143 fps= 14 q=31.0 size=     768KiB time=00:00:04.73 bitrate=1327.9kbits/s dup=1 drop=0 speed=0.474x elapsed=0:00:10.00    
+frame=  150 fps= 14 q=31.0 size=     768KiB time=00:00:04.97 bitrate=1265.5kbits/s dup=1 drop=0 speed=0.473x elapsed=0:00:10.50    
+frame=  159 fps= 14 q=31.0 size=     768KiB time=00:00:05.27 bitrate=1193.4kbits/s dup=1 drop=0 speed=0.479x elapsed=0:00:11.00    
+frame=  171 fps= 15 q=31.0 size=     768KiB time=00:00:05.67 bitrate=1109.1kbits/s dup=1 drop=0 speed=0.493x elapsed=0:00:11.50    
+[out#0/mpeg @ 0x5ba6c7aee040] video:743KiB audio:280KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.912422%
+frame=  180 fps= 15 q=31.0 Lsize=    1032KiB time=00:00:05.94 bitrate=1420.9kbits/s dup=1 drop=0 speed=0.499x elapsed=0:00:11.92    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM rp0806 https://archive.org/download/gov.archives.arc.13595/gov.archives.arc.13595.mpeg
+DOWNLOAD  exit 0
+set the correct buffer size
+Output #0, mpeg, to 'file:output/dad_rp1/rp0806/video.mpeg.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: mpeg1video, yuv420p(tv, top coded first (swapped)), 720x480 [SAR 8:9 DAR 4:3], q=2-31, 200 kb/s, 29.97 fps, 90k tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 48000 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+[out#0/mpeg @ 0x64a08acc9040] video:437KiB audio:191KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.903164%
+frame=  123 fps=0.0 q=31.0 Lsize=     634KiB time=00:00:04.06 bitrate=1276.1kbits/s speed=8.26x elapsed=0:00:00.49    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM rp0849 https://archive.org/download/Rainfort1937/Rainfort1937.mp4
+DOWNLOAD  exit 0
+9.2%  L0:48.3% L1:47.0% BI: 4.7%
+[libx264 @ 0x585a8c2ebc00] 8x8 transform intra:51.3% inter:62.8%
+[libx264 @ 0x585a8c2ebc00] coded y,uvDC,uvAC intra: 89.1% 7.1% 0.0% inter: 16.2% 0.5% 0.0%
+[libx264 @ 0x585a8c2ebc00] i16 v,h,dc,p: 11% 61%  4% 24%
+[libx264 @ 0x585a8c2ebc00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 22%  9%  5%  9%  8% 12%  8% 11%
+[libx264 @ 0x585a8c2ebc00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 20%  9%  5%  9%  8% 18%  7%  8%
+[libx264 @ 0x585a8c2ebc00] i8c dc,h,v,p: 89%  6%  5%  0%
+[libx264 @ 0x585a8c2ebc00] Weighted P-Frames: Y:47.4% UV:0.0%
+[libx264 @ 0x585a8c2ebc00] ref P L0: 59.7% 19.7% 15.9%  3.9%  0.8%
+[libx264 @ 0x585a8c2ebc00] ref B L0: 95.6%  4.1%  0.3%
+[libx264 @ 0x585a8c2ebc00] ref B L1: 97.5%  2.5%
+[libx264 @ 0x585a8c2ebc00] kb/s:794.53
+[aac @ 0x585a8c959240] Qavg: 366.649
+
+FILES ['video.mp4']
+=== ITEM rp0892 https://archive.org/download/33-326/33-326.mp4
+DOWNLOAD  exit 0
+%  L0:54.4% L1:41.8% BI: 3.8%
+[libx264 @ 0x5b176e02e840] 8x8 transform intra:75.6% inter:79.7%
+[libx264 @ 0x5b176e02e840] coded y,uvDC,uvAC intra: 36.1% 0.0% 0.0% inter: 11.9% 0.0% 0.0%
+[libx264 @ 0x5b176e02e840] i16 v,h,dc,p: 46% 41%  2% 11%
+[libx264 @ 0x5b176e02e840] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 18% 36%  3%  4%  3%  5%  3%  6%
+[libx264 @ 0x5b176e02e840] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 29% 15%  5%  8%  6%  8%  4%  6%
+[libx264 @ 0x5b176e02e840] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5b176e02e840] Weighted P-Frames: Y:72.8% UV:0.0%
+[libx264 @ 0x5b176e02e840] ref P L0: 40.6% 20.9% 20.7% 11.2%  6.7%
+[libx264 @ 0x5b176e02e840] ref B L0: 77.8% 14.1%  8.1%
+[libx264 @ 0x5b176e02e840] ref B L1: 98.0%  2.0%
+[libx264 @ 0x5b176e02e840] kb/s:883.86
+[aac @ 0x5b176e845300] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM rp0960 https://archive.org/download/ToConser1940_2/ToConser1940_2.mp4
+DOWNLOAD  exit 0
+.2%  L0:49.2% L1:44.3% BI: 6.5%
+[libx264 @ 0x634ff18f8ec0] 8x8 transform intra:55.2% inter:45.1%
+[libx264 @ 0x634ff18f8ec0] coded y,uvDC,uvAC intra: 48.6% 70.7% 7.5% inter: 16.0% 19.5% 0.0%
+[libx264 @ 0x634ff18f8ec0] i16 v,h,dc,p:  9% 38%  8% 45%
+[libx264 @ 0x634ff18f8ec0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 34% 18%  5%  5%  3%  7%  7% 10%
+[libx264 @ 0x634ff18f8ec0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 26% 16%  6%  7%  6%  7% 10% 10%
+[libx264 @ 0x634ff18f8ec0] i8c dc,h,v,p: 55% 30% 10%  5%
+[libx264 @ 0x634ff18f8ec0] Weighted P-Frames: Y:7.3% UV:0.0%
+[libx264 @ 0x634ff18f8ec0] ref P L0: 75.5% 11.1% 10.1%  3.0%  0.3%
+[libx264 @ 0x634ff18f8ec0] ref B L0: 93.6%  5.7%  0.7%
+[libx264 @ 0x634ff18f8ec0] ref B L1: 98.4%  1.6%
+[libx264 @ 0x634ff18f8ec0] kb/s:760.68
+[aac @ 0x634ff201fc40] Qavg: 992.003
+
+FILES ['video.mp4']
+=== ITEM rp1072 https://archive.org/download/BoulderD1931_2/BoulderD1931_2.mp4
+DOWNLOAD  exit 0
+.5%  L0:56.5% L1:36.8% BI: 6.7%
+[libx264 @ 0x5fd657619280] 8x8 transform intra:46.0% inter:40.6%
+[libx264 @ 0x5fd657619280] coded y,uvDC,uvAC intra: 80.7% 5.1% 0.2% inter: 22.3% 0.3% 0.0%
+[libx264 @ 0x5fd657619280] i16 v,h,dc,p: 52% 10%  7% 32%
+[libx264 @ 0x5fd657619280] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 17% 12%  4%  6%  8% 10%  6%  6%
+[libx264 @ 0x5fd657619280] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 24%  9%  4%  7%  8% 13%  6%  8%
+[libx264 @ 0x5fd657619280] i8c dc,h,v,p: 94%  4%  2%  0%
+[libx264 @ 0x5fd657619280] Weighted P-Frames: Y:39.2% UV:0.0%
+[libx264 @ 0x5fd657619280] ref P L0: 61.4% 18.2% 14.4%  5.1%  0.9%
+[libx264 @ 0x5fd657619280] ref B L0: 97.4%  2.4%  0.1%
+[libx264 @ 0x5fd657619280] ref B L1: 99.2%  0.8%
+[libx264 @ 0x5fd657619280] kb/s:1308.05
+[aac @ 0x5fd657cbbf40] Qavg: 560.636
+
+FILES ['video.mp4']
+=== ITEM rp1128 https://archive.org/download/Boulder_Dam_The_Pictorial_Record_of_Mans_Conquest_of_the_Colorado/0313_Boulder_Dam_The_Pictorial_Record_of_Mans_Conquest_of_the_Colora_14_00_52_00_3mb.mp4
+DOWNLOAD  exit 0
+.3%  L0:42.6% L1:40.7% BI:16.7%
+[libx264 @ 0x6121bde0c580] 8x8 transform intra:54.9% inter:55.6%
+[libx264 @ 0x6121bde0c580] coded y,uvDC,uvAC intra: 79.5% 0.3% 0.0% inter: 30.9% 0.1% 0.0%
+[libx264 @ 0x6121bde0c580] i16 v,h,dc,p: 25% 39% 19% 18%
+[libx264 @ 0x6121bde0c580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 14% 18%  7%  7%  6%  9%  7%  9%
+[libx264 @ 0x6121bde0c580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 39%  9%  6%  6%  5%  8%  5%  7%
+[libx264 @ 0x6121bde0c580] i8c dc,h,v,p: 99%  0%  0%  0%
+[libx264 @ 0x6121bde0c580] Weighted P-Frames: Y:72.7% UV:0.0%
+[libx264 @ 0x6121bde0c580] ref P L0: 49.8% 19.1% 15.6% 11.6%  4.0%
+[libx264 @ 0x6121bde0c580] ref B L0: 93.8%  4.8%  1.4%
+[libx264 @ 0x6121bde0c580] ref B L1: 98.6%  1.4%
+[libx264 @ 0x6121bde0c580] kb/s:1502.65
+[aac @ 0x6121be8cb880] Qavg: 152.708
+
+FILES ['video.mp4']
+=== ITEM rp1157 https://archive.org/download/valley_of_the_tennessee/valley_of_the_tennessee.mp4
+DOWNLOAD  exit 0
+6.3%  L0:51.9% L1:45.9% BI: 2.2%
+[libx264 @ 0x634f62fd03c0] 8x8 transform intra:67.2% inter:63.1%
+[libx264 @ 0x634f62fd03c0] coded y,uvDC,uvAC intra: 69.9% 6.5% 0.0% inter: 15.7% 0.2% 0.0%
+[libx264 @ 0x634f62fd03c0] i16 v,h,dc,p: 15% 23% 14% 48%
+[libx264 @ 0x634f62fd03c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 17% 20%  5%  8%  7% 16%  5%  7%
+[libx264 @ 0x634f62fd03c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 19% 13%  6%  9%  6% 16%  6%  7%
+[libx264 @ 0x634f62fd03c0] i8c dc,h,v,p: 94%  4%  3%  0%
+[libx264 @ 0x634f62fd03c0] Weighted P-Frames: Y:32.7% UV:0.0%
+[libx264 @ 0x634f62fd03c0] ref P L0: 59.9% 20.4% 13.9%  4.8%  1.0%
+[libx264 @ 0x634f62fd03c0] ref B L0: 94.0%  5.3%  0.7%
+[libx264 @ 0x634f62fd03c0] ref B L1: 97.7%  2.3%
+[libx264 @ 0x634f62fd03c0] kb/s:619.26
+[aac @ 0x634f636a3c40] Qavg: 490.153
+
+FILES ['video.mp4']
+=== ITEM rp1174 https://archive.org/download/valley_of_the_tennessee/valley_of_the_tennessee.mp4
+DOWNLOAD  exit 0
+2.3%  L0:50.7% L1:42.9% BI: 6.4%
+[libx264 @ 0x5949fe667900] 8x8 transform intra:74.7% inter:56.8%
+[libx264 @ 0x5949fe667900] coded y,uvDC,uvAC intra: 90.7% 5.4% 0.0% inter: 20.0% 0.1% 0.0%
+[libx264 @ 0x5949fe667900] i16 v,h,dc,p: 13% 60%  6% 21%
+[libx264 @ 0x5949fe667900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 17%  9%  8%  8%  7% 10% 12% 11%
+[libx264 @ 0x5949fe667900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 17%  8%  6% 10% 10% 11%  9%  7%
+[libx264 @ 0x5949fe667900] i8c dc,h,v,p: 94%  4%  2%  0%
+[libx264 @ 0x5949fe667900] Weighted P-Frames: Y:56.5% UV:0.0%
+[libx264 @ 0x5949fe667900] ref P L0: 60.7% 19.5% 13.6%  4.5%  1.7%
+[libx264 @ 0x5949fe667900] ref B L0: 95.4%  4.4%  0.3%
+[libx264 @ 0x5949fe667900] ref B L1: 97.6%  2.4%
+[libx264 @ 0x5949fe667900] kb/s:870.41
+[aac @ 0x5949fe592f80] Qavg: 195.061
+
+FILES ['video.mp4']
+=== ITEM rp1243 https://archive.org/download/gov.fdr.257/gov.fdr.257.mpeg
+DOWNLOAD  exit 0
+  
+frame=  153 fps= 61 q=31.0 size=     512KiB time=00:00:04.93 bitrate= 850.1kbits/s dup=13 drop=0 speed=1.97x elapsed=0:00:02.50    
+frame=  168 fps= 56 q=31.0 size=     512KiB time=00:00:05.36 bitrate= 781.6kbits/s dup=13 drop=0 speed=1.79x elapsed=0:00:03.00    
+frame=  185 fps= 53 q=31.0 size=     512KiB time=00:00:06.01 bitrate= 697.4kbits/s dup=13 drop=0 speed=1.72x elapsed=0:00:03.50    
+frame=  202 fps= 50 q=31.0 size=     768KiB time=00:00:06.70 bitrate= 938.1kbits/s dup=13 drop=0 speed=1.68x elapsed=0:00:04.00    
+[out#0/mpeg @ 0x55c8f6e9e680] video:509KiB audio:302KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.176017%
+frame=  206 fps= 49 q=31.0 Lsize=     820KiB time=00:00:06.40 bitrate=1048.0kbits/s dup=13 drop=0 speed=1.54x elapsed=0:00:04.16    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM rp1291 https://archive.org/download/YourSoci1940/YourSoci1940.mp4
+DOWNLOAD  exit 0
+.5%  L0:45.7% L1:52.9% BI: 1.5%
+[libx264 @ 0x640cd56b3380] 8x8 transform intra:70.5% inter:81.4%
+[libx264 @ 0x640cd56b3380] coded y,uvDC,uvAC intra: 62.2% 11.8% 0.1% inter: 11.2% 4.3% 0.0%
+[libx264 @ 0x640cd56b3380] i16 v,h,dc,p: 28% 22%  9% 41%
+[libx264 @ 0x640cd56b3380] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 20% 15%  6%  8%  8%  9%  7%  9%
+[libx264 @ 0x640cd56b3380] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 24% 13%  5%  9%  7%  9%  5%  5%
+[libx264 @ 0x640cd56b3380] i8c dc,h,v,p: 85%  8%  7%  0%
+[libx264 @ 0x640cd56b3380] Weighted P-Frames: Y:19.7% UV:0.0%
+[libx264 @ 0x640cd56b3380] ref P L0: 57.7% 13.6% 22.1%  5.9%  0.8%
+[libx264 @ 0x640cd56b3380] ref B L0: 91.9%  7.0%  1.1%
+[libx264 @ 0x640cd56b3380] ref B L1: 95.3%  4.7%
+[libx264 @ 0x640cd56b3380] kb/s:498.81
+[aac @ 0x640cd56ba880] Qavg: 375.572
+
+FILES ['video.mp4']
+=== ITEM rp1348 https://archive.org/download/0927_HM_California_1936_-_1940_14_04_31_28/0927_HM_California_1936_-_1940_14_04_31_28.mp4
+DOWNLOAD  exit 0
+%  L0:50.9% L1:45.2% BI: 3.9%
+[libx264 @ 0x57412c26cbc0] 8x8 transform intra:49.3% inter:50.0%
+[libx264 @ 0x57412c26cbc0] coded y,uvDC,uvAC intra: 48.6% 55.1% 13.6% inter: 12.5% 10.9% 0.1%
+[libx264 @ 0x57412c26cbc0] i16 v,h,dc,p: 35% 43% 10% 12%
+[libx264 @ 0x57412c26cbc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 21% 27%  3%  4%  4%  5%  5%  6%
+[libx264 @ 0x57412c26cbc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 30% 15%  4%  6%  6%  6%  5%  5%
+[libx264 @ 0x57412c26cbc0] i8c dc,h,v,p: 51% 27% 18%  4%
+[libx264 @ 0x57412c26cbc0] Weighted P-Frames: Y:1.0% UV:0.0%
+[libx264 @ 0x57412c26cbc0] ref P L0: 74.4% 12.9% 10.6%  2.1%  0.0%
+[libx264 @ 0x57412c26cbc0] ref B L0: 96.4%  3.0%  0.6%
+[libx264 @ 0x57412c26cbc0] ref B L1: 99.2%  0.8%
+[libx264 @ 0x57412c26cbc0] kb/s:830.49
+[aac @ 0x57412c549fc0] Qavg: 1218.576
+
+FILES ['video.mp4']
+=== ITEM rp1401 https://archive.org/download/ValleyTo1940/ValleyTo1940.mp4
+DOWNLOAD  exit 0
+.1%  L0:49.5% L1:47.4% BI: 3.1%
+[libx264 @ 0x5dfb15fe2d00] 8x8 transform intra:56.9% inter:69.3%
+[libx264 @ 0x5dfb15fe2d00] coded y,uvDC,uvAC intra: 43.8% 28.8% 0.7% inter: 13.1% 4.3% 0.0%
+[libx264 @ 0x5dfb15fe2d00] i16 v,h,dc,p: 28% 41%  9% 21%
+[libx264 @ 0x5dfb15fe2d00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 23% 31%  3%  4%  4%  6%  5%  6%
+[libx264 @ 0x5dfb15fe2d00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 24% 13%  4%  6%  6%  5%  7%  5%
+[libx264 @ 0x5dfb15fe2d00] i8c dc,h,v,p: 69% 18% 12%  1%
+[libx264 @ 0x5dfb15fe2d00] Weighted P-Frames: Y:35.7% UV:0.0%
+[libx264 @ 0x5dfb15fe2d00] ref P L0: 54.5% 15.8% 19.3%  8.1%  2.2%
+[libx264 @ 0x5dfb15fe2d00] ref B L0: 91.6%  6.7%  1.7%
+[libx264 @ 0x5dfb15fe2d00] ref B L1: 95.7%  4.3%
+[libx264 @ 0x5dfb15fe2d00] kb/s:579.52
+[aac @ 0x5dfb160e8100] Qavg: 354.873
+
+FILES ['video.mp4']
+=== ITEM rp1506 https://archive.org/download/sIvanBes1938_4/sIvanBes1938_4.mp4
+DOWNLOAD  exit 0
+.3%  L0:49.1% L1:47.1% BI: 3.8%
+[libx264 @ 0x5a28616e2980] 8x8 transform intra:57.5% inter:63.9%
+[libx264 @ 0x5a28616e2980] coded y,uvDC,uvAC intra: 75.5% 12.2% 0.1% inter: 17.2% 1.8% 0.0%
+[libx264 @ 0x5a28616e2980] i16 v,h,dc,p: 34% 30% 14% 22%
+[libx264 @ 0x5a28616e2980] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 17% 14%  8%  6%  8%  7% 11% 10%
+[libx264 @ 0x5a28616e2980] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 14% 12%  7%  8%  9%  7%  9%  6%
+[libx264 @ 0x5a28616e2980] i8c dc,h,v,p: 87%  7%  5%  0%
+[libx264 @ 0x5a28616e2980] Weighted P-Frames: Y:35.9% UV:1.3%
+[libx264 @ 0x5a28616e2980] ref P L0: 67.7% 20.8%  9.4%  1.6%  0.5%
+[libx264 @ 0x5a28616e2980] ref B L0: 96.4%  3.4%  0.2%
+[libx264 @ 0x5a28616e2980] ref B L1: 98.5%  1.5%
+[libx264 @ 0x5a28616e2980] kb/s:775.25
+[aac @ 0x5a28619d2600] Qavg: 498.448
+
+FILES ['video.mp4']
+=== ITEM rp1519 https://archive.org/download/ShockTro1938/ShockTro1938.mp4
+DOWNLOAD  exit 0
+.1%  L0:55.4% L1:43.6% BI: 1.0%
+[libx264 @ 0x5dd61111db80] 8x8 transform intra:72.2% inter:79.5%
+[libx264 @ 0x5dd61111db80] coded y,uvDC,uvAC intra: 63.5% 22.8% 0.1% inter: 13.2% 4.9% 0.0%
+[libx264 @ 0x5dd61111db80] i16 v,h,dc,p:  9% 40% 10% 40%
+[libx264 @ 0x5dd61111db80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 28% 18%  5%  6%  6%  8%  5% 10%
+[libx264 @ 0x5dd61111db80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 29% 13%  5%  8%  6%  8%  5%  6%
+[libx264 @ 0x5dd61111db80] i8c dc,h,v,p: 81% 10%  8%  0%
+[libx264 @ 0x5dd61111db80] Weighted P-Frames: Y:20.0% UV:0.0%
+[libx264 @ 0x5dd61111db80] ref P L0: 63.0% 15.3% 16.4%  4.7%  0.7%
+[libx264 @ 0x5dd61111db80] ref B L0: 93.7%  5.4%  1.0%
+[libx264 @ 0x5dd61111db80] ref B L1: 97.7%  2.3%
+[libx264 @ 0x5dd61111db80] kb/s:604.63
+[aac @ 0x5dd61178c640] Qavg: 685.246
+
+FILES ['video.mp4']
+=== ITEM rp1554 https://archive.org/download/ShockTro1938/ShockTro1938.mp4
+DOWNLOAD  exit 0
+.3%  L0:53.4% L1:39.5% BI: 7.1%
+[libx264 @ 0x628ca31e6b80] 8x8 transform intra:65.7% inter:70.0%
+[libx264 @ 0x628ca31e6b80] coded y,uvDC,uvAC intra: 80.7% 5.8% 0.0% inter: 23.5% 0.4% 0.0%
+[libx264 @ 0x628ca31e6b80] i16 v,h,dc,p: 12% 46%  7% 36%
+[libx264 @ 0x628ca31e6b80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  8% 39% 10%  4%  6%  3% 14%  3% 12%
+[libx264 @ 0x628ca31e6b80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu:  7% 43%  9%  4%  7%  3% 15%  3% 10%
+[libx264 @ 0x628ca31e6b80] i8c dc,h,v,p: 93%  4%  3%  0%
+[libx264 @ 0x628ca31e6b80] Weighted P-Frames: Y:13.0% UV:0.0%
+[libx264 @ 0x628ca31e6b80] ref P L0: 71.5% 16.8%  8.8%  2.4%  0.5%
+[libx264 @ 0x628ca31e6b80] ref B L0: 96.8%  2.6%  0.6%
+[libx264 @ 0x628ca31e6b80] ref B L1: 98.8%  1.2%
+[libx264 @ 0x628ca31e6b80] kb/s:1098.76
+[aac @ 0x628ca3855640] Qavg: 352.083
+
+FILES ['video.mp4']
+=== ITEM rp1624 https://archive.org/download/sIvanBes1938_2/sIvanBes1938_2.mp4
+DOWNLOAD  exit 0
+.9%  L0:48.3% L1:47.8% BI: 3.9%
+[libx264 @ 0x5ece6f21e400] 8x8 transform intra:58.4% inter:73.5%
+[libx264 @ 0x5ece6f21e400] coded y,uvDC,uvAC intra: 62.8% 18.2% 0.4% inter: 14.5% 5.8% 0.0%
+[libx264 @ 0x5ece6f21e400] i16 v,h,dc,p: 53% 21%  5% 21%
+[libx264 @ 0x5ece6f21e400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 15% 17%  3%  6% 11%  7%  7%  5%
+[libx264 @ 0x5ece6f21e400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 41% 13% 12%  3%  6% 10%  5%  6%  3%
+[libx264 @ 0x5ece6f21e400] i8c dc,h,v,p: 82%  9%  8%  0%
+[libx264 @ 0x5ece6f21e400] Weighted P-Frames: Y:17.8% UV:0.0%
+[libx264 @ 0x5ece6f21e400] ref P L0: 64.9% 22.0%  9.6%  2.8%  0.7%
+[libx264 @ 0x5ece6f21e400] ref B L0: 94.9%  4.1%  1.0%
+[libx264 @ 0x5ece6f21e400] ref B L1: 98.9%  1.1%
+[libx264 @ 0x5ece6f21e400] kb/s:726.59
+[aac @ 0x5ece6f5af600] Qavg: 476.812
+
+FILES ['video.mp4']
+=== ITEM rp1656 https://archive.org/download/WorkPays1937/WorkPays1937.mp4
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://archive.org/download/WorkPays1937/WorkPays1937.mp4
+[generic] WorkPays1937: Downloading webpage
+[redirect] Following redirect to https://dn800306.us.archive.org/0/items/WorkPays1937/WorkPays1937.mp4
+[generic] Extracting URL: https://dn800306.us.archive.org/0/items/WorkPays1937/WorkPays1937.mp4
+[generic] WorkPays1937: Downloading webpage
+ERROR: [generic] WorkPays1937: Unable to download webpage: HTTPSConnectionPool(host='dn800306.us.archive.org', port=443): Read timed out. (read timeout=20.0) (caused by TransportError("HTTPSConnectionPool(host='dn800306.us.archive.org', port=443): Read timed out. (read timeout=20.0)"))
+
+FILES none
+=== ITEM rp1705 https://archive.org/download/WorkPays1937_2/WorkPays1937_2.mp4
+DOWNLOAD  exit 0
+.6%  L0:53.2% L1:43.0% BI: 3.8%
+[libx264 @ 0x5b77d5ecb900] 8x8 transform intra:63.6% inter:72.9%
+[libx264 @ 0x5b77d5ecb900] coded y,uvDC,uvAC intra: 59.8% 10.4% 0.0% inter: 16.3% 1.8% 0.0%
+[libx264 @ 0x5b77d5ecb900] i16 v,h,dc,p: 22% 28%  9% 40%
+[libx264 @ 0x5b77d5ecb900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 22% 16%  5%  7%  7%  8%  7%  8%
+[libx264 @ 0x5b77d5ecb900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 23% 12%  5%  9%  8%  8%  7%  5%
+[libx264 @ 0x5b77d5ecb900] i8c dc,h,v,p: 89%  6%  5%  0%
+[libx264 @ 0x5b77d5ecb900] Weighted P-Frames: Y:16.5% UV:0.0%
+[libx264 @ 0x5b77d5ecb900] ref P L0: 71.4% 14.3% 10.4%  3.2%  0.8%
+[libx264 @ 0x5b77d5ecb900] ref B L0: 93.7%  5.6%  0.7%
+[libx264 @ 0x5b77d5ecb900] ref B L1: 98.3%  1.7%
+[libx264 @ 0x5b77d5ecb900] kb/s:788.57
+[aac @ 0x5b77d5e6d980] Qavg: 361.913
+
+FILES ['video.mp4']
+=== ITEM rp1747 https://archive.org/download/middleton_family_worlds_fair_1939/middleton_family_at_the_worlds_fair_1939.mp4
+DOWNLOAD  exit 0
+p:47.1%  L0:47.3% L1:45.8% BI: 6.9%
+[libx264 @ 0x5b216b8087c0] 8x8 transform intra:44.5% inter:32.4%
+[libx264 @ 0x5b216b8087c0] coded y,uvDC,uvAC intra: 70.9% 87.3% 42.9% inter: 15.0% 18.9% 0.3%
+[libx264 @ 0x5b216b8087c0] i16 v,h,dc,p: 22% 17%  7% 53%
+[libx264 @ 0x5b216b8087c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 14% 14%  6%  6%  9%  5%  9%  7%
+[libx264 @ 0x5b216b8087c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 13% 14%  5%  7%  9%  6%  8%  6%
+[libx264 @ 0x5b216b8087c0] i8c dc,h,v,p: 47% 17% 28%  9%
+[libx264 @ 0x5b216b8087c0] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x5b216b8087c0] ref P L0: 84.5%  9.4%  4.5%  1.6%
+[libx264 @ 0x5b216b8087c0] ref B L0: 96.0%  3.8%  0.2%
+[libx264 @ 0x5b216b8087c0] ref B L1: 99.0%  1.0%
+[libx264 @ 0x5b216b8087c0] kb/s:1010.15
+[aac @ 0x5b216b836e00] Qavg: 196.472
+
+FILES ['video.mp4']
+=== ITEM rp1845 https://archive.org/download/202800_Golden_Gate_Bridge_Opens/202800_Golden_Gate_Bridge_Opens_master.intros.mp4
+DOWNLOAD  exit 0
+.9%  L0:47.7% L1:48.7% BI: 3.6%
+[libx264 @ 0x632b1862d700] 8x8 transform intra:44.3% inter:69.1%
+[libx264 @ 0x632b1862d700] coded y,uvDC,uvAC intra: 34.3% 0.0% 0.0% inter: 19.4% 0.0% 0.0%
+[libx264 @ 0x632b1862d700] i16 v,h,dc,p: 39% 33% 12% 16%
+[libx264 @ 0x632b1862d700] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 25% 31%  3%  3%  3%  4%  2%  5%
+[libx264 @ 0x632b1862d700] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 21% 20%  5%  5%  5%  5%  4%  6%
+[libx264 @ 0x632b1862d700] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x632b1862d700] Weighted P-Frames: Y:45.2% UV:0.0%
+[libx264 @ 0x632b1862d700] ref P L0: 47.5% 13.6% 22.5% 13.0%  3.4%
+[libx264 @ 0x632b1862d700] ref B L0: 71.9% 24.8%  3.3%
+[libx264 @ 0x632b1862d700] ref B L1: 86.3% 13.7%
+[libx264 @ 0x632b1862d700] kb/s:648.03
+[aac @ 0x632b18adfb40] Qavg: 372.759
+
+FILES ['video.mp4']
+=== ITEM rp1860 https://archive.org/download/gov.fdr.257/gov.fdr.257.mpeg
+DOWNLOAD  exit 0
+rame=  167 fps=9.3 q=31.0 size=     512KiB time=00:00:05.41 bitrate= 774.7kbits/s dup=12 drop=0 speed=0.301x elapsed=0:00:18.00    
+frame=  172 fps=9.3 q=31.0 size=     512KiB time=00:00:05.60 bitrate= 748.2kbits/s dup=12 drop=0 speed=0.303x elapsed=0:00:18.50    
+frame=  181 fps=9.5 q=24.8 size=     768KiB time=00:00:05.84 bitrate=1076.2kbits/s dup=12 drop=0 speed=0.308x elapsed=0:00:19.00    
+frame=  189 fps=9.7 q=31.0 size=     768KiB time=00:00:06.10 bitrate=1029.7kbits/s dup=12 drop=0 speed=0.313x elapsed=0:00:19.50    
+[out#0/mpeg @ 0x5824f31d4680] video:612KiB audio:291KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.007274%
+frame=  198 fps=9.9 q=31.0 Lsize=     912KiB time=00:00:06.18 bitrate=1207.0kbits/s dup=12 drop=0 speed=0.31x elapsed=0:00:19.94    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM rp1913 https://archive.org/download/RiverThe1937/RiverThe1937.mp4
+DOWNLOAD  exit 0
+7.4%  L0:56.4% L1:41.6% BI: 2.0%
+[libx264 @ 0x60a650d2c640] 8x8 transform intra:72.3% inter:78.4%
+[libx264 @ 0x60a650d2c640] coded y,uvDC,uvAC intra: 68.2% 13.5% 0.0% inter: 16.0% 2.8% 0.0%
+[libx264 @ 0x60a650d2c640] i16 v,h,dc,p: 10% 32%  5% 52%
+[libx264 @ 0x60a650d2c640] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 23% 16%  7%  7%  6% 10%  6% 12%
+[libx264 @ 0x60a650d2c640] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 21% 18%  6%  8%  7%  8%  6%  4%
+[libx264 @ 0x60a650d2c640] i8c dc,h,v,p: 88%  7%  5%  0%
+[libx264 @ 0x60a650d2c640] Weighted P-Frames: Y:7.8% UV:0.0%
+[libx264 @ 0x60a650d2c640] ref P L0: 74.1% 11.0% 10.3%  3.8%  0.8%
+[libx264 @ 0x60a650d2c640] ref B L0: 92.7%  6.1%  1.2%
+[libx264 @ 0x60a650d2c640] ref B L1: 98.4%  1.6%
+[libx264 @ 0x60a650d2c640] kb/s:745.79
+[aac @ 0x60a651008ec0] Qavg: 639.444
+
+FILES ['video.mp4']
+=== ITEM rp1924 https://archive.org/download/middleton_family_worlds_fair_1939/middleton_family_at_the_worlds_fair_1939.mp4
+DOWNLOAD  exit 0
+0%  L0:47.0% L1:48.3% BI: 4.7%
+[libx264 @ 0x565136b967c0] 8x8 transform intra:57.2% inter:42.9%
+[libx264 @ 0x565136b967c0] coded y,uvDC,uvAC intra: 77.4% 90.5% 49.6% inter: 12.8% 19.8% 0.5%
+[libx264 @ 0x565136b967c0] i16 v,h,dc,p: 44% 13%  8% 35%
+[libx264 @ 0x565136b967c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 15% 16%  6%  7%  7%  7%  8%  9%
+[libx264 @ 0x565136b967c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 17%  9%  6%  7%  8%  8%  7%  8%
+[libx264 @ 0x565136b967c0] i8c dc,h,v,p: 43% 19% 30%  8%
+[libx264 @ 0x565136b967c0] Weighted P-Frames: Y:7.6% UV:5.1%
+[libx264 @ 0x565136b967c0] ref P L0: 76.8% 12.3%  8.2%  2.4%  0.4%
+[libx264 @ 0x565136b967c0] ref B L0: 95.0%  4.6%  0.5%
+[libx264 @ 0x565136b967c0] ref B L1: 98.4%  1.6%
+[libx264 @ 0x565136b967c0] kb/s:775.11
+[aac @ 0x565136bc4e00] Qavg: 187.797
+
+FILES ['video.mp4']
