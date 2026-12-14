@@ -28,6 +28,8 @@ def download(url, out, section=None, part_seconds=None, transcribe=False):
     cmd = ["yt-dlp", "-f", f"bv*[height<={h}]+ba/b[height<={h}]/b", "--merge-output-format", "mp4", "-o", os.path.join(out, "video.%(ext)s")]
     if section:
         cmd += ["--download-sections", "*" + section]
+        if os.environ.get("EXACT_CUTS"):
+            cmd += ["--force-keyframes-at-cuts"]
     yt = ("youtube.com" in url) or ("youtu.be" in url)
     if yt and os.path.exists("/tmp/yt_cookies.txt"):
         cmd += ["--cookies", "/tmp/yt_cookies.txt"]
@@ -77,6 +79,8 @@ def download(url, out, section=None, part_seconds=None, transcribe=False):
             res.append({"file": f, "segments": [{"start": round(x.start, 2), "end": round(x.end, 2), "text": x.text.strip()} for x in segs]})
         _j.dump(res, open(os.path.join(out, "transcript.json"), "w"), indent=1)
         L("TRANSCRIBED", len(res), "files")
+if r.get("exact"):
+    os.environ["EXACT_CUTS"] = "1"
 if r.get("items"):
     # several downloads in one job: [{"name":"x","url":"...","section":"0:00-1:00"}]
     for it in r["items"]:
