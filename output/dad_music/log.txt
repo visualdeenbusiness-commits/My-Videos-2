@@ -1,0 +1,59 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM m1 https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/e4ba4cc4-6228-4dc1-8989-fa0ea8c05436.mp3
+DOWNLOAD  exit 0
+    4.01MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    4.01MiB at  Unknown B/s ETA Unknown
+[download]   0.2% of    4.01MiB at  Unknown B/s ETA Unknown
+[download]   0.4% of    4.01MiB at   12.10MiB/s ETA 00:00  
+[download]   0.8% of    4.01MiB at  843.28KiB/s ETA 00:04
+[download]   1.5% of    4.01MiB at    1.64MiB/s ETA 00:02
+[download]   3.1% of    4.01MiB at    1.68MiB/s ETA 00:02
+[download]   6.2% of    4.01MiB at    2.26MiB/s ETA 00:01
+[download]  12.4% of    4.01MiB at    3.40MiB/s ETA 00:01
+[download]  24.9% of    4.01MiB at    5.42MiB/s ETA 00:00
+[download]  49.8% of    4.01MiB at    9.02MiB/s ETA 00:00
+[download]  99.7% of    4.01MiB at   15.29MiB/s ETA 00:00
+[download] 100.0% of    4.01MiB at   15.30MiB/s ETA 00:00
+[download] 100% of    4.01MiB in 00:00:00 at 9.71MiB/s   
+
+CONVERT video.mp3 -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM m2 https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/13f2dc16-7881-4531-800e-51ffa92b58a3.mp3
+DOWNLOAD  exit 0
+    4.04MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    4.04MiB at  Unknown B/s ETA Unknown
+[download]   0.2% of    4.04MiB at  Unknown B/s ETA Unknown
+[download]   0.4% of    4.04MiB at   12.92MiB/s ETA 00:00  
+[download]   0.7% of    4.04MiB at  961.02KiB/s ETA 00:04
+[download]   1.5% of    4.04MiB at    1.88MiB/s ETA 00:02
+[download]   3.1% of    4.04MiB at    1.89MiB/s ETA 00:02
+[download]   6.2% of    4.04MiB at    1.91MiB/s ETA 00:01
+[download]  12.4% of    4.04MiB at    3.07MiB/s ETA 00:01
+[download]  24.7% of    4.04MiB at    5.12MiB/s ETA 00:00
+[download]  49.5% of    4.04MiB at   10.13MiB/s ETA 00:00
+[download]  99.0% of    4.04MiB at   17.22MiB/s ETA 00:00
+[download] 100.0% of    4.04MiB at   17.34MiB/s ETA 00:00
+[download] 100% of    4.04MiB in 00:00:00 at 9.98MiB/s   
+
+CONVERT video.mp3 -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM m3 https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/c37d1361-3eee-4f7d-8b89-dec81ac3cddb.mp3
+DOWNLOAD  exit 0
+    4.03MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    4.03MiB at  Unknown B/s ETA Unknown
+[download]   0.2% of    4.03MiB at  Unknown B/s ETA Unknown
+[download]   0.4% of    4.03MiB at   12.93MiB/s ETA 00:00  
+[download]   0.8% of    4.03MiB at  849.43KiB/s ETA 00:04
+[download]   1.5% of    4.03MiB at  860.36KiB/s ETA 00:04
+[download]   3.1% of    4.03MiB at    1.13MiB/s ETA 00:03
+[download]   6.2% of    4.03MiB at    1.69MiB/s ETA 00:02
+[download]  12.4% of    4.03MiB at    2.71MiB/s ETA 00:01
+[download]  24.8% of    4.03MiB at    4.51MiB/s ETA 00:00
+[download]  49.6% of    4.03MiB at    7.71MiB/s ETA 00:00
+[download]  99.2% of    4.03MiB at   13.43MiB/s ETA 00:00
+[download] 100.0% of    4.03MiB at   13.51MiB/s ETA 00:00
+[download] 100% of    4.03MiB in 00:00:00 at 8.83MiB/s   
+
+CONVERT video.mp3 -> video.mp4 exit 0 
+FILES ['video.mp4']
