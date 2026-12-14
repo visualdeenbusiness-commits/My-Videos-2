@@ -1,0 +1,19 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM rp1656 https://archive.org/download/WorkPays1937/WorkPays1937.mp4
+DOWNLOAD  exit 0
+.4%  L0:52.5% L1:42.6% BI: 4.9%
+[libx264 @ 0x622607c92280] 8x8 transform intra:64.4% inter:67.4%
+[libx264 @ 0x622607c92280] coded y,uvDC,uvAC intra: 79.7% 1.9% 0.0% inter: 21.5% 0.2% 0.0%
+[libx264 @ 0x622607c92280] i16 v,h,dc,p: 15% 46%  4% 35%
+[libx264 @ 0x622607c92280] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 27% 10%  4%  7%  6% 13%  5%  8%
+[libx264 @ 0x622607c92280] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 25% 10%  4%  9%  7% 14%  5%  6%
+[libx264 @ 0x622607c92280] i8c dc,h,v,p: 97%  1%  1%  0%
+[libx264 @ 0x622607c92280] Weighted P-Frames: Y:66.7% UV:0.0%
+[libx264 @ 0x622607c92280] ref P L0: 46.3% 17.5% 22.9%  9.5%  3.8%
+[libx264 @ 0x622607c92280] ref B L0: 94.4%  4.7%  1.0%
+[libx264 @ 0x622607c92280] ref B L1: 97.1%  2.9%
+[libx264 @ 0x622607c92280] kb/s:1053.99
+[aac @ 0x6226080aab40] Qavg: 354.667
+
+FILES ['video.mp4']
