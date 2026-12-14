@@ -1,2 +1,0 @@
-COOKIES file present: 25 lines, 21 youtube lines, header ok: True
-PROBE https://www.youtube.com/watch?v=iHWr8WGUCaU -> ERROR: [youtube] iHWr8WGUCaU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i
