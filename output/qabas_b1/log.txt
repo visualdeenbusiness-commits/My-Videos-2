@@ -1,0 +1,52 @@
+COOKIES file present: 20 lines, 15 youtube lines, header ok: True
+=== ITEM v02_sulaiman_judgment https://www.youtube.com/watch?v=iHWr8WGUCaU
+DOWNLOAD --extractor-args youtube:player_client=default exit 1
+nloading webpage
+[youtube] iHWr8WGUCaU: Downloading tv samsung client config
+[youtube] iHWr8WGUCaU: Downloading player b6fad11a-tcl
+[youtube] iHWr8WGUCaU: Downloading tv samsung player API JSON
+[youtube] iHWr8WGUCaU: Downloading visionos player API JSON
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] iHWr8WGUCaU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+DOWNLOAD --extractor-args youtube:player_client=tv exit 1
+ URL: https://www.youtube.com/watch?v=iHWr8WGUCaU
+[youtube] iHWr8WGUCaU: Downloading webpage
+[youtube] iHWr8WGUCaU: Downloading tv client config
+[youtube] iHWr8WGUCaU: Downloading player b6fad11a-tcl
+[youtube] iHWr8WGUCaU: Downloading tv player API JSON
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] iHWr8WGUCaU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+DOWNLOAD --extractor-args youtube:player_client=web_safari exit 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=iHWr8WGUCaU
+[youtube] iHWr8WGUCaU: Downloading webpage
+[youtube] iHWr8WGUCaU: Downloading web safari client config
+[youtube] iHWr8WGUCaU: Downloading web safari player API JSON
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] iHWr8WGUCaU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+DOWNLOAD --extractor-args youtube:player_client=mweb exit 1
+iHWr8WGUCaU
+[youtube] iHWr8WGUCaU: Downloading webpage
+[youtube] iHWr8WGUCaU: Downloading mweb client config
+[youtube] iHWr8WGUCaU: Downloading mweb player API JSON
+[youtube] [pot:bgutil:http] Generating a gvs PO Token for mweb client via bgutil HTTP server
+[youtube] iHWr8WGUCaU: Downloading player b6fad11a-tv
+[youtube] [jsc:deno] Solving JS challenges using deno
+[info] iHWr8WGUCaU: Downloading 1 format(s): 18
+[download] Sleeping 4.00 seconds as required by the site...
+WARNING: [youtube] iHWr8WGUCaU: Some mweb client https formats have been skipped as they are missing a URL. YouTube may have enabled the SABR-only streaming experiment for the current session. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+ERROR: unable to download video data: HTTP Error 403: Forbidden
+
+DOWNLOAD --extractor-args youtube:player_client=tv_embedded,web_embedded exit 1
+ing webpage
+[youtube] iHWr8WGUCaU: Downloading web embedded client config
+[youtube] iHWr8WGUCaU: Downloading player b6fad11a-tcl
+[youtube] iHWr8WGUCaU: Downloading web embedded player API JSON
+WARNING: [youtube] Skipping unsupported client "tv_embedded"
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] iHWr8WGUCaU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+FILES none
+TRANSCRIBED 0 files
