@@ -1,27 +1,19 @@
 {
-"id": "dad_open",
-"speaker": "Ryan",
-"language": "English",
-"model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
-"instruct": "Speak clearly in a calm, engaging history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names and dates.",
-"lines": [
-"On the afternoon of April 14, 1935, the sky over the Oklahoma Panhandle was clear and blue.",
-"Then, in the small town of Boise City, families looked north and saw a black wall rising on the horizon, thousands of feet high, rolling toward them at more than sixty miles an hour.",
-"Within minutes, day turned into night, and people could not see their own hands in front of their faces.",
-"That storm was made of soil, the topsoil of the Great Plains, plowed up in a boom and left bare in a drought.",
-"And it struck a country that was already on its knees, where one worker in four had no job and thousands of banks had locked their doors.",
-"This is the story of how it happened: the crash of 1929, the black blizzards, the families who drove west on Route 66, and the dams, roads and forests that millions of Americans built to climb out.",
-"Before we begin, tell me in the comments where you are in the world, and what time it is for you right now.",
-"Now, get comfortable, and let's go back to where it all began.",
-"Long before the dust, the southern plains were covered by a sea of grass, in the middle of North America.",
-"On the afternoon of April 14, 1935, the sky over the Oklahoma Panhandle was clear and blue.",
-"Then, in the small town of Boise City, families looked north and saw a black wall rising on the horizon, thousands of feet high, rolling toward them at more than sixty miles an hour.",
-"Within minutes, day turned into night, and people could not see their own hands in front of their faces.",
-"That storm was made of soil, the topsoil of the Great Plains, plowed up in a boom and left bare in a drought.",
-"And it struck a country that was already on its knees, where one worker in four had no job and thousands of banks had locked their doors.",
-"This is the story of how it happened: the crash of 1929, the black blizzards, the families who drove west on Route 66, and the dams, roads and forests that millions of Americans built to climb out.",
-"Before we begin, tell me in the comments where you are in the world, and what time it is for you right now.",
-"Now, get comfortable, and let's go back to where it all began.",
-"Long before the dust, the southern plains were covered by a sea of grass, in the middle of North America."
-]
+ "id": "apollo11_1min",
+ "speaker": "Ryan",
+ "language": "English",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "instruct": "Speak clearly in a calm, engaging history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names and dates.",
+ "lines": [
+  "On July sixteenth, nineteen sixty-nine, at nine thirty-two in the morning, a Saturn Five rocket lifted off from Florida.",
+  "On board were three men: Neil Armstrong, Buzz Aldrin and Michael Collins.",
+  "Their mission was Apollo Eleven, the first attempt to land people on the Moon.",
+  "The rocket stood one hundred and eleven meters tall, and at launch it burned about thirteen tons of propellant every second.",
+  "Four days later, on July twentieth, Armstrong and Aldrin flew the lunar module Eagle down to the Sea of Tranquility, while Collins waited in orbit above.",
+  "They touched down with less than a minute of fuel left.",
+  "Six and a half hours later, Armstrong climbed down the ladder and stepped onto the surface.",
+  "The two men spent about two and a half hours outside. They collected twenty-one kilograms of rock and soil, and left a flag and a plaque behind.",
+  "On July twenty-fourth, after eight days in space, the crew splashed down safely in the Pacific Ocean.",
+  "An estimated six hundred million people had watched the landing on television."
+ ]
 }
