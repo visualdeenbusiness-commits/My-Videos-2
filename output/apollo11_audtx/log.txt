@@ -1,6 +1,0 @@
-COOKIES file present: 16 lines, 11 youtube lines, header ok: True
-COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
-TITLE Apollo11Highlights DURATION None UPLOADER None
-AUDIO exit 0 
-AUDIO SECONDS 3687.2533125
-TRANSCRIPT DONE
