@@ -1,20 +1,20 @@
 {
- "id": "body10_a",
+ "id": "animals10_a",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak clearly in a confident, energetic storyteller voice at a fast, brisk pace, smooth continuous flow with no long pauses. Pronounce Harlech as HAR-lekh.",
  "lines": [
-  "Ten weird things you didn't know about your body.",
-  "First, you were born with about three hundred bones. Adults only have two hundred and six, because many of them fuse together.",
-  "Next, your cornea has no blood vessels. It takes oxygen straight from the air.",
-  "People say sneezing with your eyes open will pop them out. Total myth. Your eyes are fine.",
-  "Goosebumps are a leftover from when we had fur. Your body is trying to puff up hair you no longer have.",
-  "Gross, but true. Most adults have tiny, harmless mites living on their eyelashes.",
-  "Your brain is only two percent of your weight, yet it uses about twenty percent of your energy.",
-  "It gets weirder. Your body makes about two million new red blood cells every second.",
-  "Even crazier, your brain itself feels no pain. Surgeons can even operate while you're awake.",
-  "Your gut has hundreds of millions of nerve cells, so scientists call it your second brain.",
-  "But the weirdest part of all. A man named Charles Osborne hiccuped for about sixty eight years, and then one day, they just stopped."
+  "Ten weird things you didn't know about animals.",
+  "First, wombats poop in cubes. Their slow digestion dries it out so much that it comes out square.",
+  "Next, an octopus has three hearts. And its blood is blue.",
+  "Sea otters hold hands while they sleep. That way, they don't drift apart.",
+  "Koalas have fingerprints almost identical to yours. Even experts struggle to tell them apart.",
+  "Crows remember human faces. And they can hold a grudge for years.",
+  "Sharks are older than trees. They showed up about four hundred and fifty million years ago, trees came later.",
+  "It gets weirder. The mantis shrimp punches so fast that its claw accelerates like a bullet.",
+  "Even crazier, one little jellyfish can turn back into a baby again. Scientists call it the immortal jellyfish.",
+  "A hummingbird's heart can beat up to twelve hundred times a minute.",
+  "But the weirdest part of all, the Greenland shark lives for at least two hundred seventy two years. And it may not become an adult until around one hundred fifty."
  ]
 }
