@@ -1,20 +1,20 @@
 {
- "id": "animals10_a",
+ "id": "hist10_a",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak clearly in a confident, energetic storyteller voice at a fast, brisk pace, smooth continuous flow with no long pauses. Pronounce Harlech as HAR-lekh.",
  "lines": [
-  "Ten weird things you didn't know about animals.",
-  "First, wombats poop in cubes. Their slow digestion dries it out so much that it comes out square.",
-  "Next, an octopus has three hearts. And its blood is blue.",
-  "Sea otters hold hands while they sleep. That way, they don't drift apart.",
-  "Koalas have fingerprints almost identical to yours. Even experts struggle to tell them apart.",
-  "Crows remember human faces. And they can hold a grudge for years.",
-  "Sharks are older than trees. They showed up about four hundred and fifty million years ago, trees came later.",
-  "It gets weirder. The mantis shrimp punches so fast that its claw accelerates like a bullet.",
-  "Even crazier, one little jellyfish can turn back into a baby again. Scientists call it the immortal jellyfish.",
-  "A hummingbird's heart can beat up to twelve hundred times a minute.",
-  "But the weirdest part of all, the Greenland shark lives for at least two hundred seventy two years. And it may not become an adult until around one hundred fifty."
+  "Ten weird things you didn't know about the Middle Ages.",
+  "First, a kid could become bishop for a day. A choirboy got the robes and bossed everyone around.",
+  "Next, shoes had toes so long that laws limited them by rank. Nobles got two feet.",
+  "A pig was put on trial for murder. It wore human clothes, and was hanged.",
+  "At feasts, your plate was stale bread. You ate it, or tossed it to the dogs.",
+  "Barbers pulled teeth and drained blood. Some even showed a bowl of blood in the window.",
+  "Castle toilets dropped straight into the moat. One castle had twenty eight.",
+  "It gets weirder. In eight ninety seven, a pope put a dead pope on trial, propped up on a throne.",
+  "Even crazier, old books are full of knights fighting snails. Nobody knows why.",
+  "People once led a donkey into church, just for a party.",
+  "But the weirdest part of all, a French king believed he was made of glass. So he wore iron rods, to keep from shattering."
  ]
 }
