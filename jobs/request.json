@@ -1,17 +1,14 @@
 {
- "id": "az_mus",
+ "id": "az_oa2",
+ "transcribe": true,
  "items": [
   {
-   "name": "mA",
-   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/74b6e47c-7025-4ee6-b561-f7a57d87439f.mp3"
+   "name": "nixon",
+   "url": "https://archive.org/details/nixon-resignation-speech-and-bts-footage"
   },
   {
-   "name": "mB",
-   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/0112b536-d6e2-419e-8595-6f8df234cd77.mp3"
-  },
-  {
-   "name": "mC",
-   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/c1e9f3e3-944c-49dc-87ae-cd0b867c9c12.mp3"
+   "name": "unauth2",
+   "url": "https://archive.org/details/gov.archives.arc.654145"
   }
  ]
 }
