@@ -1,0 +1,43 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM burial https://upload.wikimedia.org/wikipedia/commons/c/c4/Burial_At_Sea_of_Soviet_Submariners_from_Hughes_Glomar_Explorer.webm
+DOWNLOAD  exit 0
+30.2% of   66.15MiB at   29.14MiB/s ETA 00:01
+[download]  36.3% of   66.15MiB at   29.14MiB/s ETA 00:01
+[download]  42.3% of   66.15MiB at   29.12MiB/s ETA 00:01
+[download]  48.4% of   66.15MiB at   29.12MiB/s ETA 00:01
+[download]  54.4% of   66.15MiB at   29.13MiB/s ETA 00:01
+[download]  60.5% of   66.15MiB at   29.13MiB/s ETA 00:00
+[download]  66.5% of   66.15MiB at   29.12MiB/s ETA 00:00
+[download]  72.6% of   66.15MiB at   29.13MiB/s ETA 00:00
+[download]  78.6% of   66.15MiB at   29.13MiB/s ETA 00:00
+[download]  84.7% of   66.15MiB at   29.12MiB/s ETA 00:00
+[download]  90.7% of   66.15MiB at   29.12MiB/s ETA 00:00
+[download]  96.8% of   66.15MiB at   29.11MiB/s ETA 00:00
+[download] 100.0% of   66.15MiB at   29.12MiB/s ETA 00:00
+[download] 100% of   66.15MiB in 00:00:02 at 23.83MiB/s  
+
+CONVERT video.webm -> video.mp4 exit 0 
+FILES ['video.mp4']
+TRANSCRIBED 1 files
+=== ITEM unauth https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+DOWNLOAD  exit 0
+37.1% of   75.52MiB at   29.12MiB/s ETA 00:01
+[download]  42.4% of   75.52MiB at   29.06MiB/s ETA 00:01
+[download]  47.7% of   75.52MiB at   29.07MiB/s ETA 00:01
+[download]  53.0% of   75.52MiB at   29.08MiB/s ETA 00:01
+[download]  58.3% of   75.52MiB at   29.07MiB/s ETA 00:01
+[download]  63.6% of   75.52MiB at   29.09MiB/s ETA 00:00
+[download]  68.9% of   75.52MiB at   29.08MiB/s ETA 00:00
+[download]  74.2% of   75.52MiB at   29.09MiB/s ETA 00:00
+[download]  79.4% of   75.52MiB at   29.07MiB/s ETA 00:00
+[download]  84.7% of   75.52MiB at   29.10MiB/s ETA 00:00
+[download]  90.0% of   75.52MiB at   29.10MiB/s ETA 00:00
+[download]  95.3% of   75.52MiB at   29.09MiB/s ETA 00:00
+[download] 100.0% of   75.52MiB at   29.09MiB/s ETA 00:00
+[download] 100% of   75.52MiB in 00:00:03 at 21.74MiB/s  
+
+CONVERT video.webm -> video.mp4 exit 0 [opus @ 0x55dc93aa3800] Error parsing Opus packet header.
+
+FILES ['video.mp4']
+TRANSCRIBED 1 files
