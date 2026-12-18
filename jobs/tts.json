@@ -1,33 +1,27 @@
 {
- "id": "zz_voicetest3",
  "speaker": "Ryan",
  "language": "German",
- "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+ "instruct": "Sprich mit ruhiger, klarer, ernster Stimme wie ein erfahrener Dokumentarfilm-Sprecher, gleichmäßiges Tempo, natürliche kurze Pausen, deutliche Aussprache.",
  "whisper": "none",
+ "id": "zz_vo_a",
  "lines": [
   "Sonntag, der dreizehnte August neunzehnhunderteinundsechzig. Um ein Uhr fünf gehen am Brandenburger Tor die Lichter aus.",
-  "Von neunzehnhundertneunundvierzig bis neunzehnhunderteinundsechzig verlassen rund zwei Komma sieben Millionen Menschen die DDR."
- ],
- "variants": [
-  {},
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Ryan",
-   "instruct": "Sprich mit ruhiger, klarer, ernster Stimme wie ein Dokumentarfilm-Sprecher, gleichmäßiges mittleres Tempo, natürliche kurze Pausen."
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Aiden",
-   "instruct": "Sprich mit ruhiger, klarer, ernster Stimme wie ein Dokumentarfilm-Sprecher, gleichmäßiges mittleres Tempo, natürliche kurze Pausen."
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "Ein deutscher Dokumentarfilm-Sprecher, männlich, etwa fünfzig Jahre alt, tiefe, warme und ruhige Stimme, klares Hochdeutsch ohne Akzent, ernst und gelassen, gleichmäßiges Tempo."
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "Eine deutsche Dokumentarfilm-Sprecherin, etwa vierzig Jahre alt, warme, klare und ruhige Stimme, Hochdeutsch ohne Akzent, ernst und sachlich, gleichmäßiges Tempo."
-  }
+  "Im Dunkeln fahren Lastwagen vor. Männer springen ab, ziehen Rollen aus Stacheldraht von der Ladefläche und spannen sie quer über die Straße.",
+  "Um ein Uhr fünfundfünfzig meldet der Bahnhof Gesundbrunnen: Die S-Bahn fährt nicht mehr, in keine Richtung.",
+  "Als die Berliner am Morgen aufwachen, ist ihre Stadt zerschnitten.",
+  "Wer diese Nacht geplant hat, wie sie ablief und warum der Westen nur zusah, davon erzählt diese Dokumentation.",
+  "Seit dem Ende des Zweiten Weltkriegs ist Berlin in vier Sektoren geteilt: einen amerikanischen, einen britischen, einen französischen und einen sowjetischen.",
+  "Die drei Westsektoren bilden West-Berlin, eine Insel mitten in der DDR, rund einhundertsechzig Kilometer von der Bundesrepublik entfernt.",
+  "Doch innerhalb der Stadt gibt es keine feste Grenze. Wer will, steigt in die S-Bahn und ist wenige Minuten später im Westen.",
+  "Genau das tun die Menschen. Von neunzehnhundertneunundvierzig bis neunzehnhunderteinundsechzig verlassen rund zwei Komma sieben Millionen die DDR.",
+  "Allein im Juli neunzehnhunderteinundsechzig sind es über dreißigtausend, etwa die Hälfte jünger als fünfundzwanzig Jahre.",
+  "Am zwölften August registriert das Aufnahmelager Marienfelde in West-Berlin an einem einzigen Tag zweitausendvierhundert Flüchtlinge.",
+  "Zwei Monate zuvor, am fünfzehnten Juni, sitzt Walter Ulbricht, der mächtigste Mann der DDR, vor mehr als dreihundert Journalisten.",
+  "Eine Reporterin aus Frankfurt fragt, ob am Brandenburger Tor eine Staatsgrenze entstehen soll. Ulbricht antwortet:",
+  "Niemand hat die Absicht, eine Mauer zu errichten.",
+  "Zu diesem Zeitpunkt wirbt Ulbricht in Moskau längst für eine Abriegelung. Anfang August gibt Nikita Chruschtschow seine Zustimmung.",
+  "Die Leitung übernimmt ein Mann, den im Westen kaum jemand kennt: Erich Honecker, im Zentralkomitee der SED zuständig für Sicherheitsfragen.",
+  "Sein Stab plant, in einer einzigen Nacht fünfundvierzig Kilometer Grenze quer durch die Stadt zu sperren, und weitere hundertsechzig Kilometer rund um West-Berlin."
  ]
 }
