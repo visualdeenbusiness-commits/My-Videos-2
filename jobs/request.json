@@ -1,14 +1,1 @@
-{
- "id": "az_oa2",
- "transcribe": true,
- "items": [
-  {
-   "name": "nixon",
-   "url": "https://archive.org/details/nixon-resignation-speech-and-bts-footage"
-  },
-  {
-   "name": "unauth2",
-   "url": "https://archive.org/details/gov.archives.arc.654145"
-  }
- ]
-}
+{"id": "az_oa3", "transcribe": true, "items": [{"name": "burial", "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Burial_At_Sea_of_Soviet_Submariners_from_Hughes_Glomar_Explorer.webm"}, {"name": "unauth", "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm"}]}
