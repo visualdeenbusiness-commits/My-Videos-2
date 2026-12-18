@@ -1,0 +1,21 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM jfk https://archive.org/details/yt_L3UnpIWG1mM
+DOWNLOAD  exit 0
+tion: output/zz_jfk1/jfk/video.mp4
+
+[download]   0.0% of    2.55MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    2.55MiB at  Unknown B/s ETA Unknown
+[download]   0.3% of    2.55MiB at  Unknown B/s ETA Unknown
+[download]   0.6% of    2.55MiB at  Unknown B/s ETA Unknown
+[download]   1.2% of    2.55MiB at   23.12MiB/s ETA 00:00  
+[download]   2.4% of    2.55MiB at    4.41MiB/s ETA 00:00
+[download]   4.9% of    2.55MiB at    4.73MiB/s ETA 00:00
+[download]   9.8% of    2.55MiB at    6.45MiB/s ETA 00:00
+[download]  19.6% of    2.55MiB at    9.72MiB/s ETA 00:00
+[download]  39.2% of    2.55MiB at   15.64MiB/s ETA 00:00
+[download]  78.4% of    2.55MiB at   26.09MiB/s ETA 00:00
+[download] 100.0% of    2.55MiB at   32.46MiB/s ETA 00:00
+[download] 100% of    2.55MiB in 00:00:00 at 4.28MiB/s   
+
+FILES ['video.mp4']

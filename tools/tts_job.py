@@ -29,13 +29,16 @@ try:
     total = 0.0
     # optional "variants": several voices/models in one job (voice tests). Files: v<k>_line_XX.wav
     variants = r.get("variants") or [None]
-    models = {name: model}
+    models = {name: model}; del model
     for k, v in enumerate(variants, 1):
       try:
             v = v or {}
             mname = v.get("model", name)
             if mname not in models:
                 t2 = time.time()
+                for _k in [x for x in models if x != mname]:
+                    del models[_k]
+                import gc; gc.collect()
                 models[mname] = Qwen3TTSModel.from_pretrained(mname, device_map="cpu", dtype=torch.float32)
                 L("MODEL", mname, "loaded in", round(time.time() - t2), "s")
             mdl = models[mname]
