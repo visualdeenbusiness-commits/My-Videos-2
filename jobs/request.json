@@ -1,9 +1,22 @@
 {
- "id": "zz1_music",
+ "id": "zz1_nr",
+ "transcribe": true,
  "items": [
   {
-   "name": "track1",
-   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/bcd6f3bd-208a-44f9-9f49-5c4ab5d1df84.mp3"
+   "name": "nr0",
+   "url": "https://archive.org/download/1945-06-04_Allies_Sieze_German_Loot_and_Criminals/1945-06-04_Allies_Sieze_German_Loot_and_Criminals_512kb.mp4"
+  },
+  {
+   "name": "nr1",
+   "url": "https://archive.org/download/1945-06-14_Allies_Sign_Control_Law_For_Germany/1945-06-14_Allies_Sign_Control_Law_For_Germany_512kb.mp4"
+  },
+  {
+   "name": "nr2",
+   "url": "https://archive.org/download/1945-06-18_Gen_Ike_Man_of_the_Hour/1945-06-18_Gen_Ike_Man_of_the_Hour_512kb.mp4"
+  },
+  {
+   "name": "nr3",
+   "url": "https://archive.org/download/1945-07-19_Pres_Truman_En_Route_to_Conference/1945-07-19_Pres_Truman_En_Route_to_Conference_512kb.mp4"
   }
  ]
 }
