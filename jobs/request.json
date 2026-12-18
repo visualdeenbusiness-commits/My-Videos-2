@@ -1,40 +1,17 @@
 {
- "id": "az_oa1",
- "transcribe": true,
+ "id": "az_mus",
  "items": [
   {
-   "name": "lastdays_a",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974.webm",
-   "section": "19:30-24:40"
+   "name": "mA",
+   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/74b6e47c-7025-4ee6-b561-f7a57d87439f.mp3"
   },
   {
-   "name": "lastdays_b",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974.webm",
-   "section": "41:00-51:30"
+   "name": "mB",
+   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/0112b536-d6e2-419e-8595-6f8df234cd77.mp3"
   },
   {
-   "name": "burial",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burial_At_Sea_of_Soviet_Submariners_from_Hughes_Glomar_Explorer.webm"
-  },
-  {
-   "name": "unauth",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Unauthorized_Disclosure_(1965).webm"
-  },
-  {
-   "name": "polaris",
-   "url": "https://archive.org/details/gov.dod.dimoc.24691"
-  },
-  {
-   "name": "risenavy",
-   "url": "https://archive.org/details/gov.dod.dimoc.25246"
-  },
-  {
-   "name": "dsdp",
-   "url": "https://archive.org/details/cus_00008"
-  },
-  {
-   "name": "summit",
-   "url": "https://archive.org/details/1960-05-16_summit_crisis"
+   "name": "mC",
+   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/c1e9f3e3-944c-49dc-87ae-cd0b867c9c12.mp3"
   }
  ]
 }
