@@ -1,706 +1,706 @@
 {
-"id": "zz1_c10",
+"id": "zz1_c11",
 "exact": true,
 "items": [
 {
-"name": "111-adc-4360_894",
-"url": "https://archive.org/download/111-adc-4360/111-adc-4360.mp4",
-"section": "89.5-95.5"
-},
-{
-"name": "gov_archives_arc_36087_7681",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "768.1-775.4"
-},
-{
-"name": "WorldInFilmIssue058_4161",
-"url": "https://archive.org/download/WorldInFilmIssue058/World%20In%20Film%20Issue%20058%20Food%20Conference%20In%20Hamburg%201947.mp4",
-"section": "416.1-424.1"
-},
-{
-"name": "1945-05-14_Beaten_Nazis_Sign_Historic_Su_3536",
-"url": "https://archive.org/download/1945-05-14_Beaten_Nazis_Sign_Historic_Surrender/1945-05-14_Beaten_Nazis_Sign_Historic_Surrender_512kb.mp4",
-"section": "353.6-362.3"
-},
-{
-"name": "gov_archives_arc_36087_5551",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "555.2-561.3"
-},
-{
-"name": "111-adc-4056_4541",
-"url": "https://archive.org/download/111-adc-4056/111-adc-4056.mp4",
-"section": "454.1-461.1"
-},
-{
-"name": "WorldInFilm166_1861",
-"url": "https://archive.org/download/WorldInFilm166/World%20In%20Film%20Issue%20166%20Eisenhower%20Asks%20Sacrifice%20From%20All%20Allies%201939%20-%201948.mp4",
-"section": "186.1-192.9"
-},
-{
-"name": "111-adc-4360_5241",
-"url": "https://archive.org/download/111-adc-4360/111-adc-4360.mp4",
-"section": "524.1-531.6"
-},
-{
-"name": "gov_archives_arc_36087_6241",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "624.1-630.4"
-},
-{
-"name": "WorldInFilmIssue058_4681",
-"url": "https://archive.org/download/WorldInFilmIssue058/World%20In%20Film%20Issue%20058%20Food%20Conference%20In%20Hamburg%201947.mp4",
-"section": "468.1-474.9"
-},
-{
-"name": "111-adc-3908_3817",
-"url": "https://archive.org/download/111-adc-3908/111-adc-3908.mp4",
-"section": "381.7-388.7"
-},
-{
-"name": "1945-04-05_Air_Army_Invades_Germany_2121",
-"url": "https://archive.org/download/1945-04-05_Air_Army_Invades_Germany/1945-04-05_Air_Army_Invades_Germany_512kb.mp4",
-"section": "212.1-217.6"
-},
-{
-"name": "gov_archives_arc_36087_2740",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "274.1-280.7"
-},
-{
-"name": "WorldInFilmIssue058_3740",
-"url": "https://archive.org/download/WorldInFilmIssue058/World%20In%20Film%20Issue%20058%20Food%20Conference%20In%20Hamburg%201947.mp4",
-"section": "374.1-380.2"
-},
-{
-"name": "WorldInFilm176_2466",
-"url": "https://archive.org/download/WorldInFilm176/WorldInFilm176.mp4",
-"section": "246.7-253.8"
-},
-{
-"name": "111-adc-4360_220",
-"url": "https://archive.org/download/111-adc-4360/111-adc-4360.mp4",
-"section": "22.1-28.3"
-},
-{
-"name": "gov_archives_arc_36087_1241",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "124.1-133.6"
-},
-{
-"name": "WorldInFilm176_160",
-"url": "https://archive.org/download/WorldInFilm176/WorldInFilm176.mp4",
-"section": "16.1-22.5"
-},
-{
-"name": "111-adc-9743_3620",
-"url": "https://archive.org/download/111-adc-9743/111-adc-9743.mp4",
-"section": "362.1-369.2"
-},
-{
-"name": "gov_archives_arc_36087_10441",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "1044.1-1048.6"
-},
-{
-"name": "ADC-4648_3034",
-"url": "https://archive.org/download/ADC-4648/ADC-4648.mp4",
-"section": "303.5-309.6"
-},
-{
-"name": "ADC-4811_3821",
-"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
-"section": "382.1-387.3"
-},
-{
-"name": "gov_archives_arc_36087_5461",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "546.1-552.8"
-},
-{
-"name": "gov_archives_arc_23862_361",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "36.1-41.4"
-},
-{
-"name": "111-adc-4935_301",
-"url": "https://archive.org/download/111-adc-4935/111-adc-4935.mp4",
-"section": "30.1-35.7"
-},
-{
-"name": "gov_archives_arc_36087_8325",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "832.5-840.0"
-},
-{
-"name": "gov_archives_arc_23862_1185",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "118.5-125.8"
-},
-{
-"name": "ADC-4811_4419",
-"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
-"section": "441.9-446.8"
-},
-{
-"name": "1945-05-14_Beaten_Nazis_Sign_Historic_Su_1541",
-"url": "https://archive.org/download/1945-05-14_Beaten_Nazis_Sign_Historic_Surrender/1945-05-14_Beaten_Nazis_Sign_Historic_Surrender_512kb.mp4",
-"section": "154.1-161.0"
-},
-{
-"name": "WorldInFilm166_761",
-"url": "https://archive.org/download/WorldInFilm166/World%20In%20Film%20Issue%20166%20Eisenhower%20Asks%20Sacrifice%20From%20All%20Allies%201939%20-%201948.mp4",
-"section": "76.1-83.0"
-},
-{
-"name": "gov_archives_arc_36087_3380",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "338.1-344.7"
-},
-{
-"name": "WorldInFilm176_981",
-"url": "https://archive.org/download/WorldInFilm176/WorldInFilm176.mp4",
-"section": "98.1-107.1"
-},
-{
-"name": "111-adc-3908_2486",
-"url": "https://archive.org/download/111-adc-3908/111-adc-3908.mp4",
-"section": "248.7-256.0"
-},
-{
-"name": "gov_archives_arc_23862_13948",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "1394.9-1403.6"
-},
-{
-"name": "gov_archives_arc_39167_2740",
-"url": "https://archive.org/download/gov.archives.arc.39167/gov.archives.arc.39167_512kb.mp4",
-"section": "274.1-281.1"
-},
-{
-"name": "111-adc-10259_3920",
-"url": "https://archive.org/download/111-adc-10259/111-adc-10259.mp4",
-"section": "392.1-401.0"
-},
-{
-"name": "111-adc-3908_3900",
-"url": "https://archive.org/download/111-adc-3908/111-adc-3908.mp4",
-"section": "390.1-394.8"
-},
-{
-"name": "111-adc-4056_5391",
-"url": "https://archive.org/download/111-adc-4056/111-adc-4056.mp4",
-"section": "539.2-547.5"
-},
-{
-"name": "gov_archives_arc_36087_5321",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "532.1-538.2"
-},
-{
-"name": "gov_archives_arc_23862_13621",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "1362.1-1370.9"
-},
-{
-"name": "ADC-4811_4000",
-"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
-"section": "400.1-407.2"
-},
-{
-"name": "OccupationSoldier_961",
-"url": "https://archive.org/download/OccupationSoldier/OccupationSoldier.mp4",
-"section": "96.1-103.7"
-},
-{
-"name": "111-adc-9743_4390",
-"url": "https://archive.org/download/111-adc-9743/111-adc-9743.mp4",
-"section": "439.0-443.3"
-},
-{
-"name": "111-adc-4056_4336",
-"url": "https://archive.org/download/111-adc-4056/111-adc-4056.mp4",
-"section": "433.6-439.9"
-},
-{
-"name": "gov_archives_arc_36087_5941",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "594.1-600.6"
-},
-{
-"name": "gov_archives_arc_23862_1581",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "158.1-164.0"
-},
-{
-"name": "ADC-4811_2900",
-"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
-"section": "290.1-296.7"
-},
-{
-"name": "ADC-4648_301",
-"url": "https://archive.org/download/ADC-4648/ADC-4648.mp4",
-"section": "30.1-36.6"
-},
-{
-"name": "gov_archives_arc_36087_4052",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "405.2-411.9"
-},
-{
-"name": "ADC-4647_188",
-"url": "https://archive.org/download/ADC-4647/ADC-4647.mp4",
-"section": "18.9-27.7"
-},
-{
-"name": "WorldInFilm176_2265",
-"url": "https://archive.org/download/WorldInFilm176/WorldInFilm176.mp4",
-"section": "226.6-232.7"
-},
-{
-"name": "gov_archives_arc_36087_8121",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "812.1-818.3"
-},
-{
-"name": "gov_archives_arc_23862_11761",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "1176.1-1184.8"
-},
-{
-"name": "WorldInFilm176_621",
-"url": "https://archive.org/download/WorldInFilm176/WorldInFilm176.mp4",
-"section": "62.1-68.5"
-},
-{
-"name": "gov_archives_arc_36087_1981",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "198.1-203.9"
-},
-{
-"name": "111-adc-4070_3660",
-"url": "https://archive.org/download/111-adc-4070/111-adc-4070.mp4",
-"section": "366.1-371.4"
-},
-{
-"name": "WorldInFilmIssue058_4561",
-"url": "https://archive.org/download/WorldInFilmIssue058/World%20In%20Film%20Issue%20058%20Food%20Conference%20In%20Hamburg%201947.mp4",
-"section": "456.1-463.1"
-},
-{
-"name": "gov_archives_arc_23862_8481",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "848.1-853.7"
-},
-{
-"name": "ADC-4811_3400",
-"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
-"section": "340.1-345.6"
-},
-{
-"name": "1945-04-02_Death_Knell_For_Germany_180",
-"url": "https://archive.org/download/1945-04-02_Death_Knell_For_Germany/1945-04-02_Death_Knell_For_Germany_512kb.mp4",
-"section": "18.1-27.2"
-},
-{
-"name": "ADC-4647_2840",
-"url": "https://archive.org/download/ADC-4647/ADC-4647.mp4",
-"section": "284.1-292.0"
-},
-{
-"name": "gov_archives_arc_36087_1146",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "114.6-121.0"
-},
-{
-"name": "WorldInFilmIssue058_3640",
-"url": "https://archive.org/download/WorldInFilmIssue058/World%20In%20Film%20Issue%20058%20Food%20Conference%20In%20Hamburg%201947.mp4",
-"section": "364.1-371.7"
-},
-{
-"name": "gov_archives_arc_23862_9001",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "900.1-906.5"
-},
-{
-"name": "OccupationSoldier_3248",
-"url": "https://archive.org/download/OccupationSoldier/OccupationSoldier.mp4",
-"section": "324.9-331.2"
-},
-{
-"name": "gov_archives_arc_36087_1427",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "142.8-149.6"
-},
-{
-"name": "ADC-4647_1381",
-"url": "https://archive.org/download/ADC-4647/ADC-4647.mp4",
-"section": "138.1-144.5"
-},
-{
-"name": "ADC-4648_2559",
-"url": "https://archive.org/download/ADC-4648/ADC-4648.mp4",
-"section": "255.9-262.7"
-},
-{
-"name": "18-sfp-9115_6802",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "680.3-686.8"
-},
-{
-"name": "111-adc-3908_4801",
-"url": "https://archive.org/download/111-adc-3908/111-adc-3908.mp4",
-"section": "480.1-485.5"
-},
-{
-"name": "gov_archives_arc_23862_7481",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "748.1-753.0"
-},
-{
-"name": "gov_archives_arc_36087_8041",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "804.1-810.1"
-},
-{
-"name": "18-sfp-9115_3840",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "384.1-389.9"
-},
-{
-"name": "18-sfp-9115_6721",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "672.1-677.6"
-},
-{
-"name": "gov_archives_arc_36087_11056",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "1105.6-1113.9"
-},
-{
-"name": "111-adc-4135_4961",
-"url": "https://archive.org/download/111-adc-4135/111-adc-4135.mp4",
-"section": "496.1-502.4"
-},
-{
-"name": "111-adc-3908_3620",
-"url": "https://archive.org/download/111-adc-3908/111-adc-3908.mp4",
-"section": "362.1-368.1"
-},
-{
-"name": "18-sfp-9115_4447",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "444.8-451.7"
-},
-{
-"name": "gov_archives_arc_36087_3919",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "391.9-397.3"
-},
-{
-"name": "111-adc-3908_5801",
-"url": "https://archive.org/download/111-adc-3908/111-adc-3908.mp4",
-"section": "580.1-586.6"
-},
-{
-"name": "18-sfp-9115_1481",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "148.1-157.2"
-},
-{
-"name": "gov_archives_arc_36087_10921",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "1092.1-1098.6"
-},
-{
-"name": "ADC-4811_1675",
-"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
-"section": "167.6-173.6"
-},
-{
-"name": "18-sfp-9115_141",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "14.1-20.2"
-},
-{
-"name": "111-adc-4812_2Mbps_3205",
-"url": "https://archive.org/download/111-adc-4812_2Mbps/111-adc-4812_2Mbps.mp4",
-"section": "320.5-326.2"
-},
-{
-"name": "gov_archives_arc_23862_11301",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "1130.1-1134.6"
-},
-{
-"name": "18-sfp-9115_4098",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "409.9-415.0"
-},
-{
-"name": "gov_archives_arc_36087_3150",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "315.1-322.6"
-},
-{
-"name": "ADC-4811_2101",
-"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
-"section": "210.1-217.4"
-},
-{
-"name": "18-sfp-9115_5326",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "532.6-539.2"
-},
-{
-"name": "111-adc-4135_4801",
-"url": "https://archive.org/download/111-adc-4135/111-adc-4135.mp4",
-"section": "480.1-487.0"
-},
-{
-"name": "gov_archives_arc_36087_4231",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "423.2-429.7"
-},
-{
-"name": "18-sfp-9115_240",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "24.1-31.1"
-},
-{
-"name": "18-sfp-9115_541",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "54.1-58.4"
-},
-{
-"name": "WorldInFilm166_2161",
-"url": "https://archive.org/download/WorldInFilm166/World%20In%20Film%20Issue%20166%20Eisenhower%20Asks%20Sacrifice%20From%20All%20Allies%201939%20-%201948.mp4",
-"section": "216.1-223.2"
-},
-{
-"name": "gov_archives_arc_36087_950",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "95.0-103.2"
-},
-{
-"name": "18-sfp-9115_6307",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "630.7-639.7"
-},
-{
-"name": "111-adc-3908_2760",
-"url": "https://archive.org/download/111-adc-3908/111-adc-3908.mp4",
-"section": "276.1-284.6"
-},
-{
-"name": "gov_archives_arc_36087_8241",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "824.1-830.5"
-},
-{
-"name": "18-sfp-9115_761",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "76.1-82.5"
-},
-{
-"name": "18-sfp-9115_5569",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "557.0-565.0"
-},
-{
-"name": "111-adc-3908_6194",
-"url": "https://archive.org/download/111-adc-3908/111-adc-3908.mp4",
-"section": "619.5-624.4"
-},
-{
-"name": "gov_archives_arc_23862_5001",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "500.1-507.0"
-},
-{
-"name": "18-sfp-9115_421",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "42.1-48.8"
-},
-{
-"name": "ADC-4811_4563",
-"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
-"section": "456.3-463.2"
-},
-{
-"name": "gov_archives_arc_36087_881",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "88.1-93.8"
-},
-{
-"name": "18-sfp-9115_4301",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "430.1-438.7"
-},
-{
-"name": "ADC-4811_1241",
-"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
-"section": "124.1-131.0"
-},
-{
-"name": "gov_archives_arc_36087_2541",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "254.1-261.1"
-},
-{
-"name": "18-sfp-9115_4903",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "490.3-498.0"
-},
-{
-"name": "gov_archives_arc_23862_11361",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "1136.1-1143.7"
-},
-{
-"name": "OccupationSoldier_721",
-"url": "https://archive.org/download/OccupationSoldier/OccupationSoldier.mp4",
-"section": "72.1-80.3"
-},
-{
-"name": "18-sfp-9115_9381",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "938.1-944.3"
-},
-{
-"name": "gov_archives_arc_23862_661",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "66.1-73.5"
-},
-{
-"name": "111-adc-4812_2Mbps_3400",
-"url": "https://archive.org/download/111-adc-4812_2Mbps/111-adc-4812_2Mbps.mp4",
-"section": "340.1-349.0"
-},
-{
-"name": "18-sfp-9115_3740",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "374.1-379.9"
-},
-{
-"name": "gov_archives_arc_23862_11461",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "1146.1-1151.5"
-},
-{
-"name": "gov_archives_arc_36087_3240",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "324.1-332.6"
-},
-{
-"name": "18-sfp-9115_681",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "68.1-74.7"
-},
-{
-"name": "ADC-4811_4321",
-"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
-"section": "432.2-438.8"
-},
-{
-"name": "gov_archives_arc_36087_9921",
-"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
-"section": "992.1-999.1"
-},
-{
-"name": "18-sfp-9115_6498",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "649.8-656.8"
-},
-{
-"name": "WorldInFilmIssue058_3440",
-"url": "https://archive.org/download/WorldInFilmIssue058/World%20In%20Film%20Issue%20058%20Food%20Conference%20In%20Hamburg%201947.mp4",
-"section": "344.1-352.8"
-},
-{
-"name": "ADC-4811_1881",
-"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
-"section": "188.1-194.1"
-},
-{
-"name": "gov_archives_arc_23862_2321",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "232.1-238.3"
-},
-{
-"name": "18-sfp-9115_9194",
-"url": "https://archive.org/download/18-sfp-9115/18-sfp-9115.ia.mp4",
-"section": "919.5-925.8"
-},
-{
-"name": "111-adc-9854_121",
-"url": "https://archive.org/download/111-adc-9854/111-adc-9854.mp4",
-"section": "12.1-19.0"
-},
-{
-"name": "CB-64_1041",
-"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
-"section": "104.1-110.1"
-},
-{
-"name": "NPC-10902_5961",
+"name": "NPC-10902_5741",
 "url": "https://archive.org/download/NPC-10902/NPC-10902.mp4",
-"section": "596.1-602.6"
+"section": "574.1-582.3"
 },
 {
-"name": "111-adc-4987_1821",
-"url": "https://archive.org/download/111-adc-4987/111-adc-4987.mp4",
-"section": "182.1-187.7"
-},
-{
-"name": "111-adc-9902_1694",
-"url": "https://archive.org/download/111-adc-9902/111-adc-9902.mp4",
-"section": "169.5-177.6"
-},
-{
-"name": "111-adc-9880_541",
-"url": "https://archive.org/download/111-adc-9880/111-adc-9880.mp4",
-"section": "54.1-59.7"
-},
-{
-"name": "111-adc-4990_3420",
-"url": "https://archive.org/download/111-adc-4990/111-adc-4990.mp4",
-"section": "342.1-348.0"
-},
-{
-"name": "CB-64_661",
-"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
-"section": "66.1-72.1"
-},
-{
-"name": "NPC-10900_2442",
-"url": "https://archive.org/download/NPC-10900/NPC-10900.mp4",
-"section": "244.2-250.5"
-},
-{
-"name": "111-adc-4990_1821",
-"url": "https://archive.org/download/111-adc-4990/111-adc-4990.mp4",
-"section": "182.1-187.8"
-},
-{
-"name": "111-adc-9860_2041",
+"name": "111-adc-9860_3446",
 "url": "https://archive.org/download/111-adc-9860/111-adc-9860.mp4",
+"section": "344.7-349.8"
+},
+{
+"name": "111-adc-9902_3740",
+"url": "https://archive.org/download/111-adc-9902/111-adc-9902.mp4",
+"section": "374.1-379.8"
+},
+{
+"name": "CB-64_3380",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "338.1-346.9"
+},
+{
+"name": "NPC-10902_3980",
+"url": "https://archive.org/download/NPC-10902/NPC-10902.mp4",
+"section": "398.1-404.9"
+},
+{
+"name": "111-adc-9856_1064",
+"url": "https://archive.org/download/111-adc-9856/111-adc-9856.mp4",
+"section": "106.5-112.9"
+},
+{
+"name": "CB-64_7081",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "708.1-714.3"
+},
+{
+"name": "1945-02-15_Big_Three_Confer_2401",
+"url": "https://archive.org/download/1945-02-15_Big_Three_Confer/1945-02-15_Big_Three_Confer_512kb.mp4",
+"section": "240.1-247.9"
+},
+{
+"name": "111-adc-9860_1781",
+"url": "https://archive.org/download/111-adc-9860/111-adc-9860.mp4",
+"section": "178.1-186.1"
+},
+{
+"name": "111-adc-4990_1341",
+"url": "https://archive.org/download/111-adc-4990/111-adc-4990.mp4",
+"section": "134.1-139.3"
+},
+{
+"name": "111-adc-9854_650",
+"url": "https://archive.org/download/111-adc-9854/111-adc-9854.mp4",
+"section": "65.1-70.9"
+},
+{
+"name": "111-adc-9856_1161",
+"url": "https://archive.org/download/111-adc-9856/111-adc-9856.mp4",
+"section": "116.1-121.6"
+},
+{
+"name": "NPC-11129_1941",
+"url": "https://archive.org/download/NPC-11129/428-npc-11129_Presidents_Trip_to_the_Crimea_and_the_Middle_East_Part_One_ca_01-1945.mp4",
+"section": "194.1-201.6"
+},
+{
+"name": "NPC-10902_2081",
+"url": "https://archive.org/download/NPC-10902/NPC-10902.mp4",
+"section": "208.1-215.7"
+},
+{
+"name": "111-adc-9860_1932",
+"url": "https://archive.org/download/111-adc-9860/111-adc-9860.mp4",
+"section": "193.2-199.9"
+},
+{
+"name": "111-adc-4990_4515",
+"url": "https://archive.org/download/111-adc-4990/111-adc-4990.mp4",
+"section": "451.5-460.4"
+},
+{
+"name": "NPC-10902_761",
+"url": "https://archive.org/download/NPC-10902/NPC-10902.mp4",
+"section": "76.1-81.1"
+},
+{
+"name": "111-adc-9858_2680",
+"url": "https://archive.org/download/111-adc-9858/111-adc-9858.mp4",
+"section": "268.1-273.6"
+},
+{
+"name": "CB-64_7381",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "738.1-743.5"
+},
+{
+"name": "111-adc-9880_741",
+"url": "https://archive.org/download/111-adc-9880/111-adc-9880.mp4",
+"section": "74.1-80.1"
+},
+{
+"name": "111-adc-9902_1339",
+"url": "https://archive.org/download/111-adc-9902/111-adc-9902.mp4",
+"section": "133.9-139.9"
+},
+{
+"name": "111-adc-9860_4321",
+"url": "https://archive.org/download/111-adc-9860/111-adc-9860.mp4",
+"section": "432.1-437.3"
+},
+{
+"name": "CB-64_6801",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "680.1-689.1"
+},
+{
+"name": "NPC-10900_81",
+"url": "https://archive.org/download/NPC-10900/NPC-10900.mp4",
+"section": "8.1-15.8"
+},
+{
+"name": "NPC-10903_2040",
+"url": "https://archive.org/download/NPC-10903/NPC-10903.mp4",
 "section": "204.1-210.2"
 },
 {
-"name": "1945-02-15_Big_Three_Confer_3580",
-"url": "https://archive.org/download/1945-02-15_Big_Three_Confer/1945-02-15_Big_Three_Confer_512kb.mp4",
-"section": "358.1-363.7"
+"name": "111-adc-4990_3053",
+"url": "https://archive.org/download/111-adc-4990/111-adc-4990.mp4",
+"section": "305.3-311.4"
 },
 {
-"name": "NPC-11129_821",
-"url": "https://archive.org/download/NPC-11129/428-npc-11129_Presidents_Trip_to_the_Crimea_and_the_Middle_East_Part_One_ca_01-1945.mp4",
-"section": "82.1-88.9"
+"name": "111-adc-9902_640",
+"url": "https://archive.org/download/111-adc-9902/111-adc-9902.mp4",
+"section": "64.0-71.2"
 },
 {
-"name": "CB-64_561",
+"name": "111-adc-4987_1621",
+"url": "https://archive.org/download/111-adc-4987/111-adc-4987.mp4",
+"section": "162.1-169.1"
+},
+{
+"name": "CB-64_9481",
 "url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
-"section": "56.1-62.6"
+"section": "948.1-954.3"
+},
+{
+"name": "1945-07-19_Pres_Truman_En_Route_to_Confe_61",
+"url": "https://archive.org/download/1945-07-19_Pres_Truman_En_Route_to_Conference/1945-07-19_Pres_Truman_En_Route_to_Conference_512kb.mp4",
+"section": "6.1-14.9"
+},
+{
+"name": "NPC-10903_3028",
+"url": "https://archive.org/download/NPC-10903/NPC-10903.mp4",
+"section": "302.9-309.0"
+},
+{
+"name": "111-adc-4990_3520",
+"url": "https://archive.org/download/111-adc-4990/111-adc-4990.mp4",
+"section": "352.1-358.2"
+},
+{
+"name": "1945-07-19_Pres_Truman_En_Route_to_Confe_1901",
+"url": "https://archive.org/download/1945-07-19_Pres_Truman_En_Route_to_Conference/1945-07-19_Pres_Truman_En_Route_to_Conference_512kb.mp4",
+"section": "190.1-196.6"
+},
+{
+"name": "1945-02-15_Big_Three_Confer_3382",
+"url": "https://archive.org/download/1945-02-15_Big_Three_Confer/1945-02-15_Big_Three_Confer_512kb.mp4",
+"section": "338.2-344.1"
+},
+{
+"name": "CB-64_7521",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "752.1-758.4"
+},
+{
+"name": "NPC-10902_1601",
+"url": "https://archive.org/download/NPC-10902/NPC-10902.mp4",
+"section": "160.1-167.0"
+},
+{
+"name": "NPC-11129_1041",
+"url": "https://archive.org/download/NPC-11129/428-npc-11129_Presidents_Trip_to_the_Crimea_and_the_Middle_East_Part_One_ca_01-1945.mp4",
+"section": "104.1-110.9"
+},
+{
+"name": "111-adc-4990_1521",
+"url": "https://archive.org/download/111-adc-4990/111-adc-4990.mp4",
+"section": "152.1-158.6"
+},
+{
+"name": "111-adc-9902_3500",
+"url": "https://archive.org/download/111-adc-9902/111-adc-9902.mp4",
+"section": "350.1-356.6"
+},
+{
+"name": "111-adc-9856_1834",
+"url": "https://archive.org/download/111-adc-9856/111-adc-9856.mp4",
+"section": "183.4-191.9"
+},
+{
+"name": "NPC-10900_3920",
+"url": "https://archive.org/download/NPC-10900/NPC-10900.mp4",
+"section": "392.1-398.5"
+},
+{
+"name": "111-adc-4987_1501",
+"url": "https://archive.org/download/111-adc-4987/111-adc-4987.mp4",
+"section": "150.1-155.4"
+},
+{
+"name": "NPC-11129_1688",
+"url": "https://archive.org/download/NPC-11129/428-npc-11129_Presidents_Trip_to_the_Crimea_and_the_Middle_East_Part_One_ca_01-1945.mp4",
+"section": "168.8-176.8"
+},
+{
+"name": "111-adc-9880_1282",
+"url": "https://archive.org/download/111-adc-9880/111-adc-9880.mp4",
+"section": "128.3-134.4"
+},
+{
+"name": "NPC-10900_4701",
+"url": "https://archive.org/download/NPC-10900/NPC-10900.mp4",
+"section": "470.1-476.2"
+},
+{
+"name": "NPC-11129_220",
+"url": "https://archive.org/download/NPC-11129/428-npc-11129_Presidents_Trip_to_the_Crimea_and_the_Middle_East_Part_One_ca_01-1945.mp4",
+"section": "22.1-28.0"
+},
+{
+"name": "gov_archives_arc_36087_9141",
+"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
+"section": "914.1-922.5"
+},
+{
+"name": "gov_archives_arc_23862_4491",
+"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
+"section": "449.2-456.5"
+},
+{
+"name": "111-adc-9902_2926",
+"url": "https://archive.org/download/111-adc-9902/111-adc-9902.mp4",
+"section": "292.7-299.9"
+},
+{
+"name": "NPC-10903_2161",
+"url": "https://archive.org/download/NPC-10903/NPC-10903.mp4",
+"section": "216.1-222.3"
+},
+{
+"name": "1945-02-15_Big_Three_Confer_2073",
+"url": "https://archive.org/download/1945-02-15_Big_Three_Confer/1945-02-15_Big_Three_Confer_512kb.mp4",
+"section": "207.4-214.2"
+},
+{
+"name": "NPC-10900_1141",
+"url": "https://archive.org/download/NPC-10900/NPC-10900.mp4",
+"section": "114.1-119.1"
+},
+{
+"name": "CB-64_4901",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "490.1-495.5"
+},
+{
+"name": "111-adc-4990_5041",
+"url": "https://archive.org/download/111-adc-4990/111-adc-4990.mp4",
+"section": "504.1-511.8"
+},
+{
+"name": "NPC-11129_1461",
+"url": "https://archive.org/download/NPC-11129/428-npc-11129_Presidents_Trip_to_the_Crimea_and_the_Middle_East_Part_One_ca_01-1945.mp4",
+"section": "146.1-150.1"
+},
+{
+"name": "NPC-10903_3660",
+"url": "https://archive.org/download/NPC-10903/NPC-10903.mp4",
+"section": "366.1-372.9"
+},
+{
+"name": "gov_archives_arc_23862_4361",
+"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
+"section": "436.1-442.0"
+},
+{
+"name": "111-adc-9902_1470",
+"url": "https://archive.org/download/111-adc-9902/111-adc-9902.mp4",
+"section": "147.0-152.5"
+},
+{
+"name": "111-adc-3908_5441",
+"url": "https://archive.org/download/111-adc-3908/111-adc-3908.mp4",
+"section": "544.1-550.9"
+},
+{
+"name": "1945-07-19_Pres_Truman_En_Route_to_Confe_1654",
+"url": "https://archive.org/download/1945-07-19_Pres_Truman_En_Route_to_Conference/1945-07-19_Pres_Truman_En_Route_to_Conference_512kb.mp4",
+"section": "165.5-172.4"
+},
+{
+"name": "CB-64_2141",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "214.1-221.0"
+},
+{
+"name": "111-adc-3908_401",
+"url": "https://archive.org/download/111-adc-3908/111-adc-3908.mp4",
+"section": "40.1-47.0"
+},
+{
+"name": "111-adc-4990_5801",
+"url": "https://archive.org/download/111-adc-4990/111-adc-4990.mp4",
+"section": "580.1-585.1"
+},
+{
+"name": "111-adc-9902_568",
+"url": "https://archive.org/download/111-adc-9902/111-adc-9902.mp4",
+"section": "56.9-62.6"
+},
+{
+"name": "NPC-11129_3800",
+"url": "https://archive.org/download/NPC-11129/428-npc-11129_Presidents_Trip_to_the_Crimea_and_the_Middle_East_Part_One_ca_01-1945.mp4",
+"section": "380.1-386.2"
+},
+{
+"name": "NPC-10900_4981",
+"url": "https://archive.org/download/NPC-10900/NPC-10900.mp4",
+"section": "498.1-504.5"
+},
+{
+"name": "gov_archives_arc_23862_11921",
+"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
+"section": "1192.1-1197.3"
+},
+{
+"name": "111-adc-9860_961",
+"url": "https://archive.org/download/111-adc-9860/111-adc-9860.mp4",
+"section": "96.1-102.8"
+},
+{
+"name": "CB-64_4241",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "424.1-430.8"
+},
+{
+"name": "NPC-11129_2342",
+"url": "https://archive.org/download/NPC-11129/428-npc-11129_Presidents_Trip_to_the_Crimea_and_the_Middle_East_Part_One_ca_01-1945.mp4",
+"section": "234.3-243.3"
+},
+{
+"name": "NPC-10903_401",
+"url": "https://archive.org/download/NPC-10903/NPC-10903.mp4",
+"section": "40.1-47.3"
+},
+{
+"name": "WorldInFilm166_1701",
+"url": "https://archive.org/download/WorldInFilm166/World%20In%20Film%20Issue%20166%20Eisenhower%20Asks%20Sacrifice%20From%20All%20Allies%201939%20-%201948.mp4",
+"section": "170.1-177.4"
+},
+{
+"name": "OccupationSoldier_1861",
+"url": "https://archive.org/download/OccupationSoldier/OccupationSoldier.mp4",
+"section": "186.1-194.6"
+},
+{
+"name": "gov_archives_arc_23862_4060",
+"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
+"section": "406.1-413.1"
+},
+{
+"name": "NPC-10900_5221",
+"url": "https://archive.org/download/NPC-10900/NPC-10900.mp4",
+"section": "522.1-527.7"
+},
+{
+"name": "WorldInFilm176_2896",
+"url": "https://archive.org/download/WorldInFilm176/WorldInFilm176.mp4",
+"section": "289.6-297.6"
+},
+{
+"name": "ADC-4811_921",
+"url": "https://archive.org/download/ADC-4811/ADC-4811.mp4",
+"section": "92.1-99.6"
+},
+{
+"name": "CB-64_5621",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "562.1-567.2"
+},
+{
+"name": "OccupationSoldier_3080",
+"url": "https://archive.org/download/OccupationSoldier/OccupationSoldier.mp4",
+"section": "308.1-315.6"
+},
+{
+"name": "NPC-10900_4040",
+"url": "https://archive.org/download/NPC-10900/NPC-10900.mp4",
+"section": "404.1-409.6"
+},
+{
+"name": "111-adc-9902_2754",
+"url": "https://archive.org/download/111-adc-9902/111-adc-9902.mp4",
+"section": "275.4-280.8"
+},
+{
+"name": "gov_archives_arc_36087_9041",
+"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
+"section": "904.1-909.9"
+},
+{
+"name": "CB-64_4601",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "460.1-466.7"
+},
+{
+"name": "OccupationSoldier_3460",
+"url": "https://archive.org/download/OccupationSoldier/OccupationSoldier.mp4",
+"section": "346.1-353.1"
+},
+{
+"name": "NPC-10903_2917",
+"url": "https://archive.org/download/NPC-10903/NPC-10903.mp4",
+"section": "291.7-298.2"
+},
+{
+"name": "CB-64_6401",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "640.1-647.0"
+},
+{
+"name": "NPC-10900_1301",
+"url": "https://archive.org/download/NPC-10900/NPC-10900.mp4",
+"section": "130.1-136.8"
+},
+{
+"name": "gov_archives_arc_36087_2840",
+"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
+"section": "284.1-289.8"
+},
+{
+"name": "CB-64_7281",
+"url": "https://archive.org/download/CB-64/CB-64%20President%20Arrives%20For%20Conference%20ETC%201945.mp4",
+"section": "728.1-733.5"
+},
+{
+"name": "gov_archives_arc_23862_7281",
+"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
+"section": "728.1-734.2"
+},
+{
+"name": "NPC-10902_2820",
+"url": "https://archive.org/download/NPC-10902/NPC-10902.mp4",
+"section": "282.1-288.8"
+},
+{
+"name": "NPC-10900_1521",
+"url": "https://archive.org/download/NPC-10900/NPC-10900.mp4",
+"section": "152.1-155.8"
+},
+{
+"name": "gov_archives_arc_36087_2940",
+"url": "https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4",
+"section": "294.1-299.7"
+},
+{
+"name": "gov_archives_arc_49511_15261",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "1526.1-1533.9"
+},
+{
+"name": "gov_archives_arc_2569836_3142",
+"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
+"section": "314.3-319.4"
+},
+{
+"name": "gov_dod_dimoc_30139_7401",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "740.1-746.0"
+},
+{
+"name": "gov_archives_arc_65508_872",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "87.3-95.3"
+},
+{
+"name": "LC-44552_2490",
+"url": "https://archive.org/download/LC-44552/LC-44552.mp4",
+"section": "249.1-255.4"
+},
+{
+"name": "gov_archives_arc_68514_2001",
+"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
+"section": "200.1-207.7"
+},
+{
+"name": "gov_dod_dimoc_30140_14081",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "1408.1-1412.8"
+},
+{
+"name": "gov_dod_dimoc_30139_7081",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "708.1-715.1"
+},
+{
+"name": "gov_archives_arc_28466_4341",
+"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
+"section": "434.1-441.3"
+},
+{
+"name": "111-lc-44553_1541",
+"url": "https://archive.org/download/111-lc-44553/111-lc-44553.mp4",
+"section": "154.1-162.3"
+},
+{
+"name": "gov_archives_arc_49511_15621",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "1562.1-1568.9"
+},
+{
+"name": "LC-44552_2797",
+"url": "https://archive.org/download/LC-44552/LC-44552.mp4",
+"section": "279.7-286.9"
+},
+{
+"name": "gov_dod_dimoc_30139_6981",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "698.1-705.9"
+},
+{
+"name": "gov_archives_arc_2569836_3958",
+"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
+"section": "395.8-401.2"
+},
+{
+"name": "111-lc-44553_2421",
+"url": "https://archive.org/download/111-lc-44553/111-lc-44553.mp4",
+"section": "242.1-247.7"
+},
+{
+"name": "gov_archives_arc_49511_15848",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "1584.8-1591.1"
+},
+{
+"name": "LC-44552_2720",
+"url": "https://archive.org/download/LC-44552/LC-44552.mp4",
+"section": "272.1-278.4"
+},
+{
+"name": "gov_dod_dimoc_30139_7541",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "754.1-762.4"
+},
+{
+"name": "OperationVittles_4202",
+"url": "https://archive.org/download/OperationVittles/Operation%20Vittles%201948.mp4",
+"section": "420.3-425.8"
+},
+{
+"name": "gov_archives_arc_28427_1211",
+"url": "https://archive.org/download/gov.archives.arc.28427/gov.archives.arc.28427_512kb.mp4",
+"section": "121.2-127.7"
+},
+{
+"name": "gov_archives_arc_68514_8061",
+"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
+"section": "806.1-814.0"
+},
+{
+"name": "gov_archives_arc_49511_9781",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "978.1-984.2"
+},
+{
+"name": "gov_dod_dimoc_30140_15001",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "1500.1-1508.0"
+},
+{
+"name": "1948-07-22_Berlin_Siege_2321",
+"url": "https://archive.org/download/1948-07-22_Berlin_Siege/1948-07-22_Berlin_Siege.mp4",
+"section": "232.1-240.0"
+},
+{
+"name": "gov_archives_arc_68514_2225",
+"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
+"section": "222.5-227.8"
+},
+{
+"name": "gov_dod_dimoc_30139_14139",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "1413.9-1419.6"
+},
+{
+"name": "gov_dod_dimoc_30140_7641",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "764.1-769.1"
+},
+{
+"name": "gov_archives_arc_2569795_11944",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "1194.5-1200.2"
+},
+{
+"name": "gov_archives_arc_49495_5011",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "501.1-509.0"
+},
+{
+"name": "LC-44804_721",
+"url": "https://archive.org/download/LC-44804/LC-44804.mp4",
+"section": "72.1-79.7"
+},
+{
+"name": "gov_archives_arc_68514_6581",
+"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
+"section": "658.1-665.9"
+},
+{
+"name": "gov_archives_arc_2569795_201",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "20.1-26.3"
+},
+{
+"name": "WorldInFilm176_1601",
+"url": "https://archive.org/download/WorldInFilm176/WorldInFilm176.mp4",
+"section": "160.1-167.9"
+},
+{
+"name": "gov_archives_arc_65508_24316",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "2431.7-2440.6"
+},
+{
+"name": "gov_dod_dimoc_30139_3902",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "390.3-396.5"
+},
+{
+"name": "gov_archives_arc_49495_4501",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "450.1-457.2"
+},
+{
+"name": "gov_archives_arc_65508_37779",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "3778.0-3784.4"
+},
+{
+"name": "WorldInFilm176_1421",
+"url": "https://archive.org/download/WorldInFilm176/WorldInFilm176.mp4",
+"section": "142.1-148.7"
+},
+{
+"name": "1948-07-22_Berlin_Siege_2141",
+"url": "https://archive.org/download/1948-07-22_Berlin_Siege/1948-07-22_Berlin_Siege.mp4",
+"section": "214.1-221.0"
+},
+{
+"name": "gov_archives_arc_65508_11061",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "1106.1-1112.1"
+},
+{
+"name": "gov_dod_dimoc_30139_9501",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "950.1-955.6"
+},
+{
+"name": "gov_dod_dimoc_30140_8021",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "802.1-807.9"
+},
+{
+"name": "gov_archives_arc_2569795_4881",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "488.1-494.6"
+},
+{
+"name": "gov_archives_arc_65508_8929",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "892.9-899.6"
+},
+{
+"name": "LC-44802_1101",
+"url": "https://archive.org/download/LC-44802/LC-44802.mp4",
+"section": "110.1-115.2"
+},
+{
+"name": "WorldInFilmIssue058_1501",
+"url": "https://archive.org/download/WorldInFilmIssue058/World%20In%20Film%20Issue%20058%20Food%20Conference%20In%20Hamburg%201947.mp4",
+"section": "150.1-158.3"
+},
+{
+"name": "gov_archives_arc_65508_12581",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "1258.1-1263.2"
 }
 ]
 }
