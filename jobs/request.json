@@ -1,30 +1,13 @@
 {
- "id": "ev_cuba_ft2",
+ "id": "ev_cuba_ft3",
  "items": [
   {
-   "name": "a1",
-   "url": "https://archive.org/download/gov.dod.dimoc.23430/gov.dod.dimoc.23430.mpeg",
-   "section": "318-340"
+   "name": "m1",
+   "url": "https://archive.org/download/lightlessdawn/Lightless%20Dawn.mp3"
   },
   {
-   "name": "a2",
-   "url": "https://archive.org/download/gov.dod.dimoc.23430/gov.dod.dimoc.23430.mpeg",
-   "section": "722-748"
-  },
-  {
-   "name": "a3",
-   "url": "https://archive.org/download/gov.dod.dimoc.25126/gov.dod.dimoc.25126.mpeg",
-   "section": "485-512"
-  },
-  {
-   "name": "a4",
-   "url": "https://archive.org/download/gov.dod.dimoc.26524/gov.dod.dimoc.26524.mpeg",
-   "section": "128-152"
-  },
-  {
-   "name": "a5",
-   "url": "https://archive.org/download/cuban-missile-crisis-october-28th-1962/Cuban%20Missile%20Crisis%20(October%2028th,%201962).mp4"
+   "name": "m2",
+   "url": "https://archive.org/download/long-note-one/Long_Note_One.mp3"
   }
- ],
- "height": 480
+ ]
 }
