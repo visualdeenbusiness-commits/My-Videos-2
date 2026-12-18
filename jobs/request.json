@@ -1,22 +1,40 @@
 {
- "id": "zz1_nr",
+ "id": "az_oa1",
  "transcribe": true,
  "items": [
   {
-   "name": "nr0",
-   "url": "https://archive.org/download/1945-06-04_Allies_Sieze_German_Loot_and_Criminals/1945-06-04_Allies_Sieze_German_Loot_and_Criminals_512kb.mp4"
+   "name": "lastdays_a",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974.webm",
+   "section": "19:30-24:40"
   },
   {
-   "name": "nr1",
-   "url": "https://archive.org/download/1945-06-14_Allies_Sign_Control_Law_For_Germany/1945-06-14_Allies_Sign_Control_Law_For_Germany_512kb.mp4"
+   "name": "lastdays_b",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974.webm",
+   "section": "41:00-51:30"
   },
   {
-   "name": "nr2",
-   "url": "https://archive.org/download/1945-06-18_Gen_Ike_Man_of_the_Hour/1945-06-18_Gen_Ike_Man_of_the_Hour_512kb.mp4"
+   "name": "burial",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burial_At_Sea_of_Soviet_Submariners_from_Hughes_Glomar_Explorer.webm"
   },
   {
-   "name": "nr3",
-   "url": "https://archive.org/download/1945-07-19_Pres_Truman_En_Route_to_Conference/1945-07-19_Pres_Truman_En_Route_to_Conference_512kb.mp4"
+   "name": "unauth",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Unauthorized_Disclosure_(1965).webm"
+  },
+  {
+   "name": "polaris",
+   "url": "https://archive.org/details/gov.dod.dimoc.24691"
+  },
+  {
+   "name": "risenavy",
+   "url": "https://archive.org/details/gov.dod.dimoc.25246"
+  },
+  {
+   "name": "dsdp",
+   "url": "https://archive.org/details/cus_00008"
+  },
+  {
+   "name": "summit",
+   "url": "https://archive.org/details/1960-05-16_summit_crisis"
   }
  ]
 }
