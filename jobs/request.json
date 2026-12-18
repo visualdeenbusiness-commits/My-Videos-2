@@ -1,231 +1,231 @@
 {
-"id": "az_ft01",
+"id": "az_ft02",
 "exact": true,
 "items": [
 {
-"name": "s0000",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:00:18.13-0:00:54.59"
-},
-{
-"name": "s0001",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:01:54.73-0:03:29.75"
-},
-{
-"name": "s0002",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:03:54.81-0:04:27.17"
-},
-{
-"name": "s0003",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:04:58.73-0:05:05.67"
-},
-{
-"name": "s0004",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:05:33.91-0:06:19.31"
-},
-{
-"name": "s0005",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:06:58.26-0:08:29.05"
-},
-{
-"name": "s0006",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:08:59.00-0:11:18.97"
-},
-{
-"name": "s0007",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:11:31.62-0:14:00.73"
-},
-{
-"name": "s0008",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:14:11.09-0:16:41.00"
-},
-{
-"name": "s0009",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:18:39.59-0:21:05.55"
-},
-{
-"name": "s0010",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:21:08.99-0:21:17.02"
-},
-{
-"name": "s0011",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:22:08.10-0:24:21.48"
-},
-{
-"name": "s0012",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:24:36.43-0:26:54.64"
-},
-{
-"name": "s0013",
-"url": "https://archive.org/details/gov.dod.dimoc.25585",
-"section": "0:27:12.50-0:27:21.50"
-},
-{
-"name": "s0014",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:00:21.32-0:00:27.59"
-},
-{
-"name": "s0015",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:00:56.39-0:01:58.33"
-},
-{
-"name": "s0016",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:02:45.63-0:05:13.18"
-},
-{
-"name": "s0017",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:05:14.62-0:06:42.03"
-},
-{
-"name": "s0018",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:07:18.26-0:07:44.75"
-},
-{
-"name": "s0019",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:08:49.40-0:08:55.70"
-},
-{
-"name": "s0020",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:09:37.68-0:11:12.10"
-},
-{
-"name": "s0021",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:11:38.10-0:11:45.45"
-},
-{
-"name": "s0022",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:12:19.78-0:13:18.40"
-},
-{
-"name": "s0023",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:14:28.07-0:16:01.67"
-},
-{
-"name": "s0024",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:16:44.68-0:18:55.63"
-},
-{
-"name": "s0025",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:19:13.84-0:20:25.96"
-},
-{
-"name": "s0026",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:21:24.57-0:21:31.90"
-},
-{
-"name": "s0027",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:22:15.74-0:22:31.41"
-},
-{
-"name": "s0028",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:23:57.04-0:24:58.90"
-},
-{
-"name": "s0029",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:25:52.55-0:25:59.82"
-},
-{
-"name": "s0030",
-"url": "https://archive.org/details/gov.dod.dimoc.34761",
-"section": "0:26:31.29-0:28:11.89"
-},
-{
-"name": "s0031",
+"name": "s0045",
 "url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:01:10.55-0:01:50.90"
+"section": "0:27:33.27-0:28:15.36"
 },
 {
-"name": "s0032",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:03:30.61-0:04:18.26"
+"name": "s0046",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:00:21.57-0:00:39.54"
 },
 {
-"name": "s0033",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:05:22.45-0:05:31.56"
+"name": "s0047",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:01:19.68-0:01:40.96"
 },
 {
-"name": "s0034",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:06:10.50-0:06:17.36"
+"name": "s0048",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:02:12.67-0:03:21.96"
 },
 {
-"name": "s0035",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:06:47.37-0:07:02.50"
+"name": "s0049",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:04:15.38-0:04:28.53"
 },
 {
-"name": "s0036",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:08:21.74-0:08:44.61"
+"name": "s0050",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:05:17.59-0:06:09.67"
 },
 {
-"name": "s0037",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:09:14.28-0:09:48.78"
+"name": "s0051",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:06:53.08-0:07:23.11"
 },
 {
-"name": "s0038",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:10:41.25-0:11:30.89"
+"name": "s0052",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:08:11.85-0:10:37.38"
 },
 {
-"name": "s0039",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:12:42.06-0:13:58.66"
+"name": "s0053",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:10:51.62-0:11:48.44"
 },
 {
-"name": "s0040",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:15:04.83-0:16:57.38"
+"name": "s0054",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:12:14.37-0:14:42.22"
 },
 {
-"name": "s0041",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:17:48.05-0:19:57.33"
+"name": "s0055",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:14:47.25-0:16:13.02"
 },
 {
-"name": "s0042",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:20:35.07-0:22:59.61"
+"name": "s0056",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:16:46.11-0:19:08.91"
 },
 {
-"name": "s0043",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:23:39.19-0:25:14.03"
+"name": "s0057",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:19:08.99-0:21:35.93"
 },
 {
-"name": "s0044",
-"url": "https://archive.org/details/gov.dod.dimoc.30294",
-"section": "0:26:13.30-0:26:55.42"
+"name": "s0058",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:21:39.28-0:23:57.57"
+},
+{
+"name": "s0059",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:24:11.49-0:26:38.63"
+},
+{
+"name": "s0060",
+"url": "https://archive.org/details/gov.dod.dimoc.25027",
+"section": "0:26:44.65-0:27:10.62"
+},
+{
+"name": "s0061",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:00:38.85-0:03:03.98"
+},
+{
+"name": "s0062",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:03:05.09-0:03:13.15"
+},
+{
+"name": "s0063",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:03:51.33-0:04:54.40"
+},
+{
+"name": "s0064",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:05:37.34-0:07:39.39"
+},
+{
+"name": "s0065",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:08:17.17-0:10:02.85"
+},
+{
+"name": "s0066",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:10:51.24-0:10:58.76"
+},
+{
+"name": "s0067",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:13:21.40-0:13:47.61"
+},
+{
+"name": "s0068",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:14:12.68-0:14:42.59"
+},
+{
+"name": "s0069",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:16:29.61-0:16:53.19"
+},
+{
+"name": "s0070",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:17:19.94-0:18:18.63"
+},
+{
+"name": "s0071",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:18:54.25-0:19:03.24"
+},
+{
+"name": "s0072",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:19:53.26-0:21:59.68"
+},
+{
+"name": "s0073",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:22:57.39-0:25:19.97"
+},
+{
+"name": "s0074",
+"url": "https://archive.org/details/gov.dod.dimoc.25289",
+"section": "0:26:04.65-0:26:35.56"
+},
+{
+"name": "s0075",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:01:10.89-0:01:18.95"
+},
+{
+"name": "s0076",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:02:36.82-0:04:16.69"
+},
+{
+"name": "s0077",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:05:05.37-0:05:47.23"
+},
+{
+"name": "s0078",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:06:35.14-0:07:20.68"
+},
+{
+"name": "s0079",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:07:47.47-0:07:54.53"
+},
+{
+"name": "s0080",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:09:59.36-0:11:20.27"
+},
+{
+"name": "s0081",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:11:48.45-0:11:57.54"
+},
+{
+"name": "s0082",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:12:29.24-0:12:36.76"
+},
+{
+"name": "s0083",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:13:15.50-0:15:00.96"
+},
+{
+"name": "s0084",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:15:31.18-0:17:10.66"
+},
+{
+"name": "s0085",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:18:07.77-0:20:23.39"
+},
+{
+"name": "s0086",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:20:33.86-0:21:56.72"
+},
+{
+"name": "s0087",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:22:25.49-0:22:32.52"
+},
+{
+"name": "s0088",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:25:01.33-0:25:08.68"
+},
+{
+"name": "s0089",
+"url": "https://archive.org/details/gov.dod.dimoc.25224",
+"section": "0:25:34.53-0:25:52.87"
 }
 ]
 }
