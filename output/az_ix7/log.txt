@@ -1,0 +1,8 @@
+OK OilTodayPowe 987 s 494 frames 48 cuts
+OK 1946-07-11_Hughes_Plane_Crash 53 s 26 frames 1 cuts
+OK 1958-08-11_A-Sub_Epic 68 s 34 frames 8 cuts
+OK 1960-11-17_Nuclear_Navy 177 s 89 frames 11 cuts
+OK gov_ntis_ava21383vnb1 1043 s 522 frames 33 cuts
+OK gov_dod_dimoc_25585 1666 s 833 frames 130 cuts
+OK gov_archives_arc_28715 1261 s 630 frames 76 cuts
+DONE
