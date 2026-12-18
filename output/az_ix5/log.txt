@@ -1,0 +1,8 @@
+OK 1960-05-16_summit_crisis 181 s 91 frames 27 cuts
+OK gov_archives_arc_644322_r1 1140 s 570 frames 6 cuts
+OK gov_archives_arc_644322_r2 1237 s 618 frames 5 cuts
+OK 0860_Offshore_Drilling_16_00_57_00 3643 s 1821 frames 126 cuts
+OK gov_archives_arc_1261444 864 s 432 frames 122 cuts
+OK gov_dod_dimoc_25684 1766 s 883 frames 201 cuts
+OK gov_dod_dimoc_34761 1719 s 859 frames 311 cuts
+DONE
