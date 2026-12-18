@@ -1,0 +1,607 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s0180 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ps in the output file.
+[aost#0:1/libvorbis @ 0x555c6c764480] Non-monotonic DTS; previous: 1821632, current: 1821568; changing to 1821632. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x555c6c7d2dc0] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x555c6c6a4180] Broken file, keyframe not correctly marked.
+frame= 1290 fps=368 q=-0.0 size=    1280KiB time=00:00:42.91 bitrate= 244.3kbits/s speed=12.3x elapsed=0:00:03.50    
+[ogg @ 0x555c6c6a4180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x555c6c6e2e40] video:1067KiB audio:441KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.424664%
+frame= 1299 fps=369 q=-0.0 Lsize=    1529KiB time=00:00:43.33 bitrate= 289.1kbits/s speed=12.3x elapsed=0:00:03.52    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0181 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+s backward in time
+    Last message repeated 1 times
+[ogg @ 0x562115e77180] Broken file, keyframe not correctly marked.
+frame=  956 fps=382 q=-0.0 size=    1024KiB time=00:00:30.48 bitrate= 275.1kbits/s speed=12.2x elapsed=0:00:02.50    
+[libvorbis @ 0x5621160d9900] Queue input is backward in time
+frame= 1166 fps=389 q=-0.0 size=    1280KiB time=00:00:38.26 bitrate= 274.0kbits/s speed=12.8x elapsed=0:00:03.00    
+[ogg @ 0x562115e77180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x5621160d9900] Queue input is backward in time
+[out#0/ogg @ 0x562115eb5e40] video:1101KiB audio:463KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.410615%
+frame= 1349 fps=386 q=-0.0 Lsize=    1586KiB time=00:00:45.01 bitrate= 288.6kbits/s speed=12.9x elapsed=0:00:03.49    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0182 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+file.
+[libvorbis @ 0x55f291980f40] Queue input is backward in time
+[aost#0:1/libvorbis @ 0x55f2914eae00] Non-monotonic DTS; previous: 2015040, current: 2014720; changing to 2015040. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55f2914eae00] Non-monotonic DTS; previous: 2015040, current: 2014848; changing to 2015040. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55f291436180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x55f291980f40] Queue input is backward in time
+[out#0/ogg @ 0x55f29177bdc0] video:1161KiB audio:494KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.391321%
+frame= 1418 fps=388 q=-0.0 Lsize=    1678KiB time=00:00:47.31 bitrate= 290.6kbits/s speed=  13x elapsed=0:00:03.65    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0183 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+n-monotonic DTS; previous: 1207232, current: 1206912; changing to 1207232. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x560203f05e00] Non-monotonic DTS; previous: 1207232, current: 1207040; changing to 1207232. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x560203f05e00] Non-monotonic DTS; previous: 1207232, current: 1207168; changing to 1207232. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5602041ccfc0] Queue input is backward in time
+[out#0/ogg @ 0x56020404b680] video:715KiB audio:290KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.652921%
+frame=  866 fps=374 q=-0.0 Lsize=    1022KiB time=00:00:28.89 bitrate= 289.6kbits/s speed=12.5x elapsed=0:00:02.31    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0184 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ueue input is backward in time
+[aost#0:1/libvorbis @ 0x556894869840] Non-monotonic DTS; previous: 393024, current: 392704; changing to 393024. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x556894869840] Non-monotonic DTS; previous: 393024, current: 392832; changing to 393024. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x556894869840] Non-monotonic DTS; previous: 393024, current: 392960; changing to 393024. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x556894988680] video:227KiB audio:93KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.241437%
+frame=  267 fps=0.0 q=-0.0 Lsize=     330KiB time=00:00:08.90 bitrate= 303.8kbits/s speed=11.5x elapsed=0:00:00.77    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0185 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ Last message repeated 1 times
+[aost#0:1/libvorbis @ 0x563c6cb80580] Non-monotonic DTS; previous: 310336, current: 310016; changing to 310336. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x563c6cb80580] Non-monotonic DTS; previous: 310336, current: 310144; changing to 310336. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x563c6cb80580] Non-monotonic DTS; previous: 310336, current: 310272; changing to 310336. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x563c6ca53e40] video:186KiB audio:75KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.776242%
+frame=  218 fps=0.0 q=-0.0 Lsize=     270KiB time=00:00:07.26 bitrate= 304.6kbits/s speed=11.3x elapsed=0:00:00.64    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0186 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ng to 400192. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55b63bbc4e00] Non-monotonic DTS; previous: 400192, current: 400000; changing to 400192. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55b63bbc4e00] Non-monotonic DTS; previous: 400192, current: 400128; changing to 400192. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55b63bb10180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x55b63bdf9c00] Queue input is backward in time
+[out#0/ogg @ 0x55b63bb4ee40] video:247KiB audio:104KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.048155%
+frame=  290 fps=0.0 q=-0.0 Lsize=     362KiB time=00:00:09.67 bitrate= 306.4kbits/s speed=11.6x elapsed=0:00:00.83    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0187 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+189440. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55c5697dde00] Non-monotonic DTS; previous: 1189440, current: 1189248; changing to 1189440. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55c5697dde00] Non-monotonic DTS; previous: 1189440, current: 1189376; changing to 1189440. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55c569729180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x55c5699d1640] Queue input is backward in time
+[out#0/ogg @ 0x55c569767e40] video:689KiB audio:287KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.687641%
+frame=  836 fps=383 q=-0.0 Lsize=     993KiB time=00:00:27.89 bitrate= 291.6kbits/s speed=12.8x elapsed=0:00:02.18    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0188 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ous: 3061184, current: 3060992; changing to 3061184. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55de7985fe00] Non-monotonic DTS; previous: 3061184, current: 3061120; changing to 3061184. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55de79a0d900] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x55de797ab180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x55de79a0d900] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x55de797e9e40] video:1753KiB audio:723KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.240279%
+frame= 2144 fps=393 q=-0.0 Lsize=    2507KiB time=00:01:11.53 bitrate= 287.1kbits/s speed=13.1x elapsed=0:00:05.45    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0189 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+s backward in time
+[aost#0:1/libvorbis @ 0x55ca7d152c80] Non-monotonic DTS; previous: 6464448, current: 6464128; changing to 6464448. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55ca7d152c80] Non-monotonic DTS; previous: 6464448, current: 6464256; changing to 6464448. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55ca7d152c80] Non-monotonic DTS; previous: 6464448, current: 6464384; changing to 6464448. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x55ca7ccc1940] video:3584KiB audio:1535KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.092516%
+frame= 4402 fps=379 q=-0.0 Lsize=    5175KiB time=00:02:26.86 bitrate= 288.6kbits/s speed=12.6x elapsed=0:00:11.61    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0190 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+current: 5335808; changing to 5336128. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x559e123a0e00] Non-monotonic DTS; previous: 5336128, current: 5335936; changing to 5336128. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x559e123a0e00] Non-monotonic DTS; previous: 5336128, current: 5336064; changing to 5336128. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x559e12403900] Queue input is backward in time
+    Last message repeated 4 times
+[out#0/ogg @ 0x559e12326cc0] video:2999KiB audio:1270KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.114771%
+frame= 3681 fps=380 q=-0.0 Lsize=    4316KiB time=00:02:02.82 bitrate= 287.9kbits/s speed=12.7x elapsed=0:00:09.68    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0191 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+onic DTS; previous: 4063552, current: 4063232; changing to 4063552. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x56455e1d5c80] Non-monotonic DTS; previous: 4063552, current: 4063360; changing to 4063552. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x56455e1d5c80] Non-monotonic DTS; previous: 4063552, current: 4063488; changing to 4063552. This may result in incorrect timestamps in the output file.
+[ogg @ 0x56455dbb2180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x56455dbf0e40] video:2340KiB audio:967KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.158373%
+frame= 2862 fps=382 q=-0.0 Lsize=    3345KiB time=00:01:35.49 bitrate= 287.0kbits/s speed=12.7x elapsed=0:00:07.49    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0192 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ Last message repeated 2 times
+[aost#0:1/libvorbis @ 0x5639ef05acc0] Non-monotonic DTS; previous: 386483, current: 386163; changing to 386483. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5639ef05acc0] Non-monotonic DTS; previous: 386483, current: 386291; changing to 386483. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5639ef05acc0] Non-monotonic DTS; previous: 386483, current: 386419; changing to 386483. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x5639ef0e0d80] video:226KiB audio:92KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.258404%
+frame=  268 fps=0.0 q=-0.0 Lsize=     328KiB time=00:00:08.94 bitrate= 300.2kbits/s speed=12.9x elapsed=0:00:00.69    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0193 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+tonic DTS; previous: 1035584, current: 1035264; changing to 1035584. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x557d0022ce00] Non-monotonic DTS; previous: 1035584, current: 1035392; changing to 1035584. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x557d0022ce00] Non-monotonic DTS; previous: 1035584, current: 1035520; changing to 1035584. This may result in incorrect timestamps in the output file.
+[ogg @ 0x557d00178180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x557d001b6e40] video:665KiB audio:284KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.721031%
+frame=  816 fps=365 q=-0.0 Lsize=     966KiB time=00:00:27.22 bitrate= 290.6kbits/s speed=12.2x elapsed=0:00:02.23    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0194 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+:13.33 bitrate= 157.3kbits/s speed=6.67x elapsed=0:00:02.00    
+[ogg @ 0x56224f387180] Broken file, keyframe not correctly marked.
+    Last message repeated 4 times
+[libvorbis @ 0x56224f8708c0] Queue input is backward in time
+[ogg @ 0x56224f387180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame= 1094 fps=438 q=-0.0 size=     512KiB time=00:00:16.60 bitrate= 252.6kbits/s speed=6.64x elapsed=0:00:02.50    
+[ogg @ 0x56224f387180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x56224f53e080] video:507KiB audio:202KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.388116%
+frame= 1199 fps=432 q=-0.0 Lsize=     727KiB time=00:00:20.00 bitrate= 297.5kbits/s speed= 7.2x elapsed=0:00:02.77    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0195 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+ps in the output file.
+[aost#0:1/libvorbis @ 0x560829140e00] Non-monotonic DTS; previous: 3086784, current: 3086720; changing to 3086784. This may result in incorrect timestamps in the output file.
+[ogg @ 0x56082908c180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame= 4374 fps=460 q=-0.0 size=    2304KiB time=00:01:11.10 bitrate= 265.4kbits/s speed=7.48x elapsed=0:00:09.50    
+[libvorbis @ 0x5608294dbac0] Queue input is backward in time
+[ogg @ 0x56082908c180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x560829243080] video:1828KiB audio:793KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.674370%
+frame= 4482 fps=458 q=-0.0 Lsize=    2664KiB time=00:01:14.77 bitrate= 291.9kbits/s speed=7.64x elapsed=0:00:09.79    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0196 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+ 309760; changing to 310080. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55c17ce74b00] Non-monotonic DTS; previous: 310080, current: 309888; changing to 310080. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55c17cb44180] Broken file, keyframe not correctly marked.
+frame=  439 fps=439 q=-0.0 size=     247KiB time=00:00:07.10 bitrate= 284.1kbits/s speed=7.11x elapsed=0:00:01.00    
+[ogg @ 0x55c17cb44180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x55c17cca0e00] video:196KiB audio:83KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.019264%
+frame=  479 fps=445 q=-0.0 Lsize=     290KiB time=00:00:07.99 bitrate= 297.1kbits/s speed=7.42x elapsed=0:00:01.07    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0197 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+e=00:00:01.60 bitrate= 185.5kbits/s speed=3.21x elapsed=0:00:00.50    
+[ogg @ 0x5611d5578180] Broken file, keyframe not correctly marked.
+    Last message repeated 3 times
+frame=  439 fps=439 q=-0.0 size=     145KiB time=00:00:04.95 bitrate= 239.5kbits/s speed=4.95x elapsed=0:00:01.00    
+[libvorbis @ 0x5611d575f9c0] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x5611d5578180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[libvorbis @ 0x5611d575f9c0] Queue input is backward in time
+[out#0/ogg @ 0x5611d5a70440] video:222KiB audio:93KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.695643%
+frame=  539 fps=444 q=-0.0 Lsize=     326KiB time=00:00:08.99 bitrate= 297.2kbits/s speed= 7.4x elapsed=0:00:01.21    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0198 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+is backward in time
+[aost#0:1/libvorbis @ 0x55a30c569e00] Non-monotonic DTS; previous: 1832000, current: 1831680; changing to 1832000. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55a30c569e00] Non-monotonic DTS; previous: 1832000, current: 1831808; changing to 1832000. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55a30c569e00] Non-monotonic DTS; previous: 1832000, current: 1831936; changing to 1832000. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x55a30ca97040] video:1040KiB audio:443KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.879008%
+frame= 2537 fps=465 q=-0.0 Lsize=    1511KiB time=00:00:42.32 bitrate= 292.4kbits/s speed=7.76x elapsed=0:00:05.45    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0199 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+ time
+    Last message repeated 1 times
+[ogg @ 0x55d0b283b180] Broken file, keyframe not correctly marked.
+frame= 4818 fps=459 q=-0.0 size=    2560KiB time=00:01:19.90 bitrate= 262.4kbits/s speed=7.61x elapsed=0:00:10.50    
+[ogg @ 0x55d0b283b180] Broken file, keyframe not correctly marked.
+    Last message repeated 3 times
+frame= 5047 fps=459 q=-0.0 size=    2816KiB time=00:01:23.71 bitrate= 275.6kbits/s speed=7.61x elapsed=0:00:11.00    
+[ogg @ 0x55d0b283b180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x55d0b2a35680] video:2106KiB audio:887KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.626547%
+frame= 5164 fps=458 q=-0.0 Lsize=    3042KiB time=00:01:26.15 bitrate= 289.2kbits/s speed=7.64x elapsed=0:00:11.27    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0200 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+in incorrect timestamps in the output file.
+[libvorbis @ 0x561744db70c0] Queue input is backward in time
+    Last message repeated 2 times
+[ogg @ 0x561744a12180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x561744db70c0] Queue input is backward in time
+frame=  453 fps=453 q=-0.0 size=     218KiB time=00:00:06.85 bitrate= 260.4kbits/s speed=6.85x elapsed=0:00:01.00    
+[ogg @ 0x561744a12180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[libvorbis @ 0x561744db70c0] Queue input is backward in time
+[out#0/ogg @ 0x561744a6c080] video:203KiB audio:84KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.938137%
+frame=  481 fps=453 q=-0.0 Lsize=     298KiB time=00:00:08.02 bitrate= 304.4kbits/s speed=7.55x elapsed=0:00:01.06    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0201 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+der         : Lavc62.11.100 libvorbis
+      TITLE           : SCIENCE FOR SURVIVAL
+      LICENSE         : http://creativecommons.org/publicdomain/zero/1.0/
+      DATE            : 1963
+      LOCATION        : http://www.archive.org/details/gov.dod.dimoc.24888
+[ogg @ 0x55c624c67180] Broken file, keyframe not correctly marked.
+frame=  240 fps=0.0 q=-0.0 size=      73KiB time=00:00:02.28 bitrate= 259.7kbits/s speed=4.58x elapsed=0:00:00.50    
+[ogg @ 0x55c624c67180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x55c624e61680] video:162KiB audio:65KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.611998%
+frame=  386 fps=0.0 q=-0.0 Lsize=     238KiB time=00:00:06.43 bitrate= 302.9kbits/s speed=7.98x elapsed=0:00:00.80    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0202 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+ current: 375552; changing to 375616. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55d953253180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame=  690 fps=460 q=-0.0 size=     256KiB time=00:00:09.71 bitrate= 215.8kbits/s speed=6.48x elapsed=0:00:01.50    
+[ogg @ 0x55d953253180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x55d95354dd40] Queue input is backward in time
+[ogg @ 0x55d953253180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x55d953694100] video:358KiB audio:147KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.833354%
+frame=  868 fps=456 q=-0.0 Lsize=     519KiB time=00:00:14.48 bitrate= 293.8kbits/s speed= 7.6x elapsed=0:00:01.90    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0203 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+:1/libvorbis @ 0x5617d9af7e00] Non-monotonic DTS; previous: 661568, current: 661504; changing to 661568. This may result in incorrect timestamps in the output file.
+[ogg @ 0x5617d9a43180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame= 1192 fps=477 q=-0.0 size=     512KiB time=00:00:17.43 bitrate= 240.6kbits/s speed=6.97x elapsed=0:00:02.50    
+[ogg @ 0x5617d9a43180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x5617d9abf900] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x5617d9c3d680] video:498KiB audio:209KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.415362%
+frame= 1213 fps=475 q=-0.0 Lsize=     725KiB time=00:00:20.23 bitrate= 293.3kbits/s speed=7.92x elapsed=0:00:02.55    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0204 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+ile, keyframe not correctly marked.
+[libvorbis @ 0x55ad97757180] Queue input is backward in time
+[ogg @ 0x55ad9745f180] Broken file, keyframe not correctly marked.
+frame= 5401 fps=450 q=-0.0 size=    3072KiB time=00:01:29.22 bitrate= 282.1kbits/s speed=7.43x elapsed=0:00:12.00    
+[ogg @ 0x55ad9745f180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x55ad97757180] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x55ad9745f180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x55ad97a41040] video:2274KiB audio:962KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.600317%
+frame= 5592 fps=450 q=-0.0 Lsize=    3287KiB time=00:01:33.29 bitrate= 288.7kbits/s speed=7.51x elapsed=0:00:12.42    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0205 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+bis
+      TITLE           : SCIENCE FOR SURVIVAL
+      LICENSE         : http://creativecommons.org/publicdomain/zero/1.0/
+      DATE            : 1963
+      LOCATION        : http://www.archive.org/details/gov.dod.dimoc.24888
+[ogg @ 0x55edb43e0180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=  229 fps=0.0 q=-0.0 size=      34KiB time=00:00:00.91 bitrate= 299.0kbits/s speed=1.84x elapsed=0:00:00.50    
+[ogg @ 0x55edb43e0180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x55edb4597080] video:134KiB audio:54KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 5.285380%
+frame=  318 fps=0.0 q=-0.0 Lsize=     198KiB time=00:00:05.30 bitrate= 306.0kbits/s speed=7.55x elapsed=0:00:00.70    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0206 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+e repeated 1 times
+[aost#0:1/libvorbis @ 0x55f334c8ae00] Non-monotonic DTS; previous: 6297792, current: 6297472; changing to 6297792. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55f334c8ae00] Non-monotonic DTS; previous: 6297792, current: 6297600; changing to 6297792. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55f334c8ae00] Non-monotonic DTS; previous: 6297792, current: 6297728; changing to 6297792. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x55f334dd0680] video:3490KiB audio:1470KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.520271%
+frame= 8571 fps=460 q=-0.0 Lsize=    5035KiB time=00:02:22.99 bitrate= 288.5kbits/s speed=7.67x elapsed=0:00:18.64    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0207 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+nt: 2298969; changing to 2299289. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55c0352b9480] Non-monotonic DTS; previous: 2299289, current: 2299097; changing to 2299289. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55c0352b9480] Non-monotonic DTS; previous: 2299289, current: 2299225; changing to 2299289. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55c0350bd180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x55c0353e3cc0] video:1286KiB audio:553KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.793346%
+frame= 3155 fps=470 q=-0.0 Lsize=    1872KiB time=00:00:52.63 bitrate= 291.4kbits/s speed=7.84x elapsed=0:00:06.71    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0208 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+s backward in time
+[aost#0:1/libvorbis @ 0x55c7d6686e00] Non-monotonic DTS; previous: 5339072, current: 5338752; changing to 5339072. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55c7d6686e00] Non-monotonic DTS; previous: 5339072, current: 5338880; changing to 5339072. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55c7d6686e00] Non-monotonic DTS; previous: 5339072, current: 5339008; changing to 5339072. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x55c7d6789080] video:2968KiB audio:1273KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.556168%
+frame= 7261 fps=455 q=-0.0 Lsize=    4306KiB time=00:02:01.13 bitrate= 291.2kbits/s speed= 7.6x elapsed=0:00:15.94    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0209 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+5368500] Non-monotonic DTS; previous: 6398144, current: 6397824; changing to 6398144. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55b935368500] Non-monotonic DTS; previous: 6398144, current: 6397952; changing to 6398144. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55b9352808c0] Queue input is backward in time
+[ogg @ 0x55b93519d180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[libvorbis @ 0x55b9352808c0] Queue input is backward in time
+[out#0/ogg @ 0x55b935397680] video:3612KiB audio:1540KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.523654%
+frame= 8853 fps=467 q=-0.0 Lsize=    5230KiB time=00:02:27.69 bitrate= 290.1kbits/s speed= 7.8x elapsed=0:00:18.94    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0210 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+50    
+[ogg @ 0x5606e7b76180] Broken file, keyframe not correctly marked.
+    Last message repeated 3 times
+frame=  467 fps=467 q=-0.0 size=     141KiB time=00:00:04.12 bitrate= 279.5kbits/s speed=4.13x elapsed=0:00:01.00    
+[ogg @ 0x5606e7b76180] Broken file, keyframe not correctly marked.
+    Last message repeated 3 times
+frame=  689 fps=459 q=-0.0 size=     256KiB time=00:00:11.34 bitrate= 184.8kbits/s speed=7.56x elapsed=0:00:01.50    
+[ogg @ 0x5606e7b76180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x5606e7d70680] video:327KiB audio:133KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.963635%
+frame=  793 fps=456 q=-0.0 Lsize=     473KiB time=00:00:13.22 bitrate= 293.1kbits/s speed=7.61x elapsed=0:00:01.73    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0211 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+16; changing to 1126208. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x56106ad3ee00] Non-monotonic DTS; previous: 1126208, current: 1126144; changing to 1126208. This may result in incorrect timestamps in the output file.
+[ogg @ 0x56106ac8a180] Broken file, keyframe not correctly marked.
+frame= 1622 fps=463 q=-0.0 size=     768KiB time=00:00:25.62 bitrate= 245.5kbits/s speed=7.32x elapsed=0:00:03.50    
+[ogg @ 0x56106ac8a180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x56106b0aa680] video:710KiB audio:293KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.104225%
+frame= 1731 fps=463 q=-0.0 Lsize=    1024KiB time=00:00:28.87 bitrate= 290.3kbits/s speed=7.72x elapsed=0:00:03.73    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0212 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+ keyframe not correctly marked.
+[aost#0:1/libvorbis @ 0x56135461ae00] Non-monotonic DTS; previous: 5013824, current: 5013632; changing to 5013824. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x56135461ae00] Non-monotonic DTS; previous: 5013824, current: 5013760; changing to 5013824. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5613548dafc0] Queue input is backward in time
+[ogg @ 0x561354566180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x56135471d080] video:2876KiB audio:1225KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.561799%
+frame= 7053 fps=463 q=-0.0 Lsize=    4165KiB time=00:01:57.66 bitrate= 289.9kbits/s speed=7.72x elapsed=0:00:15.23    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0213 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+: 792000, current: 791680; changing to 792000. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x561e8731ae00] Non-monotonic DTS; previous: 792000, current: 791808; changing to 792000. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x561e8731ae00] Non-monotonic DTS; previous: 792000, current: 791936; changing to 792000. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x561e877c7540] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x561e8741d080] video:460KiB audio:195KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.502555%
+frame= 1123 fps=478 q=-0.0 Lsize=     671KiB time=00:00:18.73 bitrate= 293.4kbits/s speed=7.98x elapsed=0:00:02.34    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0214 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+ timestamps in the output file.
+[aost#0:1/libvorbis @ 0x56249fa2ee00] Non-monotonic DTS; previous: 6091328, current: 6091136; changing to 6091328. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x56249fa2ee00] Non-monotonic DTS; previous: 6091328, current: 6091264; changing to 6091328. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x56249fd80700] Queue input is backward in time
+[ogg @ 0x56249f97a180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x56249fd91d00] video:3462KiB audio:1474KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.529146%
+frame= 8482 fps=463 q=-0.0 Lsize=    5011KiB time=00:02:21.50 bitrate= 290.1kbits/s speed=7.72x elapsed=0:00:18.32    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0215 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+ost#0:1/libvorbis @ 0x55dba485ae00] Non-monotonic DTS; previous: 4167292, current: 4167100; changing to 4167292. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55dba485ae00] Non-monotonic DTS; previous: 4167292, current: 4167228; changing to 4167292. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55dba4a9e180] Queue input is backward in time
+    Last message repeated 3 times
+[ogg @ 0x55dba47a6180] Broken file, keyframe not correctly marked.
+    Last message repeated 3 times
+[out#0/ogg @ 0x55dba4b31f00] video:2391KiB audio:1022KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.600266%
+frame= 5868 fps=407 q=-0.0 Lsize=    3467KiB time=00:01:37.89 bitrate= 290.2kbits/s speed=6.79x elapsed=0:00:14.42    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0216 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+roken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[libvorbis @ 0x563713a9f380] Queue input is backward in time
+[ogg @ 0x5637134e3180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x563713a9f380] Queue input is backward in time
+frame= 1836 fps=459 q=-0.0 size=    1024KiB time=00:00:30.27 bitrate= 277.1kbits/s speed=7.57x elapsed=0:00:04.00    
+[ogg @ 0x5637134e3180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[libvorbis @ 0x563713a9f380] Queue input is backward in time
+[out#0/ogg @ 0x5637136fbc80] video:792KiB audio:335KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.037863%
+frame= 1934 fps=460 q=-0.0 Lsize=    1150KiB time=00:00:32.26 bitrate= 292.0kbits/s speed=7.68x elapsed=0:00:04.20    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0217 https://archive.org/details/gov.dod.dimoc.24888
+DOWNLOAD  exit 0
+ging to 2617664. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55e4caa70b00] Non-monotonic DTS; previous: 2617664, current: 2617472; changing to 2617664. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55e4caa70b00] Non-monotonic DTS; previous: 2617664, current: 2617600; changing to 2617664. This may result in incorrect timestamps in the output file.
+frame= 3847 fps=453 q=-0.0 size=    2048KiB time=00:01:03.36 bitrate= 264.8kbits/s speed=7.45x elapsed=0:00:08.50    
+[out#0/ogg @ 0x55e4ca635080] video:1577KiB audio:681KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.708357%
+frame= 3851 fps=452 q=-0.0 Lsize=    2296KiB time=00:01:04.24 bitrate= 292.8kbits/s speed=7.55x elapsed=0:00:08.51    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0218 https://archive.org/details/gov.dod.dimoc.24691
+DOWNLOAD  exit 0
+yframe not correctly marked.
+frame= 4752 fps=339 q=-0.0 size=    2560KiB time=00:01:18.25 bitrate= 268.0kbits/s speed=5.59x elapsed=0:00:14.00    
+frame= 4752 fps=328 q=-0.0 size=    2560KiB time=00:01:18.25 bitrate= 268.0kbits/s speed= 5.4x elapsed=0:00:14.50    
+frame= 4752 fps=317 q=-0.0 size=    2560KiB time=00:01:18.25 bitrate= 268.0kbits/s speed=5.22x elapsed=0:00:15.00    
+[ogg @ 0x56171fa25180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[libvorbis @ 0x56171fcd8bc0] Queue input is backward in time
+[out#0/ogg @ 0x56171fbdc080] video:1939KiB audio:894KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.694096%
+frame= 4752 fps=310 q=-0.0 Lsize=    2881KiB time=00:01:19.27 bitrate= 297.7kbits/s speed=5.17x elapsed=0:00:15.34    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0219 https://archive.org/details/gov.dod.dimoc.24691
+DOWNLOAD  exit 0
+
+[libvorbis @ 0x5594b3630e40] Queue input is backward in time
+[ogg @ 0x5594b32a5180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame= 6663 fps=476 q=-0.0 size=    3840KiB time=00:01:50.90 bitrate= 283.6kbits/s speed=7.92x elapsed=0:00:14.00    
+[ogg @ 0x5594b32a5180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[libvorbis @ 0x5594b3630e40] Queue input is backward in time
+[ogg @ 0x5594b32a5180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x5594b345c080] video:2771KiB audio:1283KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.614366%
+frame= 6800 fps=474 q=-0.0 Lsize=    4120KiB time=00:01:53.44 bitrate= 297.5kbits/s speed= 7.9x elapsed=0:00:14.36    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0220 https://archive.org/details/gov.dod.dimoc.24691
+DOWNLOAD  exit 0
+2138048. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55c90db091c0] Queue input is backward in time
+frame= 3053 fps=470 q=-0.0 size=    1792KiB time=00:00:50.41 bitrate= 291.2kbits/s speed=7.76x elapsed=0:00:06.50    
+[ogg @ 0x55c90d69f180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[libvorbis @ 0x55c90db091c0] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x55c90d69f180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x55c90d856080] video:1308KiB audio:608KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.816153%
+frame= 3205 fps=468 q=-0.0 Lsize=    1951KiB time=00:00:53.47 bitrate= 298.9kbits/s speed=7.81x elapsed=0:00:06.84    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0221 https://archive.org/details/gov.dod.dimoc.24691
+DOWNLOAD  exit 0
+01376, current: 5901184; changing to 5901376. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x555efd4b3e00] Non-monotonic DTS; previous: 5901376, current: 5901312; changing to 5901376. This may result in incorrect timestamps in the output file.
+[ogg @ 0x555efd3ff180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x555efd7aeb00] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x555efd3ff180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x555efd5f9680] video:3326KiB audio:1526KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.583327%
+frame= 8168 fps=432 q=-0.0 Lsize=    4929KiB time=00:02:16.26 bitrate= 296.3kbits/s speed= 7.2x elapsed=0:00:18.92    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0222 https://archive.org/details/gov.dod.dimoc.24691
+DOWNLOAD  exit 0
+ Queue input is backward in time
+[aost#0:1/libvorbis @ 0x55e71babee00] Non-monotonic DTS; previous: 3124928, current: 3124608; changing to 3124928. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55e71bc51cc0] Queue input is backward in time
+[aost#0:1/libvorbis @ 0x55e71babee00] Non-monotonic DTS; previous: 3124928, current: 3124736; changing to 3124928. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55e71ba0a180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x55e71bbc1080] video:1787KiB audio:820KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.713360%
+frame= 4391 fps=469 q=-0.0 Lsize=    2652KiB time=00:01:13.25 bitrate= 296.6kbits/s speed=7.82x elapsed=0:00:09.36    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0223 https://archive.org/details/gov.dod.dimoc.24691
+DOWNLOAD  exit 0
+ timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5641a19a5e00] Non-monotonic DTS; previous: 5979968, current: 5979776; changing to 5979968. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5641a19a5e00] Non-monotonic DTS; previous: 5979968, current: 5979904; changing to 5979968. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5641a1cc1c40] Queue input is backward in time
+[ogg @ 0x5641a18f1180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x5641a1aa8080] video:3353KiB audio:1566KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.582568%
+frame= 8224 fps=471 q=-0.0 Lsize=    4997KiB time=00:02:17.20 bitrate= 298.3kbits/s speed=7.85x elapsed=0:00:17.47    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0224 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+   LOCATION        : http://www.archive.org/details/gov.dod.dimoc.26462
+[ogg @ 0x562f83e77180] Broken file, keyframe not correctly marked.
+frame=  213 fps=0.0 q=-0.0 size=      76KiB time=00:00:02.52 bitrate= 246.5kbits/s speed=5.04x elapsed=0:00:00.50    
+[ogg @ 0x562f83e77180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x562f84491c40] Queue input is backward in time
+    Last message repeated 3 times
+[ogg @ 0x562f83e77180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x562f84491c40] Queue input is backward in time
+[out#0/ogg @ 0x562f842f7200] video:183KiB audio:90KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.110473%
+frame=  441 fps=0.0 q=-0.0 Lsize=     284KiB time=00:00:07.35 bitrate= 315.7kbits/s speed=7.52x elapsed=0:00:00.97    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
