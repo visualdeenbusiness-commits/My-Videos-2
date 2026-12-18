@@ -38,6 +38,8 @@ try:
                 t2 = time.time()
                 for _k in [x for x in models if x != mname]:
                     del models[_k]
+                    import shutil  # free disk too: the runner has little space for several big models
+                    shutil.rmtree(os.path.expanduser('~/.cache/huggingface/hub/models--' + _k.replace('/', '--')), ignore_errors=True)
                 import gc; gc.collect()
                 models[mname] = Qwen3TTSModel.from_pretrained(mname, device_map="cpu", dtype=torch.float32)
                 L("MODEL", mname, "loaded in", round(time.time() - t2), "s")
