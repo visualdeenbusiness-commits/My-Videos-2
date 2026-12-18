@@ -1,0 +1,203 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s0585 https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+DOWNLOAD  exit 0
+p9, yuv420p(progressive), 640x480 [SAR 1:1 DAR 4:3], q=2-31, 29.97 fps, 1k tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 libvpx-vp9
+      DURATION        : 00:12:42.635000000
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1(eng): Audio: opus, 48000 Hz, stereo, flt, 96 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.11.100 libopus
+      DURATION        : 00:12:42.681000000
+[out#0/webm @ 0x55c614ef9a80] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[out#0/webm @ 0x55c614ef9a80] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)
+frame=    0 fps=0.0 q=0.0 Lsize=       1KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.01    
+
+CONVERT video.webm -> video.mp4 exit 187 f80] Duplicate element
+[matroska,webm @ 0x55fd383f7f80] 0x00 at pos 167 (0xa7) invalid as first byte of an EBML number
+[matroska,webm @ 0x55fd383f7f80] Element at 0x5d ending at 0x7eec0100000066 exceeds containing master element ending at 0x1409
+[in#0 @ 0x55fd383f7cc0] Error opening input: End of file
+Error opening input file output/az_ft14/s0585/video.webm.
+Error opening input files: End of file
+
+FILES none
+=== ITEM s0586 https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+[generic] Unauthorized_Disclosure_(1965): Downloading webpage
+ERROR: [generic] Unauthorized_Disclosure_(1965): Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0587 https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+[generic] Unauthorized_Disclosure_(1965): Downloading webpage
+ERROR: [generic] Unauthorized_Disclosure_(1965): Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0588 https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+[generic] Unauthorized_Disclosure_(1965): Downloading webpage
+ERROR: [generic] Unauthorized_Disclosure_(1965): Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0589 https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+[generic] Unauthorized_Disclosure_(1965): Downloading webpage
+ERROR: [generic] Unauthorized_Disclosure_(1965): Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0590 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+.3%  L0:52.4% L1:40.8% BI: 6.7%
+[libx264 @ 0x5565966b1300] 8x8 transform intra:59.9% inter:49.5%
+[libx264 @ 0x5565966b1300] coded y,uvDC,uvAC intra: 64.1% 0.7% 0.0% inter: 21.3% 0.0% 0.0%
+[libx264 @ 0x5565966b1300] i16 v,h,dc,p: 30% 31% 10% 29%
+[libx264 @ 0x5565966b1300] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 16% 19%  5%  7%  9%  5%  6%  8%
+[libx264 @ 0x5565966b1300] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 17% 13%  6% 10% 12%  7%  6%  7%
+[libx264 @ 0x5565966b1300] i8c dc,h,v,p: 99%  1%  0%  0%
+[libx264 @ 0x5565966b1300] Weighted P-Frames: Y:13.5% UV:0.1%
+[libx264 @ 0x5565966b1300] ref P L0: 69.8% 17.0% 10.8%  2.2%  0.3%
+[libx264 @ 0x5565966b1300] ref B L0: 97.3%  2.5%  0.2%
+[libx264 @ 0x5565966b1300] ref B L1: 98.5%  1.5%
+[libx264 @ 0x5565966b1300] kb/s:1120.24
+[aac @ 0x556596866c00] Qavg: 636.928
+
+FILES ['video.mp4']
+=== ITEM s0591 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+0.9%  L0:51.9% L1:42.7% BI: 5.4%
+[libx264 @ 0x557c72183300] 8x8 transform intra:55.6% inter:51.6%
+[libx264 @ 0x557c72183300] coded y,uvDC,uvAC intra: 57.8% 0.9% 0.0% inter: 15.7% 0.1% 0.0%
+[libx264 @ 0x557c72183300] i16 v,h,dc,p: 25% 35% 11% 30%
+[libx264 @ 0x557c72183300] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 19% 25%  5%  6%  6%  6%  6%  6%
+[libx264 @ 0x557c72183300] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 19% 14%  7%  9%  8%  9%  7%  7%
+[libx264 @ 0x557c72183300] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x557c72183300] Weighted P-Frames: Y:16.7% UV:0.0%
+[libx264 @ 0x557c72183300] ref P L0: 64.7% 12.7% 16.9%  4.9%  0.8%
+[libx264 @ 0x557c72183300] ref B L0: 94.3%  5.0%  0.8%
+[libx264 @ 0x557c72183300] ref B L1: 97.3%  2.7%
+[libx264 @ 0x557c72183300] kb/s:948.15
+[aac @ 0x557c72338c00] Qavg: 622.239
+
+FILES ['video.mp4']
+=== ITEM s0592 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+3.9%  L0:52.5% L1:43.7% BI: 3.8%
+[libx264 @ 0x5596488420c0] 8x8 transform intra:60.4% inter:62.2%
+[libx264 @ 0x5596488420c0] coded y,uvDC,uvAC intra: 59.6% 1.4% 0.0% inter: 14.2% 0.1% 0.0%
+[libx264 @ 0x5596488420c0] i16 v,h,dc,p: 21% 32% 10% 36%
+[libx264 @ 0x5596488420c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 19% 23%  6%  7%  6%  8%  7%  7%
+[libx264 @ 0x5596488420c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 19% 15%  7%  9%  8% 10%  6%  6%
+[libx264 @ 0x5596488420c0] i8c dc,h,v,p: 97%  2%  1%  0%
+[libx264 @ 0x5596488420c0] Weighted P-Frames: Y:14.4% UV:0.0%
+[libx264 @ 0x5596488420c0] ref P L0: 64.0% 12.8% 17.1%  5.2%  0.8%
+[libx264 @ 0x5596488420c0] ref B L0: 93.4%  5.7%  0.9%
+[libx264 @ 0x5596488420c0] ref B L1: 97.2%  2.8%
+[libx264 @ 0x5596488420c0] kb/s:768.15
+[aac @ 0x559648f13b00] Qavg: 611.093
+
+FILES ['video.mp4']
+=== ITEM s0593 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+42.3%  L0:51.5% L1:44.2% BI: 4.2%
+[libx264 @ 0x55de4e14b300] 8x8 transform intra:61.3% inter:57.0%
+[libx264 @ 0x55de4e14b300] coded y,uvDC,uvAC intra: 63.0% 2.3% 0.0% inter: 14.8% 0.2% 0.0%
+[libx264 @ 0x55de4e14b300] i16 v,h,dc,p: 18% 31% 11% 41%
+[libx264 @ 0x55de4e14b300] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 18% 22%  7%  7%  6%  8%  7%  9%
+[libx264 @ 0x55de4e14b300] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 16% 15% 10% 17%  7% 10%  6%  6%
+[libx264 @ 0x55de4e14b300] i8c dc,h,v,p: 96%  2%  1%  0%
+[libx264 @ 0x55de4e14b300] Weighted P-Frames: Y:8.4% UV:0.0%
+[libx264 @ 0x55de4e14b300] ref P L0: 69.1% 10.8% 15.3%  4.4%  0.3%
+[libx264 @ 0x55de4e14b300] ref B L0: 93.9%  5.3%  0.7%
+[libx264 @ 0x55de4e14b300] ref B L1: 97.5%  2.5%
+[libx264 @ 0x55de4e14b300] kb/s:792.01
+[aac @ 0x55de4e300c00] Qavg: 633.241
+
+FILES ['video.mp4']
+=== ITEM s0594 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+5.3%  L0:51.5% L1:43.8% BI: 4.6%
+[libx264 @ 0x5629e2137300] 8x8 transform intra:62.4% inter:55.9%
+[libx264 @ 0x5629e2137300] coded y,uvDC,uvAC intra: 57.8% 2.0% 0.0% inter: 12.9% 0.1% 0.0%
+[libx264 @ 0x5629e2137300] i16 v,h,dc,p: 26% 28% 13% 34%
+[libx264 @ 0x5629e2137300] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 16% 24%  7%  5%  5%  6%  8%  8%
+[libx264 @ 0x5629e2137300] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 17% 14%  7%  9%  7% 10%  7%  6%
+[libx264 @ 0x5629e2137300] i8c dc,h,v,p: 97%  2%  1%  0%
+[libx264 @ 0x5629e2137300] Weighted P-Frames: Y:13.5% UV:0.0%
+[libx264 @ 0x5629e2137300] ref P L0: 63.8% 12.8% 18.5%  4.4%  0.5%
+[libx264 @ 0x5629e2137300] ref B L0: 94.0%  5.3%  0.7%
+[libx264 @ 0x5629e2137300] ref B L1: 97.0%  3.0%
+[libx264 @ 0x5629e2137300] kb/s:770.08
+[aac @ 0x5629e22ecc00] Qavg: 669.065
+
+FILES ['video.mp4']
+=== ITEM s0595 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+6.4%  L0:51.1% L1:45.5% BI: 3.5%
+[libx264 @ 0x5634f0229300] 8x8 transform intra:62.5% inter:64.3%
+[libx264 @ 0x5634f0229300] coded y,uvDC,uvAC intra: 57.9% 1.6% 0.0% inter: 12.4% 0.1% 0.0%
+[libx264 @ 0x5634f0229300] i16 v,h,dc,p: 16% 37% 10% 37%
+[libx264 @ 0x5634f0229300] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 21% 21%  5%  7%  6%  8%  6%  8%
+[libx264 @ 0x5634f0229300] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 21% 13%  6% 10%  8% 12%  6%  7%
+[libx264 @ 0x5634f0229300] i8c dc,h,v,p: 97%  2%  1%  0%
+[libx264 @ 0x5634f0229300] Weighted P-Frames: Y:10.9% UV:0.0%
+[libx264 @ 0x5634f0229300] ref P L0: 65.5% 12.9% 16.6%  4.5%  0.5%
+[libx264 @ 0x5634f0229300] ref B L0: 93.5%  5.7%  0.8%
+[libx264 @ 0x5634f0229300] ref B L1: 97.1%  2.9%
+[libx264 @ 0x5634f0229300] kb/s:684.67
+[aac @ 0x5634f03dec00] Qavg: 660.003
+
+FILES ['video.mp4']
+=== ITEM s0596 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+43.0%  L0:52.5% L1:43.6% BI: 3.9%
+[libx264 @ 0x5615aeea9300] 8x8 transform intra:57.9% inter:56.2%
+[libx264 @ 0x5615aeea9300] coded y,uvDC,uvAC intra: 68.6% 2.0% 0.0% inter: 13.8% 0.1% 0.0%
+[libx264 @ 0x5615aeea9300] i16 v,h,dc,p: 26% 27% 11% 35%
+[libx264 @ 0x5615aeea9300] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 17% 20%  6%  7%  7%  8%  7%  7%
+[libx264 @ 0x5615aeea9300] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 14% 14%  6% 10%  9%  9%  8%  6%
+[libx264 @ 0x5615aeea9300] i8c dc,h,v,p: 96%  3%  1%  0%
+[libx264 @ 0x5615aeea9300] Weighted P-Frames: Y:5.2% UV:0.0%
+[libx264 @ 0x5615aeea9300] ref P L0: 69.5% 12.9% 14.2%  3.2%  0.2%
+[libx264 @ 0x5615aeea9300] ref B L0: 93.4%  5.9%  0.7%
+[libx264 @ 0x5615aeea9300] ref B L1: 96.8%  3.2%
+[libx264 @ 0x5615aeea9300] kb/s:885.33
+[aac @ 0x5615af05ec00] Qavg: 401.124
+
+FILES ['video.mp4']
+=== ITEM s0597 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+40.6%  L0:53.4% L1:42.0% BI: 4.6%
+[libx264 @ 0x555aa3c7b300] 8x8 transform intra:60.6% inter:58.8%
+[libx264 @ 0x555aa3c7b300] coded y,uvDC,uvAC intra: 61.5% 1.0% 0.0% inter: 16.1% 0.1% 0.0%
+[libx264 @ 0x555aa3c7b300] i16 v,h,dc,p: 22% 34%  9% 34%
+[libx264 @ 0x555aa3c7b300] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 18% 20%  5%  8%  8% 11%  6%  7%
+[libx264 @ 0x555aa3c7b300] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 19% 14%  6% 10%  8% 11%  6%  6%
+[libx264 @ 0x555aa3c7b300] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x555aa3c7b300] Weighted P-Frames: Y:8.3% UV:0.0%
+[libx264 @ 0x555aa3c7b300] ref P L0: 67.8% 13.8% 13.9%  4.1%  0.4%
+[libx264 @ 0x555aa3c7b300] ref B L0: 94.2%  4.9%  0.8%
+[libx264 @ 0x555aa3c7b300] ref B L1: 97.7%  2.3%
+[libx264 @ 0x555aa3c7b300] kb/s:893.28
+[aac @ 0x555aa3e30c00] Qavg: 635.934
+
+FILES ['video.mp4']
+=== ITEM s0598 https://archive.org/details/gov.dod.dimoc.30146
+DOWNLOAD  exit 0
+st#0:1/libvorbis @ 0x5614af38e680] Non-monotonic DTS; previous: 1141440, current: 1141376; changing to 1141440. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5614af1eaf00] Queue input is backward in time
+[ogg @ 0x5614aed76180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x5614af1eaf00] Queue input is backward in time
+frame= 1624 fps=361 q=-0.0 size=     768KiB time=00:00:26.98 bitrate= 233.2kbits/s speed=   6x elapsed=0:00:04.50    
+[ogg @ 0x5614aed76180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x5614aedb4ec0] video:689KiB audio:315KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.169320%
+frame= 1686 fps=361 q=-0.0 Lsize=    1026KiB time=00:00:28.12 bitrate= 298.7kbits/s speed=6.03x elapsed=0:00:04.66    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
