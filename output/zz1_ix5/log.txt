@@ -1,0 +1,11 @@
+OK 111-adc-9902 410 s 205 frames 173 cuts
+OK 111-adc-4987 351 s 175 frames 49 cuts
+OK 111-adc-4990 620 s 310 frames 135 cuts
+OK 1945-02-15_Big_Three_Confer 443 s 221 frames 31 cuts
+OK NPC-11129 571 s 285 frames 19 cuts
+OK CB-64 1153 s 576 frames 3 cuts
+OK 1945-07-19_Pres_Truman_En_Route_to_Confe 387 s 193 frames 18 cuts
+OK gov_archives_arc_36087 1142 s 571 frames 66 cuts
+OK OccupationSoldier 434 s 217 frames 27 cuts
+OK ADC-4811 479 s 240 frames 63 cuts
+DONE
