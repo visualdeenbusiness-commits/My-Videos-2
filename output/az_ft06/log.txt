@@ -1,0 +1,515 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s0225 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+is backward in time
+[aost#0:1/libvorbis @ 0x561475c2fe00] Non-monotonic DTS; previous: 1939904, current: 1939584; changing to 1939904. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x561475c2fe00] Non-monotonic DTS; previous: 1939904, current: 1939712; changing to 1939904. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x561475c2fe00] Non-monotonic DTS; previous: 1939904, current: 1939840; changing to 1939904. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x561475f350c0] video:1074KiB audio:543KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.880228%
+frame= 2640 fps=469 q=-0.0 Lsize=    1647KiB time=00:00:44.04 bitrate= 306.3kbits/s speed=7.83x elapsed=0:00:05.62    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0226 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+ file.
+[aost#0:1/libvorbis @ 0x55589afbce00] Non-monotonic DTS; previous: 277824, current: 277632; changing to 277824. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55589afbce00] Non-monotonic DTS; previous: 277824, current: 277760; changing to 277824. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55589af13ec0] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x55589af08180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x55589af46e40] video:173KiB audio:84KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.246615%
+frame=  407 fps=0.0 q=-0.0 Lsize=     268KiB time=00:00:06.79 bitrate= 323.1kbits/s speed=7.57x elapsed=0:00:00.89    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0227 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+ct timestamps in the output file.
+[aost#0:1/libvorbis @ 0x563ef18b7e00] Non-monotonic DTS; previous: 1290816, current: 1290624; changing to 1290816. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x563ef18b7e00] Non-monotonic DTS; previous: 1290816, current: 1290752; changing to 1290816. This may result in incorrect timestamps in the output file.
+[ogg @ 0x563ef1803180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[libvorbis @ 0x563ef188ee40] Queue input is backward in time
+[out#0/ogg @ 0x563ef1841e40] video:736KiB audio:374KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.077220%
+frame= 1801 fps=456 q=-0.0 Lsize=    1134KiB time=00:00:30.04 bitrate= 309.1kbits/s speed=7.61x elapsed=0:00:03.94    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0228 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+nt: 2338944; changing to 2339264. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x557a70be5e00] Non-monotonic DTS; previous: 2339264, current: 2339072; changing to 2339264. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x557a70be5e00] Non-monotonic DTS; previous: 2339264, current: 2339200; changing to 2339264. This may result in incorrect timestamps in the output file.
+[ogg @ 0x557a70b31180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x557a70b6fe40] video:1319KiB audio:656KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.776894%
+frame= 3225 fps=479 q=-0.0 Lsize=    2010KiB time=00:00:53.80 bitrate= 306.1kbits/s speed=7.99x elapsed=0:00:06.73    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0229 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+ file.
+[aost#0:1/libvorbis @ 0x55796bd78e00] Non-monotonic DTS; previous: 181312, current: 181120; changing to 181312. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55796bd78e00] Non-monotonic DTS; previous: 181312, current: 181248; changing to 181312. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55796bcc4180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[libvorbis @ 0x55796c198c80] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x55796bd02e40] video:128KiB audio:62KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 5.247656%
+frame=  300 fps=0.0 q=-0.0 Lsize=     200KiB time=00:00:05.00 bitrate= 328.2kbits/s speed= 7.4x elapsed=0:00:00.67    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0230 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+t file.
+[libvorbis @ 0x55909263bc80] Queue input is backward in time
+[ogg @ 0x559092167180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame= 2404 fps=481 q=-0.0 size=    1280KiB time=00:00:38.32 bitrate= 273.6kbits/s speed=7.66x elapsed=0:00:05.00    
+[libvorbis @ 0x55909263bc80] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x559092167180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[libvorbis @ 0x55909263bc80] Queue input is backward in time
+[out#0/ogg @ 0x5590921a5e40] video:1042KiB audio:526KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.887622%
+frame= 2556 fps=481 q=-0.0 Lsize=    1597KiB time=00:00:42.64 bitrate= 306.8kbits/s speed=8.03x elapsed=0:00:05.31    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0231 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+c0] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x5558a3d7b180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[libvorbis @ 0x5558a3f98cc0] Queue input is backward in time
+[ogg @ 0x5558a3d7b180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=  920 fps=460 q=-0.0 size=     512KiB time=00:00:14.95 bitrate= 280.4kbits/s speed=7.48x elapsed=0:00:02.00    
+[libvorbis @ 0x5558a3f98cc0] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x5558a435ddc0] video:384KiB audio:188KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.696785%
+frame=  928 fps=459 q=-0.0 Lsize=     587KiB time=00:00:15.48 bitrate= 310.7kbits/s speed=7.65x elapsed=0:00:02.02    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0232 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+ious: 810560, current: 810368; changing to 810560. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55b204d5ee00] Non-monotonic DTS; previous: 810560, current: 810496; changing to 810560. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55b204caa180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[libvorbis @ 0x55b204cb4800] Queue input is backward in time
+[ogg @ 0x55b204caa180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x55b204ce8e40] video:543KiB audio:270KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.315104%
+frame= 1324 fps=443 q=-0.0 Lsize=     832KiB time=00:00:22.08 bitrate= 308.6kbits/s speed=7.39x elapsed=0:00:02.98    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0233 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+estamps in the output file.
+[aost#0:1/libvorbis @ 0x5555f838de00] Non-monotonic DTS; previous: 283200, current: 283136; changing to 283200. This may result in incorrect timestamps in the output file.
+[ogg @ 0x5555f82d9180] Broken file, keyframe not correctly marked.
+frame=  451 fps=451 q=-0.0 size=     224KiB time=00:00:06.44 bitrate= 285.2kbits/s speed=6.44x elapsed=0:00:01.00    
+[ogg @ 0x5555f82d9180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x5555f8834c80] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x5555f8317e40] video:197KiB audio:97KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.911540%
+frame=  474 fps=451 q=-0.0 Lsize=     306KiB time=00:00:07.90 bitrate= 317.0kbits/s speed=7.52x elapsed=0:00:01.05    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0234 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+aost#0:1/libvorbis @ 0x557d399a10c0] Non-monotonic DTS; previous: 3247808, current: 3247616; changing to 3247808. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x557d399a10c0] Non-monotonic DTS; previous: 3247808, current: 3247744; changing to 3247808. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x557d398e58c0] Queue input is backward in time
+    Last message repeated 2 times
+[ogg @ 0x557d3956a180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x557d395a8e40] video:1858KiB audio:921KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.684115%
+frame= 4553 fps=474 q=-0.0 Lsize=    2826KiB time=00:01:15.95 bitrate= 304.8kbits/s speed=7.91x elapsed=0:00:09.59    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0235 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x556ce48bcec0] Non-monotonic DTS; previous: 242112, current: 241920; changing to 242112. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x556ce48bcec0] Non-monotonic DTS; previous: 242112, current: 242048; changing to 242112. This may result in incorrect timestamps in the output file.
+[ogg @ 0x556ce4344180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[libvorbis @ 0x556ce44f58c0] Queue input is backward in time
+[out#0/ogg @ 0x556ce4382e40] video:170KiB audio:82KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.320928%
+frame=  406 fps=0.0 q=-0.0 Lsize=     263KiB time=00:00:06.77 bitrate= 317.7kbits/s speed=7.73x elapsed=0:00:00.87    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0236 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+put file.
+[libvorbis @ 0x559d64ae62c0] Queue input is backward in time
+    Last message repeated 1 times
+frame=  223 fps=0.0 q=-0.0 size=     114KiB time=00:00:03.32 bitrate= 282.0kbits/s speed=6.65x elapsed=0:00:00.50    
+[ogg @ 0x559d647b2180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[libvorbis @ 0x559d64ae62c0] Queue input is backward in time
+[ogg @ 0x559d647b2180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[libvorbis @ 0x559d64ae62c0] Queue input is backward in time
+[out#0/ogg @ 0x559d64969080] video:191KiB audio:94KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.989277%
+frame=  455 fps=0.0 q=-0.0 Lsize=     296KiB time=00:00:07.59 bitrate= 319.7kbits/s speed=7.72x elapsed=0:00:00.98    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0237 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+n-monotonic DTS; previous: 1138880, current: 1138560; changing to 1138880. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5640a79cae00] Non-monotonic DTS; previous: 1138880, current: 1138688; changing to 1138880. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5640a79cae00] Non-monotonic DTS; previous: 1138880, current: 1138816; changing to 1138880. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5640a7a7b980] Queue input is backward in time
+[out#0/ogg @ 0x5640a7e6b240] video:650KiB audio:325KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.177073%
+frame= 1593 fps=455 q=-0.0 Lsize=     996KiB time=00:00:26.57 bitrate= 307.1kbits/s speed=7.59x elapsed=0:00:03.50    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0238 https://archive.org/details/gov.dod.dimoc.26462
+DOWNLOAD  exit 0
+ue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x55cb853ef180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame= 3289 fps=470 q=-0.0 size=    1792KiB time=00:00:54.52 bitrate= 269.2kbits/s speed=7.79x elapsed=0:00:07.00    
+[ogg @ 0x55cb853ef180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[libvorbis @ 0x55cb85422180] Queue input is backward in time
+[ogg @ 0x55cb853ef180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x55cb8570e900] video:1436KiB audio:716KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.771821%
+frame= 3511 fps=471 q=-0.0 Lsize=    2189KiB time=00:00:58.57 bitrate= 306.2kbits/s speed=7.86x elapsed=0:00:07.45    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0239 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+s backward in time
+frame=  553 fps=369 q=-0.0 size=     512KiB time=00:00:17.98 bitrate= 233.2kbits/s speed=  12x elapsed=0:00:01.50    
+[ogg @ 0x565262427180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[libvorbis @ 0x5652624d9880] Queue input is backward in time
+    Last message repeated 2 times
+frame=  747 fps=373 q=-0.0 size=     768KiB time=00:00:23.45 bitrate= 268.2kbits/s speed=11.7x elapsed=0:00:02.00    
+[libvorbis @ 0x5652624d9880] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x5652625ddec0] video:645KiB audio:247KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.751561%
+frame=  788 fps=373 q=-0.0 Lsize=     907KiB time=00:00:26.29 bitrate= 282.7kbits/s speed=12.4x elapsed=0:00:02.11    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0240 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+is backward in time
+[aost#0:1/libvorbis @ 0x561a15585e40] Non-monotonic DTS; previous: 3216960, current: 3216640; changing to 3216960. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x561a15585e40] Non-monotonic DTS; previous: 3216960, current: 3216768; changing to 3216960. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x561a15585e40] Non-monotonic DTS; previous: 3216960, current: 3216896; changing to 3216960. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x561a1584e640] video:1838KiB audio:718KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.221757%
+frame= 2244 fps=380 q=-0.0 Lsize=    2587KiB time=00:01:14.87 bitrate= 283.1kbits/s speed=12.7x elapsed=0:00:05.90    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0241 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+x556c13aead40] Queue input is backward in time
+frame=  566 fps=377 q=-0.0 size=     512KiB time=00:00:17.00 bitrate= 246.7kbits/s speed=11.3x elapsed=0:00:01.50    
+[ogg @ 0x556c137f0180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[libvorbis @ 0x556c13aead40] Queue input is backward in time
+[ogg @ 0x556c137f0180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame=  760 fps=380 q=-0.0 size=     768KiB time=00:00:23.01 bitrate= 273.3kbits/s speed=11.5x elapsed=0:00:02.00    
+[out#0/ogg @ 0x556c13e05640] video:624KiB audio:243KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.774649%
+frame=  760 fps=375 q=-0.0 Lsize=     882KiB time=00:00:25.35 bitrate= 285.0kbits/s speed=12.5x elapsed=0:00:02.02    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0242 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+ elapsed=0:00:01.50    
+[ogg @ 0x563ddb4e8180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=  738 fps=369 q=-0.0 size=     512KiB time=00:00:20.87 bitrate= 200.9kbits/s speed=10.4x elapsed=0:00:02.00    
+[libvorbis @ 0x563ddba76600] Queue input is backward in time
+[aost#0:1/libvorbis @ 0x563ddb834e40] Non-monotonic DTS; previous: 1042112, current: 1041792; changing to 1042112. This may result in incorrect timestamps in the output file.
+[ogg @ 0x563ddb4e8180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x563ddb758b80] video:733KiB audio:281KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.662003%
+frame=  893 fps=363 q=-0.0 Lsize=    1030KiB time=00:00:29.79 bitrate= 283.3kbits/s speed=12.1x elapsed=0:00:02.45    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0243 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+s backward in time
+[aost#0:1/libvorbis @ 0x563306130e00] Non-monotonic DTS; previous: 5992000, current: 5991680; changing to 5992000. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x563306130e00] Non-monotonic DTS; previous: 5992000, current: 5991808; changing to 5992000. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x563306130e00] Non-monotonic DTS; previous: 5992000, current: 5991936; changing to 5992000. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x563306691640] video:3335KiB audio:1281KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.085086%
+frame= 4093 fps=376 q=-0.0 Lsize=    4666KiB time=00:02:16.56 bitrate= 279.9kbits/s speed=12.5x elapsed=0:00:10.90    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0244 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+s backward in time
+[aost#0:1/libvorbis @ 0x55def6760e00] Non-monotonic DTS; previous: 6205248, current: 6204928; changing to 6205248. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55def6760e00] Non-monotonic DTS; previous: 6205248, current: 6205056; changing to 6205248. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55def6760e00] Non-monotonic DTS; previous: 6205248, current: 6205184; changing to 6205248. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x55def6cc1640] video:3451KiB audio:1329KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.082816%
+frame= 4227 fps=364 q=-0.0 Lsize=    4832KiB time=00:02:21.04 bitrate= 280.7kbits/s speed=12.1x elapsed=0:00:11.62    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0245 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+age repeated 1 times
+[aost#0:1/libvorbis @ 0x559cccb83e00] Non-monotonic DTS; previous: 1388736, current: 1388416; changing to 1388736. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x559cccb83e00] Non-monotonic DTS; previous: 1388736, current: 1388544; changing to 1388736. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x559cccb83e00] Non-monotonic DTS; previous: 1388736, current: 1388672; changing to 1388736. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x559ccd0e4640] video:793KiB audio:310KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.596287%
+frame=  973 fps=360 q=-0.0 Lsize=    1121KiB time=00:00:32.46 bitrate= 282.8kbits/s speed=  12x elapsed=0:00:02.70    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0246 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+rame=  753 fps=376 q=-0.0 size=     512KiB time=00:00:21.72 bitrate= 193.1kbits/s speed=10.9x elapsed=0:00:02.00    
+[aost#0:1/libvorbis @ 0x557ec5c2d340] Non-monotonic DTS; previous: 958272, current: 958080; changing to 958272. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x557ec5b9f040] Queue input is backward in time
+    Last message repeated 3 times
+[ogg @ 0x557ec59f0180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x557ec5b9f040] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x557ec6005640] video:680KiB audio:268KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.711190%
+frame=  833 fps=368 q=-0.0 Lsize=     965KiB time=00:00:27.79 bitrate= 284.4kbits/s speed=12.3x elapsed=0:00:02.26    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0247 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+t timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5579bb8a8a40] Non-monotonic DTS; previous: 3654848, current: 3654656; changing to 3654848. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5579bb8a8a40] Non-monotonic DTS; previous: 3654848, current: 3654784; changing to 3654848. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5579bb8a7880] Queue input is backward in time
+[ogg @ 0x5579bb65c180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x5579bbc71640] video:2185KiB audio:844KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.174953%
+frame= 2673 fps=363 q=-0.0 Lsize=    3065KiB time=00:01:29.18 bitrate= 281.5kbits/s speed=12.1x elapsed=0:00:07.36    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0248 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+s in the output file.
+[aost#0:1/libvorbis @ 0x55f5bab81e80] Non-monotonic DTS; previous: 5249984, current: 5249920; changing to 5249984. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55f5baee2cc0] Queue input is backward in time
+[ogg @ 0x55f5ba992180] Broken file, keyframe not correctly marked.
+frame= 3795 fps=379 q=-0.0 size=    4096KiB time=00:02:03.34 bitrate= 272.0kbits/s speed=12.3x elapsed=0:00:10.00    
+[ogg @ 0x55f5ba992180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x55f5bafa7640] video:3115KiB audio:1190KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.099209%
+frame= 3814 fps=379 q=-0.0 Lsize=    4352KiB time=00:02:07.25 bitrate= 280.2kbits/s speed=12.6x elapsed=0:00:10.07    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0249 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+current: 5358080; changing to 5358144. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5650774c5600] Queue input is backward in time
+    Last message repeated 1 times
+[aost#0:1/libvorbis @ 0x565077283e40] Non-monotonic DTS; previous: 5494336, current: 5494016; changing to 5494336. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x565077283e40] Non-monotonic DTS; previous: 5494336, current: 5494144; changing to 5494336. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x56507754c640] video:3050KiB audio:1194KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.108096%
+frame= 3742 fps=363 q=-0.0 Lsize=    4291KiB time=00:02:04.85 bitrate= 281.6kbits/s speed=12.1x elapsed=0:00:10.29    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0250 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5653be01fd80] Non-monotonic DTS; previous: 4250816, current: 4250752; changing to 4250816. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5653bda9ccc0] Queue input is backward in time
+    Last message repeated 2 times
+frame= 2989 fps=374 q=-0.0 size=    3328KiB time=00:01:38.96 bitrate= 275.5kbits/s speed=12.4x elapsed=0:00:08.00    
+[libvorbis @ 0x5653bda9ccc0] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x5653be04f640] video:2481KiB audio:954KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.141439%
+frame= 3036 fps=373 q=-0.0 Lsize=    3474KiB time=00:01:41.29 bitrate= 281.0kbits/s speed=12.5x elapsed=0:00:08.13    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0251 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+368 q=-0.0 size=    4352KiB time=00:02:14.45 bitrate= 265.2kbits/s speed=12.2x elapsed=0:00:11.00    
+[libvorbis @ 0x564dc6696e80] Queue input is backward in time
+    Last message repeated 3 times
+[ogg @ 0x564dc61df180] Broken file, keyframe not correctly marked.
+frame= 4249 fps=369 q=-0.0 size=    4608KiB time=00:02:19.77 bitrate= 270.1kbits/s speed=12.2x elapsed=0:00:11.50    
+[ogg @ 0x564dc61df180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x564dc6696e80] Queue input is backward in time
+    Last message repeated 2 times
+[out#0/ogg @ 0x564dc67f4640] video:3536KiB audio:1362KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.078018%
+frame= 4313 fps=369 q=-0.0 Lsize=    4950KiB time=00:02:23.91 bitrate= 281.8kbits/s speed=12.3x elapsed=0:00:11.70    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0252 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+current: 5731968; changing to 5732288. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55e53437ce40] Non-monotonic DTS; previous: 5732288, current: 5732096; changing to 5732288. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55e53437ce40] Non-monotonic DTS; previous: 5732288, current: 5732224; changing to 5732288. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55e5345be600] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x55e534645640] video:3234KiB audio:1226KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.094615%
+frame= 3969 fps=374 q=-0.0 Lsize=    4509KiB time=00:02:12.42 bitrate= 278.9kbits/s speed=12.5x elapsed=0:00:10.62    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0253 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+io: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : BEANS, BULLETS AND BLACK OIL
+      LICENSE         : http://creativecommons.org/publicdomain/zero/1.0/
+      DATE            : 1968
+      LOCATION        : http://www.archive.org/details/gov.dod.dimoc.25317
+frame=  178 fps=0.0 q=-0.0 size=      26KiB time=00:00:01.01 bitrate= 208.0kbits/s speed=2.03x elapsed=0:00:00.50    
+[ogg @ 0x556879bbb180] Broken file, keyframe not correctly marked.
+    Last message repeated 4 times
+[out#0/ogg @ 0x556879ddd840] video:239KiB audio:82KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.179141%
+frame=  263 fps=0.0 q=-0.0 Lsize=     331KiB time=00:00:08.77 bitrate= 308.9kbits/s speed=11.3x elapsed=0:00:00.77    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0254 https://archive.org/details/gov.dod.dimoc.25317
+DOWNLOAD  exit 0
+75ce00] Non-monotonic DTS; previous: 201152, current: 200832; changing to 201152. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55ec5d75ce00] Non-monotonic DTS; previous: 201152, current: 200960; changing to 201152. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55ec5d75ce00] Non-monotonic DTS; previous: 201152, current: 201088; changing to 201152. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55ec5db68d00] Queue input is backward in time
+[out#0/ogg @ 0x55ec5d85f080] video:185KiB audio:70KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.816082%
+frame=  221 fps=0.0 q=-0.0 Lsize=     265KiB time=00:00:07.37 bitrate= 294.9kbits/s speed=11.8x elapsed=0:00:00.62    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0255 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0256 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0257 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0258 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0259 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0260 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0261 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0262 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0263 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0264 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0265 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0266 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0267 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0268 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0269 https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/6/6d/100_Fathoms_Deep_-_SEALAB_III.webm
+[generic] 100_Fathoms_Deep_-_SEALAB_III: Downloading webpage
+ERROR: [generic] 100_Fathoms_Deep_-_SEALAB_III: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
