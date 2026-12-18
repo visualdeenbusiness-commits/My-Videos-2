@@ -1,12 +1,33 @@
 {
- "id": "ev_cuba_v1fix2",
+ "id": "zz_voicetest1",
  "speaker": "Ryan",
- "language": "English",
+ "language": "German",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "Speak in a calm, clear, serious documentary narrator voice at a steady medium pace, warm and smooth, with natural short pauses.",
+ "instruct": "",
+ "whisper": "none",
  "lines": [
-  "It flew about thirteen miles above the ground, higher than any Soviet fighter could climb.",
-  "It flew about thirteen miles above the ground, higher than any Soviet fighter could climb.",
-  "It flew about thirteen miles above the ground, higher than any Soviet fighter could climb."
+  "Sonntag, der dreizehnte August neunzehnhunderteinundsechzig. Um ein Uhr fünf gehen am Brandenburger Tor die Lichter aus.",
+  "Von neunzehnhundertneunundvierzig bis neunzehnhunderteinundsechzig verlassen rund zwei Komma sieben Millionen Menschen die DDR."
+ ],
+ "variants": [
+  {},
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+   "speaker": "Ryan",
+   "instruct": "Sprich mit ruhiger, klarer, ernster Stimme wie ein Dokumentarfilm-Sprecher, gleichmäßiges mittleres Tempo, natürliche kurze Pausen."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+   "speaker": "Aiden",
+   "instruct": "Sprich mit ruhiger, klarer, ernster Stimme wie ein Dokumentarfilm-Sprecher, gleichmäßiges mittleres Tempo, natürliche kurze Pausen."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "Ein deutscher Dokumentarfilm-Sprecher, männlich, etwa fünfzig Jahre alt, tiefe, warme und ruhige Stimme, klares Hochdeutsch ohne Akzent, ernst und gelassen, gleichmäßiges Tempo."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "Eine deutsche Dokumentarfilm-Sprecherin, etwa vierzig Jahre alt, warme, klare und ruhige Stimme, Hochdeutsch ohne Akzent, ernst und sachlich, gleichmäßiges Tempo."
+  }
  ]
 }

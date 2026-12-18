@@ -27,28 +27,52 @@ try:
     except Exception:
         pass
     total = 0.0
-    for i, text in enumerate(r["lines"], 1):
-        t1 = time.time()
-        kw = dict(text=text, speaker=r.get("speaker", "Ryan"), language=r.get("language", "English"))
-        if r.get("instruct"):
-            kw["instruct"] = r["instruct"]
-        wavs, sr = model.generate_custom_voice(**kw)
-        wav = np.asarray(wavs[0], dtype=np.float32)
-        sf.write(os.path.join(out, f"line_{i:02d}.wav"), wav, sr)
-        total += len(wav) / sr
-        L(f"line {i}: {len(wav)/sr:.1f}s audio in {time.time()-t1:.0f}s")
+    # optional "variants": several voices/models in one job (voice tests). Files: v<k>_line_XX.wav
+    variants = r.get("variants") or [None]
+    models = {name: model}
+    for k, v in enumerate(variants, 1):
+      try:
+            v = v or {}
+            mname = v.get("model", name)
+            if mname not in models:
+                t2 = time.time()
+                models[mname] = Qwen3TTSModel.from_pretrained(mname, device_map="cpu", dtype=torch.float32)
+                L("MODEL", mname, "loaded in", round(time.time() - t2), "s")
+            mdl = models[mname]
+            prefix = f"v{k}_" if r.get("variants") else ""
+            for i, text in enumerate(v.get("lines", r["lines"]), 1):
+                t1 = time.time()
+                lang = v.get("language", r.get("language", "English"))
+                ins = v.get("instruct", r.get("instruct", ""))
+                if v.get("design"):
+                    wavs, sr = mdl.generate_voice_design(text=text, language=lang, instruct=v["design"])
+                else:
+                    kw = dict(text=text, speaker=v.get("speaker", r.get("speaker", "Ryan")), language=lang)
+                    if ins:
+                        kw["instruct"] = ins
+                    wavs, sr = mdl.generate_custom_voice(**kw)
+                wav = np.asarray(wavs[0], dtype=np.float32)
+                sf.write(os.path.join(out, f"{prefix}line_{i:02d}.wav"), wav, sr)
+                total += len(wav) / sr
+                L(f"{prefix}line {i}: {len(wav)/sr:.1f}s audio in {time.time()-t1:.0f}s")
+      except Exception:
+        L('VARIANT FAILED', k); L(traceback.format_exc()[-1500:])
     L("TOTAL audio", round(total, 1), "s; time", round(time.time() - t0), "s")
 except Exception:
     L("TTS FAILED"); L(traceback.format_exc()[-2500:])
 
-try:  # word timings for captions
+try:  # word timings for captions ("whisper": "none" skips)
+    if r.get("whisper") == "none":
+        raise SystemExit
     from faster_whisper import WhisperModel
-    m = WhisperModel("small.en", device="cpu", compute_type="int8")
+    m = WhisperModel(r.get("whisper", "small.en"), device="cpu", compute_type="int8")
     words = {}
     for f in sorted(x for x in os.listdir(out) if x.endswith(".wav")):
         segs, _ = m.transcribe(os.path.join(out, f), word_timestamps=True)
         words[f] = [{"w": w.word.strip(), "s": round(w.start, 2), "e": round(w.end, 2)} for s in segs for w in s.words]
     json.dump(words, open(os.path.join(out, "words.json"), "w"), indent=1)
     L("WORDS done")
+except SystemExit:
+    L("WORDS skipped")
 except Exception:
     L("WORDS FAILED"); L(traceback.format_exc()[-1500:])
