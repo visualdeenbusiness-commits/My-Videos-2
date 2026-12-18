@@ -1,0 +1,11 @@
+OK 111-adc-3908 748 s 374 frames 32 cuts
+OK WorldInFilm166 466 s 233 frames 17 cuts
+OK WorldInFilmIssue058 651 s 325 frames 8 cuts
+OK WorldInFilm176 329 s 164 frames 15 cuts
+OK gov_archives_arc_23862 1457 s 729 frames 145 cuts
+OK gov_archives_arc_65508 3960 s 1980 frames 491 cuts
+OK OperationVittles 854 s 427 frames 278 cuts
+OK gov_archives_arc_68514 1572 s 786 frames 153 cuts
+OK gov_archives_arc_49495 1199 s 599 frames 147 cuts
+OK gov_archives_arc_2569836 1723 s 861 frames 474 cuts
+DONE
