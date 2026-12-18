@@ -1,0 +1,8 @@
+OK gov_archives_arc_565967 2434 s 1217 frames 131 cuts
+OK gov_dod_dimoc_25246 1720 s 860 frames 288 cuts
+OK gov_dod_dimoc_25289 1617 s 808 frames 46 cuts
+OK 428-npc-41499 503 s 251 frames 41 cuts
+OK gov_dod_dimoc_25126 1709 s 854 frames 8 cuts
+OK gov_dod_dimoc_24841 1614 s 807 frames 370 cuts
+OK 428-npc-3905 597 s 298 frames 40 cuts
+DONE
