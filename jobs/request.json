@@ -1,97 +1,29 @@
 {
- "id": "ev_cuba_ft1",
+ "id": "ev_cuba_ft2",
  "items": [
   {
-   "name": "f00",
-   "url": "https://archive.org/details/1962-10-22_The_Red_Threat"
+   "name": "a1",
+   "url": "https://archive.org/download/gov.dod.dimoc.23430/gov.dod.dimoc.23430.mpeg",
+   "section": "318-340"
   },
   {
-   "name": "f01",
-   "url": "https://archive.org/details/1962-10-25_The_Cuban_Crisis"
+   "name": "a2",
+   "url": "https://archive.org/download/gov.dod.dimoc.23430/gov.dod.dimoc.23430.mpeg",
+   "section": "722-748"
   },
   {
-   "name": "f02",
-   "url": "https://archive.org/details/1962-10-29_Crisis_Eases"
+   "name": "a3",
+   "url": "https://archive.org/download/gov.dod.dimoc.25126/gov.dod.dimoc.25126.mpeg",
+   "section": "485-512"
   },
   {
-   "name": "f03",
-   "url": "https://archive.org/details/1962-11-01_Missile_Bases"
+   "name": "a4",
+   "url": "https://archive.org/download/gov.dod.dimoc.26524/gov.dod.dimoc.26524.mpeg",
+   "section": "128-152"
   },
   {
-   "name": "f04",
-   "url": "https://archive.org/details/428-npc-32442"
-  },
-  {
-   "name": "f05",
-   "url": "https://archive.org/details/1960-09-19_mr_k_and_castro"
-  },
-  {
-   "name": "f06",
-   "url": "https://archive.org/details/1959-01-05_Castro_Triumphs"
-  },
-  {
-   "name": "f07",
-   "url": "https://archive.org/details/1961-04-19_Cuba_Invaded"
-  },
-  {
-   "name": "f08",
-   "url": "https://archive.org/details/1960-05-12_powers_case"
-  },
-  {
-   "name": "f09",
-   "url": "https://archive.org/details/1960-08-18_u2_spy_trial"
-  },
-  {
-   "name": "f10",
-   "url": "https://archive.org/details/1960-10-03_khrushchev_threatens_dag_un"
-  },
-  {
-   "name": "f11",
-   "url": "https://archive.org/details/UN-36-65"
-  },
-  {
-   "name": "f12",
-   "url": "https://archive.org/details/gov.archives.arc.52714"
-  },
-  {
-   "name": "s00",
-   "url": "https://archive.org/details/gov.dod.dimoc.23430",
-   "section": "320-336"
-  },
-  {
-   "name": "s01",
-   "url": "https://archive.org/details/gov.dod.dimoc.23430",
-   "section": "725-745"
-  },
-  {
-   "name": "s02",
-   "url": "https://archive.org/details/gov.dod.dimoc.25289",
-   "section": "825-850"
-  },
-  {
-   "name": "s03",
-   "url": "https://archive.org/details/gov.dod.dimoc.25126",
-   "section": "490-510"
-  },
-  {
-   "name": "s04",
-   "url": "https://archive.org/details/gov.dod.dimoc.26524",
-   "section": "130-152"
-  },
-  {
-   "name": "s05",
-   "url": "https://archive.org/details/gov.dod.dimoc.25125",
-   "section": "295-320"
-  },
-  {
-   "name": "s06",
-   "url": "https://archive.org/details/MayDayParadeMoscow1958",
-   "section": "0-420"
-  },
-  {
-   "name": "s07",
-   "url": "https://archive.org/details/gov.archives.arc.45005",
-   "section": "145-165"
+   "name": "a5",
+   "url": "https://archive.org/download/cuban-missile-crisis-october-28th-1962/Cuban%20Missile%20Crisis%20(October%2028th,%201962).mp4"
   }
  ],
  "height": 480
