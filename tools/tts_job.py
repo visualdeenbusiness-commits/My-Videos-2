@@ -81,3 +81,16 @@ except SystemExit:
     L("WORDS skipped")
 except Exception:
     L("WORDS FAILED"); L(traceback.format_exc()[-1500:])
+
+# robust save: commit + push this job's output with retries (GitHub sometimes answers 503)
+try:
+    import subprocess, time as _t
+    if os.environ.get("GITHUB_ACTIONS"):
+        subprocess.run(["git", "config", "user.name", "voice-bot"]); subprocess.run(["git", "config", "user.email", "bot@users.noreply.github.com"])
+        subprocess.run(["git", "add", out]); subprocess.run(["git", "commit", "-q", "-m", "voice output " + r["id"]])
+        for k in range(30):
+            if subprocess.run(["git", "pull", "--rebase", "-q"]).returncode == 0 and subprocess.run(["git", "push", "-q"]).returncode == 0:
+                break
+            subprocess.run(["git", "rebase", "--abort"]); _t.sleep(20 + k * 10)
+except Exception:
+    pass
