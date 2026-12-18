@@ -1,8 +1,0 @@
-OK gov_dod_dimoc_35246 1720 s 860 frames 512 cuts
-OK gov_archives_arc_54759 814 s 407 frames 10 cuts
-OK gov_doe_0800018 2222 s 1111 frames 424 cuts
-OK 111-adc-7207 494 s 247 frames 65 cuts
-OK NewspaperSto 988 s 494 frames 75 cuts
-OK ThisIsYo1951 1480 s 740 frames 43 cuts
-OK Earthqua1973 1674 s 837 frames 161 cuts
-DONE
