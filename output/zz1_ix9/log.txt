@@ -1,2 +1,0 @@
-OK gov_dod_dimoc_26973 1440 s 720 frames 148 cuts
-DONE
