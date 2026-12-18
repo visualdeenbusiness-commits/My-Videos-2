@@ -89,8 +89,9 @@ try:
         subprocess.run(["git", "config", "user.name", "voice-bot"]); subprocess.run(["git", "config", "user.email", "bot@users.noreply.github.com"])
         subprocess.run(["git", "add", out]); subprocess.run(["git", "commit", "-q", "-m", "voice output " + r["id"]])
         for k in range(30):
-            if subprocess.run(["git", "pull", "--rebase", "-q"]).returncode == 0 and subprocess.run(["git", "push", "-q"]).returncode == 0:
+            subprocess.run(["git", "fetch", "-q", "--depth", "20", "origin", "main"])
+            if subprocess.run(["git", "rebase", "-q", "origin/main"]).returncode == 0 and subprocess.run(["git", "push", "-q", "origin", "HEAD:main"]).returncode == 0:
                 break
-            subprocess.run(["git", "rebase", "--abort"]); _t.sleep(20 + k * 10)
+            subprocess.run(["git", "rebase", "--abort"]); _t.sleep(15)
 except Exception:
     pass
