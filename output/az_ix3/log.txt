@@ -1,0 +1,8 @@
+OK gov_dod_dimoc_25736 1042 s 521 frames 86 cuts
+OK gov_dod_dimoc_30294 1722 s 861 frames 134 cuts
+OK gov_dod_dimoc_26462 1473 s 736 frames 112 cuts
+OK 428-npc-44130 878 s 439 frames 47 cuts
+OK gov_dod_dimoc_30146 1690 s 845 frames 378 cuts
+OK gov_dod_dimoc_25438 870 s 435 frames 126 cuts
+OK gov_dod_dimoc_25317 1711 s 856 frames 259 cuts
+DONE
