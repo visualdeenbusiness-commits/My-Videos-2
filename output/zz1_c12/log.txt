@@ -1,0 +1,2382 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM gov_dod_dimoc_30139_7681 https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4
+DOWNLOAD  exit 0
+.7%  L0:52.2% L1:44.9% BI: 2.8%
+[libx264 @ 0x5638894b6c80] 8x8 transform intra:48.1% inter:64.8%
+[libx264 @ 0x5638894b6c80] coded y,uvDC,uvAC intra: 48.4% 21.0% 0.7% inter: 5.0% 2.9% 0.0%
+[libx264 @ 0x5638894b6c80] i16 v,h,dc,p: 39% 24% 28%  9%
+[libx264 @ 0x5638894b6c80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 12% 34%  3% 10%  9%  6%  3%  5%
+[libx264 @ 0x5638894b6c80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 12% 13%  4% 19% 16%  9%  4%  5%
+[libx264 @ 0x5638894b6c80] i8c dc,h,v,p: 78% 11% 10%  0%
+[libx264 @ 0x5638894b6c80] Weighted P-Frames: Y:3.9% UV:0.0%
+[libx264 @ 0x5638894b6c80] ref P L0: 68.5% 11.8% 13.9%  5.5%  0.3%
+[libx264 @ 0x5638894b6c80] ref B L0: 90.2%  8.1%  1.7%
+[libx264 @ 0x5638894b6c80] ref B L1: 97.6%  2.4%
+[libx264 @ 0x5638894b6c80] kb/s:194.51
+[aac @ 0x563889549ec0] Qavg: 20659.787
+
+FILES ['video.mp4']
+=== ITEM WorldInFilmIssue058_3820 https://archive.org/download/WorldInFilmIssue058/World%20In%20Film%20Issue%20058%20Food%20Conference%20In%20Hamburg%201947.mp4
+DOWNLOAD  exit 0
+%  L0:55.7% L1:42.7% BI: 1.6%
+[libx264 @ 0x55733570ce00] 8x8 transform intra:56.5% inter:90.9%
+[libx264 @ 0x55733570ce00] coded y,uvDC,uvAC intra: 27.6% 0.0% 0.0% inter: 12.1% 0.0% 0.0%
+[libx264 @ 0x55733570ce00] i16 v,h,dc,p: 28% 34% 18% 20%
+[libx264 @ 0x55733570ce00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 27% 27%  2%  3%  3%  4%  2%  3%
+[libx264 @ 0x55733570ce00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 32% 12%  4%  8%  6%  8%  3%  3%
+[libx264 @ 0x55733570ce00] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55733570ce00] Weighted P-Frames: Y:16.0% UV:0.0%
+[libx264 @ 0x55733570ce00] ref P L0: 63.8%  9.6% 19.1%  6.9%  0.5%
+[libx264 @ 0x55733570ce00] ref B L0: 84.2% 12.3%  3.5%
+[libx264 @ 0x55733570ce00] ref B L1: 96.2%  3.8%
+[libx264 @ 0x55733570ce00] kb/s:1681.49
+[aac @ 0x557335d98dc0] Qavg: 1202.537
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_37362 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+.0%  L0:49.3% L1:48.7% BI: 2.0%
+[libx264 @ 0x563fcbc63940] 8x8 transform intra:25.1% inter:55.4%
+[libx264 @ 0x563fcbc63940] coded y,uvDC,uvAC intra: 88.1% 0.0% 0.0% inter: 13.3% 0.0% 0.0%
+[libx264 @ 0x563fcbc63940] i16 v,h,dc,p: 12% 22% 21% 45%
+[libx264 @ 0x563fcbc63940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 38% 14%  6%  4%  4%  6%  3% 13%
+[libx264 @ 0x563fcbc63940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 28% 13%  5%  8%  4% 11%  4% 10%
+[libx264 @ 0x563fcbc63940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x563fcbc63940] Weighted P-Frames: Y:32.6% UV:0.0%
+[libx264 @ 0x563fcbc63940] ref P L0: 62.2% 22.5% 11.7%  3.0%  0.7%
+[libx264 @ 0x563fcbc63940] ref B L0: 94.3%  4.9%  0.8%
+[libx264 @ 0x563fcbc63940] ref B L1: 95.4%  4.6%
+[libx264 @ 0x563fcbc63940] kb/s:144.77
+[aac @ 0x563fcc1b0900] Qavg: 210.704
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28466_5201 https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:58.2% L1:40.7% BI: 1.0%
+[libx264 @ 0x558bf4f73d40] 8x8 transform intra:47.5% inter:74.8%
+[libx264 @ 0x558bf4f73d40] coded y,uvDC,uvAC intra: 69.5% 69.0% 24.7% inter: 8.4% 4.7% 0.1%
+[libx264 @ 0x558bf4f73d40] i16 v,h,dc,p: 11% 83%  0%  6%
+[libx264 @ 0x558bf4f73d40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 30%  6%  5%  7%  7%  6%  6% 12%
+[libx264 @ 0x558bf4f73d40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 25%  4%  5%  6%  6%  7%  7%  8%
+[libx264 @ 0x558bf4f73d40] i8c dc,h,v,p: 41% 37% 20%  2%
+[libx264 @ 0x558bf4f73d40] Weighted P-Frames: Y:21.2% UV:0.0%
+[libx264 @ 0x558bf4f73d40] ref P L0: 47.6% 25.4% 16.2%  8.9%  1.8%
+[libx264 @ 0x558bf4f73d40] ref B L0: 93.2%  5.0%  1.8%
+[libx264 @ 0x558bf4f73d40] ref B L1: 98.9%  1.1%
+[libx264 @ 0x558bf4f73d40] kb/s:175.94
+[aac @ 0x558bf5368340] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30140_12663 https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4
+DOWNLOAD  exit 0
+0.5%  L0:52.4% L1:46.8% BI: 0.7%
+[libx264 @ 0x55e2b8a54a80] 8x8 transform intra:55.2% inter:74.9%
+[libx264 @ 0x55e2b8a54a80] coded y,uvDC,uvAC intra: 34.5% 13.1% 1.0% inter: 3.0% 1.9% 0.0%
+[libx264 @ 0x55e2b8a54a80] i16 v,h,dc,p: 55% 23% 14%  7%
+[libx264 @ 0x55e2b8a54a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 15% 52%  3%  3%  3%  3%  2%  4%
+[libx264 @ 0x55e2b8a54a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 33% 14%  4%  6%  5%  7%  4%  9%
+[libx264 @ 0x55e2b8a54a80] i8c dc,h,v,p: 78% 11% 11%  0%
+[libx264 @ 0x55e2b8a54a80] Weighted P-Frames: Y:15.2% UV:0.0%
+[libx264 @ 0x55e2b8a54a80] ref P L0: 70.4%  9.9% 14.3%  4.7%  0.7%
+[libx264 @ 0x55e2b8a54a80] ref B L0: 88.9%  9.5%  1.6%
+[libx264 @ 0x55e2b8a54a80] ref B L1: 97.1%  2.9%
+[libx264 @ 0x55e2b8a54a80] kb/s:107.12
+[aac @ 0x55e2b8a66840] Qavg: 573.303
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49495_10821 https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4
+DOWNLOAD  exit 0
+5%  L0:51.9% L1:40.3% BI: 7.7%
+[libx264 @ 0x55cf8e27ff40] 8x8 transform intra:33.7% inter:59.4%
+[libx264 @ 0x55cf8e27ff40] coded y,uvDC,uvAC intra: 78.4% 5.1% 0.0% inter: 18.6% 2.1% 0.0%
+[libx264 @ 0x55cf8e27ff40] i16 v,h,dc,p: 44% 12% 21% 23%
+[libx264 @ 0x55cf8e27ff40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 11% 18%  5%  5% 11%  5%  8%  7%
+[libx264 @ 0x55cf8e27ff40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36%  9% 14%  6%  7% 10%  5%  7%  5%
+[libx264 @ 0x55cf8e27ff40] i8c dc,h,v,p: 95%  2%  2%  0%
+[libx264 @ 0x55cf8e27ff40] Weighted P-Frames: Y:26.7% UV:0.0%
+[libx264 @ 0x55cf8e27ff40] ref P L0: 63.4% 16.5% 14.3%  4.6%  1.1%
+[libx264 @ 0x55cf8e27ff40] ref B L0: 94.1%  4.8%  1.1%
+[libx264 @ 0x55cf8e27ff40] ref B L1: 97.9%  2.1%
+[libx264 @ 0x55cf8e27ff40] kb/s:265.08
+[aac @ 0x55cf8e28b9c0] Qavg: 16486.877
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_16581 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+.6%  L0:47.4% L1:49.5% BI: 3.2%
+[libx264 @ 0x559cf4810940] 8x8 transform intra:48.5% inter:69.7%
+[libx264 @ 0x559cf4810940] coded y,uvDC,uvAC intra: 57.5% 4.4% 0.0% inter: 13.7% 0.9% 0.0%
+[libx264 @ 0x559cf4810940] i16 v,h,dc,p: 37% 12% 16% 34%
+[libx264 @ 0x559cf4810940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 18% 24%  4%  7%  9%  7%  6%  6%
+[libx264 @ 0x559cf4810940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 19% 15%  5%  8%  9% 12%  5%  6%
+[libx264 @ 0x559cf4810940] i8c dc,h,v,p: 96%  2%  2%  0%
+[libx264 @ 0x559cf4810940] Weighted P-Frames: Y:51.9% UV:0.0%
+[libx264 @ 0x559cf4810940] ref P L0: 56.8% 17.6% 15.7%  6.7%  3.2%
+[libx264 @ 0x559cf4810940] ref B L0: 91.9%  5.7%  2.5%
+[libx264 @ 0x559cf4810940] ref B L1: 95.0%  5.0%
+[libx264 @ 0x559cf4810940] kb/s:166.78
+[aac @ 0x559cf4d5d900] Qavg: 2180.531
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_11421 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+.2%  L0:60.3% L1:29.2% BI:10.5%
+[libx264 @ 0x55e54a13c940] 8x8 transform intra:21.5% inter:42.8%
+[libx264 @ 0x55e54a13c940] coded y,uvDC,uvAC intra: 71.2% 0.0% 0.0% inter: 30.0% 0.0% 0.0%
+[libx264 @ 0x55e54a13c940] i16 v,h,dc,p: 21% 30% 21% 28%
+[libx264 @ 0x55e54a13c940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 28% 25%  3%  4%  4%  8%  7%  6%
+[libx264 @ 0x55e54a13c940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 25% 15%  6%  8%  6% 10%  5%  8%
+[libx264 @ 0x55e54a13c940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55e54a13c940] Weighted P-Frames: Y:12.2% UV:0.0%
+[libx264 @ 0x55e54a13c940] ref P L0: 67.2% 17.1% 11.0%  4.3%  0.3%
+[libx264 @ 0x55e54a13c940] ref B L0: 94.6%  3.6%  1.8%
+[libx264 @ 0x55e54a13c940] ref B L1: 98.0%  2.0%
+[libx264 @ 0x55e54a13c940] kb/s:477.79
+[aac @ 0x55e54a676340] Qavg: 217.693
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_68514_15591 https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4
+DOWNLOAD  exit 0
+6%  L0:72.0% L1:21.2% BI: 6.8%
+[libx264 @ 0x558fa9a2b900] 8x8 transform intra:39.6% inter:53.3%
+[libx264 @ 0x558fa9a2b900] coded y,uvDC,uvAC intra: 90.7% 2.6% 0.1% inter: 48.1% 0.4% 0.0%
+[libx264 @ 0x558fa9a2b900] i16 v,h,dc,p: 23% 23% 20% 34%
+[libx264 @ 0x558fa9a2b900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  9% 28% 16%  6%  5%  3%  8%  4% 22%
+[libx264 @ 0x558fa9a2b900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 25% 13%  7%  8%  5% 11%  3% 16%
+[libx264 @ 0x558fa9a2b900] i8c dc,h,v,p: 96%  2%  2%  0%
+[libx264 @ 0x558fa9a2b900] Weighted P-Frames: Y:19.1% UV:0.9%
+[libx264 @ 0x558fa9a2b900] ref P L0: 62.9% 22.9%  9.8%  3.6%  0.9%
+[libx264 @ 0x558fa9a2b900] ref B L0: 96.8%  1.9%  1.3%
+[libx264 @ 0x558fa9a2b900] ref B L1: 98.2%  1.8%
+[libx264 @ 0x558fa9a2b900] kb/s:520.71
+[aac @ 0x558fa9abe7c0] Qavg: 17033.270
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_37661 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+.8%  L0:51.5% L1:44.6% BI: 4.0%
+[libx264 @ 0x560836274940] 8x8 transform intra:41.7% inter:59.5%
+[libx264 @ 0x560836274940] coded y,uvDC,uvAC intra: 53.3% 0.0% 0.0% inter: 12.5% 0.0% 0.0%
+[libx264 @ 0x560836274940] i16 v,h,dc,p: 26% 13%  6% 55%
+[libx264 @ 0x560836274940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  9% 40% 17%  5%  6%  5% 10%  4%  6%
+[libx264 @ 0x560836274940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 44%  9%  4%  7%  4%  8%  3%  9%
+[libx264 @ 0x560836274940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x560836274940] Weighted P-Frames: Y:28.8% UV:0.0%
+[libx264 @ 0x560836274940] ref P L0: 65.1% 19.1%  9.6%  4.1%  2.1%
+[libx264 @ 0x560836274940] ref B L0: 88.6%  7.4%  4.0%
+[libx264 @ 0x560836274940] ref B L1: 97.9%  2.1%
+[libx264 @ 0x560836274940] kb/s:149.10
+[aac @ 0x5608367c1900] Qavg: 213.364
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30140_15281 https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4
+DOWNLOAD  exit 0
+5.2%  L0:50.2% L1:48.6% BI: 1.3%
+[libx264 @ 0x563c81821a80] 8x8 transform intra:49.1% inter:63.2%
+[libx264 @ 0x563c81821a80] coded y,uvDC,uvAC intra: 72.6% 22.7% 0.0% inter: 6.0% 2.0% 0.0%
+[libx264 @ 0x563c81821a80] i16 v,h,dc,p: 27% 10%  1% 62%
+[libx264 @ 0x563c81821a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 19% 12%  9%  6%  7%  6% 12% 11%
+[libx264 @ 0x563c81821a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 17% 12%  9%  7%  8%  6% 10%  8%
+[libx264 @ 0x563c81821a80] i8c dc,h,v,p: 76% 12% 12%  0%
+[libx264 @ 0x563c81821a80] Weighted P-Frames: Y:13.5% UV:0.0%
+[libx264 @ 0x563c81821a80] ref P L0: 67.6% 15.3% 12.0%  4.1%  0.9%
+[libx264 @ 0x563c81821a80] ref B L0: 90.8%  7.5%  1.7%
+[libx264 @ 0x563c81821a80] ref B L1: 97.6%  2.4%
+[libx264 @ 0x563c81821a80] kb/s:172.46
+[aac @ 0x563c81833840] Qavg: 508.116
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28427_881 https://archive.org/download/gov.archives.arc.28427/gov.archives.arc.28427_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:61.4% L1:36.2% BI: 2.4%
+[libx264 @ 0x563c9cbd4b40] 8x8 transform intra:36.3% inter:76.5%
+[libx264 @ 0x563c9cbd4b40] coded y,uvDC,uvAC intra: 39.7% 41.7% 5.3% inter: 12.1% 3.0% 0.0%
+[libx264 @ 0x563c9cbd4b40] i16 v,h,dc,p: 25% 41%  7% 27%
+[libx264 @ 0x563c9cbd4b40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 36% 17%  3%  4%  4%  5%  4%  5%
+[libx264 @ 0x563c9cbd4b40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 29% 11%  3%  4%  4%  5%  3%  4%
+[libx264 @ 0x563c9cbd4b40] i8c dc,h,v,p: 60% 22% 17%  1%
+[libx264 @ 0x563c9cbd4b40] Weighted P-Frames: Y:47.5% UV:1.4%
+[libx264 @ 0x563c9cbd4b40] ref P L0: 30.5% 15.9% 20.4% 19.0% 14.1%
+[libx264 @ 0x563c9cbd4b40] ref B L0: 83.7% 10.2%  6.1%
+[libx264 @ 0x563c9cbd4b40] ref B L1: 99.2%  0.8%
+[libx264 @ 0x563c9cbd4b40] kb/s:209.87
+[aac @ 0x563c9cf7a1c0] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM LC-44802_3260 https://archive.org/download/LC-44802/LC-44802.mp4
+DOWNLOAD  exit 0
+.2%  L0:52.6% L1:46.1% BI: 1.3%
+[libx264 @ 0x556bac165dc0] 8x8 transform intra:54.5% inter:85.4%
+[libx264 @ 0x556bac165dc0] coded y,uvDC,uvAC intra: 29.7% 0.0% 0.0% inter: 11.4% 0.0% 0.0%
+[libx264 @ 0x556bac165dc0] i16 v,h,dc,p: 24% 45% 11% 20%
+[libx264 @ 0x556bac165dc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 31% 23%  3%  2%  3%  3%  3%  4%
+[libx264 @ 0x556bac165dc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 26% 13%  4%  5%  6%  5%  5%  4%
+[libx264 @ 0x556bac165dc0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x556bac165dc0] Weighted P-Frames: Y:14.6% UV:0.0%
+[libx264 @ 0x556bac165dc0] ref P L0: 55.8% 11.5% 25.7%  6.5%  0.5%
+[libx264 @ 0x556bac165dc0] ref B L0: 82.7% 10.2%  7.1%
+[libx264 @ 0x556bac165dc0] ref B L1: 96.3%  3.7%
+[libx264 @ 0x556bac165dc0] kb/s:402.18
+[aac @ 0x556bac6a3440] Qavg: 409.862
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_16198 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+9.2%  L0:46.8% L1:37.2% BI:16.0%
+[libx264 @ 0x55a916a0cc40] 8x8 transform intra:43.9% inter:51.7%
+[libx264 @ 0x55a916a0cc40] coded y,uvDC,uvAC intra: 48.7% 1.5% 0.5% inter: 24.2% 0.2% 0.0%
+[libx264 @ 0x55a916a0cc40] i16 v,h,dc,p: 36% 22% 13% 28%
+[libx264 @ 0x55a916a0cc40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 18% 42%  3%  3%  3%  5%  3%  6%
+[libx264 @ 0x55a916a0cc40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 19% 14%  6%  7%  5%  9%  6% 10%
+[libx264 @ 0x55a916a0cc40] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x55a916a0cc40] Weighted P-Frames: Y:25.5% UV:0.0%
+[libx264 @ 0x55a916a0cc40] ref P L0: 70.7% 12.1% 12.2%  4.2%  0.8%
+[libx264 @ 0x55a916a0cc40] ref B L0: 88.1% 10.8%  1.1%
+[libx264 @ 0x55a916a0cc40] ref B L1: 97.8%  2.2%
+[libx264 @ 0x55a916a0cc40] kb/s:373.80
+[aac @ 0x55a916a1ea40] Qavg: 630.789
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_23461 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+3.6%  L0:54.9% L1:40.9% BI: 4.2%
+[libx264 @ 0x557b72a01940] 8x8 transform intra:38.8% inter:50.3%
+[libx264 @ 0x557b72a01940] coded y,uvDC,uvAC intra: 89.0% 4.9% 0.0% inter: 20.6% 1.2% 0.0%
+[libx264 @ 0x557b72a01940] i16 v,h,dc,p: 18% 23% 16% 43%
+[libx264 @ 0x557b72a01940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  6% 29% 21%  6%  6%  4% 10%  4% 14%
+[libx264 @ 0x557b72a01940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 10% 19% 23%  7%  9%  6% 12%  4% 10%
+[libx264 @ 0x557b72a01940] i8c dc,h,v,p: 93%  3%  4%  0%
+[libx264 @ 0x557b72a01940] Weighted P-Frames: Y:46.8% UV:2.6%
+[libx264 @ 0x557b72a01940] ref P L0: 66.7% 15.6% 11.3%  4.2%  2.1%
+[libx264 @ 0x557b72a01940] ref B L0: 92.1%  6.2%  1.7%
+[libx264 @ 0x557b72a01940] ref B L1: 95.0%  5.0%
+[libx264 @ 0x557b72a01940] kb/s:261.27
+[aac @ 0x557b72f4e900] Qavg: 247.561
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569795_8948 https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4
+DOWNLOAD  exit 0
+6%  L0:48.3% L1:43.2% BI: 8.5%
+[libx264 @ 0x55e76bf72580] 8x8 transform intra:38.3% inter:46.9%
+[libx264 @ 0x55e76bf72580] coded y,uvDC,uvAC intra: 66.6% 31.8% 3.4% inter: 15.7% 4.6% 0.0%
+[libx264 @ 0x55e76bf72580] i16 v,h,dc,p: 47% 23% 13% 17%
+[libx264 @ 0x55e76bf72580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 15% 25%  5%  7%  6%  6%  6%  7%
+[libx264 @ 0x55e76bf72580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 16% 15%  6%  7%  8%  7%  7%  6%
+[libx264 @ 0x55e76bf72580] i8c dc,h,v,p: 73% 12% 14%  0%
+[libx264 @ 0x55e76bf72580] Weighted P-Frames: Y:47.1% UV:0.0%
+[libx264 @ 0x55e76bf72580] ref P L0: 65.5% 12.4% 15.4%  5.0%  1.7%
+[libx264 @ 0x55e76bf72580] ref B L0: 90.3%  8.7%  1.0%
+[libx264 @ 0x55e76bf72580] ref B L1: 97.1%  2.9%
+[libx264 @ 0x55e76bf72580] kb/s:237.93
+[aac @ 0x55e76c005880] Qavg: 1440.956
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_4537 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+.6%  L0:54.6% L1:42.2% BI: 3.3%
+[libx264 @ 0x55d53a174c40] 8x8 transform intra:47.4% inter:76.2%
+[libx264 @ 0x55d53a174c40] coded y,uvDC,uvAC intra: 53.4% 1.9% 0.0% inter: 19.8% 0.3% 0.0%
+[libx264 @ 0x55d53a174c40] i16 v,h,dc,p: 18% 39%  2% 40%
+[libx264 @ 0x55d53a174c40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11% 24% 12%  5% 12% 10% 13%  4%  9%
+[libx264 @ 0x55d53a174c40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 24% 11%  6% 10%  6% 12%  5%  9%
+[libx264 @ 0x55d53a174c40] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x55d53a174c40] Weighted P-Frames: Y:78.8% UV:1.9%
+[libx264 @ 0x55d53a174c40] ref P L0: 45.5% 22.1% 16.3%  9.4%  6.7%
+[libx264 @ 0x55d53a174c40] ref B L0: 74.2% 20.0%  5.8%
+[libx264 @ 0x55d53a174c40] ref B L1: 91.0%  9.0%
+[libx264 @ 0x55d53a174c40] kb/s:177.63
+[aac @ 0x55d53a186a40] Qavg: 1068.046
+
+FILES ['video.mp4']
+=== ITEM LC-44802_121 https://archive.org/download/LC-44802/LC-44802.mp4
+DOWNLOAD  exit 0
+.8%  L0:58.1% L1:40.4% BI: 1.5%
+[libx264 @ 0x555e99faddc0] 8x8 transform intra:49.5% inter:91.7%
+[libx264 @ 0x555e99faddc0] coded y,uvDC,uvAC intra: 28.1% 0.0% 0.0% inter: 10.7% 0.0% 0.0%
+[libx264 @ 0x555e99faddc0] i16 v,h,dc,p: 13% 44%  9% 35%
+[libx264 @ 0x555e99faddc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 30% 24%  3%  4%  4%  5%  3%  4%
+[libx264 @ 0x555e99faddc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 35% 20% 15%  3%  7%  7%  6%  4%  3%
+[libx264 @ 0x555e99faddc0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x555e99faddc0] Weighted P-Frames: Y:14.6% UV:0.0%
+[libx264 @ 0x555e99faddc0] ref P L0: 60.3%  9.7% 20.1%  9.2%  0.7%
+[libx264 @ 0x555e99faddc0] ref B L0: 82.7% 10.8%  6.5%
+[libx264 @ 0x555e99faddc0] ref B L1: 95.4%  4.6%
+[libx264 @ 0x555e99faddc0] kb/s:420.43
+[aac @ 0x555e9a4eb440] Qavg: 405.625
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49495_9700 https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4
+DOWNLOAD  exit 0
+.6%  L0:58.0% L1:34.7% BI: 7.3%
+[libx264 @ 0x55e851287f40] 8x8 transform intra:42.2% inter:49.2%
+[libx264 @ 0x55e851287f40] coded y,uvDC,uvAC intra: 61.3% 3.3% 0.1% inter: 26.0% 0.7% 0.0%
+[libx264 @ 0x55e851287f40] i16 v,h,dc,p: 42% 16% 18% 24%
+[libx264 @ 0x55e851287f40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 15% 32%  4%  5%  5%  5%  6%  5%
+[libx264 @ 0x55e851287f40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 17% 20%  6%  6%  6%  7%  6%  5%
+[libx264 @ 0x55e851287f40] i8c dc,h,v,p: 97%  2%  1%  0%
+[libx264 @ 0x55e851287f40] Weighted P-Frames: Y:33.8% UV:2.8%
+[libx264 @ 0x55e851287f40] ref P L0: 60.8% 12.9% 18.2%  6.6%  1.6%
+[libx264 @ 0x55e851287f40] ref B L0: 93.1%  5.2%  1.8%
+[libx264 @ 0x55e851287f40] ref B L1: 97.7%  2.3%
+[libx264 @ 0x55e851287f40] kb/s:415.10
+[aac @ 0x55e8512939c0] Qavg: 5001.532
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_3420 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+6.2%  L0:54.9% L1:42.4% BI: 2.7%
+[libx264 @ 0x55b0e6ccf940] 8x8 transform intra:28.9% inter:70.1%
+[libx264 @ 0x55b0e6ccf940] coded y,uvDC,uvAC intra: 77.9% 6.1% 0.0% inter: 18.9% 1.1% 0.0%
+[libx264 @ 0x55b0e6ccf940] i16 v,h,dc,p: 14% 45%  9% 32%
+[libx264 @ 0x55b0e6ccf940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  7% 45% 17%  4%  4%  4%  7%  3% 10%
+[libx264 @ 0x55b0e6ccf940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 29% 14%  6%  7%  6% 10%  5% 10%
+[libx264 @ 0x55b0e6ccf940] i8c dc,h,v,p: 94%  3%  3%  0%
+[libx264 @ 0x55b0e6ccf940] Weighted P-Frames: Y:30.9% UV:0.0%
+[libx264 @ 0x55b0e6ccf940] ref P L0: 53.4% 19.0% 18.3%  7.9%  1.4%
+[libx264 @ 0x55b0e6ccf940] ref B L0: 87.2%  9.2%  3.5%
+[libx264 @ 0x55b0e6ccf940] ref B L1: 95.2%  4.8%
+[libx264 @ 0x55b0e6ccf940] kb/s:192.53
+[aac @ 0x55b0e721c900] Qavg: 555.627
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_13826 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+6.0%  L0:48.7% L1:31.8% BI:19.4%
+[libx264 @ 0x55f41fcc7c40] 8x8 transform intra:36.0% inter:39.6%
+[libx264 @ 0x55f41fcc7c40] coded y,uvDC,uvAC intra: 63.1% 0.5% 0.0% inter: 26.9% 0.2% 0.0%
+[libx264 @ 0x55f41fcc7c40] i16 v,h,dc,p: 46% 25%  9% 20%
+[libx264 @ 0x55f41fcc7c40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 20% 28%  5%  5%  5%  5%  5%  7%
+[libx264 @ 0x55f41fcc7c40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 19% 16%  6%  8%  8%  8%  6%  8%
+[libx264 @ 0x55f41fcc7c40] i8c dc,h,v,p: 99%  1%  0%  0%
+[libx264 @ 0x55f41fcc7c40] Weighted P-Frames: Y:11.3% UV:0.0%
+[libx264 @ 0x55f41fcc7c40] ref P L0: 64.2% 17.4% 11.1%  6.3%  1.0%
+[libx264 @ 0x55f41fcc7c40] ref B L0: 90.6%  7.9%  1.5%
+[libx264 @ 0x55f41fcc7c40] ref B L1: 98.0%  2.0%
+[libx264 @ 0x55f41fcc7c40] kb/s:597.93
+[aac @ 0x55f41fcd9a40] Qavg: 355.806
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28466_5001 https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:59.8% L1:39.4% BI: 0.8%
+[libx264 @ 0x563fe86cfd40] 8x8 transform intra:41.9% inter:76.1%
+[libx264 @ 0x563fe86cfd40] coded y,uvDC,uvAC intra: 67.3% 62.0% 25.2% inter: 7.3% 3.9% 0.1%
+[libx264 @ 0x563fe86cfd40] i16 v,h,dc,p:  6% 93%  0%  1%
+[libx264 @ 0x563fe86cfd40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 30%  7%  4%  6%  6%  6%  6% 13%
+[libx264 @ 0x563fe86cfd40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 35% 25%  6%  5%  5%  6%  6%  5%  7%
+[libx264 @ 0x563fe86cfd40] i8c dc,h,v,p: 47% 33% 18%  1%
+[libx264 @ 0x563fe86cfd40] Weighted P-Frames: Y:29.0% UV:0.0%
+[libx264 @ 0x563fe86cfd40] ref P L0: 45.1% 25.2% 16.3% 10.3%  3.2%
+[libx264 @ 0x563fe86cfd40] ref B L0: 91.9%  6.2%  1.9%
+[libx264 @ 0x563fe86cfd40] ref B L1: 98.3%  1.7%
+[libx264 @ 0x563fe86cfd40] kb/s:162.17
+[aac @ 0x563fe8ac4340] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_68514_2141 https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4
+DOWNLOAD  exit 0
+5%  L0:42.8% L1:51.4% BI: 5.8%
+[libx264 @ 0x5565c291c900] 8x8 transform intra:43.7% inter:49.8%
+[libx264 @ 0x5565c291c900] coded y,uvDC,uvAC intra: 87.0% 6.1% 0.0% inter: 15.1% 2.1% 0.0%
+[libx264 @ 0x5565c291c900] i16 v,h,dc,p: 16% 52%  2% 30%
+[libx264 @ 0x5565c291c900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 31% 10%  8%  6%  6% 10%  7% 10%
+[libx264 @ 0x5565c291c900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 32%  9%  5%  5%  5%  7%  5%  6%
+[libx264 @ 0x5565c291c900] i8c dc,h,v,p: 90%  5%  5%  0%
+[libx264 @ 0x5565c291c900] Weighted P-Frames: Y:13.6% UV:1.1%
+[libx264 @ 0x5565c291c900] ref P L0: 68.4% 20.6%  8.4%  2.1%  0.5%
+[libx264 @ 0x5565c291c900] ref B L0: 94.0%  5.6%  0.4%
+[libx264 @ 0x5565c291c900] ref B L1: 95.9%  4.1%
+[libx264 @ 0x5565c291c900] kb/s:207.96
+[aac @ 0x5565c29af7c0] Qavg: 45867.875
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569795_1788 https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4
+DOWNLOAD  exit 0
+.7%  L0:47.3% L1:39.7% BI:13.0%
+[libx264 @ 0x55d9bd173580] 8x8 transform intra:38.6% inter:42.1%
+[libx264 @ 0x55d9bd173580] coded y,uvDC,uvAC intra: 70.6% 27.2% 2.2% inter: 14.7% 5.4% 0.2%
+[libx264 @ 0x55d9bd173580] i16 v,h,dc,p: 34% 45%  8% 14%
+[libx264 @ 0x55d9bd173580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 45% 16%  3%  3%  2%  5%  4%  6%
+[libx264 @ 0x55d9bd173580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 41% 12%  4%  4%  3%  5%  3%  4%
+[libx264 @ 0x55d9bd173580] i8c dc,h,v,p: 79% 12%  9%  0%
+[libx264 @ 0x55d9bd173580] Weighted P-Frames: Y:26.8% UV:0.0%
+[libx264 @ 0x55d9bd173580] ref P L0: 67.4% 12.2% 15.1%  4.1%  1.1%
+[libx264 @ 0x55d9bd173580] ref B L0: 91.2%  7.4%  1.4%
+[libx264 @ 0x55d9bd173580] ref B L1: 97.4%  2.6%
+[libx264 @ 0x55d9bd173580] kb/s:272.94
+[aac @ 0x55d9bd206880] Qavg: 768.857
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_21921 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+3.6%  L0:55.5% L1:40.3% BI: 4.2%
+[libx264 @ 0x5629f5091940] 8x8 transform intra:34.5% inter:47.7%
+[libx264 @ 0x5629f5091940] coded y,uvDC,uvAC intra: 93.6% 3.5% 0.0% inter: 22.2% 1.0% 0.0%
+[libx264 @ 0x5629f5091940] i16 v,h,dc,p: 13% 14% 26% 47%
+[libx264 @ 0x5629f5091940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  3% 23% 25%  6%  7%  5% 13%  4% 15%
+[libx264 @ 0x5629f5091940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu:  6% 20% 24%  8%  9%  6% 12%  4% 10%
+[libx264 @ 0x5629f5091940] i8c dc,h,v,p: 94%  3%  2%  0%
+[libx264 @ 0x5629f5091940] Weighted P-Frames: Y:56.1% UV:1.8%
+[libx264 @ 0x5629f5091940] ref P L0: 61.3% 18.3% 12.2%  5.1%  3.1%
+[libx264 @ 0x5629f5091940] ref B L0: 91.5%  6.4%  2.1%
+[libx264 @ 0x5629f5091940] ref B L1: 97.0%  3.0%
+[libx264 @ 0x5629f5091940] kb/s:274.81
+[aac @ 0x5629f55de900] Qavg: 241.078
+
+FILES ['video.mp4']
+=== ITEM WorldInFilm176_1521 https://archive.org/download/WorldInFilm176/WorldInFilm176.mp4
+DOWNLOAD  exit 0
+2.8%  L0:46.4% L1:52.4% BI: 1.2%
+[libx264 @ 0x55ed82d0aa40] 8x8 transform intra:55.6% inter:87.7%
+[libx264 @ 0x55ed82d0aa40] coded y,uvDC,uvAC intra: 17.4% 0.0% 0.0% inter: 7.7% 0.0% 0.0%
+[libx264 @ 0x55ed82d0aa40] i16 v,h,dc,p: 43% 18% 21% 18%
+[libx264 @ 0x55ed82d0aa40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 13% 47%  1%  1%  2%  2%  1%  1%
+[libx264 @ 0x55ed82d0aa40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 19% 13%  4% 12% 11%  8%  4%  3%
+[libx264 @ 0x55ed82d0aa40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55ed82d0aa40] Weighted P-Frames: Y:24.4% UV:0.0%
+[libx264 @ 0x55ed82d0aa40] ref P L0: 55.1% 11.5% 23.0%  8.8%  1.7%
+[libx264 @ 0x55ed82d0aa40] ref B L0: 84.2% 11.9%  3.9%
+[libx264 @ 0x55ed82d0aa40] ref B L1: 94.5%  5.5%
+[libx264 @ 0x55ed82d0aa40] kb/s:298.58
+[aac @ 0x55ed831b1e40] Qavg: 566.696
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_7260 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+8.2%  L0:54.2% L1:38.3% BI: 7.6%
+[libx264 @ 0x55fcf334cc40] 8x8 transform intra:35.4% inter:61.5%
+[libx264 @ 0x55fcf334cc40] coded y,uvDC,uvAC intra: 53.8% 7.7% 0.1% inter: 17.0% 2.2% 0.0%
+[libx264 @ 0x55fcf334cc40] i16 v,h,dc,p: 34% 31% 10% 25%
+[libx264 @ 0x55fcf334cc40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 26% 24%  4%  4%  5%  6%  5%  6%
+[libx264 @ 0x55fcf334cc40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 21% 14%  6%  6%  7%  7%  7%  7%
+[libx264 @ 0x55fcf334cc40] i8c dc,h,v,p: 92%  4%  4%  0%
+[libx264 @ 0x55fcf334cc40] Weighted P-Frames: Y:48.4% UV:0.0%
+[libx264 @ 0x55fcf334cc40] ref P L0: 47.1% 19.4% 20.2%  9.2%  4.1%
+[libx264 @ 0x55fcf334cc40] ref B L0: 77.2% 19.5%  3.4%
+[libx264 @ 0x55fcf334cc40] ref B L1: 98.2%  1.8%
+[libx264 @ 0x55fcf334cc40] kb/s:242.62
+[aac @ 0x55fcf335ea40] Qavg: 760.714
+
+FILES ['video.mp4']
+=== ITEM LC-44724_4161 https://archive.org/download/LC-44724/LC-44724.mp4
+DOWNLOAD  exit 0
+51.4%  L0:48.3% L1:50.8% BI: 0.9%
+[libx264 @ 0x55f11db32bc0] 8x8 transform intra:61.6% inter:93.2%
+[libx264 @ 0x55f11db32bc0] coded y,uvDC,uvAC intra: 25.7% 0.0% 0.0% inter: 6.3% 0.0% 0.0%
+[libx264 @ 0x55f11db32bc0] i16 v,h,dc,p: 21% 44% 17% 18%
+[libx264 @ 0x55f11db32bc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 27% 34%  2%  3%  3%  3%  2%  2%
+[libx264 @ 0x55f11db32bc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 32% 13%  3%  5%  6%  5%  3%  3%
+[libx264 @ 0x55f11db32bc0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55f11db32bc0] Weighted P-Frames: Y:5.6% UV:0.0%
+[libx264 @ 0x55f11db32bc0] ref P L0: 66.5% 10.2% 19.3%  4.1%  0.1%
+[libx264 @ 0x55f11db32bc0] ref B L0: 89.1%  8.8%  2.1%
+[libx264 @ 0x55f11db32bc0] ref B L1: 96.4%  3.6%
+[libx264 @ 0x55f11db32bc0] kb/s:294.89
+[aac @ 0x55f11dc49600] Qavg: 380.684
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28466_4821 https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:63.6% L1:35.6% BI: 0.9%
+[libx264 @ 0x559eb6a3dd40] 8x8 transform intra:36.0% inter:77.0%
+[libx264 @ 0x559eb6a3dd40] coded y,uvDC,uvAC intra: 63.3% 64.5% 28.1% inter: 7.4% 4.2% 0.2%
+[libx264 @ 0x559eb6a3dd40] i16 v,h,dc,p:  2% 98%  0%  0%
+[libx264 @ 0x559eb6a3dd40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 37%  6%  4%  5%  6%  7%  5% 10%
+[libx264 @ 0x559eb6a3dd40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 36%  5%  4%  4%  5%  6%  4%  6%
+[libx264 @ 0x559eb6a3dd40] i8c dc,h,v,p: 48% 37% 13%  2%
+[libx264 @ 0x559eb6a3dd40] Weighted P-Frames: Y:45.0% UV:0.0%
+[libx264 @ 0x559eb6a3dd40] ref P L0: 41.7% 24.9% 18.8% 10.1%  4.5%
+[libx264 @ 0x559eb6a3dd40] ref B L0: 91.3%  5.9%  2.8%
+[libx264 @ 0x559eb6a3dd40] ref B L1: 98.6%  1.4%
+[libx264 @ 0x559eb6a3dd40] kb/s:167.14
+[aac @ 0x559eb6e32340] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_68514_15228 https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4
+DOWNLOAD  exit 0
+.6%  L0:55.8% L1:34.8% BI: 9.4%
+[libx264 @ 0x561d635b4900] 8x8 transform intra:18.6% inter:41.9%
+[libx264 @ 0x561d635b4900] coded y,uvDC,uvAC intra: 91.5% 2.7% 0.0% inter: 28.4% 1.4% 0.0%
+[libx264 @ 0x561d635b4900] i16 v,h,dc,p: 17% 21% 28% 34%
+[libx264 @ 0x561d635b4900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 10% 20% 18%  7%  7%  6%  7%  4% 21%
+[libx264 @ 0x561d635b4900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 24% 18%  7%  7%  6%  7%  4% 12%
+[libx264 @ 0x561d635b4900] i8c dc,h,v,p: 95%  2%  3%  0%
+[libx264 @ 0x561d635b4900] Weighted P-Frames: Y:37.3% UV:5.1%
+[libx264 @ 0x561d635b4900] ref P L0: 62.3% 15.0% 14.8%  6.8%  1.1%
+[libx264 @ 0x561d635b4900] ref B L0: 94.7%  4.6%  0.8%
+[libx264 @ 0x561d635b4900] ref B L1: 99.1%  0.9%
+[libx264 @ 0x561d635b4900] kb/s:457.53
+[aac @ 0x561d636477c0] Qavg: 9923.155
+
+FILES ['video.mp4']
+=== ITEM WorldInFilm176_1361 https://archive.org/download/WorldInFilm176/WorldInFilm176.mp4
+DOWNLOAD  exit 0
+3.0%  L0:47.4% L1:51.4% BI: 1.2%
+[libx264 @ 0x5613d604ba40] 8x8 transform intra:56.6% inter:87.6%
+[libx264 @ 0x5613d604ba40] coded y,uvDC,uvAC intra: 17.7% 0.0% 0.0% inter: 7.4% 0.0% 0.0%
+[libx264 @ 0x5613d604ba40] i16 v,h,dc,p: 47% 18% 18% 17%
+[libx264 @ 0x5613d604ba40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 15% 46%  2%  1%  2%  2%  1%  1%
+[libx264 @ 0x5613d604ba40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 22% 14%  4% 11% 10%  9%  3%  4%
+[libx264 @ 0x5613d604ba40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5613d604ba40] Weighted P-Frames: Y:21.6% UV:0.0%
+[libx264 @ 0x5613d604ba40] ref P L0: 55.3% 13.1% 22.2%  8.0%  1.4%
+[libx264 @ 0x5613d604ba40] ref B L0: 84.1% 12.1%  3.8%
+[libx264 @ 0x5613d604ba40] ref B L1: 94.1%  5.9%
+[libx264 @ 0x5613d604ba40] kb/s:296.53
+[aac @ 0x5613d64f2e40] Qavg: 991.910
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_2293 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+9.4%  L0:51.5% L1:39.0% BI: 9.6%
+[libx264 @ 0x55f181c8e940] 8x8 transform intra:38.5% inter:56.8%
+[libx264 @ 0x55f181c8e940] coded y,uvDC,uvAC intra: 82.2% 3.2% 0.0% inter: 24.8% 0.5% 0.0%
+[libx264 @ 0x55f181c8e940] i16 v,h,dc,p: 28% 22% 19% 30%
+[libx264 @ 0x55f181c8e940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 12% 15%  7%  7% 10%  6% 10%  8%
+[libx264 @ 0x55f181c8e940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 17% 14%  7%  9% 10%  7%  7%  6%
+[libx264 @ 0x55f181c8e940] i8c dc,h,v,p: 97%  1%  2%  0%
+[libx264 @ 0x55f181c8e940] Weighted P-Frames: Y:30.0% UV:1.4%
+[libx264 @ 0x55f181c8e940] ref P L0: 60.9% 19.6% 13.4%  4.7%  1.4%
+[libx264 @ 0x55f181c8e940] ref B L0: 95.4%  3.9%  0.7%
+[libx264 @ 0x55f181c8e940] ref B L1: 98.2%  1.8%
+[libx264 @ 0x55f181c8e940] kb/s:345.61
+[aac @ 0x55f1821db900] Qavg: 881.429
+
+FILES ['video.mp4']
+=== ITEM 111-lc-44553_3072 https://archive.org/download/111-lc-44553/111-lc-44553.mp4
+DOWNLOAD  exit 0
+0.2%  L0:45.9% L1:53.7% BI: 0.5%
+[libx264 @ 0x5585bcc4ea00] 8x8 transform intra:57.4% inter:98.0%
+[libx264 @ 0x5585bcc4ea00] coded y,uvDC,uvAC intra: 14.1% 0.0% 0.0% inter: 5.0% 0.0% 0.0%
+[libx264 @ 0x5585bcc4ea00] i16 v,h,dc,p: 40% 30% 14% 16%
+[libx264 @ 0x5585bcc4ea00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 19% 48%  1%  1%  2%  2%  1%  1%
+[libx264 @ 0x5585bcc4ea00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 21% 15%  4%  9%  9%  7%  4%  3%
+[libx264 @ 0x5585bcc4ea00] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5585bcc4ea00] Weighted P-Frames: Y:44.4% UV:0.0%
+[libx264 @ 0x5585bcc4ea00] ref P L0: 43.4% 13.5% 23.8% 13.6%  5.6%
+[libx264 @ 0x5585bcc4ea00] ref B L0: 67.1% 28.7%  4.2%
+[libx264 @ 0x5585bcc4ea00] ref B L1: 77.5% 22.5%
+[libx264 @ 0x5585bcc4ea00] kb/s:565.85
+[aac @ 0x5585bce0f280] Qavg: 234.542
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28466_1701 https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:61.4% L1:38.0% BI: 0.6%
+[libx264 @ 0x556e12985d40] 8x8 transform intra:57.8% inter:73.3%
+[libx264 @ 0x556e12985d40] coded y,uvDC,uvAC intra: 83.4% 73.8% 30.5% inter: 7.1% 3.1% 0.0%
+[libx264 @ 0x556e12985d40] i16 v,h,dc,p: 20% 78%  0%  2%
+[libx264 @ 0x556e12985d40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 27%  7%  6%  6%  5%  7%  7% 15%
+[libx264 @ 0x556e12985d40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 20%  5%  7%  5%  7%  7%  6%  8%
+[libx264 @ 0x556e12985d40] i8c dc,h,v,p: 48% 16% 33%  3%
+[libx264 @ 0x556e12985d40] Weighted P-Frames: Y:33.0% UV:0.0%
+[libx264 @ 0x556e12985d40] ref P L0: 46.3% 23.6% 17.0%  8.8%  4.3%
+[libx264 @ 0x556e12985d40] ref B L0: 91.4%  6.3%  2.3%
+[libx264 @ 0x556e12985d40] ref B L1: 97.8%  2.2%
+[libx264 @ 0x556e12985d40] kb/s:162.13
+[aac @ 0x556e12d7a340] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_12343 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+.8%  L0:50.9% L1:34.9% BI:14.2%
+[libx264 @ 0x562426409940] 8x8 transform intra:31.5% inter:41.9%
+[libx264 @ 0x562426409940] coded y,uvDC,uvAC intra: 69.3% 0.0% 0.0% inter: 28.3% 0.0% 0.0%
+[libx264 @ 0x562426409940] i16 v,h,dc,p: 34% 18% 21% 27%
+[libx264 @ 0x562426409940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 13% 24%  6%  4%  5%  5%  7%  7%
+[libx264 @ 0x562426409940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 16% 19%  7%  6%  7%  6%  7%  5%
+[libx264 @ 0x562426409940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x562426409940] Weighted P-Frames: Y:14.7% UV:0.0%
+[libx264 @ 0x562426409940] ref P L0: 65.1% 17.7% 13.8%  3.3%  0.2%
+[libx264 @ 0x562426409940] ref B L0: 96.0%  3.4%  0.6%
+[libx264 @ 0x562426409940] ref B L1: 98.7%  1.3%
+[libx264 @ 0x562426409940] kb/s:518.26
+[aac @ 0x562426943340] Qavg: 223.638
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30140_14841 https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4
+DOWNLOAD  exit 0
+7.3%  L0:45.7% L1:52.3% BI: 1.9%
+[libx264 @ 0x5644f133ba80] 8x8 transform intra:49.9% inter:59.7%
+[libx264 @ 0x5644f133ba80] coded y,uvDC,uvAC intra: 78.4% 25.3% 0.2% inter: 7.2% 2.1% 0.0%
+[libx264 @ 0x5644f133ba80] i16 v,h,dc,p: 24% 10%  5% 61%
+[libx264 @ 0x5644f133ba80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 22%  9%  7%  6%  9%  6%  9% 11%
+[libx264 @ 0x5644f133ba80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 14% 11%  7%  6%  9%  6% 11%  9%
+[libx264 @ 0x5644f133ba80] i8c dc,h,v,p: 72% 13% 15%  0%
+[libx264 @ 0x5644f133ba80] Weighted P-Frames: Y:11.1% UV:0.0%
+[libx264 @ 0x5644f133ba80] ref P L0: 71.0% 14.1% 10.2%  3.7%  1.0%
+[libx264 @ 0x5644f133ba80] ref B L0: 91.6%  6.6%  1.8%
+[libx264 @ 0x5644f133ba80] ref B L1: 97.8%  2.2%
+[libx264 @ 0x5644f133ba80] kb/s:202.31
+[aac @ 0x5644f134d840] Qavg: 478.079
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_34353 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+6.6%  L0:45.0% L1:50.9% BI: 4.1%
+[libx264 @ 0x559122721940] 8x8 transform intra:43.3% inter:62.0%
+[libx264 @ 0x559122721940] coded y,uvDC,uvAC intra: 35.2% 0.0% 0.0% inter: 8.6% 0.0% 0.0%
+[libx264 @ 0x559122721940] i16 v,h,dc,p: 29% 30% 15% 26%
+[libx264 @ 0x559122721940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 23% 37%  2%  2%  1%  2%  1%  4%
+[libx264 @ 0x559122721940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 38% 16%  3%  2%  2%  2%  3%  4%
+[libx264 @ 0x559122721940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x559122721940] Weighted P-Frames: Y:31.6% UV:0.0%
+[libx264 @ 0x559122721940] ref P L0: 63.1% 15.5% 14.9%  5.0%  1.5%
+[libx264 @ 0x559122721940] ref B L0: 92.6%  6.0%  1.3%
+[libx264 @ 0x559122721940] ref B L1: 94.6%  5.4%
+[libx264 @ 0x559122721940] kb/s:129.32
+[aac @ 0x559122c6e900] Qavg: 202.115
+
+FILES ['video.mp4']
+=== ITEM 111-lc-44553_2346 https://archive.org/download/111-lc-44553/111-lc-44553.mp4
+DOWNLOAD  exit 0
+9.9%  L0:43.8% L1:54.3% BI: 1.9%
+[libx264 @ 0x55ecc2a73a00] 8x8 transform intra:53.8% inter:98.0%
+[libx264 @ 0x55ecc2a73a00] coded y,uvDC,uvAC intra: 13.5% 0.0% 0.0% inter: 5.5% 0.0% 0.0%
+[libx264 @ 0x55ecc2a73a00] i16 v,h,dc,p: 26% 35% 15% 23%
+[libx264 @ 0x55ecc2a73a00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 23% 42%  2%  1%  1%  1%  2%  2%
+[libx264 @ 0x55ecc2a73a00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 19% 18%  4%  6%  6%  5%  7%  3%
+[libx264 @ 0x55ecc2a73a00] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55ecc2a73a00] Weighted P-Frames: Y:20.2% UV:0.0%
+[libx264 @ 0x55ecc2a73a00] ref P L0: 52.3%  9.9% 23.8% 12.3%  1.8%
+[libx264 @ 0x55ecc2a73a00] ref B L0: 72.3% 23.2%  4.5%
+[libx264 @ 0x55ecc2a73a00] ref B L1: 86.2% 13.8%
+[libx264 @ 0x55ecc2a73a00] kb/s:708.82
+[aac @ 0x55ecc2c34280] Qavg: 228.099
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28466_2021 https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:57.9% L1:40.1% BI: 2.0%
+[libx264 @ 0x55c34203bd40] 8x8 transform intra:30.3% inter:80.2%
+[libx264 @ 0x55c34203bd40] coded y,uvDC,uvAC intra: 35.8% 41.0% 10.0% inter: 6.8% 4.5% 0.1%
+[libx264 @ 0x55c34203bd40] i16 v,h,dc,p:  7% 75%  2% 16%
+[libx264 @ 0x55c34203bd40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 34% 17%  4%  6%  6%  6%  5%  9%
+[libx264 @ 0x55c34203bd40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 29% 11%  4%  6%  8%  5%  8%  6%
+[libx264 @ 0x55c34203bd40] i8c dc,h,v,p: 64% 24% 12%  1%
+[libx264 @ 0x55c34203bd40] Weighted P-Frames: Y:20.8% UV:0.0%
+[libx264 @ 0x55c34203bd40] ref P L0: 47.3% 18.2% 20.4% 11.5%  2.7%
+[libx264 @ 0x55c34203bd40] ref B L0: 88.2%  8.0%  3.8%
+[libx264 @ 0x55c34203bd40] ref B L1: 98.4%  1.6%
+[libx264 @ 0x55c34203bd40] kb/s:183.42
+[aac @ 0x55c342430340] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30140_12794 https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4
+DOWNLOAD  exit 0
+78.8%  L0:50.9% L1:47.7% BI: 1.4%
+[libx264 @ 0x5636b39bca80] 8x8 transform intra:57.7% inter:69.9%
+[libx264 @ 0x5636b39bca80] coded y,uvDC,uvAC intra: 80.9% 16.1% 0.0% inter: 4.5% 2.5% 0.0%
+[libx264 @ 0x5636b39bca80] i16 v,h,dc,p: 27%  8%  2% 62%
+[libx264 @ 0x5636b39bca80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 21% 12%  7% 10%  8% 11%  8% 10%
+[libx264 @ 0x5636b39bca80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 19% 13%  7%  8%  7%  8%  7%  8%
+[libx264 @ 0x5636b39bca80] i8c dc,h,v,p: 81%  9% 10%  0%
+[libx264 @ 0x5636b39bca80] Weighted P-Frames: Y:3.7% UV:0.0%
+[libx264 @ 0x5636b39bca80] ref P L0: 69.2% 13.7% 13.2%  3.8%  0.1%
+[libx264 @ 0x5636b39bca80] ref B L0: 90.9%  7.5%  1.6%
+[libx264 @ 0x5636b39bca80] ref B L1: 97.0%  3.0%
+[libx264 @ 0x5636b39bca80] kb/s:175.15
+[aac @ 0x5636b39ce840] Qavg: 782.851
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_12624 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+:48.0%  L0:53.3% L1:43.3% BI: 3.3%
+[libx264 @ 0x55a33da1cc40] 8x8 transform intra:26.9% inter:78.8%
+[libx264 @ 0x55a33da1cc40] coded y,uvDC,uvAC intra: 33.3% 2.7% 0.3% inter: 9.1% 0.5% 0.0%
+[libx264 @ 0x55a33da1cc40] i16 v,h,dc,p: 26% 12%  2% 59%
+[libx264 @ 0x55a33da1cc40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 20% 22%  5%  6%  6%  6%  8%  6%
+[libx264 @ 0x55a33da1cc40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 13% 25%  8%  6%  2%  5%  9%  2%
+[libx264 @ 0x55a33da1cc40] i8c dc,h,v,p: 96%  2%  2%  0%
+[libx264 @ 0x55a33da1cc40] Weighted P-Frames: Y:9.6% UV:0.0%
+[libx264 @ 0x55a33da1cc40] ref P L0: 55.2% 12.1% 22.3%  9.4%  1.0%
+[libx264 @ 0x55a33da1cc40] ref B L0: 80.2% 16.2%  3.6%
+[libx264 @ 0x55a33da1cc40] ref B L1: 95.4%  4.6%
+[libx264 @ 0x55a33da1cc40] kb/s:141.57
+[aac @ 0x55a33da2ea40] Qavg: 674.200
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30139_6782 https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4
+DOWNLOAD  exit 0
+0%  L0:48.8% L1:43.8% BI: 7.4%
+[libx264 @ 0x55fcc22cbc80] 8x8 transform intra:42.8% inter:55.2%
+[libx264 @ 0x55fcc22cbc80] coded y,uvDC,uvAC intra: 73.1% 11.1% 0.5% inter: 13.2% 0.8% 0.0%
+[libx264 @ 0x55fcc22cbc80] i16 v,h,dc,p: 48% 17% 16% 18%
+[libx264 @ 0x55fcc22cbc80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 15% 15%  5%  8% 10%  7%  7%  8%
+[libx264 @ 0x55fcc22cbc80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 12% 16%  4%  8%  9%  7%  5%  6%
+[libx264 @ 0x55fcc22cbc80] i8c dc,h,v,p: 86%  6%  7%  0%
+[libx264 @ 0x55fcc22cbc80] Weighted P-Frames: Y:15.5% UV:0.0%
+[libx264 @ 0x55fcc22cbc80] ref P L0: 64.2% 24.4%  9.4%  1.7%  0.4%
+[libx264 @ 0x55fcc22cbc80] ref B L0: 94.7%  4.3%  0.9%
+[libx264 @ 0x55fcc22cbc80] ref B L1: 99.2%  0.8%
+[libx264 @ 0x55fcc22cbc80] kb/s:344.46
+[aac @ 0x55fcc235eec0] Qavg: 9827.359
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_22821 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+8.0%  L0:54.9% L1:42.7% BI: 2.4%
+[libx264 @ 0x564d370e2940] 8x8 transform intra:52.0% inter:57.0%
+[libx264 @ 0x564d370e2940] coded y,uvDC,uvAC intra: 87.2% 4.2% 0.0% inter: 22.1% 1.0% 0.0%
+[libx264 @ 0x564d370e2940] i16 v,h,dc,p: 24% 15% 17% 43%
+[libx264 @ 0x564d370e2940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  4% 25% 24%  6%  7%  5% 10%  4% 15%
+[libx264 @ 0x564d370e2940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 25% 22%  5%  7%  5% 10%  4% 10%
+[libx264 @ 0x564d370e2940] i8c dc,h,v,p: 94%  3%  3%  0%
+[libx264 @ 0x564d370e2940] Weighted P-Frames: Y:43.1% UV:6.2%
+[libx264 @ 0x564d370e2940] ref P L0: 64.0% 13.5% 13.8%  6.2%  2.5%
+[libx264 @ 0x564d370e2940] ref B L0: 92.4%  5.1%  2.5%
+[libx264 @ 0x564d370e2940] ref B L1: 98.1%  1.9%
+[libx264 @ 0x564d370e2940] kb/s:241.13
+[aac @ 0x564d3762f900] Qavg: 239.611
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30140_12981 https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4
+DOWNLOAD  exit 0
+:77.7%  L0:48.0% L1:48.2% BI: 3.9%
+[libx264 @ 0x55fd40e37a80] 8x8 transform intra:55.2% inter:71.5%
+[libx264 @ 0x55fd40e37a80] coded y,uvDC,uvAC intra: 63.8% 8.4% 0.0% inter: 9.3% 1.5% 0.0%
+[libx264 @ 0x55fd40e37a80] i16 v,h,dc,p: 66%  5%  2% 26%
+[libx264 @ 0x55fd40e37a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 10% 13%  5%  9% 13%  7%  9%  6%
+[libx264 @ 0x55fd40e37a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 35% 14% 15%  5%  7%  9%  6%  6%  3%
+[libx264 @ 0x55fd40e37a80] i8c dc,h,v,p: 90%  4%  5%  0%
+[libx264 @ 0x55fd40e37a80] Weighted P-Frames: Y:8.6% UV:0.0%
+[libx264 @ 0x55fd40e37a80] ref P L0: 66.5% 17.6% 12.4%  3.2%  0.4%
+[libx264 @ 0x55fd40e37a80] ref B L0: 88.0%  9.5%  2.5%
+[libx264 @ 0x55fd40e37a80] ref B L1: 98.4%  1.6%
+[libx264 @ 0x55fd40e37a80] kb/s:272.98
+[aac @ 0x55fd40e49840] Qavg: 443.337
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49495_3603 https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4
+DOWNLOAD  exit 0
+.7%  L0:57.4% L1:35.9% BI: 6.7%
+[libx264 @ 0x5580c1e5df40] 8x8 transform intra:23.4% inter:43.1%
+[libx264 @ 0x5580c1e5df40] coded y,uvDC,uvAC intra: 87.7% 4.9% 0.0% inter: 29.6% 1.2% 0.0%
+[libx264 @ 0x5580c1e5df40] i16 v,h,dc,p: 24% 30% 20% 25%
+[libx264 @ 0x5580c1e5df40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 22% 22%  6%  6%  6%  8%  6%  8%
+[libx264 @ 0x5580c1e5df40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 24% 13%  6%  7%  6%  9%  5%  9%
+[libx264 @ 0x5580c1e5df40] i8c dc,h,v,p: 96%  2%  2%  0%
+[libx264 @ 0x5580c1e5df40] Weighted P-Frames: Y:27.3% UV:1.5%
+[libx264 @ 0x5580c1e5df40] ref P L0: 58.9% 17.1% 16.3%  6.5%  1.2%
+[libx264 @ 0x5580c1e5df40] ref B L0: 93.7%  4.4%  2.0%
+[libx264 @ 0x5580c1e5df40] ref B L1: 96.8%  3.2%
+[libx264 @ 0x5580c1e5df40] kb/s:436.51
+[aac @ 0x5580c1e699c0] Qavg: 1582.474
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_5539 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+2.1%  L0:60.5% L1:36.1% BI: 3.4%
+[libx264 @ 0x565482fdec40] 8x8 transform intra:57.0% inter:82.9%
+[libx264 @ 0x565482fdec40] coded y,uvDC,uvAC intra: 52.0% 2.3% 0.0% inter: 20.0% 0.5% 0.0%
+[libx264 @ 0x565482fdec40] i16 v,h,dc,p: 36% 10%  4% 49%
+[libx264 @ 0x565482fdec40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 17% 18%  7%  9%  7%  9%  7%  8%
+[libx264 @ 0x565482fdec40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 21% 19%  5%  6%  5%  6%  4%  5%
+[libx264 @ 0x565482fdec40] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x565482fdec40] Weighted P-Frames: Y:10.5% UV:1.8%
+[libx264 @ 0x565482fdec40] ref P L0: 62.2% 11.6% 16.9%  8.8%  0.5%
+[libx264 @ 0x565482fdec40] ref B L0: 79.3% 17.0%  3.7%
+[libx264 @ 0x565482fdec40] ref B L1: 94.5%  5.5%
+[libx264 @ 0x565482fdec40] kb/s:239.01
+[aac @ 0x565482ff0a40] Qavg: 315.841
+
+FILES ['video.mp4']
+=== ITEM LC-44802_651 https://archive.org/download/LC-44802/LC-44802.mp4
+DOWNLOAD  exit 0
+0.3%  L0:52.2% L1:46.5% BI: 1.3%
+[libx264 @ 0x560b4ba5adc0] 8x8 transform intra:54.7% inter:89.4%
+[libx264 @ 0x560b4ba5adc0] coded y,uvDC,uvAC intra: 25.1% 0.0% 0.0% inter: 8.9% 0.0% 0.0%
+[libx264 @ 0x560b4ba5adc0] i16 v,h,dc,p: 14% 55%  8% 23%
+[libx264 @ 0x560b4ba5adc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 37% 25%  2%  2%  2%  3%  2%  3%
+[libx264 @ 0x560b4ba5adc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 33% 15%  3%  5%  5%  5%  3%  3%
+[libx264 @ 0x560b4ba5adc0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x560b4ba5adc0] Weighted P-Frames: Y:16.7% UV:0.0%
+[libx264 @ 0x560b4ba5adc0] ref P L0: 58.9%  5.8% 25.4%  8.9%  1.0%
+[libx264 @ 0x560b4ba5adc0] ref B L0: 83.1% 10.3%  6.6%
+[libx264 @ 0x560b4ba5adc0] ref B L1: 96.1%  3.9%
+[libx264 @ 0x560b4ba5adc0] kb/s:350.02
+[aac @ 0x560b4bf98440] Qavg: 452.048
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_21381 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+9.8%  L0:54.5% L1:43.1% BI: 2.4%
+[libx264 @ 0x555d995da940] 8x8 transform intra:46.3% inter:62.0%
+[libx264 @ 0x555d995da940] coded y,uvDC,uvAC intra: 83.8% 5.5% 0.0% inter: 18.9% 1.2% 0.0%
+[libx264 @ 0x555d995da940] i16 v,h,dc,p: 28% 21% 12% 39%
+[libx264 @ 0x555d995da940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  5% 31% 17%  5%  8%  5% 12%  3% 14%
+[libx264 @ 0x555d995da940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 29% 19%  5%  7%  4% 10%  3% 11%
+[libx264 @ 0x555d995da940] i8c dc,h,v,p: 89%  5%  6%  0%
+[libx264 @ 0x555d995da940] Weighted P-Frames: Y:38.0% UV:0.0%
+[libx264 @ 0x555d995da940] ref P L0: 63.1% 16.0% 12.8%  5.9%  2.2%
+[libx264 @ 0x555d995da940] ref B L0: 93.7%  4.8%  1.5%
+[libx264 @ 0x555d995da940] ref B L1: 97.7%  2.3%
+[libx264 @ 0x555d995da940] kb/s:214.33
+[aac @ 0x555d99b27900] Qavg: 237.149
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30140_1021 https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4
+DOWNLOAD  exit 0
+ skip:79.1%  L0:33.9% L1:65.0% BI: 1.2%
+[libx264 @ 0x56041309ea80] 8x8 transform intra:46.2% inter:63.7%
+[libx264 @ 0x56041309ea80] coded y,uvDC,uvAC intra: 80.1% 20.8% 0.6% inter: 5.2% 2.1% 0.0%
+[libx264 @ 0x56041309ea80] i16 v,h,dc,p: 49% 26%  1% 24%
+[libx264 @ 0x56041309ea80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 19% 11%  4%  5%  6%  5%  6%  7%
+[libx264 @ 0x56041309ea80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 45% 17% 10%  4%  5%  6%  5%  5%  4%
+[libx264 @ 0x56041309ea80] i8c dc,h,v,p: 73% 10% 16%  1%
+[libx264 @ 0x56041309ea80] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x56041309ea80] ref P L0: 74.0% 15.9%  7.7%  2.4%
+[libx264 @ 0x56041309ea80] ref B L0: 94.1%  4.9%  1.0%
+[libx264 @ 0x56041309ea80] ref B L1: 98.1%  1.9%
+[libx264 @ 0x56041309ea80] kb/s:161.96
+[aac @ 0x5604130b0840] Qavg: 242.718
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_7532 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+6.5%  L0:53.8% L1:40.5% BI: 5.8%
+[libx264 @ 0x560d8e36ec40] 8x8 transform intra:41.0% inter:72.5%
+[libx264 @ 0x560d8e36ec40] coded y,uvDC,uvAC intra: 47.6% 1.0% 0.0% inter: 18.7% 0.2% 0.0%
+[libx264 @ 0x560d8e36ec40] i16 v,h,dc,p: 31% 28%  6% 34%
+[libx264 @ 0x560d8e36ec40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 27% 23%  4%  4%  4%  7%  4%  9%
+[libx264 @ 0x560d8e36ec40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 29% 14%  5%  5%  5%  8%  4%  8%
+[libx264 @ 0x560d8e36ec40] i8c dc,h,v,p: 99%  1%  0%  0%
+[libx264 @ 0x560d8e36ec40] Weighted P-Frames: Y:14.7% UV:0.0%
+[libx264 @ 0x560d8e36ec40] ref P L0: 58.6% 12.3% 19.3%  8.2%  1.6%
+[libx264 @ 0x560d8e36ec40] ref B L0: 81.0% 16.0%  3.1%
+[libx264 @ 0x560d8e36ec40] ref B L1: 96.6%  3.4%
+[libx264 @ 0x560d8e36ec40] kb/s:256.41
+[aac @ 0x560d8e380a40] Qavg: 859.980
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_19894 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+.5%  L0:45.8% L1:42.7% BI:11.5%
+[libx264 @ 0x55fdbd86e940] 8x8 transform intra:26.9% inter:26.7%
+[libx264 @ 0x55fdbd86e940] coded y,uvDC,uvAC intra: 70.6% 0.0% 0.0% inter: 21.3% 0.0% 0.0%
+[libx264 @ 0x55fdbd86e940] i16 v,h,dc,p: 22% 20% 24% 34%
+[libx264 @ 0x55fdbd86e940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 17% 23%  5%  7%  6%  4%  7%  5%
+[libx264 @ 0x55fdbd86e940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 15% 17%  7%  8%  9%  6%  7%  6%
+[libx264 @ 0x55fdbd86e940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55fdbd86e940] Weighted P-Frames: Y:13.9% UV:0.0%
+[libx264 @ 0x55fdbd86e940] ref P L0: 80.3% 13.3%  5.2%  0.9%  0.2%
+[libx264 @ 0x55fdbd86e940] ref B L0: 95.3%  4.2%  0.5%
+[libx264 @ 0x55fdbd86e940] ref B L1: 99.0%  1.0%
+[libx264 @ 0x55fdbd86e940] kb/s:361.90
+[aac @ 0x55fdbdda8340] Qavg: 214.948
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_4701 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+8.6%  L0:49.0% L1:49.1% BI: 2.0%
+[libx264 @ 0x55c8ccacc940] 8x8 transform intra:51.7% inter:67.6%
+[libx264 @ 0x55c8ccacc940] coded y,uvDC,uvAC intra: 77.3% 5.3% 0.0% inter: 13.5% 0.9% 0.0%
+[libx264 @ 0x55c8ccacc940] i16 v,h,dc,p: 45% 31% 15%  9%
+[libx264 @ 0x55c8ccacc940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 10% 49% 12%  3%  2%  4%  7%  2% 11%
+[libx264 @ 0x55c8ccacc940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 45% 11%  2%  4%  4%  9%  2%  9%
+[libx264 @ 0x55c8ccacc940] i8c dc,h,v,p: 92%  5%  4%  0%
+[libx264 @ 0x55c8ccacc940] Weighted P-Frames: Y:61.0% UV:0.0%
+[libx264 @ 0x55c8ccacc940] ref P L0: 57.7% 18.1% 14.6%  5.5%  4.2%
+[libx264 @ 0x55c8ccacc940] ref B L0: 93.4%  5.4%  1.3%
+[libx264 @ 0x55c8ccacc940] ref B L1: 96.4%  3.6%
+[libx264 @ 0x55c8ccacc940] kb/s:135.27
+[aac @ 0x55c8cd019900] Qavg: 483.953
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28466_2201 https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4
+DOWNLOAD  exit 0
+4%  L0:51.5% L1:45.7% BI: 2.9%
+[libx264 @ 0x559c43ec7d40] 8x8 transform intra:25.4% inter:82.1%
+[libx264 @ 0x559c43ec7d40] coded y,uvDC,uvAC intra: 35.5% 34.6% 4.3% inter: 7.1% 4.3% 0.0%
+[libx264 @ 0x559c43ec7d40] i16 v,h,dc,p:  4% 79%  2% 16%
+[libx264 @ 0x559c43ec7d40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 10% 36% 13%  4%  6%  7%  9%  6%  8%
+[libx264 @ 0x559c43ec7d40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 20% 13%  5%  8% 11%  5%  8%  5%
+[libx264 @ 0x559c43ec7d40] i8c dc,h,v,p: 62% 28% 10%  1%
+[libx264 @ 0x559c43ec7d40] Weighted P-Frames: Y:10.8% UV:0.0%
+[libx264 @ 0x559c43ec7d40] ref P L0: 52.1% 12.4% 23.5% 10.9%  1.2%
+[libx264 @ 0x559c43ec7d40] ref B L0: 88.7%  7.7%  3.6%
+[libx264 @ 0x559c43ec7d40] ref B L1: 98.8%  1.2%
+[libx264 @ 0x559c43ec7d40] kb/s:195.56
+[aac @ 0x559c442bc340] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM 111-lc-42619_5881 https://archive.org/download/111-lc-42619/111-lc-42619.mp4
+DOWNLOAD  exit 0
+0.4%  L0:42.5% L1:57.0% BI: 0.4%
+[libx264 @ 0x561e8d3da780] 8x8 transform intra:46.8% inter:87.0%
+[libx264 @ 0x561e8d3da780] coded y,uvDC,uvAC intra: 28.8% 20.2% 0.0% inter: 4.4% 4.8% 0.0%
+[libx264 @ 0x561e8d3da780] i16 v,h,dc,p: 33% 34% 12% 21%
+[libx264 @ 0x561e8d3da780] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 24% 28%  3%  4%  3%  4%  3%  4%
+[libx264 @ 0x561e8d3da780] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 31% 14%  5%  6%  4%  7%  4%  5%
+[libx264 @ 0x561e8d3da780] i8c dc,h,v,p: 71% 13% 14%  1%
+[libx264 @ 0x561e8d3da780] Weighted P-Frames: Y:20.0% UV:1.4%
+[libx264 @ 0x561e8d3da780] ref P L0: 57.3% 15.7% 17.3%  8.3%  1.5%
+[libx264 @ 0x561e8d3da780] ref B L0: 85.8% 11.8%  2.5%
+[libx264 @ 0x561e8d3da780] ref B L1: 93.3%  6.7%
+[libx264 @ 0x561e8d3da780] kb/s:571.55
+[aac @ 0x561e8d3d9280] Qavg: 309.984
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_13481 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+.3%  L0:50.0% L1:46.6% BI: 3.4%
+[libx264 @ 0x55dfabc2e940] 8x8 transform intra:28.6% inter:66.8%
+[libx264 @ 0x55dfabc2e940] coded y,uvDC,uvAC intra: 81.8% 6.1% 0.0% inter: 16.3% 0.9% 0.0%
+[libx264 @ 0x55dfabc2e940] i16 v,h,dc,p: 15% 45% 15% 26%
+[libx264 @ 0x55dfabc2e940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 28% 17%  3%  6%  6%  8%  5% 10%
+[libx264 @ 0x55dfabc2e940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 36% 14%  4%  4%  3%  7%  4%  7%
+[libx264 @ 0x55dfabc2e940] i8c dc,h,v,p: 95%  1%  3%  0%
+[libx264 @ 0x55dfabc2e940] Weighted P-Frames: Y:73.3% UV:0.0%
+[libx264 @ 0x55dfabc2e940] ref P L0: 64.0% 16.1% 11.7%  5.6%  2.6%
+[libx264 @ 0x55dfabc2e940] ref B L0: 91.2%  6.5%  2.3%
+[libx264 @ 0x55dfabc2e940] ref B L1: 94.2%  5.8%
+[libx264 @ 0x55dfabc2e940] kb/s:176.68
+[aac @ 0x55dfac17b900] Qavg: 1087.141
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569795_16261 https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4
+DOWNLOAD  exit 0
+.5%  L0:48.2% L1:36.2% BI:15.6%
+[libx264 @ 0x56341faeb580] 8x8 transform intra:29.0% inter:44.1%
+[libx264 @ 0x56341faeb580] coded y,uvDC,uvAC intra: 76.4% 24.2% 1.5% inter: 20.0% 3.8% 0.1%
+[libx264 @ 0x56341faeb580] i16 v,h,dc,p: 22% 23% 25% 29%
+[libx264 @ 0x56341faeb580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 15% 25%  7%  7%  6% 10%  6%  8%
+[libx264 @ 0x56341faeb580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 15% 18%  7%  8%  7% 10%  5%  8%
+[libx264 @ 0x56341faeb580] i8c dc,h,v,p: 80% 10% 10%  0%
+[libx264 @ 0x56341faeb580] Weighted P-Frames: Y:7.0% UV:0.0%
+[libx264 @ 0x56341faeb580] ref P L0: 69.4% 18.1%  9.5%  2.8%  0.2%
+[libx264 @ 0x56341faeb580] ref B L0: 94.9%  4.7%  0.5%
+[libx264 @ 0x56341faeb580] ref B L1: 99.0%  1.0%
+[libx264 @ 0x56341faeb580] kb/s:384.57
+[aac @ 0x56341fb7e880] Qavg: 1776.568
+
+FILES ['video.mp4']
+=== ITEM OccupationSoldier_2241 https://archive.org/download/OccupationSoldier/OccupationSoldier.mp4
+DOWNLOAD  exit 0
+4%  L0:52.9% L1:43.9% BI: 3.2%
+[libx264 @ 0x556b71ff5a40] 8x8 transform intra:62.8% inter:89.2%
+[libx264 @ 0x556b71ff5a40] coded y,uvDC,uvAC intra: 38.7% 0.0% 0.0% inter: 11.3% 0.0% 0.0%
+[libx264 @ 0x556b71ff5a40] i16 v,h,dc,p: 31% 27%  8% 34%
+[libx264 @ 0x556b71ff5a40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 22% 19%  4%  3%  4%  4%  5%  4%
+[libx264 @ 0x556b71ff5a40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 23% 11%  4%  6%  6%  6%  5%  3%
+[libx264 @ 0x556b71ff5a40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x556b71ff5a40] Weighted P-Frames: Y:21.9% UV:0.0%
+[libx264 @ 0x556b71ff5a40] ref P L0: 72.7%  9.9% 13.4%  3.2%  0.8%
+[libx264 @ 0x556b71ff5a40] ref B L0: 91.0%  7.0%  1.9%
+[libx264 @ 0x556b71ff5a40] ref B L1: 96.8%  3.2%
+[libx264 @ 0x556b71ff5a40] kb/s:468.41
+[aac @ 0x556b72890340] Qavg: 1102.045
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_68514_10675 https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4
+DOWNLOAD  exit 0
+.6%  L0:48.0% L1:49.5% BI: 2.5%
+[libx264 @ 0x55c662de0900] 8x8 transform intra:23.2% inter:49.3%
+[libx264 @ 0x55c662de0900] coded y,uvDC,uvAC intra: 75.7% 5.7% 0.0% inter: 12.1% 3.2% 0.0%
+[libx264 @ 0x55c662de0900] i16 v,h,dc,p: 18% 40% 14% 27%
+[libx264 @ 0x55c662de0900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 38% 19%  5%  4%  3%  5%  2% 11%
+[libx264 @ 0x55c662de0900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 25% 14%  5%  4%  4%  5%  4%  8%
+[libx264 @ 0x55c662de0900] i8c dc,h,v,p: 88%  7%  6%  0%
+[libx264 @ 0x55c662de0900] Weighted P-Frames: Y:5.3% UV:0.0%
+[libx264 @ 0x55c662de0900] ref P L0: 75.5% 12.8%  8.3%  3.3%  0.1%
+[libx264 @ 0x55c662de0900] ref B L0: 90.6%  7.7%  1.7%
+[libx264 @ 0x55c662de0900] ref B L1: 96.5%  3.5%
+[libx264 @ 0x55c662de0900] kb/s:174.36
+[aac @ 0x55c662e737c0] Qavg: 32793.992
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_2944 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+6.1%  L0:40.4% L1:50.9% BI: 8.7%
+[libx264 @ 0x56401623c940] 8x8 transform intra:23.6% inter:43.8%
+[libx264 @ 0x56401623c940] coded y,uvDC,uvAC intra: 67.2% 0.0% 0.0% inter: 15.0% 0.0% 0.0%
+[libx264 @ 0x56401623c940] i16 v,h,dc,p: 33% 22% 17% 28%
+[libx264 @ 0x56401623c940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 14% 33%  4%  4%  5%  3%  4%  3%
+[libx264 @ 0x56401623c940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 43% 14% 16%  4%  4%  6%  4%  5%  3%
+[libx264 @ 0x56401623c940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x56401623c940] Weighted P-Frames: Y:4.7% UV:0.0%
+[libx264 @ 0x56401623c940] ref P L0: 77.7% 12.9%  6.9%  2.4%  0.1%
+[libx264 @ 0x56401623c940] ref B L0: 94.7%  4.2%  1.1%
+[libx264 @ 0x56401623c940] ref B L1: 98.0%  2.0%
+[libx264 @ 0x56401623c940] kb/s:238.45
+[aac @ 0x564016776340] Qavg: 292.324
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49495_4921 https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4
+DOWNLOAD  exit 0
+4%  L0:55.9% L1:40.9% BI: 3.2%
+[libx264 @ 0x55fd8fc2af40] 8x8 transform intra:30.8% inter:55.7%
+[libx264 @ 0x55fd8fc2af40] coded y,uvDC,uvAC intra: 77.0% 11.6% 0.0% inter: 17.3% 2.6% 0.0%
+[libx264 @ 0x55fd8fc2af40] i16 v,h,dc,p: 23% 29% 25% 23%
+[libx264 @ 0x55fd8fc2af40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 26% 31%  6%  4%  3%  6%  4%  8%
+[libx264 @ 0x55fd8fc2af40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 26% 21%  6%  6%  4%  7%  4%  6%
+[libx264 @ 0x55fd8fc2af40] i8c dc,h,v,p: 88%  6%  6%  0%
+[libx264 @ 0x55fd8fc2af40] Weighted P-Frames: Y:33.3% UV:2.9%
+[libx264 @ 0x55fd8fc2af40] ref P L0: 59.8% 14.3% 17.6%  6.8%  1.5%
+[libx264 @ 0x55fd8fc2af40] ref B L0: 93.5%  5.3%  1.2%
+[libx264 @ 0x55fd8fc2af40] ref B L1: 97.4%  2.6%
+[libx264 @ 0x55fd8fc2af40] kb/s:237.73
+[aac @ 0x55fd8fc369c0] Qavg: 1494.532
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30139_14708 https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4
+DOWNLOAD  exit 0
+.2%  L0:52.8% L1:40.3% BI: 6.9%
+[libx264 @ 0x55a0bab15c80] 8x8 transform intra:42.5% inter:58.5%
+[libx264 @ 0x55a0bab15c80] coded y,uvDC,uvAC intra: 81.6% 9.8% 0.2% inter: 13.4% 0.6% 0.0%
+[libx264 @ 0x55a0bab15c80] i16 v,h,dc,p: 25% 20% 16% 39%
+[libx264 @ 0x55a0bab15c80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 15% 20%  7%  9%  7% 10%  8% 12%
+[libx264 @ 0x55a0bab15c80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 17% 22%  7%  8%  7%  8%  6%  8%
+[libx264 @ 0x55a0bab15c80] i8c dc,h,v,p: 89%  5%  6%  0%
+[libx264 @ 0x55a0bab15c80] Weighted P-Frames: Y:2.2% UV:0.0%
+[libx264 @ 0x55a0bab15c80] ref P L0: 67.1% 18.5% 10.7%  3.7%  0.1%
+[libx264 @ 0x55a0bab15c80] ref B L0: 88.9%  8.8%  2.3%
+[libx264 @ 0x55a0bab15c80] ref B L1: 99.3%  0.7%
+[libx264 @ 0x55a0bab15c80] kb/s:402.09
+[aac @ 0x55a0baba8ec0] Qavg: 11781.381
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_3080 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+5.3%  L0:45.4% L1:52.4% BI: 2.2%
+[libx264 @ 0x55aa6d04d940] 8x8 transform intra:26.3% inter:66.0%
+[libx264 @ 0x55aa6d04d940] coded y,uvDC,uvAC intra: 90.2% 5.4% 0.0% inter: 14.2% 1.1% 0.0%
+[libx264 @ 0x55aa6d04d940] i16 v,h,dc,p: 39% 19% 16% 26%
+[libx264 @ 0x55aa6d04d940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  6% 30% 15%  4%  7%  5% 15%  4% 14%
+[libx264 @ 0x55aa6d04d940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11% 25%  9%  8% 10%  7% 14%  5% 12%
+[libx264 @ 0x55aa6d04d940] i8c dc,h,v,p: 96%  2%  2%  0%
+[libx264 @ 0x55aa6d04d940] Weighted P-Frames: Y:45.3% UV:0.0%
+[libx264 @ 0x55aa6d04d940] ref P L0: 59.1% 18.4% 15.2%  5.4%  1.9%
+[libx264 @ 0x55aa6d04d940] ref B L0: 95.0%  4.2%  0.8%
+[libx264 @ 0x55aa6d04d940] ref B L1: 95.7%  4.3%
+[libx264 @ 0x55aa6d04d940] kb/s:165.04
+[aac @ 0x55aa6d59a900] Qavg: 900.190
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30140_7561 https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4
+DOWNLOAD  exit 0
+ skip:75.8%  L0:48.2% L1:51.2% BI: 0.7%
+[libx264 @ 0x5646e3d0ea80] 8x8 transform intra:52.2% inter:64.2%
+[libx264 @ 0x5646e3d0ea80] coded y,uvDC,uvAC intra: 48.7% 23.4% 0.1% inter: 8.3% 3.4% 0.0%
+[libx264 @ 0x5646e3d0ea80] i16 v,h,dc,p: 35% 16%  7% 42%
+[libx264 @ 0x5646e3d0ea80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 20% 27%  6%  6%  7%  8%  6%  9%
+[libx264 @ 0x5646e3d0ea80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 14% 19%  6%  9%  7%  8%  7%  7%
+[libx264 @ 0x5646e3d0ea80] i8c dc,h,v,p: 78% 12%  9%  0%
+[libx264 @ 0x5646e3d0ea80] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x5646e3d0ea80] ref P L0: 68.1% 14.5% 11.6%  5.9%
+[libx264 @ 0x5646e3d0ea80] ref B L0: 83.0% 10.7%  6.3%
+[libx264 @ 0x5646e3d0ea80] ref B L1: 96.8%  3.2%
+[libx264 @ 0x5646e3d0ea80] kb/s:206.76
+[aac @ 0x5646e3d20840] Qavg: 587.819
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_3553 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+9.0%  L0:56.4% L1:40.7% BI: 2.9%
+[libx264 @ 0x5555c27f6940] 8x8 transform intra:26.1% inter:60.1%
+[libx264 @ 0x5555c27f6940] coded y,uvDC,uvAC intra: 36.0% 0.0% 0.0% inter: 9.7% 0.0% 0.0%
+[libx264 @ 0x5555c27f6940] i16 v,h,dc,p: 66% 21%  6%  8%
+[libx264 @ 0x5555c27f6940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 56%  9% 30%  1%  1%  1%  1%  1%  1%
+[libx264 @ 0x5555c27f6940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 39% 21% 20%  4%  4%  4%  3%  3%  2%
+[libx264 @ 0x5555c27f6940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5555c27f6940] Weighted P-Frames: Y:12.4% UV:0.0%
+[libx264 @ 0x5555c27f6940] ref P L0: 53.7%  9.3% 26.5%  9.5%  1.0%
+[libx264 @ 0x5555c27f6940] ref B L0: 88.2%  7.3%  4.4%
+[libx264 @ 0x5555c27f6940] ref B L1: 97.0%  3.0%
+[libx264 @ 0x5555c27f6940] kb/s:147.37
+[aac @ 0x5555c2d30340] Qavg: 223.475
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569795_8761 https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4
+DOWNLOAD  exit 0
+.8%  L0:55.5% L1:34.9% BI: 9.6%
+[libx264 @ 0x55ea04fc4580] 8x8 transform intra:33.9% inter:50.5%
+[libx264 @ 0x55ea04fc4580] coded y,uvDC,uvAC intra: 75.1% 24.3% 0.6% inter: 26.4% 2.7% 0.0%
+[libx264 @ 0x55ea04fc4580] i16 v,h,dc,p: 51% 21% 11% 17%
+[libx264 @ 0x55ea04fc4580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 24% 21%  4%  5%  5%  7%  5%  8%
+[libx264 @ 0x55ea04fc4580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 21% 15%  5%  6%  6%  7%  5%  7%
+[libx264 @ 0x55ea04fc4580] i8c dc,h,v,p: 78% 12% 10%  0%
+[libx264 @ 0x55ea04fc4580] Weighted P-Frames: Y:34.2% UV:0.0%
+[libx264 @ 0x55ea04fc4580] ref P L0: 63.3% 15.3% 15.2%  4.6%  1.6%
+[libx264 @ 0x55ea04fc4580] ref B L0: 88.8% 10.2%  1.0%
+[libx264 @ 0x55ea04fc4580] ref B L1: 98.1%  1.9%
+[libx264 @ 0x55ea04fc4580] kb/s:375.76
+[aac @ 0x55ea05057880] Qavg: 947.910
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_13661 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+8.0%  L0:49.2% L1:48.3% BI: 2.4%
+[libx264 @ 0x559745b36940] 8x8 transform intra:27.8% inter:66.7%
+[libx264 @ 0x559745b36940] coded y,uvDC,uvAC intra: 76.8% 5.0% 0.0% inter: 15.1% 0.9% 0.0%
+[libx264 @ 0x559745b36940] i16 v,h,dc,p: 24% 41% 12% 23%
+[libx264 @ 0x559745b36940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 40% 16%  2%  3%  3%  5%  3%  7%
+[libx264 @ 0x559745b36940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 37% 14%  3%  4%  3%  7%  3%  7%
+[libx264 @ 0x559745b36940] i8c dc,h,v,p: 97%  2%  2%  0%
+[libx264 @ 0x559745b36940] Weighted P-Frames: Y:46.5% UV:0.0%
+[libx264 @ 0x559745b36940] ref P L0: 59.5% 21.0% 12.6%  5.2%  1.8%
+[libx264 @ 0x559745b36940] ref B L0: 90.5%  7.1%  2.4%
+[libx264 @ 0x559745b36940] ref B L1: 94.8%  5.2%
+[libx264 @ 0x559745b36940] kb/s:160.47
+[aac @ 0x559746083900] Qavg: 952.690
+
+FILES ['video.mp4']
+=== ITEM LC-44802_240 https://archive.org/download/LC-44802/LC-44802.mp4
+DOWNLOAD  exit 0
+6.0%  L0:54.1% L1:45.1% BI: 0.8%
+[libx264 @ 0x55dd5162ec00] 8x8 transform intra:44.2% inter:92.2%
+[libx264 @ 0x55dd5162ec00] coded y,uvDC,uvAC intra: 18.1% 0.0% 0.0% inter: 8.4% 0.0% 0.0%
+[libx264 @ 0x55dd5162ec00] i16 v,h,dc,p:  9% 60%  8% 22%
+[libx264 @ 0x55dd5162ec00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 43% 28%  1%  2%  2%  3%  1%  2%
+[libx264 @ 0x55dd5162ec00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 35% 13%  2%  7%  5%  8%  4%  3%
+[libx264 @ 0x55dd5162ec00] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55dd5162ec00] Weighted P-Frames: Y:13.0% UV:0.0%
+[libx264 @ 0x55dd5162ec00] ref P L0: 55.2%  7.2% 27.4%  9.2%  1.0%
+[libx264 @ 0x55dd5162ec00] ref B L0: 81.0% 11.7%  7.4%
+[libx264 @ 0x55dd5162ec00] ref B L1: 95.6%  4.4%
+[libx264 @ 0x55dd5162ec00] kb/s:336.57
+[aac @ 0x55dd51ede700] Qavg: 415.101
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_68514_10601 https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4
+DOWNLOAD  exit 0
+9%  L0:44.5% L1:54.4% BI: 1.1%
+[libx264 @ 0x562827808900] 8x8 transform intra:44.4% inter:59.8%
+[libx264 @ 0x562827808900] coded y,uvDC,uvAC intra: 75.6% 3.8% 0.0% inter: 12.4% 1.5% 0.0%
+[libx264 @ 0x562827808900] i16 v,h,dc,p: 48% 24%  9% 19%
+[libx264 @ 0x562827808900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 34% 17%  3%  6%  5%  8%  4%  9%
+[libx264 @ 0x562827808900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 31% 11%  6%  6%  6%  6%  6%  9%
+[libx264 @ 0x562827808900] i8c dc,h,v,p: 92%  4%  4%  0%
+[libx264 @ 0x562827808900] Weighted P-Frames: Y:11.1% UV:1.0%
+[libx264 @ 0x562827808900] ref P L0: 71.3% 13.6% 10.5%  4.0%  0.6%
+[libx264 @ 0x562827808900] ref B L0: 85.7% 11.9%  2.3%
+[libx264 @ 0x562827808900] ref B L1: 95.5%  4.5%
+[libx264 @ 0x562827808900] kb/s:137.70
+[aac @ 0x56282789b7c0] Qavg: 20936.805
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_38308 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+.5%  L0:48.2% L1:43.6% BI: 8.3%
+[libx264 @ 0x559fb1ae1940] 8x8 transform intra:42.0% inter:65.0%
+[libx264 @ 0x559fb1ae1940] coded y,uvDC,uvAC intra: 45.5% 0.0% 0.0% inter: 11.0% 0.0% 0.0%
+[libx264 @ 0x559fb1ae1940] i16 v,h,dc,p: 42% 13% 15% 30%
+[libx264 @ 0x559fb1ae1940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 12% 39%  4%  3%  3%  3%  4%  5%
+[libx264 @ 0x559fb1ae1940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 24% 14%  6%  6%  7%  8%  5%  7%
+[libx264 @ 0x559fb1ae1940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x559fb1ae1940] Weighted P-Frames: Y:32.0% UV:0.0%
+[libx264 @ 0x559fb1ae1940] ref P L0: 58.1% 15.9% 17.6%  7.1%  1.3%
+[libx264 @ 0x559fb1ae1940] ref B L0: 90.6%  6.9%  2.5%
+[libx264 @ 0x559fb1ae1940] ref B L1: 96.8%  3.2%
+[libx264 @ 0x559fb1ae1940] kb/s:164.21
+[aac @ 0x559fb202e900] Qavg: 258.854
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_737 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+.5%  L0:43.2% L1:24.9% BI:31.8%
+[libx264 @ 0x5564fd719c40] 8x8 transform intra:40.9% inter:40.1%
+[libx264 @ 0x5564fd719c40] coded y,uvDC,uvAC intra: 84.1% 1.0% 0.8% inter: 37.2% 0.0% 0.0%
+[libx264 @ 0x5564fd719c40] i16 v,h,dc,p: 11% 37%  2% 50%
+[libx264 @ 0x5564fd719c40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 20% 13%  7%  7%  3%  8%  7% 14%
+[libx264 @ 0x5564fd719c40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 18% 11%  6%  7%  6%  8%  7% 11%
+[libx264 @ 0x5564fd719c40] i8c dc,h,v,p: 99%  0%  0%  0%
+[libx264 @ 0x5564fd719c40] Weighted P-Frames: Y:50.0% UV:0.0%
+[libx264 @ 0x5564fd719c40] ref P L0: 58.2% 22.9% 14.0%  3.3%  1.5%
+[libx264 @ 0x5564fd719c40] ref B L0: 92.7%  6.4%  0.9%
+[libx264 @ 0x5564fd719c40] ref B L1: 99.4%  0.6%
+[libx264 @ 0x5564fd719c40] kb/s:680.35
+[aac @ 0x5564fd72ba40] Qavg: 1149.960
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_21164 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+.4%  L0:43.9% L1:52.1% BI: 4.0%
+[libx264 @ 0x55f60327a940] 8x8 transform intra:51.9% inter:66.8%
+[libx264 @ 0x55f60327a940] coded y,uvDC,uvAC intra: 48.0% 0.0% 0.0% inter: 12.2% 0.0% 0.0%
+[libx264 @ 0x55f60327a940] i16 v,h,dc,p: 41% 19% 20% 20%
+[libx264 @ 0x55f60327a940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 13% 31%  6%  4%  4%  4%  5%  6%
+[libx264 @ 0x55f60327a940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 35% 13% 22%  6%  6%  6%  4%  4%  4%
+[libx264 @ 0x55f60327a940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55f60327a940] Weighted P-Frames: Y:21.2% UV:0.0%
+[libx264 @ 0x55f60327a940] ref P L0: 63.2% 14.6% 17.1%  4.4%  0.6%
+[libx264 @ 0x55f60327a940] ref B L0: 94.2%  5.0%  0.8%
+[libx264 @ 0x55f60327a940] ref B L1: 97.1%  2.9%
+[libx264 @ 0x55f60327a940] kb/s:180.04
+[aac @ 0x55f6037b4340] Qavg: 214.422
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_27440 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+7%  L0:51.1% L1:39.8% BI: 9.1%
+[libx264 @ 0x559c7ac29940] 8x8 transform intra:35.3% inter:48.1%
+[libx264 @ 0x559c7ac29940] coded y,uvDC,uvAC intra: 50.9% 0.4% 0.0% inter: 20.2% 0.0% 0.0%
+[libx264 @ 0x559c7ac29940] i16 v,h,dc,p: 37% 20% 20% 23%
+[libx264 @ 0x559c7ac29940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 19% 33%  2%  2%  3%  3%  2%  3%
+[libx264 @ 0x559c7ac29940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 18% 19%  5%  6%  6%  7%  5%  5%
+[libx264 @ 0x559c7ac29940] i8c dc,h,v,p: 99%  0%  1%  0%
+[libx264 @ 0x559c7ac29940] Weighted P-Frames: Y:49.2% UV:1.6%
+[libx264 @ 0x559c7ac29940] ref P L0: 56.3% 20.0% 14.6%  6.6%  2.5%
+[libx264 @ 0x559c7ac29940] ref B L0: 93.4%  5.6%  1.1%
+[libx264 @ 0x559c7ac29940] ref B L1: 97.4%  2.6%
+[libx264 @ 0x559c7ac29940] kb/s:305.94
+[aac @ 0x559c7b176900] Qavg: 42784.051
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_68514_2860 https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4
+DOWNLOAD  exit 0
+.3%  L0:49.8% L1:40.5% BI: 9.7%
+[libx264 @ 0x562cc40a2900] 8x8 transform intra:33.6% inter:43.4%
+[libx264 @ 0x562cc40a2900] coded y,uvDC,uvAC intra: 80.8% 5.6% 0.0% inter: 21.6% 1.7% 0.0%
+[libx264 @ 0x562cc40a2900] i16 v,h,dc,p: 44% 18% 25% 14%
+[libx264 @ 0x562cc40a2900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 15% 19%  8%  7%  8%  6%  9%  8%
+[libx264 @ 0x562cc40a2900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 20% 15%  7%  6%  7%  6%  7%  7%
+[libx264 @ 0x562cc40a2900] i8c dc,h,v,p: 93%  3%  4%  0%
+[libx264 @ 0x562cc40a2900] Weighted P-Frames: Y:6.7% UV:0.0%
+[libx264 @ 0x562cc40a2900] ref P L0: 63.7% 12.6% 18.1%  5.1%  0.5%
+[libx264 @ 0x562cc40a2900] ref B L0: 91.7%  6.3%  1.9%
+[libx264 @ 0x562cc40a2900] ref B L1: 96.7%  3.3%
+[libx264 @ 0x562cc40a2900] kb/s:369.32
+[aac @ 0x562cc41357c0] Qavg: 19199.469
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30140_12884 https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4
+DOWNLOAD  exit 0
+78.0%  L0:46.9% L1:52.7% BI: 0.4%
+[libx264 @ 0x55803c6e0a80] 8x8 transform intra:44.2% inter:74.2%
+[libx264 @ 0x55803c6e0a80] coded y,uvDC,uvAC intra: 77.7% 30.6% 0.6% inter: 4.7% 3.5% 0.0%
+[libx264 @ 0x55803c6e0a80] i16 v,h,dc,p: 46% 16%  5% 33%
+[libx264 @ 0x55803c6e0a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 18% 16%  5%  8%  7%  6%  8%  8%
+[libx264 @ 0x55803c6e0a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 23% 10%  4%  7%  6%  6%  5%  6%
+[libx264 @ 0x55803c6e0a80] i8c dc,h,v,p: 70% 16% 14%  0%
+[libx264 @ 0x55803c6e0a80] Weighted P-Frames: Y:4.7% UV:0.0%
+[libx264 @ 0x55803c6e0a80] ref P L0: 69.1% 11.8% 13.5%  5.4%  0.3%
+[libx264 @ 0x55803c6e0a80] ref B L0: 85.5% 10.8%  3.7%
+[libx264 @ 0x55803c6e0a80] ref B L1: 97.6%  2.4%
+[libx264 @ 0x55803c6e0a80] kb/s:142.14
+[aac @ 0x55803c6f2840] Qavg: 209.508
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28466_4261 https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:48.5% L1:48.4% BI: 3.0%
+[libx264 @ 0x559f786e1d40] 8x8 transform intra:42.4% inter:76.3%
+[libx264 @ 0x559f786e1d40] coded y,uvDC,uvAC intra: 57.2% 54.1% 13.4% inter: 9.7% 5.3% 0.1%
+[libx264 @ 0x559f786e1d40] i16 v,h,dc,p: 13% 76%  1% 10%
+[libx264 @ 0x559f786e1d40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 27%  9%  4%  6%  7%  8%  5% 10%
+[libx264 @ 0x559f786e1d40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 27%  7%  4%  6%  6%  5%  5%  5%
+[libx264 @ 0x559f786e1d40] i8c dc,h,v,p: 49% 32% 18%  1%
+[libx264 @ 0x559f786e1d40] Weighted P-Frames: Y:47.1% UV:0.0%
+[libx264 @ 0x559f786e1d40] ref P L0: 48.0% 24.8% 16.2%  7.0%  4.1%
+[libx264 @ 0x559f786e1d40] ref B L0: 92.8%  4.8%  2.4%
+[libx264 @ 0x559f786e1d40] ref B L1: 99.2%  0.8%
+[libx264 @ 0x559f786e1d40] kb/s:211.01
+[aac @ 0x559f78ad6340] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_10114 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+3.2%  L0:47.4% L1:34.1% BI:18.6%
+[libx264 @ 0x55ae02f7dc40] 8x8 transform intra:24.6% inter:52.1%
+[libx264 @ 0x55ae02f7dc40] coded y,uvDC,uvAC intra: 79.9% 1.2% 0.0% inter: 26.3% 0.1% 0.0%
+[libx264 @ 0x55ae02f7dc40] i16 v,h,dc,p: 34% 29%  5% 32%
+[libx264 @ 0x55ae02f7dc40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 27% 14%  5%  5%  5%  8%  5% 11%
+[libx264 @ 0x55ae02f7dc40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 26% 11%  5%  7%  6%  8%  5%  9%
+[libx264 @ 0x55ae02f7dc40] i8c dc,h,v,p: 99%  1%  1%  0%
+[libx264 @ 0x55ae02f7dc40] Weighted P-Frames: Y:57.6% UV:0.0%
+[libx264 @ 0x55ae02f7dc40] ref P L0: 52.1% 23.4% 16.0%  5.3%  3.2%
+[libx264 @ 0x55ae02f7dc40] ref B L0: 87.6% 11.1%  1.4%
+[libx264 @ 0x55ae02f7dc40] ref B L1: 98.2%  1.8%
+[libx264 @ 0x55ae02f7dc40] kb/s:403.54
+[aac @ 0x55ae02f8fa40] Qavg: 873.205
+
+FILES ['video.mp4']
+=== ITEM OccupationSoldier_4000 https://archive.org/download/OccupationSoldier/OccupationSoldier.mp4
+DOWNLOAD  exit 0
+2.8%  L0:55.9% L1:38.1% BI: 6.0%
+[libx264 @ 0x55a07d305a40] 8x8 transform intra:66.7% inter:80.8%
+[libx264 @ 0x55a07d305a40] coded y,uvDC,uvAC intra: 50.7% 0.0% 0.0% inter: 16.2% 0.0% 0.0%
+[libx264 @ 0x55a07d305a40] i16 v,h,dc,p: 17% 31%  5% 47%
+[libx264 @ 0x55a07d305a40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 25% 17%  4%  5%  5%  7%  6%  7%
+[libx264 @ 0x55a07d305a40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 22% 11%  4%  8%  8%  8%  6%  4%
+[libx264 @ 0x55a07d305a40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55a07d305a40] Weighted P-Frames: Y:3.0% UV:0.0%
+[libx264 @ 0x55a07d305a40] ref P L0: 79.0% 11.5%  7.4%  2.1%  0.1%
+[libx264 @ 0x55a07d305a40] ref B L0: 93.9%  5.2%  0.9%
+[libx264 @ 0x55a07d305a40] ref B L1: 99.1%  0.9%
+[libx264 @ 0x55a07d305a40] kb/s:701.29
+[aac @ 0x55a07dba0340] Qavg: 500.115
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_24821 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+4.2%  L0:53.8% L1:43.3% BI: 2.9%
+[libx264 @ 0x55efb8eec940] 8x8 transform intra:28.3% inter:61.7%
+[libx264 @ 0x55efb8eec940] coded y,uvDC,uvAC intra: 85.1% 4.8% 0.0% inter: 17.1% 1.6% 0.0%
+[libx264 @ 0x55efb8eec940] i16 v,h,dc,p: 22% 28% 27% 23%
+[libx264 @ 0x55efb8eec940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  4% 34% 22%  4%  5%  3% 10%  3% 15%
+[libx264 @ 0x55efb8eec940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 29% 17%  5%  6%  4%  9%  3%  9%
+[libx264 @ 0x55efb8eec940] i8c dc,h,v,p: 95%  3%  2%  0%
+[libx264 @ 0x55efb8eec940] Weighted P-Frames: Y:52.6% UV:3.5%
+[libx264 @ 0x55efb8eec940] ref P L0: 62.7% 18.4% 11.5%  4.2%  3.2%
+[libx264 @ 0x55efb8eec940] ref B L0: 92.2%  6.4%  1.5%
+[libx264 @ 0x55efb8eec940] ref B L1: 97.6%  2.4%
+[libx264 @ 0x55efb8eec940] kb/s:191.21
+[aac @ 0x55efb9439900] Qavg: 239.415
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_3440 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+skip:64.1%  L0:43.3% L1:51.8% BI: 4.9%
+[libx264 @ 0x557c3b88b940] 8x8 transform intra:44.7% inter:48.1%
+[libx264 @ 0x557c3b88b940] coded y,uvDC,uvAC intra: 49.4% 0.0% 0.0% inter: 12.2% 0.0% 0.0%
+[libx264 @ 0x557c3b88b940] i16 v,h,dc,p: 32% 14% 11% 42%
+[libx264 @ 0x557c3b88b940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 12% 39%  6%  4%  5%  3%  5%  3%
+[libx264 @ 0x557c3b88b940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 37% 10% 14%  9%  6%  8%  5%  7%  5%
+[libx264 @ 0x557c3b88b940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x557c3b88b940] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x557c3b88b940] ref P L0: 78.2% 12.9%  6.6%  2.2%
+[libx264 @ 0x557c3b88b940] ref B L0: 93.0%  5.5%  1.5%
+[libx264 @ 0x557c3b88b940] ref B L1: 97.0%  3.0%
+[libx264 @ 0x557c3b88b940] kb/s:180.10
+[aac @ 0x557c3bdc5340] Qavg: 217.969
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28466_375 https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:56.4% L1:42.8% BI: 0.8%
+[libx264 @ 0x560e133d7d40] 8x8 transform intra:36.9% inter:81.8%
+[libx264 @ 0x560e133d7d40] coded y,uvDC,uvAC intra: 40.5% 51.2% 10.5% inter: 5.8% 3.9% 0.0%
+[libx264 @ 0x560e133d7d40] i16 v,h,dc,p: 14% 63%  1% 22%
+[libx264 @ 0x560e133d7d40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 29% 14%  6%  4%  5%  6%  6%  7%
+[libx264 @ 0x560e133d7d40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 40% 26%  6%  4%  5%  5%  5%  5%  4%
+[libx264 @ 0x560e133d7d40] i8c dc,h,v,p: 58% 25% 17%  1%
+[libx264 @ 0x560e133d7d40] Weighted P-Frames: Y:21.5% UV:1.9%
+[libx264 @ 0x560e133d7d40] ref P L0: 43.6% 24.1% 18.0% 12.1%  2.3%
+[libx264 @ 0x560e133d7d40] ref B L0: 85.2% 10.2%  4.6%
+[libx264 @ 0x560e133d7d40] ref B L1: 97.2%  2.8%
+[libx264 @ 0x560e133d7d40] kb/s:148.93
+[aac @ 0x560e137cc340] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569795_14465 https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4
+DOWNLOAD  exit 0
+0%  L0:54.5% L1:33.1% BI:12.5%
+[libx264 @ 0x56327b9fc580] 8x8 transform intra:19.5% inter:31.6%
+[libx264 @ 0x56327b9fc580] coded y,uvDC,uvAC intra: 73.8% 14.8% 1.3% inter: 23.8% 3.9% 0.1%
+[libx264 @ 0x56327b9fc580] i16 v,h,dc,p: 44% 32% 13% 11%
+[libx264 @ 0x56327b9fc580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 15% 27%  5%  6%  7%  6%  6%  6%
+[libx264 @ 0x56327b9fc580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 12% 18%  7%  8%  9%  7%  8%  6%
+[libx264 @ 0x56327b9fc580] i8c dc,h,v,p: 85%  8%  7%  0%
+[libx264 @ 0x56327b9fc580] Weighted P-Frames: Y:16.4% UV:0.0%
+[libx264 @ 0x56327b9fc580] ref P L0: 62.3% 10.8% 18.5%  7.6%  0.7%
+[libx264 @ 0x56327b9fc580] ref B L0: 88.8%  8.8%  2.4%
+[libx264 @ 0x56327b9fc580] ref B L1: 98.3%  1.7%
+[libx264 @ 0x56327b9fc580] kb/s:526.53
+[aac @ 0x56327ba8f880] Qavg: 1201.590
+
+FILES ['video.mp4']
+=== ITEM 111-lc-42619_4141 https://archive.org/download/111-lc-42619/111-lc-42619.mp4
+DOWNLOAD  exit 0
+2.4%  L0:43.6% L1:55.1% BI: 1.3%
+[libx264 @ 0x55d34dfef680] 8x8 transform intra:50.1% inter:93.2%
+[libx264 @ 0x55d34dfef680] coded y,uvDC,uvAC intra: 22.0% 34.7% 0.1% inter: 4.1% 7.5% 0.0%
+[libx264 @ 0x55d34dfef680] i16 v,h,dc,p: 35% 34% 14% 17%
+[libx264 @ 0x55d34dfef680] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 20% 38%  3%  2%  3%  3%  3%  3%
+[libx264 @ 0x55d34dfef680] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 23% 19%  5%  6%  5%  6%  5%  4%
+[libx264 @ 0x55d34dfef680] i8c dc,h,v,p: 59% 20% 20%  1%
+[libx264 @ 0x55d34dfef680] Weighted P-Frames: Y:17.9% UV:0.0%
+[libx264 @ 0x55d34dfef680] ref P L0: 59.0% 12.4% 18.2%  8.7%  1.7%
+[libx264 @ 0x55d34dfef680] ref B L0: 86.6% 10.9%  2.5%
+[libx264 @ 0x55d34dfef680] ref B L1: 94.4%  5.6%
+[libx264 @ 0x55d34dfef680] kb/s:599.44
+[aac @ 0x55d34e3d7fc0] Qavg: 305.338
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_21161 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+0.5%  L0:53.2% L1:45.1% BI: 1.8%
+[libx264 @ 0x5649252a2940] 8x8 transform intra:46.7% inter:66.2%
+[libx264 @ 0x5649252a2940] coded y,uvDC,uvAC intra: 81.7% 7.0% 0.0% inter: 16.9% 1.9% 0.0%
+[libx264 @ 0x5649252a2940] i16 v,h,dc,p: 31% 22% 12% 35%
+[libx264 @ 0x5649252a2940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  5% 30% 22%  5%  7%  5% 10%  3% 12%
+[libx264 @ 0x5649252a2940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11% 36% 21%  4%  6%  3%  9%  2%  9%
+[libx264 @ 0x5649252a2940] i8c dc,h,v,p: 90%  5%  5%  0%
+[libx264 @ 0x5649252a2940] Weighted P-Frames: Y:32.9% UV:2.7%
+[libx264 @ 0x5649252a2940] ref P L0: 62.5% 14.2% 15.9%  6.0%  1.5%
+[libx264 @ 0x5649252a2940] ref B L0: 92.7%  5.6%  1.7%
+[libx264 @ 0x5649252a2940] ref B L1: 97.2%  2.8%
+[libx264 @ 0x5649252a2940] kb/s:186.72
+[aac @ 0x5649257ef900] Qavg: 251.247
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_3060 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+8.5%  L0:43.9% L1:48.4% BI: 7.8%
+[libx264 @ 0x564467ede940] 8x8 transform intra:29.2% inter:40.9%
+[libx264 @ 0x564467ede940] coded y,uvDC,uvAC intra: 75.1% 0.0% 0.0% inter: 14.1% 0.0% 0.0%
+[libx264 @ 0x564467ede940] i16 v,h,dc,p: 31% 18% 17% 34%
+[libx264 @ 0x564467ede940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 10% 26%  5%  8% 10%  6%  7%  6%
+[libx264 @ 0x564467ede940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 42%  9% 14%  5%  7%  8%  5%  5%  4%
+[libx264 @ 0x564467ede940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x564467ede940] Weighted P-Frames: Y:1.6% UV:0.0%
+[libx264 @ 0x564467ede940] ref P L0: 77.1% 12.4%  7.4%  3.1%  0.1%
+[libx264 @ 0x564467ede940] ref B L0: 92.6%  6.5%  0.9%
+[libx264 @ 0x564467ede940] ref B L1: 97.5%  2.5%
+[libx264 @ 0x564467ede940] kb/s:229.62
+[aac @ 0x564468418340] Qavg: 220.186
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_4375 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+.3%  L0:50.5% L1:34.1% BI:15.5%
+[libx264 @ 0x555b7a7bec40] 8x8 transform intra:43.1% inter:53.5%
+[libx264 @ 0x555b7a7bec40] coded y,uvDC,uvAC intra: 79.3% 0.2% 0.0% inter: 27.2% 0.0% 0.0%
+[libx264 @ 0x555b7a7bec40] i16 v,h,dc,p: 45% 25% 15% 15%
+[libx264 @ 0x555b7a7bec40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 18% 14%  5%  9%  9% 10%  6%  8%
+[libx264 @ 0x555b7a7bec40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 18% 15%  5%  9%  8%  9%  5%  6%
+[libx264 @ 0x555b7a7bec40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x555b7a7bec40] Weighted P-Frames: Y:28.2% UV:0.0%
+[libx264 @ 0x555b7a7bec40] ref P L0: 63.7% 22.5% 10.8%  2.4%  0.6%
+[libx264 @ 0x555b7a7bec40] ref B L0: 92.7%  7.0%  0.4%
+[libx264 @ 0x555b7a7bec40] ref B L1: 99.7%  0.3%
+[libx264 @ 0x555b7a7bec40] kb/s:401.76
+[aac @ 0x555b7a7d0a40] Qavg: 655.614
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569795_4111 https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4
+DOWNLOAD  exit 0
+9%  L0:52.7% L1:35.4% BI:11.9%
+[libx264 @ 0x55f5d9070580] 8x8 transform intra:32.6% inter:39.7%
+[libx264 @ 0x55f5d9070580] coded y,uvDC,uvAC intra: 65.3% 21.8% 1.5% inter: 19.5% 3.7% 0.0%
+[libx264 @ 0x55f5d9070580] i16 v,h,dc,p: 54% 22% 11% 14%
+[libx264 @ 0x55f5d9070580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 18% 26%  4%  5%  5%  5%  4%  5%
+[libx264 @ 0x55f5d9070580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 15% 16%  7%  8%  8%  7%  7%  7%
+[libx264 @ 0x55f5d9070580] i8c dc,h,v,p: 78% 11% 11%  0%
+[libx264 @ 0x55f5d9070580] Weighted P-Frames: Y:34.6% UV:0.0%
+[libx264 @ 0x55f5d9070580] ref P L0: 56.0% 16.1% 17.8%  7.6%  2.4%
+[libx264 @ 0x55f5d9070580] ref B L0: 89.6%  9.0%  1.4%
+[libx264 @ 0x55f5d9070580] ref B L1: 98.1%  1.9%
+[libx264 @ 0x55f5d9070580] kb/s:400.56
+[aac @ 0x55f5d9103880] Qavg: 1139.226
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_68514_14377 https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4
+DOWNLOAD  exit 0
+.4%  L0:46.1% L1:41.3% BI:12.6%
+[libx264 @ 0x55c2bf3d3900] 8x8 transform intra:36.5% inter:27.8%
+[libx264 @ 0x55c2bf3d3900] coded y,uvDC,uvAC intra: 68.2% 3.6% 0.4% inter: 22.6% 1.1% 0.0%
+[libx264 @ 0x55c2bf3d3900] i16 v,h,dc,p: 35% 24% 11% 31%
+[libx264 @ 0x55c2bf3d3900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 46% 13% 16%  3%  3%  4%  4%  5%  6%
+[libx264 @ 0x55c2bf3d3900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 37% 17% 13%  5%  5%  7%  5%  6%  6%
+[libx264 @ 0x55c2bf3d3900] i8c dc,h,v,p: 92%  4%  4%  0%
+[libx264 @ 0x55c2bf3d3900] Weighted P-Frames: Y:6.5% UV:1.6%
+[libx264 @ 0x55c2bf3d3900] ref P L0: 81.0% 12.1%  5.1%  1.5%  0.3%
+[libx264 @ 0x55c2bf3d3900] ref B L0: 94.4%  5.3%  0.3%
+[libx264 @ 0x55c2bf3d3900] ref B L1: 97.9%  2.1%
+[libx264 @ 0x55c2bf3d3900] kb/s:362.14
+[aac @ 0x55c2bf4667c0] Qavg: 34161.676
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_9558 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+5.4%  L0:49.5% L1:45.2% BI: 5.3%
+[libx264 @ 0x564368531940] 8x8 transform intra:24.8% inter:64.2%
+[libx264 @ 0x564368531940] coded y,uvDC,uvAC intra: 68.4% 5.9% 0.2% inter: 14.4% 1.0% 0.0%
+[libx264 @ 0x564368531940] i16 v,h,dc,p: 22% 36% 15% 27%
+[libx264 @ 0x564368531940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 30% 23%  4%  4%  5%  5%  5%  8%
+[libx264 @ 0x564368531940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 27% 17%  6%  5%  6%  5%  5%  5%
+[libx264 @ 0x564368531940] i8c dc,h,v,p: 94%  3%  3%  0%
+[libx264 @ 0x564368531940] Weighted P-Frames: Y:34.5% UV:0.0%
+[libx264 @ 0x564368531940] ref P L0: 58.1% 20.6% 15.9%  4.5%  0.9%
+[libx264 @ 0x564368531940] ref B L0: 94.0%  5.1%  0.9%
+[libx264 @ 0x564368531940] ref B L1: 98.2%  1.8%
+[libx264 @ 0x564368531940] kb/s:201.79
+[aac @ 0x564368a7e900] Qavg: 734.233
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28466_1921 https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:56.9% L1:41.4% BI: 1.7%
+[libx264 @ 0x563dc110ad40] 8x8 transform intra:32.2% inter:77.4%
+[libx264 @ 0x563dc110ad40] coded y,uvDC,uvAC intra: 48.7% 55.4% 19.1% inter: 6.8% 3.5% 0.0%
+[libx264 @ 0x563dc110ad40] i16 v,h,dc,p:  8% 83%  1%  8%
+[libx264 @ 0x563dc110ad40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 37%  8%  5%  5%  5%  6%  5% 10%
+[libx264 @ 0x563dc110ad40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 34% 27%  7%  5%  5%  6%  5%  5%  6%
+[libx264 @ 0x563dc110ad40] i8c dc,h,v,p: 55% 27% 17%  1%
+[libx264 @ 0x563dc110ad40] Weighted P-Frames: Y:24.2% UV:0.0%
+[libx264 @ 0x563dc110ad40] ref P L0: 45.1% 24.0% 17.4% 10.6%  2.9%
+[libx264 @ 0x563dc110ad40] ref B L0: 89.1%  7.5%  3.4%
+[libx264 @ 0x563dc110ad40] ref B L1: 98.1%  1.9%
+[libx264 @ 0x563dc110ad40] kb/s:171.54
+[aac @ 0x563dc14ff340] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49495_5295 https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4
+DOWNLOAD  exit 0
+1%  L0:56.7% L1:37.0% BI: 6.4%
+[libx264 @ 0x55a4f4c96f40] 8x8 transform intra:31.5% inter:54.6%
+[libx264 @ 0x55a4f4c96f40] coded y,uvDC,uvAC intra: 63.2% 6.5% 0.0% inter: 21.5% 2.2% 0.0%
+[libx264 @ 0x55a4f4c96f40] i16 v,h,dc,p: 23% 28% 22% 27%
+[libx264 @ 0x55a4f4c96f40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 10% 37% 26%  3%  4%  2% 10%  2%  5%
+[libx264 @ 0x55a4f4c96f40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 20% 19%  7% 10%  6% 11%  4%  6%
+[libx264 @ 0x55a4f4c96f40] i8c dc,h,v,p: 94%  3%  3%  0%
+[libx264 @ 0x55a4f4c96f40] Weighted P-Frames: Y:21.9% UV:0.0%
+[libx264 @ 0x55a4f4c96f40] ref P L0: 67.3% 17.5% 10.8%  3.6%  0.7%
+[libx264 @ 0x55a4f4c96f40] ref B L0: 92.9%  6.0%  1.1%
+[libx264 @ 0x55a4f4c96f40] ref B L1: 97.6%  2.4%
+[libx264 @ 0x55a4f4c96f40] kb/s:315.90
+[aac @ 0x55a4f4ca29c0] Qavg: 24583.596
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_5261 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+.0%  L0:50.4% L1:37.3% BI:12.3%
+[libx264 @ 0x564238715940] 8x8 transform intra:29.4% inter:42.6%
+[libx264 @ 0x564238715940] coded y,uvDC,uvAC intra: 72.3% 0.0% 0.0% inter: 21.1% 0.0% 0.0%
+[libx264 @ 0x564238715940] i16 v,h,dc,p:  1% 94%  2%  3%
+[libx264 @ 0x564238715940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 56%  9%  2%  3%  5%  5%  3%  5%
+[libx264 @ 0x564238715940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 40% 12%  4%  5%  6%  6%  5%  5%
+[libx264 @ 0x564238715940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x564238715940] Weighted P-Frames: Y:17.3% UV:0.0%
+[libx264 @ 0x564238715940] ref P L0: 63.1% 16.1% 15.8%  3.9%  1.2%
+[libx264 @ 0x564238715940] ref B L0: 95.0%  3.9%  1.1%
+[libx264 @ 0x564238715940] ref B L1: 97.9%  2.1%
+[libx264 @ 0x564238715940] kb/s:378.36
+[aac @ 0x564238c4f340] Qavg: 226.007
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_15040 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+2.1%  L0:54.0% L1:38.2% BI: 7.9%
+[libx264 @ 0x55ac43806c40] 8x8 transform intra:46.8% inter:62.5%
+[libx264 @ 0x55ac43806c40] coded y,uvDC,uvAC intra: 80.5% 0.9% 0.0% inter: 36.8% 0.2% 0.0%
+[libx264 @ 0x55ac43806c40] i16 v,h,dc,p: 46% 33%  4% 17%
+[libx264 @ 0x55ac43806c40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 27% 11%  6%  5%  6%  7%  7% 11%
+[libx264 @ 0x55ac43806c40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 25% 11%  5%  6%  6%  7%  5%  7%
+[libx264 @ 0x55ac43806c40] i8c dc,h,v,p: 99%  1%  0%  0%
+[libx264 @ 0x55ac43806c40] Weighted P-Frames: Y:62.5% UV:0.0%
+[libx264 @ 0x55ac43806c40] ref P L0: 42.9% 20.2% 22.0%  9.9%  5.0%
+[libx264 @ 0x55ac43806c40] ref B L0: 73.5% 22.0%  4.5%
+[libx264 @ 0x55ac43806c40] ref B L1: 92.3%  7.7%
+[libx264 @ 0x55ac43806c40] kb/s:368.79
+[aac @ 0x55ac43818a40] Qavg: 890.801
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_22641 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+3.0%  L0:54.0% L1:43.7% BI: 2.3%
+[libx264 @ 0x55e98f87d940] 8x8 transform intra:41.2% inter:62.0%
+[libx264 @ 0x55e98f87d940] coded y,uvDC,uvAC intra: 85.6% 3.9% 0.0% inter: 24.1% 0.8% 0.0%
+[libx264 @ 0x55e98f87d940] i16 v,h,dc,p: 17% 26% 15% 42%
+[libx264 @ 0x55e98f87d940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  4% 30% 22%  5%  7%  4% 13%  3% 12%
+[libx264 @ 0x55e98f87d940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu:  9% 32% 14%  5%  8%  5% 13%  3%  9%
+[libx264 @ 0x55e98f87d940] i8c dc,h,v,p: 96%  2%  2%  0%
+[libx264 @ 0x55e98f87d940] Weighted P-Frames: Y:39.7% UV:0.0%
+[libx264 @ 0x55e98f87d940] ref P L0: 64.9% 14.7% 12.9%  5.1%  2.5%
+[libx264 @ 0x55e98f87d940] ref B L0: 92.0%  5.5%  2.4%
+[libx264 @ 0x55e98f87d940] ref B L1: 97.7%  2.3%
+[libx264 @ 0x55e98f87d940] kb/s:254.21
+[aac @ 0x55e98fdca900] Qavg: 252.902
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_19961 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+.7%  L0:49.6% L1:44.3% BI: 6.1%
+[libx264 @ 0x55dea61ab940] 8x8 transform intra:36.3% inter:49.2%
+[libx264 @ 0x55dea61ab940] coded y,uvDC,uvAC intra: 63.2% 0.0% 0.0% inter: 14.9% 0.0% 0.0%
+[libx264 @ 0x55dea61ab940] i16 v,h,dc,p: 27% 22% 22% 28%
+[libx264 @ 0x55dea61ab940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 16% 30%  3%  4%  5%  5%  4%  5%
+[libx264 @ 0x55dea61ab940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 18% 16%  6%  8%  8%  8%  5%  6%
+[libx264 @ 0x55dea61ab940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55dea61ab940] Weighted P-Frames: Y:16.9% UV:0.0%
+[libx264 @ 0x55dea61ab940] ref P L0: 65.8% 13.1% 16.4%  4.3%  0.4%
+[libx264 @ 0x55dea61ab940] ref B L0: 95.0%  4.2%  0.8%
+[libx264 @ 0x55dea61ab940] ref B L1: 96.8%  3.2%
+[libx264 @ 0x55dea61ab940] kb/s:247.14
+[aac @ 0x55dea66e5340] Qavg: 222.599
+
+FILES ['video.mp4']
+=== ITEM 111-lc-44553_2940 https://archive.org/download/111-lc-44553/111-lc-44553.mp4
+DOWNLOAD  exit 0
+6.9%  L0:46.6% L1:52.8% BI: 0.6%
+[libx264 @ 0x55ab2979c6c0] 8x8 transform intra:46.2% inter:98.5%
+[libx264 @ 0x55ab2979c6c0] coded y,uvDC,uvAC intra: 20.5% 0.0% 0.0% inter: 5.9% 0.0% 0.0%
+[libx264 @ 0x55ab2979c6c0] i16 v,h,dc,p: 20% 54% 11% 15%
+[libx264 @ 0x55ab2979c6c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 29% 28%  3%  4%  4%  4%  3%  3%
+[libx264 @ 0x55ab2979c6c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 25% 13%  4%  6%  6%  7%  6%  3%
+[libx264 @ 0x55ab2979c6c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55ab2979c6c0] Weighted P-Frames: Y:32.7% UV:0.0%
+[libx264 @ 0x55ab2979c6c0] ref P L0: 43.1% 10.1% 24.6% 16.6%  5.7%
+[libx264 @ 0x55ab2979c6c0] ref B L0: 68.2% 27.3%  4.5%
+[libx264 @ 0x55ab2979c6c0] ref B L1: 78.5% 21.5%
+[libx264 @ 0x55ab2979c6c0] kb/s:608.57
+[aac @ 0x55ab298f3dc0] Qavg: 236.905
+
+FILES ['video.mp4']
+=== ITEM LC-44804_2176 https://archive.org/download/LC-44804/LC-44804.mp4
+DOWNLOAD  exit 0
+54.1%  L0:48.5% L1:50.6% BI: 0.9%
+[libx264 @ 0x55998da84fc0] 8x8 transform intra:57.3% inter:98.5%
+[libx264 @ 0x55998da84fc0] coded y,uvDC,uvAC intra: 16.9% 0.0% 0.0% inter: 5.5% 0.0% 0.0%
+[libx264 @ 0x55998da84fc0] i16 v,h,dc,p: 25% 45% 16% 14%
+[libx264 @ 0x55998da84fc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 28% 39%  1%  1%  1%  1%  1%  1%
+[libx264 @ 0x55998da84fc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 36% 17%  2%  4%  4%  4%  2%  1%
+[libx264 @ 0x55998da84fc0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55998da84fc0] Weighted P-Frames: Y:8.5% UV:0.0%
+[libx264 @ 0x55998da84fc0] ref P L0: 74.1%  4.6% 16.4%  4.8%  0.1%
+[libx264 @ 0x55998da84fc0] ref B L0: 84.9% 12.4%  2.7%
+[libx264 @ 0x55998da84fc0] ref B L1: 96.2%  3.8%
+[libx264 @ 0x55998da84fc0] kb/s:274.65
+[aac @ 0x55998da81040] Qavg: 624.631
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_9204 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+0.0%  L0:49.8% L1:42.8% BI: 7.4%
+[libx264 @ 0x5646ec7bdc40] 8x8 transform intra:39.2% inter:59.0%
+[libx264 @ 0x5646ec7bdc40] coded y,uvDC,uvAC intra: 54.9% 3.8% 1.0% inter: 12.0% 0.3% 0.0%
+[libx264 @ 0x5646ec7bdc40] i16 v,h,dc,p: 58% 17% 10% 14%
+[libx264 @ 0x5646ec7bdc40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 17% 26%  3%  4%  5%  6%  4%  5%
+[libx264 @ 0x5646ec7bdc40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 20% 13%  5%  6%  6%  7%  5%  7%
+[libx264 @ 0x5646ec7bdc40] i8c dc,h,v,p: 97%  2%  2%  0%
+[libx264 @ 0x5646ec7bdc40] Weighted P-Frames: Y:30.2% UV:0.0%
+[libx264 @ 0x5646ec7bdc40] ref P L0: 61.7% 15.8% 14.1%  6.0%  2.4%
+[libx264 @ 0x5646ec7bdc40] ref B L0: 87.1% 10.9%  2.0%
+[libx264 @ 0x5646ec7bdc40] ref B L1: 96.2%  3.8%
+[libx264 @ 0x5646ec7bdc40] kb/s:208.83
+[aac @ 0x5646ec7cfa40] Qavg: 803.492
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_22541 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+7.8%  L0:52.7% L1:46.2% BI: 1.1%
+[libx264 @ 0x556233419940] 8x8 transform intra:44.1% inter:60.7%
+[libx264 @ 0x556233419940] coded y,uvDC,uvAC intra: 87.3% 7.5% 0.0% inter: 17.0% 1.6% 0.0%
+[libx264 @ 0x556233419940] i16 v,h,dc,p: 28% 23% 19% 30%
+[libx264 @ 0x556233419940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  4% 30% 20%  6%  7%  4% 12%  4% 14%
+[libx264 @ 0x556233419940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu:  9% 22% 19%  7%  9%  6% 13%  4% 11%
+[libx264 @ 0x556233419940] i8c dc,h,v,p: 89%  5%  6%  0%
+[libx264 @ 0x556233419940] Weighted P-Frames: Y:53.7% UV:1.9%
+[libx264 @ 0x556233419940] ref P L0: 54.2% 20.0% 13.7%  7.7%  4.4%
+[libx264 @ 0x556233419940] ref B L0: 91.8%  6.6%  1.5%
+[libx264 @ 0x556233419940] ref B L1: 95.4%  4.6%
+[libx264 @ 0x556233419940] kb/s:174.50
+[aac @ 0x556233966900] Qavg: 241.441
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_36087_8940 https://archive.org/download/gov.archives.arc.36087/gov.archives.arc.36087_512kb.mp4
+DOWNLOAD  exit 0
+.9%  L0:55.3% L1:37.1% BI: 7.6%
+[libx264 @ 0x55c15eadd000] 8x8 transform intra:36.5% inter:62.5%
+[libx264 @ 0x55c15eadd000] coded y,uvDC,uvAC intra: 69.1% 0.1% 0.0% inter: 16.5% 0.0% 0.0%
+[libx264 @ 0x55c15eadd000] i16 v,h,dc,p: 41% 12% 14% 33%
+[libx264 @ 0x55c15eadd000] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 13% 19%  6%  6%  7%  5% 10%  8%
+[libx264 @ 0x55c15eadd000] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 15% 17%  7%  7%  9%  6%  6%  9%
+[libx264 @ 0x55c15eadd000] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55c15eadd000] Weighted P-Frames: Y:21.4% UV:0.0%
+[libx264 @ 0x55c15eadd000] ref P L0: 69.8% 14.9% 10.9%  3.5%  0.8%
+[libx264 @ 0x55c15eadd000] ref B L0: 93.6%  5.4%  1.0%
+[libx264 @ 0x55c15eadd000] ref B L1: 98.7%  1.3%
+[libx264 @ 0x55c15eadd000] kb/s:246.79
+[aac @ 0x55c15eaea2c0] Qavg: 713.018
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49495_5121 https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4
+DOWNLOAD  exit 0
+.9%  L0:51.7% L1:43.6% BI: 4.7%
+[libx264 @ 0x55ea9db41f40] 8x8 transform intra:41.4% inter:58.7%
+[libx264 @ 0x55ea9db41f40] coded y,uvDC,uvAC intra: 76.3% 5.6% 0.0% inter: 23.7% 1.5% 0.0%
+[libx264 @ 0x55ea9db41f40] i16 v,h,dc,p: 38% 19% 15% 29%
+[libx264 @ 0x55ea9db41f40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 17% 18%  5%  8%  9%  8%  7%  8%
+[libx264 @ 0x55ea9db41f40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 16% 15%  8%  9%  8%  8%  6%  6%
+[libx264 @ 0x55ea9db41f40] i8c dc,h,v,p: 95%  2%  2%  0%
+[libx264 @ 0x55ea9db41f40] Weighted P-Frames: Y:20.5% UV:0.0%
+[libx264 @ 0x55ea9db41f40] ref P L0: 67.8% 14.7% 13.1%  3.9%  0.5%
+[libx264 @ 0x55ea9db41f40] ref B L0: 92.9%  5.2%  1.9%
+[libx264 @ 0x55ea9db41f40] ref B L1: 97.5%  2.5%
+[libx264 @ 0x55ea9db41f40] kb/s:293.33
+[aac @ 0x55ea9db4d9c0] Qavg: 3589.507
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_11341 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+7.4%  L0:61.6% L1:27.7% BI:10.7%
+[libx264 @ 0x560127ada940] 8x8 transform intra:24.0% inter:36.5%
+[libx264 @ 0x560127ada940] coded y,uvDC,uvAC intra: 73.2% 0.0% 0.0% inter: 27.9% 0.0% 0.0%
+[libx264 @ 0x560127ada940] i16 v,h,dc,p: 28% 33%  9% 31%
+[libx264 @ 0x560127ada940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 26% 21%  3%  6%  6%  7%  6%  6%
+[libx264 @ 0x560127ada940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 26% 14%  5%  7%  6% 10%  6%  6%
+[libx264 @ 0x560127ada940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x560127ada940] Weighted P-Frames: Y:3.2% UV:0.0%
+[libx264 @ 0x560127ada940] ref P L0: 71.4% 15.3%  9.4%  3.8%  0.2%
+[libx264 @ 0x560127ada940] ref B L0: 95.7%  3.1%  1.2%
+[libx264 @ 0x560127ada940] ref B L1: 98.9%  1.1%
+[libx264 @ 0x560127ada940] kb/s:495.12
+[aac @ 0x560128014340] Qavg: 217.571
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_7241 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+60.4%  L0:49.7% L1:48.3% BI: 2.0%
+[libx264 @ 0x55675dfcf940] 8x8 transform intra:42.5% inter:56.7%
+[libx264 @ 0x55675dfcf940] coded y,uvDC,uvAC intra: 86.4% 7.7% 0.0% inter: 9.5% 1.1% 0.0%
+[libx264 @ 0x55675dfcf940] i16 v,h,dc,p: 52%  7%  0% 41%
+[libx264 @ 0x55675dfcf940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 23%  8%  6%  9%  7% 11%  6% 13%
+[libx264 @ 0x55675dfcf940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 26% 13%  7%  7%  5%  8%  4%  7%
+[libx264 @ 0x55675dfcf940] i8c dc,h,v,p: 95%  1%  3%  1%
+[libx264 @ 0x55675dfcf940] Weighted P-Frames: Y:23.5% UV:0.0%
+[libx264 @ 0x55675dfcf940] ref P L0: 64.1% 16.6% 12.9%  5.0%  1.4%
+[libx264 @ 0x55675dfcf940] ref B L0: 92.4%  6.0%  1.6%
+[libx264 @ 0x55675dfcf940] ref B L1: 95.6%  4.4%
+[libx264 @ 0x55675dfcf940] kb/s:120.60
+[aac @ 0x55675e51c900] Qavg: 872.484
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49495_9869 https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4
+DOWNLOAD  exit 0
+2%  L0:48.3% L1:42.0% BI: 9.7%
+[libx264 @ 0x55ece75f7f40] 8x8 transform intra:22.5% inter:50.8%
+[libx264 @ 0x55ece75f7f40] coded y,uvDC,uvAC intra: 77.8% 5.0% 0.1% inter: 19.6% 0.9% 0.0%
+[libx264 @ 0x55ece75f7f40] i16 v,h,dc,p: 26% 23% 25% 25%
+[libx264 @ 0x55ece75f7f40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 20% 24%  6%  5%  5%  9%  6% 11%
+[libx264 @ 0x55ece75f7f40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 22% 19%  6%  6%  5%  8%  5%  8%
+[libx264 @ 0x55ece75f7f40] i8c dc,h,v,p: 96%  2%  2%  0%
+[libx264 @ 0x55ece75f7f40] Weighted P-Frames: Y:46.4% UV:4.3%
+[libx264 @ 0x55ece75f7f40] ref P L0: 56.4% 18.5% 16.2%  6.5%  2.5%
+[libx264 @ 0x55ece75f7f40] ref B L0: 92.8%  6.0%  1.2%
+[libx264 @ 0x55ece75f7f40] ref B L1: 96.3%  3.7%
+[libx264 @ 0x55ece75f7f40] kb/s:297.16
+[aac @ 0x55ece76039c0] Qavg: 21056.455
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_68514_8441 https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4
+DOWNLOAD  exit 0
+.8%  L0:50.3% L1:44.4% BI: 5.3%
+[libx264 @ 0x5636c604a900] 8x8 transform intra:27.3% inter:50.6%
+[libx264 @ 0x5636c604a900] coded y,uvDC,uvAC intra: 74.6% 9.0% 0.0% inter: 14.8% 2.2% 0.0%
+[libx264 @ 0x5636c604a900] i16 v,h,dc,p: 74%  8% 10%  7%
+[libx264 @ 0x5636c604a900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 46% 10% 15%  4%  4%  3%  8%  3%  7%
+[libx264 @ 0x5636c604a900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 41% 12% 13%  5%  6%  5% 10%  3%  5%
+[libx264 @ 0x5636c604a900] i8c dc,h,v,p: 92%  3%  5%  0%
+[libx264 @ 0x5636c604a900] Weighted P-Frames: Y:4.5% UV:0.0%
+[libx264 @ 0x5636c604a900] ref P L0: 68.9% 13.5% 12.7%  4.6%  0.2%
+[libx264 @ 0x5636c604a900] ref B L0: 90.1%  8.0%  2.0%
+[libx264 @ 0x5636c604a900] ref B L1: 97.0%  3.0%
+[libx264 @ 0x5636c604a900] kb/s:220.66
+[aac @ 0x5636c60dd7c0] Qavg: 16084.114
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28427_1049 https://archive.org/download/gov.archives.arc.28427/gov.archives.arc.28427_512kb.mp4
+DOWNLOAD  exit 0
+  L0:60.3% L1:37.0% BI: 2.7%
+[libx264 @ 0x55d7f1070b40] 8x8 transform intra:43.1% inter:75.5%
+[libx264 @ 0x55d7f1070b40] coded y,uvDC,uvAC intra: 60.5% 50.9% 14.5% inter: 12.3% 3.7% 0.1%
+[libx264 @ 0x55d7f1070b40] i16 v,h,dc,p: 44% 35%  1% 19%
+[libx264 @ 0x55d7f1070b40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 35% 29%  8%  3%  4%  4%  5%  6%  7%
+[libx264 @ 0x55d7f1070b40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 39% 31%  6%  3%  3%  4%  4%  4%  7%
+[libx264 @ 0x55d7f1070b40] i8c dc,h,v,p: 49% 20% 29%  1%
+[libx264 @ 0x55d7f1070b40] Weighted P-Frames: Y:37.7% UV:1.9%
+[libx264 @ 0x55d7f1070b40] ref P L0: 33.1% 17.3% 19.0% 19.8% 10.8%
+[libx264 @ 0x55d7f1070b40] ref B L0: 86.2%  9.2%  4.5%
+[libx264 @ 0x55d7f1070b40] ref B L1: 99.3%  0.7%
+[libx264 @ 0x55d7f1070b40] kb/s:229.44
+[aac @ 0x55d7f14161c0] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_21001 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+9.6%  L0:43.9% L1:53.2% BI: 2.8%
+[libx264 @ 0x55928b3e6940] 8x8 transform intra:43.8% inter:70.5%
+[libx264 @ 0x55928b3e6940] coded y,uvDC,uvAC intra: 50.5% 0.0% 0.0% inter: 9.2% 0.0% 0.0%
+[libx264 @ 0x55928b3e6940] i16 v,h,dc,p: 34% 22% 20% 25%
+[libx264 @ 0x55928b3e6940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 16% 36%  3%  5%  4%  3%  4%  3%
+[libx264 @ 0x55928b3e6940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 23% 24%  4%  6%  6%  5%  3%  4%
+[libx264 @ 0x55928b3e6940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55928b3e6940] Weighted P-Frames: Y:11.7% UV:0.0%
+[libx264 @ 0x55928b3e6940] ref P L0: 69.2% 11.6% 14.7%  4.2%  0.4%
+[libx264 @ 0x55928b3e6940] ref B L0: 92.1%  6.7%  1.2%
+[libx264 @ 0x55928b3e6940] ref B L1: 97.3%  2.7%
+[libx264 @ 0x55928b3e6940] kb/s:146.09
+[aac @ 0x55928b920340] Qavg: 220.350
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30140_5441 https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4
+DOWNLOAD  exit 0
+4.5%  L0:54.2% L1:44.1% BI: 1.6%
+[libx264 @ 0x55d407680a80] 8x8 transform intra:53.1% inter:70.0%
+[libx264 @ 0x55d407680a80] coded y,uvDC,uvAC intra: 70.3% 12.0% 0.0% inter: 7.2% 1.2% 0.0%
+[libx264 @ 0x55d407680a80] i16 v,h,dc,p: 40% 24%  2% 34%
+[libx264 @ 0x55d407680a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 21% 14%  6%  7% 11%  6%  6%  8%
+[libx264 @ 0x55d407680a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 24% 16%  4%  6%  8%  5%  4%  6%
+[libx264 @ 0x55d407680a80] i8c dc,h,v,p: 85%  6%  9%  0%
+[libx264 @ 0x55d407680a80] Weighted P-Frames: Y:16.9% UV:0.0%
+[libx264 @ 0x55d407680a80] ref P L0: 62.4% 17.4% 14.0%  5.0%  1.2%
+[libx264 @ 0x55d407680a80] ref B L0: 89.9%  7.4%  2.6%
+[libx264 @ 0x55d407680a80] ref B L1: 98.4%  1.6%
+[libx264 @ 0x55d407680a80] kb/s:198.47
+[aac @ 0x55d407692840] Qavg: 228.850
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49495_8661 https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4
+DOWNLOAD  exit 0
+.6%  L0:52.5% L1:37.1% BI:10.5%
+[libx264 @ 0x559058bb6f40] 8x8 transform intra:36.2% inter:47.1%
+[libx264 @ 0x559058bb6f40] coded y,uvDC,uvAC intra: 62.7% 9.3% 0.3% inter: 16.4% 1.2% 0.0%
+[libx264 @ 0x559058bb6f40] i16 v,h,dc,p: 37% 20% 18% 26%
+[libx264 @ 0x559058bb6f40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 17% 38%  5%  5%  2%  6%  4% 11%
+[libx264 @ 0x559058bb6f40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 17% 15%  9%  9%  5% 13%  5% 10%
+[libx264 @ 0x559058bb6f40] i8c dc,h,v,p: 92%  4%  3%  0%
+[libx264 @ 0x559058bb6f40] Weighted P-Frames: Y:13.6% UV:0.0%
+[libx264 @ 0x559058bb6f40] ref P L0: 61.5% 15.2% 16.9%  5.7%  0.7%
+[libx264 @ 0x559058bb6f40] ref B L0: 93.3%  5.7%  1.0%
+[libx264 @ 0x559058bb6f40] ref B L1: 96.7%  3.3%
+[libx264 @ 0x559058bb6f40] kb/s:301.39
+[aac @ 0x559058bc29c0] Qavg: 1992.283
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30139_457 https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4
+DOWNLOAD  exit 0
+.7%  L0:58.8% L1:37.8% BI: 3.4%
+[libx264 @ 0x562521a1dc80] 8x8 transform intra:41.4% inter:65.8%
+[libx264 @ 0x562521a1dc80] coded y,uvDC,uvAC intra: 59.5% 6.8% 0.0% inter: 10.5% 0.4% 0.0%
+[libx264 @ 0x562521a1dc80] i16 v,h,dc,p: 35% 27%  6% 32%
+[libx264 @ 0x562521a1dc80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 26% 19%  4%  5%  6%  7%  5%  7%
+[libx264 @ 0x562521a1dc80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 17% 19%  4%  5%  6%  5%  5%  4%
+[libx264 @ 0x562521a1dc80] i8c dc,h,v,p: 90%  4%  7%  0%
+[libx264 @ 0x562521a1dc80] Weighted P-Frames: Y:22.4% UV:0.0%
+[libx264 @ 0x562521a1dc80] ref P L0: 60.6% 18.9% 14.6%  5.0%  0.9%
+[libx264 @ 0x562521a1dc80] ref B L0: 87.1%  9.6%  3.3%
+[libx264 @ 0x562521a1dc80] ref B L1: 98.8%  1.2%
+[libx264 @ 0x562521a1dc80] kb/s:239.42
+[aac @ 0x562521ab0ec0] Qavg: 6936.349
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_68514_13661 https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4
+DOWNLOAD  exit 0
+6.4%  L0:48.0% L1:47.3% BI: 4.7%
+[libx264 @ 0x564a59155900] 8x8 transform intra:20.6% inter:42.2%
+[libx264 @ 0x564a59155900] coded y,uvDC,uvAC intra: 89.6% 7.8% 0.0% inter: 17.0% 1.9% 0.0%
+[libx264 @ 0x564a59155900] i16 v,h,dc,p: 51% 26%  8% 15%
+[libx264 @ 0x564a59155900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 10% 44% 16%  3%  5%  5%  4%  4%  8%
+[libx264 @ 0x564a59155900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 27%  9%  4%  6%  6%  7%  4%  7%
+[libx264 @ 0x564a59155900] i8c dc,h,v,p: 87%  5%  7%  0%
+[libx264 @ 0x564a59155900] Weighted P-Frames: Y:6.4% UV:1.6%
+[libx264 @ 0x564a59155900] ref P L0: 76.2% 12.6%  7.8%  3.3%  0.2%
+[libx264 @ 0x564a59155900] ref B L0: 89.5%  8.4%  2.1%
+[libx264 @ 0x564a59155900] ref B L1: 93.1%  6.9%
+[libx264 @ 0x564a59155900] kb/s:224.22
+[aac @ 0x564a591e87c0] Qavg: 3555.054
+
+FILES ['video.mp4']
+=== ITEM LC-44802_1853 https://archive.org/download/LC-44802/LC-44802.mp4
+DOWNLOAD  exit 0
+6.7%  L0:56.7% L1:40.8% BI: 2.5%
+[libx264 @ 0x55d212c11c00] 8x8 transform intra:55.3% inter:86.1%
+[libx264 @ 0x55d212c11c00] coded y,uvDC,uvAC intra: 33.4% 0.0% 0.0% inter: 13.5% 0.0% 0.0%
+[libx264 @ 0x55d212c11c00] i16 v,h,dc,p: 19% 45% 13% 23%
+[libx264 @ 0x55d212c11c00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 31% 22%  3%  3%  4%  4%  3%  4%
+[libx264 @ 0x55d212c11c00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 27% 13%  3%  7%  8%  7%  4%  3%
+[libx264 @ 0x55d212c11c00] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55d212c11c00] Weighted P-Frames: Y:6.2% UV:0.0%
+[libx264 @ 0x55d212c11c00] ref P L0: 68.7% 10.1% 15.2%  5.7%  0.3%
+[libx264 @ 0x55d212c11c00] ref B L0: 90.2%  6.2%  3.6%
+[libx264 @ 0x55d212c11c00] ref B L1: 97.6%  2.4%
+[libx264 @ 0x55d212c11c00] kb/s:540.08
+[aac @ 0x55d2134c1700] Qavg: 431.951
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_6400 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+.9%  L0:44.4% L1:52.5% BI: 3.0%
+[libx264 @ 0x56427ce61940] 8x8 transform intra:48.6% inter:74.1%
+[libx264 @ 0x56427ce61940] coded y,uvDC,uvAC intra: 46.6% 6.6% 0.4% inter: 10.2% 1.2% 0.0%
+[libx264 @ 0x56427ce61940] i16 v,h,dc,p: 57% 16% 12% 15%
+[libx264 @ 0x56427ce61940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 38% 12% 22%  4%  4%  5%  3% 10%  3%
+[libx264 @ 0x56427ce61940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 13% 20%  7%  6%  7%  6%  7%  4%
+[libx264 @ 0x56427ce61940] i8c dc,h,v,p: 94%  3%  3%  0%
+[libx264 @ 0x56427ce61940] Weighted P-Frames: Y:16.0% UV:0.0%
+[libx264 @ 0x56427ce61940] ref P L0: 59.8% 14.5% 17.9%  6.8%  1.0%
+[libx264 @ 0x56427ce61940] ref B L0: 90.1%  7.8%  2.1%
+[libx264 @ 0x56427ce61940] ref B L1: 96.0%  4.0%
+[libx264 @ 0x56427ce61940] kb/s:142.17
+[aac @ 0x56427d3ae900] Qavg: 1173.985
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_10841 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+.2%  L0:50.7% L1:37.1% BI:12.1%
+[libx264 @ 0x5637e07c4940] 8x8 transform intra:27.3% inter:37.9%
+[libx264 @ 0x5637e07c4940] coded y,uvDC,uvAC intra: 70.1% 0.0% 0.0% inter: 20.9% 0.0% 0.0%
+[libx264 @ 0x5637e07c4940] i16 v,h,dc,p: 21% 41% 20% 18%
+[libx264 @ 0x5637e07c4940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 19% 25%  4%  5%  5%  6%  7%  6%
+[libx264 @ 0x5637e07c4940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 22% 15%  5%  7%  7%  8%  7%  6%
+[libx264 @ 0x5637e07c4940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5637e07c4940] Weighted P-Frames: Y:12.3% UV:0.0%
+[libx264 @ 0x5637e07c4940] ref P L0: 63.8% 16.0% 15.1%  4.3%  0.8%
+[libx264 @ 0x5637e07c4940] ref B L0: 95.0%  4.2%  0.8%
+[libx264 @ 0x5637e07c4940] ref B L1: 98.1%  1.9%
+[libx264 @ 0x5637e07c4940] kb/s:404.56
+[aac @ 0x5637e0cfe340] Qavg: 222.293
+
+FILES ['video.mp4']
+=== ITEM 111-lc-42619_5681 https://archive.org/download/111-lc-42619/111-lc-42619.mp4
+DOWNLOAD  exit 0
+.5%  L0:45.1% L1:54.4% BI: 0.5%
+[libx264 @ 0x557f99fc0780] 8x8 transform intra:44.7% inter:92.7%
+[libx264 @ 0x557f99fc0780] coded y,uvDC,uvAC intra: 12.2% 38.1% 0.2% inter: 4.3% 11.1% 0.0%
+[libx264 @ 0x557f99fc0780] i16 v,h,dc,p: 38% 29% 19% 14%
+[libx264 @ 0x557f99fc0780] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 15% 57%  1%  1%  1%  3%  1%  2%
+[libx264 @ 0x557f99fc0780] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 26% 22%  4%  7%  4% 13%  3%  5%
+[libx264 @ 0x557f99fc0780] i8c dc,h,v,p: 55% 21% 22%  1%
+[libx264 @ 0x557f99fc0780] Weighted P-Frames: Y:12.5% UV:1.8%
+[libx264 @ 0x557f99fc0780] ref P L0: 54.8% 10.3% 21.8% 11.6%  1.4%
+[libx264 @ 0x557f99fc0780] ref B L0: 81.2% 15.1%  3.7%
+[libx264 @ 0x557f99fc0780] ref B L1: 90.9%  9.1%
+[libx264 @ 0x557f99fc0780] kb/s:588.71
+[aac @ 0x557f99fbf280] Qavg: 293.808
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_26973_1961 https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4
+DOWNLOAD  exit 0
+2.9%  L0:53.3% L1:43.5% BI: 3.2%
+[libx264 @ 0x55b934068b40] 8x8 transform intra:56.0% inter:61.3%
+[libx264 @ 0x55b934068b40] coded y,uvDC,uvAC intra: 82.2% 73.1% 22.4% inter: 8.2% 7.9% 0.0%
+[libx264 @ 0x55b934068b40] i16 v,h,dc,p: 42% 23%  4% 31%
+[libx264 @ 0x55b934068b40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 15% 13%  7%  7%  9%  6% 13%  9%
+[libx264 @ 0x55b934068b40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 14% 13%  7%  6%  8%  5%  9%  6%
+[libx264 @ 0x55b934068b40] i8c dc,h,v,p: 49% 18% 26%  6%
+[libx264 @ 0x55b934068b40] Weighted P-Frames: Y:5.0% UV:1.9%
+[libx264 @ 0x55b934068b40] ref P L0: 69.0% 16.4% 11.7%  2.7%  0.2%
+[libx264 @ 0x55b934068b40] ref B L0: 92.9%  5.7%  1.3%
+[libx264 @ 0x55b934068b40] ref B L1: 98.6%  1.4%
+[libx264 @ 0x55b934068b40] kb/s:276.94
+[aac @ 0x55b9340fdb40] Qavg: 506.942
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49495_8332 https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4
+DOWNLOAD  exit 0
+8%  L0:55.1% L1:40.7% BI: 4.1%
+[libx264 @ 0x5642977f5f40] 8x8 transform intra:15.9% inter:43.5%
+[libx264 @ 0x5642977f5f40] coded y,uvDC,uvAC intra: 80.6% 13.3% 0.7% inter: 11.8% 2.9% 0.0%
+[libx264 @ 0x5642977f5f40] i16 v,h,dc,p: 27% 27% 27% 19%
+[libx264 @ 0x5642977f5f40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 27% 25%  4%  5%  4%  5%  4%  7%
+[libx264 @ 0x5642977f5f40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 16% 11%  7%  8%  7%  7%  7%  6%
+[libx264 @ 0x5642977f5f40] i8c dc,h,v,p: 88%  5%  6%  0%
+[libx264 @ 0x5642977f5f40] Weighted P-Frames: Y:15.1% UV:2.3%
+[libx264 @ 0x5642977f5f40] ref P L0: 68.1% 12.4% 13.1%  4.9%  1.5%
+[libx264 @ 0x5642977f5f40] ref B L0: 92.4%  6.9%  0.7%
+[libx264 @ 0x5642977f5f40] ref B L1: 96.4%  3.6%
+[libx264 @ 0x5642977f5f40] kb/s:176.22
+[aac @ 0x5642978019c0] Qavg: 5149.131
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30139_15921 https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4
+DOWNLOAD  exit 0
+80.7%  L0:48.8% L1:48.4% BI: 2.8%
+[libx264 @ 0x55a74d077c80] 8x8 transform intra:52.1% inter:69.8%
+[libx264 @ 0x55a74d077c80] coded y,uvDC,uvAC intra: 51.8% 16.3% 0.1% inter: 9.0% 1.1% 0.0%
+[libx264 @ 0x55a74d077c80] i16 v,h,dc,p: 44% 28% 11% 17%
+[libx264 @ 0x55a74d077c80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 17% 26%  6%  5%  6%  6%  7%  8%
+[libx264 @ 0x55a74d077c80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 14% 22%  5%  7%  7%  6%  6%  4%
+[libx264 @ 0x55a74d077c80] i8c dc,h,v,p: 85%  7%  9%  0%
+[libx264 @ 0x55a74d077c80] Weighted P-Frames: Y:7.7% UV:0.0%
+[libx264 @ 0x55a74d077c80] ref P L0: 66.5% 18.0% 11.5%  3.7%  0.2%
+[libx264 @ 0x55a74d077c80] ref B L0: 89.4%  8.6%  2.0%
+[libx264 @ 0x55a74d077c80] ref B L1: 99.2%  0.8%
+[libx264 @ 0x55a74d077c80] kb/s:238.05
+[aac @ 0x55a74d10aec0] Qavg: 916.761
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_8861 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+46.7%  L0:47.7% L1:51.2% BI: 1.1%
+[libx264 @ 0x557f323ee940] 8x8 transform intra:54.6% inter:65.2%
+[libx264 @ 0x557f323ee940] coded y,uvDC,uvAC intra: 69.6% 5.6% 0.2% inter: 9.4% 0.9% 0.0%
+[libx264 @ 0x557f323ee940] i16 v,h,dc,p: 47% 10% 24% 19%
+[libx264 @ 0x557f323ee940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 17% 21%  3%  9%  7% 15%  5%  6%
+[libx264 @ 0x557f323ee940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 17% 11%  3%  8% 11% 13%  4%  5%
+[libx264 @ 0x557f323ee940] i8c dc,h,v,p: 94%  1%  4%  1%
+[libx264 @ 0x557f323ee940] Weighted P-Frames: Y:29.2% UV:0.0%
+[libx264 @ 0x557f323ee940] ref P L0: 61.6% 15.2% 16.9%  5.0%  1.2%
+[libx264 @ 0x557f323ee940] ref B L0: 93.1%  5.4%  1.4%
+[libx264 @ 0x557f323ee940] ref B L1: 95.4%  4.6%
+[libx264 @ 0x557f323ee940] kb/s:121.92
+[aac @ 0x557f3293b900] Qavg: 857.306
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_12741 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+0.4%  L0:51.7% L1:39.8% BI: 8.5%
+[libx264 @ 0x55bdfaa8a940] 8x8 transform intra:32.0% inter:46.8%
+[libx264 @ 0x55bdfaa8a940] coded y,uvDC,uvAC intra: 78.7% 0.0% 0.0% inter: 27.5% 0.0% 0.0%
+[libx264 @ 0x55bdfaa8a940] i16 v,h,dc,p: 51% 10%  9% 30%
+[libx264 @ 0x55bdfaa8a940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 13% 19%  6%  6%  8%  6%  8%  8%
+[libx264 @ 0x55bdfaa8a940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 11% 15%  9%  8%  8%  7%  8%  7%
+[libx264 @ 0x55bdfaa8a940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55bdfaa8a940] Weighted P-Frames: Y:3.0% UV:0.0%
+[libx264 @ 0x55bdfaa8a940] ref P L0: 74.7% 15.7%  7.2%  2.1%  0.2%
+[libx264 @ 0x55bdfaa8a940] ref B L0: 97.4%  1.8%  0.8%
+[libx264 @ 0x55bdfaa8a940] ref B L1: 98.4%  1.6%
+[libx264 @ 0x55bdfaa8a940] kb/s:377.71
+[aac @ 0x55bdfafc4340] Qavg: 214.385
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49495_10341 https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4
+DOWNLOAD  exit 0
+0.3%  L0:49.2% L1:46.4% BI: 4.4%
+[libx264 @ 0x55840e7c6f40] 8x8 transform intra:30.7% inter:60.8%
+[libx264 @ 0x55840e7c6f40] coded y,uvDC,uvAC intra: 65.8% 8.0% 0.5% inter: 9.4% 2.4% 0.0%
+[libx264 @ 0x55840e7c6f40] i16 v,h,dc,p: 32% 17%  9% 42%
+[libx264 @ 0x55840e7c6f40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 17% 19%  5%  7%  8%  8%  7%  8%
+[libx264 @ 0x55840e7c6f40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 16% 17%  6%  7%  6%  6%  5%  5%
+[libx264 @ 0x55840e7c6f40] i8c dc,h,v,p: 92%  4%  4%  0%
+[libx264 @ 0x55840e7c6f40] Weighted P-Frames: Y:17.5% UV:0.0%
+[libx264 @ 0x55840e7c6f40] ref P L0: 63.2% 11.4% 17.9%  6.4%  1.0%
+[libx264 @ 0x55840e7c6f40] ref B L0: 91.6%  6.8%  1.7%
+[libx264 @ 0x55840e7c6f40] ref B L1: 97.4%  2.6%
+[libx264 @ 0x55840e7c6f40] kb/s:163.23
+[aac @ 0x55840e7d29c0] Qavg: 6974.818
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30139_2346 https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4
+DOWNLOAD  exit 0
+.7%  L0:51.4% L1:42.5% BI: 6.1%
+[libx264 @ 0x5635af363c80] 8x8 transform intra:45.8% inter:59.6%
+[libx264 @ 0x5635af363c80] coded y,uvDC,uvAC intra: 68.1% 9.3% 0.1% inter: 14.3% 0.6% 0.0%
+[libx264 @ 0x5635af363c80] i16 v,h,dc,p: 54%  8% 10% 28%
+[libx264 @ 0x5635af363c80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 12% 17%  5%  8% 10%  6%  8%  8%
+[libx264 @ 0x5635af363c80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 12% 17%  5%  7%  8%  7%  7%  6%
+[libx264 @ 0x5635af363c80] i8c dc,h,v,p: 88%  5%  7%  0%
+[libx264 @ 0x5635af363c80] Weighted P-Frames: Y:33.8% UV:0.0%
+[libx264 @ 0x5635af363c80] ref P L0: 58.0% 23.9% 13.3%  3.7%  1.1%
+[libx264 @ 0x5635af363c80] ref B L0: 89.3%  8.8%  2.0%
+[libx264 @ 0x5635af363c80] ref B L1: 99.7%  0.3%
+[libx264 @ 0x5635af363c80] kb/s:339.10
+[aac @ 0x5635af3f6ec0] Qavg: 4158.776
+
+FILES ['video.mp4']
+=== ITEM LC-44802_861 https://archive.org/download/LC-44802/LC-44802.mp4
+DOWNLOAD  exit 0
+.9%  L0:52.0% L1:46.8% BI: 1.2%
+[libx264 @ 0x560164bc9dc0] 8x8 transform intra:48.2% inter:88.8%
+[libx264 @ 0x560164bc9dc0] coded y,uvDC,uvAC intra: 18.0% 0.0% 0.0% inter: 10.6% 0.0% 0.0%
+[libx264 @ 0x560164bc9dc0] i16 v,h,dc,p: 14% 60% 13% 13%
+[libx264 @ 0x560164bc9dc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 41% 31%  1%  1%  2%  2%  1%  2%
+[libx264 @ 0x560164bc9dc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 27% 16%  3%  6%  6%  5%  4%  3%
+[libx264 @ 0x560164bc9dc0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x560164bc9dc0] Weighted P-Frames: Y:13.0% UV:0.0%
+[libx264 @ 0x560164bc9dc0] ref P L0: 54.5% 10.7% 25.8%  7.7%  1.3%
+[libx264 @ 0x560164bc9dc0] ref B L0: 80.4% 11.7%  7.9%
+[libx264 @ 0x560164bc9dc0] ref B L1: 95.1%  4.9%
+[libx264 @ 0x560164bc9dc0] kb/s:371.29
+[aac @ 0x560165107440] Qavg: 412.552
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_30140_4208 https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4
+DOWNLOAD  exit 0
+75.1%  L0:50.9% L1:46.3% BI: 2.8%
+[libx264 @ 0x55d086579a80] 8x8 transform intra:48.7% inter:68.4%
+[libx264 @ 0x55d086579a80] coded y,uvDC,uvAC intra: 64.6% 10.0% 0.2% inter: 7.6% 1.6% 0.0%
+[libx264 @ 0x55d086579a80] i16 v,h,dc,p: 51% 25% 10% 14%
+[libx264 @ 0x55d086579a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 25% 16%  4%  5%  5%  6%  4%  8%
+[libx264 @ 0x55d086579a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 37% 19% 12%  5%  5%  5%  5%  5%  6%
+[libx264 @ 0x55d086579a80] i8c dc,h,v,p: 91%  3%  5%  0%
+[libx264 @ 0x55d086579a80] Weighted P-Frames: Y:3.7% UV:0.0%
+[libx264 @ 0x55d086579a80] ref P L0: 69.6% 18.8%  9.5%  2.1%  0.0%
+[libx264 @ 0x55d086579a80] ref B L0: 92.9%  6.0%  1.0%
+[libx264 @ 0x55d086579a80] ref B L1: 98.7%  1.3%
+[libx264 @ 0x55d086579a80] kb/s:233.10
+[aac @ 0x55d08658b840] Qavg: 224.001
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_2626 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+8.2%  L0:49.0% L1:49.6% BI: 1.4%
+[libx264 @ 0x5638abdd1940] 8x8 transform intra:21.8% inter:65.9%
+[libx264 @ 0x5638abdd1940] coded y,uvDC,uvAC intra: 65.9% 6.1% 0.1% inter: 12.3% 1.5% 0.0%
+[libx264 @ 0x5638abdd1940] i16 v,h,dc,p: 39% 21% 20% 20%
+[libx264 @ 0x5638abdd1940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 33% 23%  2%  2%  1%  4%  2%  8%
+[libx264 @ 0x5638abdd1940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 34% 29%  1%  1%  1%  3%  1%  5%
+[libx264 @ 0x5638abdd1940] i8c dc,h,v,p: 96%  1%  2%  0%
+[libx264 @ 0x5638abdd1940] Weighted P-Frames: Y:53.7% UV:1.9%
+[libx264 @ 0x5638abdd1940] ref P L0: 59.1% 18.2% 15.8%  4.8%  2.2%
+[libx264 @ 0x5638abdd1940] ref B L0: 93.5%  5.3%  1.2%
+[libx264 @ 0x5638abdd1940] ref B L1: 95.8%  4.2%
+[libx264 @ 0x5638abdd1940] kb/s:140.70
+[aac @ 0x5638ac31e900] Qavg: 733.953
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_11721 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+.8%  L0:47.9% L1:43.1% BI: 9.0%
+[libx264 @ 0x55b4387e0940] 8x8 transform intra:19.1% inter:39.4%
+[libx264 @ 0x55b4387e0940] coded y,uvDC,uvAC intra: 82.3% 0.0% 0.0% inter: 19.3% 0.0% 0.0%
+[libx264 @ 0x55b4387e0940] i16 v,h,dc,p: 25% 17% 31% 27%
+[libx264 @ 0x55b4387e0940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 16% 29%  4%  5%  6%  5%  6%  8%
+[libx264 @ 0x55b4387e0940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 22% 26%  4%  4%  4%  3%  4%  4%
+[libx264 @ 0x55b4387e0940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55b4387e0940] Weighted P-Frames: Y:25.4% UV:0.0%
+[libx264 @ 0x55b4387e0940] ref P L0: 65.4% 15.0% 15.2%  3.6%  0.7%
+[libx264 @ 0x55b4387e0940] ref B L0: 95.0%  4.4%  0.6%
+[libx264 @ 0x55b4387e0940] ref B L1: 96.8%  3.2%
+[libx264 @ 0x55b4387e0940] kb/s:329.77
+[aac @ 0x55b438d1a340] Qavg: 222.256
+
+FILES ['video.mp4']
+=== ITEM 111-lc-42619_4580 https://archive.org/download/111-lc-42619/111-lc-42619.mp4
+DOWNLOAD  exit 0
+.3%  L0:39.9% L1:59.7% BI: 0.4%
+[libx264 @ 0x55d43e694780] 8x8 transform intra:39.7% inter:95.7%
+[libx264 @ 0x55d43e694780] coded y,uvDC,uvAC intra: 16.7% 28.5% 0.1% inter: 3.3% 10.1% 0.0%
+[libx264 @ 0x55d43e694780] i16 v,h,dc,p: 23% 36% 17% 24%
+[libx264 @ 0x55d43e694780] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 22% 44%  1%  2%  2%  5%  1%  2%
+[libx264 @ 0x55d43e694780] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 31% 19%  4%  6%  4% 10%  3%  4%
+[libx264 @ 0x55d43e694780] i8c dc,h,v,p: 62% 19% 18%  1%
+[libx264 @ 0x55d43e694780] Weighted P-Frames: Y:23.0% UV:0.0%
+[libx264 @ 0x55d43e694780] ref P L0: 55.4% 10.6% 20.8% 10.7%  2.6%
+[libx264 @ 0x55d43e694780] ref B L0: 82.0% 13.4%  4.7%
+[libx264 @ 0x55d43e694780] ref B L1: 93.5%  6.5%
+[libx264 @ 0x55d43e694780] kb/s:461.06
+[aac @ 0x55d43e693280] Qavg: 318.820
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_3821 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+6.3%  L0:50.7% L1:47.4% BI: 1.8%
+[libx264 @ 0x5600ce6fb940] 8x8 transform intra:31.2% inter:58.4%
+[libx264 @ 0x5600ce6fb940] coded y,uvDC,uvAC intra: 67.0% 4.0% 0.0% inter: 12.3% 1.1% 0.0%
+[libx264 @ 0x5600ce6fb940] i16 v,h,dc,p: 37% 23% 21% 18%
+[libx264 @ 0x5600ce6fb940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 27% 27%  5%  5%  3%  5%  4%  8%
+[libx264 @ 0x5600ce6fb940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 27% 20%  4%  5%  6%  6%  3%  6%
+[libx264 @ 0x5600ce6fb940] i8c dc,h,v,p: 95%  2%  3%  0%
+[libx264 @ 0x5600ce6fb940] Weighted P-Frames: Y:33.8% UV:0.0%
+[libx264 @ 0x5600ce6fb940] ref P L0: 63.0% 20.8% 10.7%  3.9%  1.6%
+[libx264 @ 0x5600ce6fb940] ref B L0: 91.6%  6.6%  1.7%
+[libx264 @ 0x5600ce6fb940] ref B L1: 95.7%  4.3%
+[libx264 @ 0x5600ce6fb940] kb/s:139.47
+[aac @ 0x5600cec48900] Qavg: 605.337
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28466_571 https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:53.8% L1:45.6% BI: 0.7%
+[libx264 @ 0x55709728dd40] 8x8 transform intra:25.6% inter:76.5%
+[libx264 @ 0x55709728dd40] coded y,uvDC,uvAC intra: 32.3% 43.1% 10.1% inter: 5.5% 3.6% 0.0%
+[libx264 @ 0x55709728dd40] i16 v,h,dc,p:  8% 70%  2% 20%
+[libx264 @ 0x55709728dd40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 24% 13%  5%  4%  4%  7%  6%  6%
+[libx264 @ 0x55709728dd40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 41% 23%  8%  4%  4%  6%  4%  5%  4%
+[libx264 @ 0x55709728dd40] i8c dc,h,v,p: 50% 34% 15%  1%
+[libx264 @ 0x55709728dd40] Weighted P-Frames: Y:22.2% UV:1.3%
+[libx264 @ 0x55709728dd40] ref P L0: 46.7% 18.8% 18.5% 13.0%  3.1%
+[libx264 @ 0x55709728dd40] ref B L0: 85.1%  9.6%  5.3%
+[libx264 @ 0x55709728dd40] ref B L1: 97.2%  2.8%
+[libx264 @ 0x55709728dd40] kb/s:154.04
+[aac @ 0x557097682340] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28427_101 https://archive.org/download/gov.archives.arc.28427/gov.archives.arc.28427_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:66.0% L1:31.8% BI: 2.2%
+[libx264 @ 0x55fb17659b40] 8x8 transform intra:31.3% inter:79.9%
+[libx264 @ 0x55fb17659b40] coded y,uvDC,uvAC intra: 25.7% 43.4% 4.6% inter: 10.2% 3.8% 0.0%
+[libx264 @ 0x55fb17659b40] i16 v,h,dc,p: 27% 39%  5% 28%
+[libx264 @ 0x55fb17659b40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 33% 23%  3%  3%  3%  4%  4%  5%
+[libx264 @ 0x55fb17659b40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 35% 28% 15%  4%  4%  3%  4%  4%  4%
+[libx264 @ 0x55fb17659b40] i8c dc,h,v,p: 57% 24% 18%  1%
+[libx264 @ 0x55fb17659b40] Weighted P-Frames: Y:54.7% UV:0.8%
+[libx264 @ 0x55fb17659b40] ref P L0: 28.0% 13.6% 18.9% 21.3% 18.2%
+[libx264 @ 0x55fb17659b40] ref B L0: 85.3%  9.1%  5.6%
+[libx264 @ 0x55fb17659b40] ref B L1: 99.2%  0.8%
+[libx264 @ 0x55fb17659b40] kb/s:201.13
+[aac @ 0x55fb179ff1c0] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_4471 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+2.5%  L0:49.2% L1:43.0% BI: 7.8%
+[libx264 @ 0x56385d98a940] 8x8 transform intra:46.7% inter:61.3%
+[libx264 @ 0x56385d98a940] coded y,uvDC,uvAC intra: 80.9% 4.2% 0.0% inter: 24.8% 0.7% 0.0%
+[libx264 @ 0x56385d98a940] i16 v,h,dc,p: 40%  8% 17% 35%
+[libx264 @ 0x56385d98a940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 13% 16%  8%  8% 10%  8% 10%  9%
+[libx264 @ 0x56385d98a940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 13% 14%  8%  9%  9%  8%  7%  6%
+[libx264 @ 0x56385d98a940] i8c dc,h,v,p: 94%  3%  3%  0%
+[libx264 @ 0x56385d98a940] Weighted P-Frames: Y:24.3% UV:0.0%
+[libx264 @ 0x56385d98a940] ref P L0: 63.5% 19.3% 12.6%  3.6%  0.9%
+[libx264 @ 0x56385d98a940] ref B L0: 95.4%  3.9%  0.7%
+[libx264 @ 0x56385d98a940] ref B L1: 98.7%  1.3%
+[libx264 @ 0x56385d98a940] kb/s:312.30
+[aac @ 0x56385ded7900] Qavg: 722.078
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_49511_9589 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+.2%  L0:44.4% L1:47.7% BI: 7.9%
+[libx264 @ 0x55996ab75940] 8x8 transform intra:38.1% inter:54.5%
+[libx264 @ 0x55996ab75940] coded y,uvDC,uvAC intra: 62.0% 0.0% 0.0% inter: 16.2% 0.0% 0.0%
+[libx264 @ 0x55996ab75940] i16 v,h,dc,p: 24% 27% 21% 28%
+[libx264 @ 0x55996ab75940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 13% 39%  5%  5%  5%  6%  6%  5%
+[libx264 @ 0x55996ab75940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 14% 24%  7%  7%  7%  7%  6%  5%
+[libx264 @ 0x55996ab75940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55996ab75940] Weighted P-Frames: Y:18.7% UV:0.0%
+[libx264 @ 0x55996ab75940] ref P L0: 64.4% 17.5% 13.8%  3.9%  0.5%
+[libx264 @ 0x55996ab75940] ref B L0: 94.2%  4.6%  1.3%
+[libx264 @ 0x55996ab75940] ref B L1: 97.4%  2.6%
+[libx264 @ 0x55996ab75940] kb/s:258.77
+[aac @ 0x55996b0af340] Qavg: 221.036
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569836_2441 https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+.2%  L0:54.8% L1:36.7% BI: 8.6%
+[libx264 @ 0x55c0261dfc40] 8x8 transform intra:41.4% inter:64.2%
+[libx264 @ 0x55c0261dfc40] coded y,uvDC,uvAC intra: 65.2% 0.3% 0.0% inter: 25.3% 0.0% 0.0%
+[libx264 @ 0x55c0261dfc40] i16 v,h,dc,p: 30% 27%  9% 34%
+[libx264 @ 0x55c0261dfc40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 24% 20%  5%  5%  5%  7%  6%  8%
+[libx264 @ 0x55c0261dfc40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 29% 16%  5%  6%  5%  9%  4%  7%
+[libx264 @ 0x55c0261dfc40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55c0261dfc40] Weighted P-Frames: Y:45.3% UV:0.0%
+[libx264 @ 0x55c0261dfc40] ref P L0: 49.3% 20.5% 18.6%  8.6%  2.9%
+[libx264 @ 0x55c0261dfc40] ref B L0: 81.4% 15.0%  3.6%
+[libx264 @ 0x55c0261dfc40] ref B L1: 96.1%  3.9%
+[libx264 @ 0x55c0261dfc40] kb/s:351.51
+[aac @ 0x55c0261f1a40] Qavg: 570.810
+
+FILES ['video.mp4']
+=== ITEM gov_dod_dimoc_26973_1601 https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4
+DOWNLOAD  exit 0
+1.8%  L0:49.4% L1:49.1% BI: 1.6%
+[libx264 @ 0x55a4a8ddbb40] 8x8 transform intra:60.7% inter:69.6%
+[libx264 @ 0x55a4a8ddbb40] coded y,uvDC,uvAC intra: 86.5% 75.5% 12.8% inter: 6.7% 7.6% 0.0%
+[libx264 @ 0x55a4a8ddbb40] i16 v,h,dc,p: 17% 43%  4% 37%
+[libx264 @ 0x55a4a8ddbb40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 27% 11%  6%  7%  8%  8%  8% 12%
+[libx264 @ 0x55a4a8ddbb40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 18% 12%  6%  6%  7%  5%  7%  6%
+[libx264 @ 0x55a4a8ddbb40] i8c dc,h,v,p: 48% 26% 23%  4%
+[libx264 @ 0x55a4a8ddbb40] Weighted P-Frames: Y:3.4% UV:0.0%
+[libx264 @ 0x55a4a8ddbb40] ref P L0: 69.3% 16.7% 11.2%  2.7%  0.1%
+[libx264 @ 0x55a4a8ddbb40] ref B L0: 94.7%  4.9%  0.4%
+[libx264 @ 0x55a4a8ddbb40] ref B L1: 98.1%  1.9%
+[libx264 @ 0x55a4a8ddbb40] kb/s:203.49
+[aac @ 0x55a4a8e70b40] Qavg: 531.462
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_2569795_15392 https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4
+DOWNLOAD  exit 0
+1%  L0:57.5% L1:34.6% BI: 7.9%
+[libx264 @ 0x55855a906580] 8x8 transform intra:25.0% inter:49.6%
+[libx264 @ 0x55855a906580] coded y,uvDC,uvAC intra: 76.3% 23.5% 1.3% inter: 19.1% 1.8% 0.0%
+[libx264 @ 0x55855a906580] i16 v,h,dc,p: 51% 22% 16% 11%
+[libx264 @ 0x55855a906580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 31% 22%  3%  5%  4%  7%  2%  8%
+[libx264 @ 0x55855a906580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 26% 11%  4%  5%  5%  7%  4%  7%
+[libx264 @ 0x55855a906580] i8c dc,h,v,p: 76% 12% 12%  0%
+[libx264 @ 0x55855a906580] Weighted P-Frames: Y:17.7% UV:0.0%
+[libx264 @ 0x55855a906580] ref P L0: 65.9% 17.0% 12.5%  4.0%  0.6%
+[libx264 @ 0x55855a906580] ref B L0: 88.9% 10.2%  0.9%
+[libx264 @ 0x55855a906580] ref B L1: 97.9%  2.1%
+[libx264 @ 0x55855a906580] kb/s:315.34
+[aac @ 0x55855a999880] Qavg: 1191.445
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_28466_4673 https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4
+DOWNLOAD  exit 0
+%  L0:57.0% L1:42.0% BI: 1.0%
+[libx264 @ 0x55def3d56d40] 8x8 transform intra:42.5% inter:79.4%
+[libx264 @ 0x55def3d56d40] coded y,uvDC,uvAC intra: 58.0% 59.5% 17.3% inter: 7.8% 4.5% 0.0%
+[libx264 @ 0x55def3d56d40] i16 v,h,dc,p: 20% 64%  2% 14%
+[libx264 @ 0x55def3d56d40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 29% 12%  5%  5%  5%  7%  5% 11%
+[libx264 @ 0x55def3d56d40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 37% 28%  6%  4%  5%  5%  5%  4%  6%
+[libx264 @ 0x55def3d56d40] i8c dc,h,v,p: 52% 30% 17%  1%
+[libx264 @ 0x55def3d56d40] Weighted P-Frames: Y:37.3% UV:0.8%
+[libx264 @ 0x55def3d56d40] ref P L0: 44.8% 24.4% 18.0%  9.5%  3.4%
+[libx264 @ 0x55def3d56d40] ref B L0: 90.7%  6.6%  2.7%
+[libx264 @ 0x55def3d56d40] ref B L1: 98.6%  1.4%
+[libx264 @ 0x55def3d56d40] kb/s:175.04
+[aac @ 0x55def414b340] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gov_archives_arc_65508_32497 https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4
+DOWNLOAD  exit 0
+.1%  L0:49.2% L1:45.1% BI: 5.7%
+[libx264 @ 0x5643fc770940] 8x8 transform intra:46.2% inter:61.3%
+[libx264 @ 0x5643fc770940] coded y,uvDC,uvAC intra: 47.5% 0.0% 0.0% inter: 12.6% 0.0% 0.0%
+[libx264 @ 0x5643fc770940] i16 v,h,dc,p: 30% 36% 12% 23%
+[libx264 @ 0x5643fc770940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 21% 41%  2%  2%  2%  2%  3%  3%
+[libx264 @ 0x5643fc770940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 22% 13%  6%  6%  6%  8%  7%  6%
+[libx264 @ 0x5643fc770940] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5643fc770940] Weighted P-Frames: Y:35.2% UV:0.0%
+[libx264 @ 0x5643fc770940] ref P L0: 60.5% 15.8% 16.1%  6.2%  1.4%
+[libx264 @ 0x5643fc770940] ref B L0: 93.6%  5.5%  0.9%
+[libx264 @ 0x5643fc770940] ref B L1: 96.4%  3.6%
+[libx264 @ 0x5643fc770940] kb/s:200.30
+[aac @ 0x5643fccbd900] Qavg: 208.789
+
+FILES ['video.mp4']
+=== ITEM 111-lc-42619_4441 https://archive.org/download/111-lc-42619/111-lc-42619.mp4
+DOWNLOAD  exit 0
+3.2%  L0:43.7% L1:55.9% BI: 0.5%
+[libx264 @ 0x559ef1b4d780] 8x8 transform intra:49.9% inter:93.1%
+[libx264 @ 0x559ef1b4d780] coded y,uvDC,uvAC intra: 21.6% 33.9% 0.1% inter: 3.5% 7.0% 0.0%
+[libx264 @ 0x559ef1b4d780] i16 v,h,dc,p: 41% 27% 15% 17%
+[libx264 @ 0x559ef1b4d780] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 15% 42%  2%  3%  4%  3%  3%  3%
+[libx264 @ 0x559ef1b4d780] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 35% 16% 18%  3%  8%  6%  6%  4%  3%
+[libx264 @ 0x559ef1b4d780] i8c dc,h,v,p: 58% 20% 21%  1%
+[libx264 @ 0x559ef1b4d780] Weighted P-Frames: Y:14.2% UV:0.0%
+[libx264 @ 0x559ef1b4d780] ref P L0: 57.2% 15.2% 18.5%  7.8%  1.3%
+[libx264 @ 0x559ef1b4d780] ref B L0: 87.4% 10.6%  2.0%
+[libx264 @ 0x559ef1b4d780] ref B L1: 94.7%  5.3%
+[libx264 @ 0x559ef1b4d780] kb/s:487.79
+[aac @ 0x559ef1b4c280] Qavg: 293.265
+
+FILES ['video.mp4']
+=== ITEM ADC-4811_441 https://archive.org/download/ADC-4811/ADC-4811.mp4
+DOWNLOAD  exit 0
+skip:39.9%  L0:45.8% L1:50.1% BI: 4.1%
+[libx264 @ 0x56267f769f80] 8x8 transform intra:66.4% inter:81.0%
+[libx264 @ 0x56267f769f80] coded y,uvDC,uvAC intra: 68.2% 0.0% 0.0% inter: 12.3% 0.0% 0.0%
+[libx264 @ 0x56267f769f80] i16 v,h,dc,p: 18% 30%  9% 43%
+[libx264 @ 0x56267f769f80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 25% 11%  5%  6%  7%  7%  8%  9%
+[libx264 @ 0x56267f769f80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 28% 10%  5%  6%  7%  8%  6%  5%
+[libx264 @ 0x56267f769f80] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x56267f769f80] Weighted P-Frames: Y:4.9% UV:0.0%
+[libx264 @ 0x56267f769f80] ref P L0: 65.1% 13.4% 17.5%  4.0%
+[libx264 @ 0x56267f769f80] ref B L0: 94.4%  4.6%  1.0%
+[libx264 @ 0x56267f769f80] ref B L1: 97.4%  2.6%
+[libx264 @ 0x56267f769f80] kb/s:579.66
+[aac @ 0x56267f7691c0] Qavg: 359.385
+
+FILES ['video.mp4']
+=== ITEM WorldInFilm166_901 https://archive.org/download/WorldInFilm166/World%20In%20Film%20Issue%20166%20Eisenhower%20Asks%20Sacrifice%20From%20All%20Allies%201939%20-%201948.mp4
+DOWNLOAD  exit 0
+%  L0:50.6% L1:46.6% BI: 2.8%
+[libx264 @ 0x555d42fbee40] 8x8 transform intra:53.2% inter:86.7%
+[libx264 @ 0x555d42fbee40] coded y,uvDC,uvAC intra: 38.5% 0.0% 0.0% inter: 13.7% 0.0% 0.0%
+[libx264 @ 0x555d42fbee40] i16 v,h,dc,p: 15% 57% 10% 18%
+[libx264 @ 0x555d42fbee40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 44% 19%  3%  3%  2%  5%  3%  6%
+[libx264 @ 0x555d42fbee40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 50%  9%  3%  4%  4%  7%  3%  4%
+[libx264 @ 0x555d42fbee40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x555d42fbee40] Weighted P-Frames: Y:17.5% UV:0.0%
+[libx264 @ 0x555d42fbee40] ref P L0: 58.4% 14.8% 18.3%  7.5%  0.9%
+[libx264 @ 0x555d42fbee40] ref B L0: 90.6%  7.6%  1.9%
+[libx264 @ 0x555d42fbee40] ref B L1: 96.8%  3.2%
+[libx264 @ 0x555d42fbee40] kb/s:1809.00
+[aac @ 0x555d4334dbc0] Qavg: 2748.835
+
+FILES ['video.mp4']
+=== ITEM OccupationSoldier_3880 https://archive.org/download/OccupationSoldier/OccupationSoldier.mp4
+DOWNLOAD  exit 0
+.9%  L0:55.5% L1:39.7% BI: 4.8%
+[libx264 @ 0x5618fad74a40] 8x8 transform intra:70.2% inter:86.6%
+[libx264 @ 0x5618fad74a40] coded y,uvDC,uvAC intra: 47.6% 0.0% 0.0% inter: 13.9% 0.0% 0.0%
+[libx264 @ 0x5618fad74a40] i16 v,h,dc,p: 25% 29%  6% 39%
+[libx264 @ 0x5618fad74a40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 19% 20%  3%  5%  7%  6%  6%  5%
+[libx264 @ 0x5618fad74a40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 37% 17% 11%  4%  7%  9%  6%  6%  3%
+[libx264 @ 0x5618fad74a40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5618fad74a40] Weighted P-Frames: Y:11.2% UV:0.0%
+[libx264 @ 0x5618fad74a40] ref P L0: 71.7% 10.7% 12.1%  4.7%  0.7%
+[libx264 @ 0x5618fad74a40] ref B L0: 92.0%  5.9%  2.1%
+[libx264 @ 0x5618fad74a40] ref B L1: 97.4%  2.6%
+[libx264 @ 0x5618fad74a40] kb/s:577.59
+[aac @ 0x5618fb60f340] Qavg: 954.949
+
+FILES ['video.mp4']
