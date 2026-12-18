@@ -1,12 +1,12 @@
 {
- "id": "ev_cuba_v1fix",
+ "id": "ev_cuba_v1fix2",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "Speak in a calm, clear, serious documentary narrator voice at a steady medium pace, warm and smooth. Say the number slowly and clearly: nine hundred and twenty-eight.",
+ "instruct": "Speak in a calm, clear, serious documentary narrator voice at a steady medium pace, warm and smooth, with natural short pauses.",
  "lines": [
-  "Nine hundred and twenty-eight photographs had started it. Thirteen days later, the missiles were going home.",
-  "Nine hundred and twenty-eight photographs had started it. Thirteen days later, the missiles were going home.",
-  "Nine hundred and twenty-eight photographs had started it. Thirteen days later, the missiles were going home."
+  "It flew about thirteen miles above the ground, higher than any Soviet fighter could climb.",
+  "It flew about thirteen miles above the ground, higher than any Soviet fighter could climb.",
+  "It flew about thirteen miles above the ground, higher than any Soviet fighter could climb."
  ]
 }
