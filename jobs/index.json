@@ -1,34 +1,34 @@
 {
- "id": "az_ix7",
+ "id": "az_ix8",
  "step": 2.0,
  "items": [
   {
-   "name": "OilTodayPowe",
-   "url": "https://archive.org/download/OilTodayPowe/OilTodayPowe_512kb.mp4"
+   "name": "gov_dod_dimoc_25338",
+   "url": "https://archive.org/download/gov.dod.dimoc.25338/gov.dod.dimoc.25338_512kb.mp4"
   },
   {
-   "name": "1946-07-11_Hughes_Plane_Crash",
-   "url": "https://archive.org/download/1946-07-11_Hughes_Plane_Crash/1946-07-11_Hughes_Plane_Crash_512kb.mp4"
+   "name": "lastdays",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Last_Days-_Images_from_the_Nixon_White_House%2C_August_7-9%2C_1974.webm"
   },
   {
-   "name": "1958-08-11_A-Sub_Epic",
-   "url": "https://archive.org/download/1958-08-11_A-Sub_Epic/1958-08-11_A-Sub_Epic_512kb.mp4"
+   "name": "burial",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burial_At_Sea_of_Soviet_Submariners_from_Hughes_Glomar_Explorer.webm"
   },
   {
-   "name": "1960-11-17_Nuclear_Navy",
-   "url": "https://archive.org/download/1960-11-17_Nuclear_Navy/1960-11-17_Nuclear_Navy_512kb.mp4"
+   "name": "unauth",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Unauthorized_Disclosure_%281965%29.webm"
   },
   {
-   "name": "gov_ntis_ava21383vnb1",
-   "url": "https://archive.org/download/gov.ntis.ava21383vnb1/gov.ntis.ava21383vnb1_512kb.mp4"
+   "name": "sealab3",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/100_Fathoms_Deep_-_SEALAB_III.webm"
   },
   {
-   "name": "gov_dod_dimoc_25585",
-   "url": "https://archive.org/download/gov.dod.dimoc.25585/gov.dod.dimoc.25585_512kb.mp4"
+   "name": "sealab2",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Story_of_SEALAB_II.webm"
   },
   {
-   "name": "gov_archives_arc_28715",
-   "url": "https://archive.org/download/gov.archives.arc.28715/gov.archives.arc.28715_512kb.mp4"
+   "name": "panam",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pan_Am_Film-_%22Visit_USA%21%22_%28circa_early-1961%29.webm"
   }
  ]
 }
