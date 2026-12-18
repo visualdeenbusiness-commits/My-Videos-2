@@ -1,0 +1,650 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s0540 https://archive.org/details/gov.archives.arc.644322.r1
+DOWNLOAD  exit 0
+.2%  L0:53.7% L1:44.4% BI: 1.9%
+[libx264 @ 0x556dc138a380] 8x8 transform intra:64.2% inter:89.3%
+[libx264 @ 0x556dc138a380] coded y,uvDC,uvAC intra: 46.5% 0.0% 0.0% inter: 14.7% 0.0% 0.0%
+[libx264 @ 0x556dc138a380] i16 v,h,dc,p: 20% 26%  9% 45%
+[libx264 @ 0x556dc138a380] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 18% 20%  5%  6%  7%  5%  7%  6%
+[libx264 @ 0x556dc138a380] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 18% 14%  5%  7%  8%  6%  6%  4%
+[libx264 @ 0x556dc138a380] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x556dc138a380] Weighted P-Frames: Y:29.5% UV:0.0%
+[libx264 @ 0x556dc138a380] ref P L0: 52.8% 10.2% 23.8% 10.7%  2.5%
+[libx264 @ 0x556dc138a380] ref B L0: 78.2% 16.8%  5.0%
+[libx264 @ 0x556dc138a380] ref B L1: 91.3%  8.7%
+[libx264 @ 0x556dc138a380] kb/s:636.63
+[aac @ 0x556dc17a1c80] Qavg: 725.138
+
+FILES ['video.mp4']
+=== ITEM s0541 https://archive.org/details/gov.archives.arc.644322.r1
+DOWNLOAD  exit 0
+7%  L0:55.6% L1:43.2% BI: 1.2%
+[libx264 @ 0x55d0480f1380] 8x8 transform intra:54.9% inter:94.5%
+[libx264 @ 0x55d0480f1380] coded y,uvDC,uvAC intra: 35.0% 0.0% 0.0% inter: 10.8% 0.0% 0.0%
+[libx264 @ 0x55d0480f1380] i16 v,h,dc,p: 17% 28%  9% 46%
+[libx264 @ 0x55d0480f1380] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 22% 23%  4%  5%  5%  5%  5%  5%
+[libx264 @ 0x55d0480f1380] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 37% 16% 17%  5%  6%  7%  4%  6%  2%
+[libx264 @ 0x55d0480f1380] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55d0480f1380] Weighted P-Frames: Y:22.1% UV:0.0%
+[libx264 @ 0x55d0480f1380] ref P L0: 55.4%  7.8% 24.1% 10.9%  1.8%
+[libx264 @ 0x55d0480f1380] ref B L0: 76.9% 18.0%  5.1%
+[libx264 @ 0x55d0480f1380] ref B L1: 91.4%  8.6%
+[libx264 @ 0x55d0480f1380] kb/s:516.51
+[aac @ 0x55d048508c80] Qavg: 1025.789
+
+FILES ['video.mp4']
+=== ITEM s0542 https://archive.org/details/gov.archives.arc.644322.r1
+DOWNLOAD  exit 0
+.5%  L0:55.7% L1:43.0% BI: 1.3%
+[libx264 @ 0x558e73433380] 8x8 transform intra:53.0% inter:95.4%
+[libx264 @ 0x558e73433380] coded y,uvDC,uvAC intra: 31.1% 0.0% 0.0% inter: 10.3% 0.0% 0.0%
+[libx264 @ 0x558e73433380] i16 v,h,dc,p: 15% 30%  9% 46%
+[libx264 @ 0x558e73433380] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 26% 23%  4%  4%  5%  5%  4%  4%
+[libx264 @ 0x558e73433380] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 23% 16%  4%  6%  7%  6%  4%  2%
+[libx264 @ 0x558e73433380] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x558e73433380] Weighted P-Frames: Y:19.7% UV:0.0%
+[libx264 @ 0x558e73433380] ref P L0: 60.0%  6.6% 22.2%  9.7%  1.4%
+[libx264 @ 0x558e73433380] ref B L0: 81.4% 15.2%  3.4%
+[libx264 @ 0x558e73433380] ref B L1: 93.1%  6.9%
+[libx264 @ 0x558e73433380] kb/s:516.74
+[aac @ 0x558e7384ac80] Qavg: 762.286
+
+FILES ['video.mp4']
+=== ITEM s0543 https://archive.org/details/gov.archives.arc.644322.r1
+DOWNLOAD  exit 0
+.4%  L0:55.9% L1:42.9% BI: 1.2%
+[libx264 @ 0x55ca61841380] 8x8 transform intra:54.0% inter:95.4%
+[libx264 @ 0x55ca61841380] coded y,uvDC,uvAC intra: 32.2% 0.0% 0.0% inter: 10.4% 0.0% 0.0%
+[libx264 @ 0x55ca61841380] i16 v,h,dc,p: 18% 31% 10% 41%
+[libx264 @ 0x55ca61841380] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 24% 24%  4%  4%  4%  4%  4%  4%
+[libx264 @ 0x55ca61841380] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 34% 20% 18%  4%  6%  6%  5%  5%  2%
+[libx264 @ 0x55ca61841380] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55ca61841380] Weighted P-Frames: Y:14.1% UV:0.0%
+[libx264 @ 0x55ca61841380] ref P L0: 60.6%  6.8% 22.6%  9.1%  0.9%
+[libx264 @ 0x55ca61841380] ref B L0: 80.7% 15.5%  3.8%
+[libx264 @ 0x55ca61841380] ref B L1: 93.3%  6.7%
+[libx264 @ 0x55ca61841380] kb/s:514.76
+[aac @ 0x55ca61c58c80] Qavg: 753.063
+
+FILES ['video.mp4']
+=== ITEM s0544 https://archive.org/details/gov.archives.arc.644322.r1
+DOWNLOAD  exit 0
+1.3%  L0:56.4% L1:42.1% BI: 1.4%
+[libx264 @ 0x5597952c0380] 8x8 transform intra:53.0% inter:95.8%
+[libx264 @ 0x5597952c0380] coded y,uvDC,uvAC intra: 34.1% 0.0% 0.0% inter: 11.0% 0.0% 0.0%
+[libx264 @ 0x5597952c0380] i16 v,h,dc,p: 14% 35%  8% 43%
+[libx264 @ 0x5597952c0380] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 32% 23%  4%  4%  3%  5%  4%  6%
+[libx264 @ 0x5597952c0380] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 30% 16%  4%  5%  5%  6%  4%  3%
+[libx264 @ 0x5597952c0380] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5597952c0380] Weighted P-Frames: Y:8.8% UV:0.0%
+[libx264 @ 0x5597952c0380] ref P L0: 60.9%  6.0% 22.8%  9.8%  0.6%
+[libx264 @ 0x5597952c0380] ref B L0: 82.7% 14.0%  3.3%
+[libx264 @ 0x5597952c0380] ref B L1: 93.7%  6.3%
+[libx264 @ 0x5597952c0380] kb/s:534.71
+[aac @ 0x5597956d7c80] Qavg: 781.307
+
+FILES ['video.mp4']
+=== ITEM s0545 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : PRES. NIXON DEFENDS HIS OFFICE ON WATERGATE CHARGES
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.48638
+[ogg @ 0x563f1495e180] Broken file, keyframe not correctly marked.
+frame=  143 fps=0.0 q=-0.0 size=     145KiB time=00:00:04.77 bitrate= 249.4kbits/s speed=9.54x elapsed=0:00:00.50    
+[ogg @ 0x563f1495e180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x563f14b15080] video:209KiB audio:84KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.450359%
+frame=  252 fps=0.0 q=-0.0 Lsize=     303KiB time=00:00:08.40 bitrate= 294.8kbits/s speed=10.8x elapsed=0:00:00.78    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0546 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+s, 29.97 fps, 29.97 tbn
+    Metadata:
+      encoder         : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : PRES. NIXON DEFENDS HIS OFFICE ON WATERGATE CHARGES
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.48638
+frame=  181 fps=0.0 q=-0.0 size=     177KiB time=00:00:06.03 bitrate= 239.4kbits/s speed=12.1x elapsed=0:00:00.50    
+[out#0/ogg @ 0x55ec862a1080] video:226KiB audio:93KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.264699%
+frame=  272 fps=0.0 q=-0.0 Lsize=     329KiB time=00:00:09.06 bitrate= 297.1kbits/s speed=12.2x elapsed=0:00:00.73    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0547 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+2.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : PRES. NIXON DEFENDS HIS OFFICE ON WATERGATE CHARGES
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.48638
+frame=  174 fps=0.0 q=-0.0 size=     176KiB time=00:00:05.80 bitrate= 248.4kbits/s speed=11.6x elapsed=0:00:00.50    
+[ogg @ 0x55ec44b2b180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x55ec44ce2080] video:179KiB audio:73KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.880840%
+frame=  215 fps=0.0 q=-0.0 Lsize=     261KiB time=00:00:07.17 bitrate= 298.4kbits/s speed=  12x elapsed=0:00:00.59    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0548 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+2.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : PRES. NIXON DEFENDS HIS OFFICE ON WATERGATE CHARGES
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.48638
+frame=  185 fps=0.0 q=-0.0 size=     207KiB time=00:00:06.17 bitrate= 275.3kbits/s speed=12.3x elapsed=0:00:00.50    
+[ogg @ 0x55c5440f1180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x55c5442a8080] video:185KiB audio:73KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.815715%
+frame=  219 fps=0.0 q=-0.0 Lsize=     267KiB time=00:00:07.30 bitrate= 299.9kbits/s speed=12.5x elapsed=0:00:00.58    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0549 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+p://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.48638
+[ogg @ 0x55a7c6a31180] Broken file, keyframe not correctly marked.
+frame=  176 fps=0.0 q=-0.0 size=     176KiB time=00:00:05.87 bitrate= 245.8kbits/s speed=11.7x elapsed=0:00:00.50    
+frame=  367 fps=367 q=-0.0 size=     256KiB time=00:00:12.24 bitrate= 171.3kbits/s speed=12.2x elapsed=0:00:01.00    
+frame=  560 fps=373 q=-0.0 size=     512KiB time=00:00:18.68 bitrate= 224.5kbits/s speed=12.5x elapsed=0:00:01.50    
+[out#0/ogg @ 0x55a7c6be8080] video:506KiB audio:208KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.981670%
+frame=  614 fps=379 q=-0.0 Lsize=     729KiB time=00:00:20.48 bitrate= 291.5kbits/s speed=12.6x elapsed=0:00:01.61    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0550 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : PRES. NIXON DEFENDS HIS OFFICE ON WATERGATE CHARGES
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.48638
+[ogg @ 0x5595bd28b180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=  180 fps=0.0 q=-0.0 size=     175KiB time=00:00:06.00 bitrate= 238.5kbits/s speed=  12x elapsed=0:00:00.50    
+[out#0/ogg @ 0x5595bd442080] video:176KiB audio:70KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.944799%
+frame=  209 fps=0.0 q=-0.0 Lsize=     255KiB time=00:00:06.97 bitrate= 299.8kbits/s speed=12.1x elapsed=0:00:00.57    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0551 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+2.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : PRES. NIXON DEFENDS HIS OFFICE ON WATERGATE CHARGES
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.48638
+[ogg @ 0x5560d780f180] Broken file, keyframe not correctly marked.
+frame=  186 fps=0.0 q=-0.0 size=     209KiB time=00:00:06.20 bitrate= 276.5kbits/s speed=12.4x elapsed=0:00:00.50    
+[out#0/ogg @ 0x5560d79c6080] video:176KiB audio:70KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.951083%
+frame=  209 fps=0.0 q=-0.0 Lsize=     256KiB time=00:00:06.97 bitrate= 300.3kbits/s speed=12.6x elapsed=0:00:00.55    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0552 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : PRES. NIXON DEFENDS HIS OFFICE ON WATERGATE CHARGES
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.48638
+[ogg @ 0x555cbd05e180] Broken file, keyframe not correctly marked.
+frame=  172 fps=0.0 q=-0.0 size=     176KiB time=00:00:05.73 bitrate= 250.6kbits/s speed=11.5x elapsed=0:00:00.50    
+[ogg @ 0x555cbd05e180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x555cbd215080] video:186KiB audio:75KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.774777%
+frame=  226 fps=0.0 q=-0.0 Lsize=     271KiB time=00:00:07.54 bitrate= 294.6kbits/s speed=11.8x elapsed=0:00:00.64    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0553 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+2.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : PRES. NIXON DEFENDS HIS OFFICE ON WATERGATE CHARGES
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.48638
+frame=  174 fps=0.0 q=-0.0 size=     171KiB time=00:00:05.80 bitrate= 241.1kbits/s speed=11.6x elapsed=0:00:00.50    
+[ogg @ 0x560b43481180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x560b43638080] video:197KiB audio:75KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.674822%
+frame=  238 fps=0.0 q=-0.0 Lsize=     282KiB time=00:00:07.93 bitrate= 291.6kbits/s speed=11.9x elapsed=0:00:00.66    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0554 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : PRES. NIXON DEFENDS HIS OFFICE ON WATERGATE CHARGES
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.48638
+[ogg @ 0x55ff2a396180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=  177 fps=0.0 q=-0.0 size=     176KiB time=00:00:05.90 bitrate= 244.5kbits/s speed=11.8x elapsed=0:00:00.50    
+[out#0/ogg @ 0x55ff2a54d080] video:205KiB audio:83KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.523623%
+frame=  245 fps=0.0 q=-0.0 Lsize=     298KiB time=00:00:08.17 bitrate= 298.4kbits/s speed=12.1x elapsed=0:00:00.67    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0555 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+ elapsed=0:00:01.50    
+[ogg @ 0x556f9d603180] Broken file, keyframe not correctly marked.
+frame=  766 fps=383 q=-0.0 size=     768KiB time=00:00:25.55 bitrate= 246.2kbits/s speed=12.8x elapsed=0:00:02.00    
+[ogg @ 0x556f9d603180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=  965 fps=386 q=-0.0 size=    1024KiB time=00:00:32.19 bitrate= 260.5kbits/s speed=12.9x elapsed=0:00:02.50    
+frame= 1167 fps=389 q=-0.0 size=    1280KiB time=00:00:38.93 bitrate= 269.3kbits/s speed=  13x elapsed=0:00:03.00    
+[out#0/ogg @ 0x556f9dc20dc0] video:966KiB audio:392KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.478733%
+frame= 1178 fps=389 q=-0.0 Lsize=    1378KiB time=00:00:39.30 bitrate= 287.2kbits/s speed=  13x elapsed=0:00:03.02    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0556 https://archive.org/details/gov.archives.arc.48638
+DOWNLOAD  exit 0
+.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : PRES. NIXON DEFENDS HIS OFFICE ON WATERGATE CHARGES
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.48638
+[ogg @ 0x561e8a00f180] Broken file, keyframe not correctly marked.
+frame=  161 fps=0.0 q=-0.0 size=     175KiB time=00:00:05.37 bitrate= 266.9kbits/s speed=10.7x elapsed=0:00:00.50    
+[out#0/ogg @ 0x561e8a08c080] video:244KiB audio:100KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.088114%
+frame=  296 fps=0.0 q=-0.0 Lsize=     355KiB time=00:00:09.87 bitrate= 294.4kbits/s speed=11.7x elapsed=0:00:00.84    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0557 https://archive.org/details/gov.archives.arc.34628
+DOWNLOAD  exit 0
+0    
+[ogg @ 0x56054a008180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame= 2770 fps=462 q=-0.0 size=    1280KiB time=00:00:42.71 bitrate= 245.5kbits/s speed=7.12x elapsed=0:00:06.00    
+[ogg @ 0x56054a008180] Broken file, keyframe not correctly marked.
+    Last message repeated 3 times
+frame= 3003 fps=462 q=-0.0 size=    1536KiB time=00:00:46.24 bitrate= 272.1kbits/s speed=7.11x elapsed=0:00:06.50    
+[ogg @ 0x56054a008180] Broken file, keyframe not correctly marked.
+    Last message repeated 6 times
+[out#0/ogg @ 0x56054a4c0580] video:1296KiB audio:499KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.791033%
+frame= 3164 fps=458 q=-0.0 Lsize=    1827KiB time=00:00:52.78 bitrate= 283.6kbits/s speed=7.64x elapsed=0:00:06.91    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0558 https://archive.org/details/gov.archives.arc.34628
+DOWNLOAD  exit 0
+
+      DATE            : 1972
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.34628
+[ogg @ 0x559d0c110180] Broken file, keyframe not correctly marked.
+    Last message repeated 4 times
+frame=  219 fps=0.0 q=-0.0 size=       7KiB time=00:00:00.08 bitrate= 729.8kbits/s speed=0.165x elapsed=0:00:00.50    
+[ogg @ 0x559d0c110180] Broken file, keyframe not correctly marked.
+    Last message repeated 6 times
+frame=  398 fps=398 q=-0.0 size=     177KiB time=00:00:05.95 bitrate= 244.1kbits/s speed=5.96x elapsed=0:00:01.00    
+[out#0/ogg @ 0x559d0c38bc40] video:169KiB audio:63KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.543469%
+frame=  398 fps=393 q=-0.0 Lsize=     243KiB time=00:00:06.63 bitrate= 299.9kbits/s speed=6.55x elapsed=0:00:01.01    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0559 https://archive.org/details/gov.archives.arc.34628
+DOWNLOAD  exit 0
+ate= 275.7kbits/s speed=7.02x elapsed=0:00:06.50    
+[ogg @ 0x55f7ca052180] Broken file, keyframe not correctly marked.
+    Last message repeated 3 times
+frame= 3261 fps=466 q=-0.0 size=    1536KiB time=00:00:51.56 bitrate= 244.0kbits/s speed=7.36x elapsed=0:00:07.00    
+[ogg @ 0x55f7ca052180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[ogg @ 0x55f7ca052180] Broken file, non-keyframe not correctly marked.
+    Last message repeated 5 times
+[ogg @ 0x55f7ca052180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x55f7ca667e80] video:1357KiB audio:525KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.771693%
+frame= 3330 fps=464 q=-0.0 Lsize=    1915KiB time=00:00:55.55 bitrate= 282.4kbits/s speed=7.74x elapsed=0:00:07.18    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0560 https://archive.org/details/gov.archives.arc.34628
+DOWNLOAD  exit 0
+00    
+[ogg @ 0x55d1b8a96180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame=  680 fps=453 q=-0.0 size=     256KiB time=00:00:08.65 bitrate= 242.4kbits/s speed=5.77x elapsed=0:00:01.50    
+[ogg @ 0x55d1b8a96180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame=  890 fps=445 q=-0.0 size=     256KiB time=00:00:14.57 bitrate= 143.9kbits/s speed=7.28x elapsed=0:00:02.00    
+[ogg @ 0x55d1b8a96180] Broken file, keyframe not correctly marked.
+    Last message repeated 4 times
+[out#0/ogg @ 0x55d1b8e92a40] video:387KiB audio:143KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.742468%
+frame=  910 fps=435 q=-0.0 Lsize=     545KiB time=00:00:15.18 bitrate= 294.0kbits/s speed=7.25x elapsed=0:00:02.09    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0561 https://archive.org/details/gov.archives.arc.34628
+DOWNLOAD  exit 0
+rbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : PRESIDENT RICHARD M NIXON; ETC
+      LICENSE         : http://creativecommons.org/publicdomain/zero/1.0/
+      DATE            : 1972
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.34628
+frame=  224 fps=0.0 q=-0.0 size=       7KiB time=00:00:00.08 bitrate= 729.8kbits/s speed=0.165x elapsed=0:00:00.50    
+[ogg @ 0x555c42caa180] Broken file, keyframe not correctly marked.
+    Last message repeated 4 times
+[out#0/ogg @ 0x555c42f25c40] video:161KiB audio:60KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.709842%
+frame=  382 fps=0.0 q=-0.0 Lsize=     231KiB time=00:00:06.37 bitrate= 297.3kbits/s speed=6.98x elapsed=0:00:00.91    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0562 https://archive.org/details/gov.archives.arc.34628
+DOWNLOAD  exit 0
+00    
+[ogg @ 0x55ac49eb9180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame=  712 fps=475 q=-0.0 size=     212KiB time=00:00:06.65 bitrate= 261.4kbits/s speed=4.44x elapsed=0:00:01.50    
+[ogg @ 0x55ac49eb9180] Broken file, keyframe not correctly marked.
+    Last message repeated 3 times
+frame=  944 fps=472 q=-0.0 size=     256KiB time=00:00:12.41 bitrate= 169.0kbits/s speed=6.21x elapsed=0:00:02.00    
+[ogg @ 0x55ac49eb9180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x55ac4a3f8280] video:411KiB audio:155KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.678330%
+frame=  990 fps=462 q=-0.0 Lsize=     582KiB time=00:00:16.51 bitrate= 288.6kbits/s speed=7.71x elapsed=0:00:02.14    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0563 https://archive.org/details/gov.archives.arc.54759
+DOWNLOAD  exit 0
+ fps=389 q=-0.0 size=    1536KiB time=00:00:45.37 bitrate= 277.3kbits/s speed=  13x elapsed=0:00:03.50    
+frame= 1550 fps=387 q=-0.0 size=    1536KiB time=00:00:51.71 bitrate= 243.3kbits/s speed=12.9x elapsed=0:00:04.00    
+[ogg @ 0x55a822f81180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame= 1742 fps=387 q=-0.0 size=    1792KiB time=00:00:58.12 bitrate= 252.6kbits/s speed=12.9x elapsed=0:00:04.50    
+[ogg @ 0x55a822f81180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x55a8230ee4c0] video:1565KiB audio:671KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.262691%
+frame= 1919 fps=387 q=-0.0 Lsize=    2264KiB time=00:01:04.03 bitrate= 289.6kbits/s speed=12.9x elapsed=0:00:04.96    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0564 https://archive.org/details/gov.archives.arc.54759
+DOWNLOAD  exit 0
+0 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : ADVANCED NEWSPAPER TECHNOLOGY
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      DATE            : 1979
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.54759
+frame=  165 fps=0.0 q=-0.0 size=     175KiB time=00:00:05.50 bitrate= 261.0kbits/s speed=  11x elapsed=0:00:00.50    
+[ogg @ 0x556217a4e180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x55621801fa40] video:194KiB audio:85KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.596921%
+frame=  235 fps=0.0 q=-0.0 Lsize=     290KiB time=00:00:07.84 bitrate= 302.8kbits/s speed=11.5x elapsed=0:00:00.68    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0565 https://archive.org/details/gov.archives.arc.54759
+DOWNLOAD  exit 0
+0 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : ADVANCED NEWSPAPER TECHNOLOGY
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      DATE            : 1979
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.54759
+frame=  168 fps=0.0 q=-0.0 size=     175KiB time=00:00:05.60 bitrate= 256.1kbits/s speed=11.2x elapsed=0:00:00.50    
+[ogg @ 0x55b4ea1f2180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x55b4ea6202c0] video:182KiB audio:78KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.775673%
+frame=  219 fps=0.0 q=-0.0 Lsize=     270KiB time=00:00:07.30 bitrate= 302.9kbits/s speed=11.7x elapsed=0:00:00.62    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0566 https://archive.org/details/gov.archives.arc.54759
+DOWNLOAD  exit 0
+vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : ADVANCED NEWSPAPER TECHNOLOGY
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      DATE            : 1979
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.54759
+[ogg @ 0x55ed0d452180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=  178 fps=0.0 q=-0.0 size=     177KiB time=00:00:05.93 bitrate= 244.6kbits/s speed=11.9x elapsed=0:00:00.50    
+[out#0/ogg @ 0x55ed0d8802c0] video:193KiB audio:83KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.618684%
+frame=  233 fps=0.0 q=-0.0 Lsize=     285KiB time=00:00:07.77 bitrate= 300.7kbits/s speed=12.2x elapsed=0:00:00.63    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0567 https://archive.org/details/gov.archives.arc.54759
+DOWNLOAD  exit 0
+  LOCATION        : http://www.archive.org/details/gov.archives.arc.54759
+frame=  168 fps=0.0 q=-0.0 size=     180KiB time=00:00:05.60 bitrate= 263.7kbits/s speed=11.2x elapsed=0:00:00.50    
+frame=  362 fps=362 q=-0.0 size=     256KiB time=00:00:12.07 bitrate= 173.6kbits/s speed=12.1x elapsed=0:00:01.00    
+frame=  552 fps=368 q=-0.0 size=     512KiB time=00:00:18.41 bitrate= 227.7kbits/s speed=12.3x elapsed=0:00:01.50    
+frame=  734 fps=367 q=-0.0 size=     768KiB time=00:00:24.49 bitrate= 256.9kbits/s speed=12.2x elapsed=0:00:02.00    
+[out#0/ogg @ 0x55b8fc503a40] video:624KiB audio:277KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.784084%
+frame=  761 fps=367 q=-0.0 Lsize=     917KiB time=00:00:25.39 bitrate= 295.8kbits/s speed=12.3x elapsed=0:00:02.07    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0568 https://archive.org/details/gov.archives.arc.54759
+DOWNLOAD  exit 0
+7 fps, 29.97 tbn
+    Metadata:
+      encoder         : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : ADVANCED NEWSPAPER TECHNOLOGY
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      DATE            : 1979
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.54759
+frame=  180 fps=0.0 q=-0.0 size=     181KiB time=00:00:06.00 bitrate= 246.9kbits/s speed=  12x elapsed=0:00:00.50    
+[out#0/ogg @ 0x558589986fc0] video:219KiB audio:92KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.301345%
+frame=  263 fps=0.0 q=-0.0 Lsize=     321KiB time=00:00:08.77 bitrate= 299.2kbits/s speed=12.4x elapsed=0:00:00.70    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0569 https://archive.org/details/gov.archives.arc.54759
+DOWNLOAD  exit 0
+rked.
+frame=  558 fps=372 q=-0.0 size=     512KiB time=00:00:18.61 bitrate= 225.3kbits/s speed=12.4x elapsed=0:00:01.50    
+frame=  747 fps=373 q=-0.0 size=     768KiB time=00:00:24.92 bitrate= 252.4kbits/s speed=12.5x elapsed=0:00:02.00    
+[ogg @ 0x55c1b4224180] Broken file, keyframe not correctly marked.
+frame=  938 fps=375 q=-0.0 size=    1024KiB time=00:00:31.29 bitrate= 268.0kbits/s speed=12.5x elapsed=0:00:02.50    
+frame= 1132 fps=377 q=-0.0 size=    1280KiB time=00:00:37.77 bitrate= 277.6kbits/s speed=12.6x elapsed=0:00:03.00    
+[out#0/ogg @ 0x55c1b4809880] video:1007KiB audio:437KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.450465%
+frame= 1234 fps=377 q=-0.0 Lsize=    1464KiB time=00:00:41.17 bitrate= 291.4kbits/s speed=12.6x elapsed=0:00:03.27    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0570 https://archive.org/details/gov.archives.arc.54759
+DOWNLOAD  exit 0
+/gov.archives.arc.54759
+[ogg @ 0x564b29016180] Broken file, keyframe not correctly marked.
+frame=  173 fps=0.0 q=-0.0 size=     180KiB time=00:00:05.77 bitrate= 256.0kbits/s speed=11.5x elapsed=0:00:00.50    
+[ogg @ 0x564b29016180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=  371 fps=371 q=-0.0 size=     256KiB time=00:00:12.37 bitrate= 169.4kbits/s speed=12.4x elapsed=0:00:01.00    
+frame=  557 fps=371 q=-0.0 size=     512KiB time=00:00:18.58 bitrate= 225.7kbits/s speed=12.4x elapsed=0:00:01.50    
+[out#0/ogg @ 0x564b29508300] video:586KiB audio:256KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.825591%
+frame=  714 fps=374 q=-0.0 Lsize=     856KiB time=00:00:23.82 bitrate= 294.5kbits/s speed=12.5x elapsed=0:00:01.90    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0571 https://archive.org/details/gov.archives.arc.54759
+DOWNLOAD  exit 0
+7 fps, 29.97 tbn
+    Metadata:
+      encoder         : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : ADVANCED NEWSPAPER TECHNOLOGY
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      DATE            : 1979
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.54759
+frame=  168 fps=0.0 q=-0.0 size=     175KiB time=00:00:05.60 bitrate= 256.2kbits/s speed=11.2x elapsed=0:00:00.50    
+[out#0/ogg @ 0x560560db8040] video:186KiB audio:79KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.726027%
+frame=  225 fps=0.0 q=-0.0 Lsize=     274KiB time=00:00:07.50 bitrate= 299.3kbits/s speed=11.6x elapsed=0:00:00.64    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0572 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_House%2C_August_7-9%2C_1974.webm
+DOWNLOAD  exit 0
+/video.webm.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: vp9, yuv420p(progressive), 1280x720 [SAR 1:1 DAR 16:9], q=2-31, 29.97 fps, 1k tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 libvpx-vp9
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: opus, 48000 Hz, stereo, flt, 96 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.11.100 libopus
+[out#0/webm @ 0x55f78e704300] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[out#0/webm @ 0x55f78e704300] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)
+frame=    0 fps=0.0 q=0.0 Lsize=       1KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.02    
+
+CONVERT video.webm -> video.mp4 exit 187 f80] Duplicate element
+[matroska,webm @ 0x556e64a74f80] 0x00 at pos 167 (0xa7) invalid as first byte of an EBML number
+[matroska,webm @ 0x556e64a74f80] Element at 0x5d ending at 0x7eec0100000066 exceeds containing master element ending at 0x1409
+[in#0 @ 0x556e64a74cc0] Error opening input: End of file
+Error opening input file output/az_ft13/s0572/video.webm.
+Error opening input files: End of file
+
+FILES none
+=== ITEM s0573 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_House%2C_August_7-9%2C_1974.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_Ho...ust_7-9%2C_1974.webm
+[generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Downloading webpage
+ERROR: [generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0574 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_House%2C_August_7-9%2C_1974.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_Ho...ust_7-9%2C_1974.webm
+[generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Downloading webpage
+ERROR: [generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0575 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_House%2C_August_7-9%2C_1974.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_Ho...ust_7-9%2C_1974.webm
+[generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Downloading webpage
+ERROR: [generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0576 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_House%2C_August_7-9%2C_1974.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_Ho...ust_7-9%2C_1974.webm
+[generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Downloading webpage
+ERROR: [generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0577 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_House%2C_August_7-9%2C_1974.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_Ho...ust_7-9%2C_1974.webm
+[generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Downloading webpage
+ERROR: [generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0578 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_House%2C_August_7-9%2C_1974.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_Ho...ust_7-9%2C_1974.webm
+[generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Downloading webpage
+ERROR: [generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0579 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_House%2C_August_7-9%2C_1974.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_Ho...ust_7-9%2C_1974.webm
+[generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Downloading webpage
+ERROR: [generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0580 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_House%2C_August_7-9%2C_1974.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Last_Days-_Images_from_the_Nixon_White_Ho...ust_7-9%2C_1974.webm
+[generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Downloading webpage
+ERROR: [generic] The_Last_Days-_Images_from_the_Nixon_White_House,_August_7-9,_1974: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0581 https://archive.org/details/ThisIsYo1951
+DOWNLOAD  exit 0
+.7%  L0:51.5% L1:44.8% BI: 3.7%
+[libx264 @ 0x55f60b0cf480] 8x8 transform intra:63.0% inter:67.9%
+[libx264 @ 0x55f60b0cf480] coded y,uvDC,uvAC intra: 65.1% 11.5% 0.1% inter: 16.0% 2.0% 0.0%
+[libx264 @ 0x55f60b0cf480] i16 v,h,dc,p: 17% 41%  5% 37%
+[libx264 @ 0x55f60b0cf480] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 27% 15%  4%  7%  6%  9%  6%  9%
+[libx264 @ 0x55f60b0cf480] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 26% 14%  6%  7%  6%  8%  6%  6%
+[libx264 @ 0x55f60b0cf480] i8c dc,h,v,p: 87%  8%  5%  0%
+[libx264 @ 0x55f60b0cf480] Weighted P-Frames: Y:28.4% UV:0.0%
+[libx264 @ 0x55f60b0cf480] ref P L0: 60.1% 19.3% 15.6%  4.1%  0.8%
+[libx264 @ 0x55f60b0cf480] ref B L0: 93.8%  5.6%  0.7%
+[libx264 @ 0x55f60b0cf480] ref B L1: 97.3%  2.7%
+[libx264 @ 0x55f60b0cf480] kb/s:761.52
+[aac @ 0x55f60b1eb980] Qavg: 393.372
+
+FILES ['video.mp4']
+=== ITEM s0582 https://archive.org/details/ThisIsYo1951
+DOWNLOAD  exit 0
+.9%  L0:48.7% L1:45.5% BI: 5.8%
+[libx264 @ 0x55c6ed1d4240] 8x8 transform intra:61.9% inter:57.3%
+[libx264 @ 0x55c6ed1d4240] coded y,uvDC,uvAC intra: 74.6% 11.4% 0.1% inter: 16.5% 1.6% 0.0%
+[libx264 @ 0x55c6ed1d4240] i16 v,h,dc,p: 20% 35%  8% 36%
+[libx264 @ 0x55c6ed1d4240] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 23% 13%  5%  7%  8%  9%  7%  9%
+[libx264 @ 0x55c6ed1d4240] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 23% 12%  5%  8%  9%  9%  6%  7%
+[libx264 @ 0x55c6ed1d4240] i8c dc,h,v,p: 87%  7%  5%  0%
+[libx264 @ 0x55c6ed1d4240] Weighted P-Frames: Y:12.3% UV:0.0%
+[libx264 @ 0x55c6ed1d4240] ref P L0: 64.0% 16.8% 15.8%  3.1%  0.3%
+[libx264 @ 0x55c6ed1d4240] ref B L0: 95.4%  4.2%  0.4%
+[libx264 @ 0x55c6ed1d4240] ref B L1: 97.4%  2.6%
+[libx264 @ 0x55c6ed1d4240] kb/s:931.24
+[aac @ 0x55c6ed2c52c0] Qavg: 428.733
+
+FILES ['video.mp4']
+=== ITEM s0583 https://archive.org/details/TheMothballFleetInSuisunBay
+DOWNLOAD  exit 1
+f#0:0 @ 0x55f97ca9c640] Terminating thread with return code -542398533 (Generic error in an external library)
+[af#0:1 @ 0x55f97cef6d40] No filtered frames for output stream, trying to initialize anyway.
+[vost#0:0/libx264 @ 0x55f97ca61540] [enc:libx264 @ 0x55f97cc29cc0] Could not open encoder before EOF
+[vost#0:0/libx264 @ 0x55f97ca61540] Task finished with error code: -22 (Invalid argument)
+[vost#0:0/libx264 @ 0x55f97ca61540] Terminating thread with return code -22 (Invalid argument)
+[out#0/mp4 @ 0x55f97cc2d980] Nothing was written into output file, because at least one of its streams received no packets.
+frame=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.57    
+[aac @ 0x55f97cef5a80] Qavg: nan
+Conversion failed!
+
+
+ERROR: ffmpeg exited with code 187
+
+FILES none
+=== ITEM s0584 https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/3/38/Unauthorized_Disclosure_%281965%29.webm
+[generic] Unauthorized_Disclosure_(1965): Downloading webpage
+ERROR: [generic] Unauthorized_Disclosure_(1965): Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
