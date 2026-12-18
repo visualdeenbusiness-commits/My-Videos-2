@@ -1,706 +1,706 @@
 {
-"id": "zz1_c16",
+"id": "zz1_c17",
 "exact": true,
 "items": [
 {
-"name": "gov_archives_arc_2569836_15611",
-"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-"section": "1561.1-1567.0"
-},
-{
-"name": "gov_archives_arc_28466_5901",
-"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
-"section": "590.1-594.7"
-},
-{
-"name": "gov_archives_arc_68514_13601",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "1360.1-1364.9"
-},
-{
-"name": "gov_archives_arc_49511_10941",
+"name": "gov_archives_arc_49511_14563",
 "url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "1094.1-1103.1"
+"section": "1456.4-1461.5"
 },
 {
-"name": "111-lc-33168_6112",
-"url": "https://archive.org/download/111-lc-33168/111-lc-33168.ia.mp4",
-"section": "611.2-617.6"
-},
-{
-"name": "gov_archives_arc_68514_2660",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "266.1-272.2"
-},
-{
-"name": "gov_archives_arc_28466_6107",
-"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
-"section": "610.7-617.3"
-},
-{
-"name": "111-lc-33168_2920",
-"url": "https://archive.org/download/111-lc-33168/111-lc-33168.ia.mp4",
-"section": "292.1-298.7"
-},
-{
-"name": "gov_archives_arc_68514_5844",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "584.4-591.5"
-},
-{
-"name": "gov_archives_arc_65508_22261",
+"name": "gov_archives_arc_65508_10081",
 "url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "2226.1-2232.4"
+"section": "1008.1-1017.4"
 },
 {
-"name": "gov_archives_arc_49511_9061",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "906.1-912.3"
-},
-{
-"name": "gov_dod_dimoc_30140_2541",
-"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
-"section": "254.1-259.9"
-},
-{
-"name": "gov_dod_dimoc_26973_9193",
+"name": "gov_dod_dimoc_26973_2862",
 "url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "919.3-925.5"
+"section": "286.3-292.6"
 },
 {
-"name": "gov_archives_arc_68514_9571",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "957.1-963.3"
-},
-{
-"name": "LC-44552_841",
-"url": "https://archive.org/download/LC-44552/LC-44552.mp4",
-"section": "84.1-92.5"
-},
-{
-"name": "gov_archives_arc_49511_11181",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "1118.1-1125.0"
-},
-{
-"name": "gov_dod_dimoc_30140_6285",
+"name": "gov_dod_dimoc_30140_601",
 "url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
-"section": "628.5-635.0"
+"section": "60.1-66.4"
 },
 {
-"name": "gov_dod_dimoc_26973_6646",
-"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "664.6-671.5"
+"name": "gov_archives_arc_49511_1961",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "196.1-204.6"
 },
 {
-"name": "gov_archives_arc_68514_9340",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "934.0-940.0"
-},
-{
-"name": "gov_archives_arc_49495_6061",
+"name": "gov_archives_arc_49495_1641",
 "url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
-"section": "606.1-611.8"
+"section": "164.1-170.8"
 },
 {
-"name": "gov_archives_arc_49511_10761",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "1076.1-1081.4"
-},
-{
-"name": "gov_archives_arc_65508_301",
+"name": "gov_archives_arc_65508_1190",
 "url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "30.1-38.0"
+"section": "119.0-126.5"
 },
 {
-"name": "gov_dod_dimoc_26973_6507",
-"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "650.7-658.0"
-},
-{
-"name": "gov_archives_arc_49511_17961",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "1796.1-1803.5"
-},
-{
-"name": "LC-44552_1452",
-"url": "https://archive.org/download/LC-44552/LC-44552.mp4",
-"section": "145.3-153.8"
-},
-{
-"name": "gov_dod_dimoc_30139_15629",
-"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
-"section": "1562.9-1568.8"
-},
-{
-"name": "gov_archives_arc_2569836_4149",
-"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-"section": "415.0-420.9"
-},
-{
-"name": "gov_archives_arc_65508_8461",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "846.1-852.5"
-},
-{
-"name": "gov_archives_arc_28427_481",
-"url": "https://archive.org/download/gov.archives.arc.28427/gov.archives.arc.28427_512kb.mp4",
-"section": "48.1-53.9"
-},
-{
-"name": "gov_archives_arc_68514_11261",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "1126.1-1132.8"
-},
-{
-"name": "gov_dod_dimoc_30139_9913",
-"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
-"section": "991.4-996.3"
-},
-{
-"name": "gov_archives_arc_2569836_8889",
-"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-"section": "888.9-894.4"
-},
-{
-"name": "gov_archives_arc_65508_7421",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "742.1-747.9"
-},
-{
-"name": "gov_archives_arc_68514_9481",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "948.1-954.7"
-},
-{
-"name": "LC-44552_721",
-"url": "https://archive.org/download/LC-44552/LC-44552.mp4",
-"section": "72.1-78.6"
-},
-{
-"name": "gov_dod_dimoc_30139_14261",
-"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
-"section": "1426.1-1431.8"
-},
-{
-"name": "gov_archives_arc_68514_4148",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "414.8-420.6"
-},
-{
-"name": "gov_archives_arc_65508_7641",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "764.1-770.4"
-},
-{
-"name": "LC-44804_1141",
-"url": "https://archive.org/download/LC-44804/LC-44804.mp4",
-"section": "114.1-121.0"
-},
-{
-"name": "OperationVittles_2972",
-"url": "https://archive.org/download/OperationVittles/Operation%20Vittles%201948.mp4",
-"section": "297.2-304.1"
-},
-{
-"name": "LC-44552_1201",
-"url": "https://archive.org/download/LC-44552/LC-44552.mp4",
-"section": "120.1-125.8"
-},
-{
-"name": "gov_archives_arc_2569836_16547",
-"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-"section": "1654.8-1661.0"
-},
-{
-"name": "gov_dod_dimoc_26973_8881",
-"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "888.2-894.4"
-},
-{
-"name": "gov_archives_arc_68514_5271",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "527.2-532.9"
-},
-{
-"name": "gov_archives_arc_23862_761",
-"url": "https://archive.org/download/gov.archives.arc.23862/gov.archives.arc.23862_512kb.mp4",
-"section": "76.1-83.0"
-},
-{
-"name": "gov_archives_arc_2569795_7172",
+"name": "gov_archives_arc_2569795_15561",
 "url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
-"section": "717.2-725.4"
+"section": "1556.1-1561.0"
 },
 {
-"name": "gov_archives_arc_28466_2980",
-"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
-"section": "298.1-304.7"
+"name": "LC-44724_2716",
+"url": "https://archive.org/download/LC-44724/LC-44724.mp4",
+"section": "271.6-278.9"
 },
 {
-"name": "gov_archives_arc_2569836_10800",
-"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-"section": "1080.1-1086.2"
+"name": "gov_dod_dimoc_30139_11421",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "1142.1-1147.4"
 },
 {
-"name": "gov_archives_arc_68514_6701",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "670.1-677.6"
+"name": "gov_archives_arc_2569795_4502",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "450.2-455.8"
 },
 {
-"name": "gov_archives_arc_65508_9416",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "941.6-948.5"
-},
-{
-"name": "gov_dod_dimoc_30140_9901",
-"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
-"section": "990.1-996.5"
-},
-{
-"name": "gov_archives_arc_65508_5821",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "582.2-588.2"
-},
-{
-"name": "gov_archives_arc_28427_1721",
-"url": "https://archive.org/download/gov.archives.arc.28427/gov.archives.arc.28427_512kb.mp4",
-"section": "172.1-177.8"
-},
-{
-"name": "gov_archives_arc_68514_3880",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "388.1-394.2"
-},
-{
-"name": "gov_archives_arc_28466_1026",
-"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
-"section": "102.6-109.6"
-},
-{
-"name": "gov_archives_arc_2569836_6903",
-"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-"section": "690.4-697.8"
-},
-{
-"name": "gov_archives_arc_65508_18841",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "1884.1-1891.1"
-},
-{
-"name": "LC-44804_1041",
-"url": "https://archive.org/download/LC-44804/LC-44804.mp4",
-"section": "104.1-111.0"
-},
-{
-"name": "gov_archives_arc_68514_15334",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "1533.5-1539.8"
-},
-{
-"name": "gov_archives_arc_65508_7321",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "732.1-738.6"
-},
-{
-"name": "gov_archives_arc_28466_2650",
-"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
-"section": "265.0-272.1"
-},
-{
-"name": "gov_archives_arc_49511_4701",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "470.1-476.1"
-},
-{
-"name": "gov_archives_arc_2569836_12526",
-"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-"section": "1252.6-1258.2"
-},
-{
-"name": "gov_archives_arc_65508_25229",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "2522.9-2530.9"
-},
-{
-"name": "gov_archives_arc_68514_8317",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "831.8-838.1"
-},
-{
-"name": "gov_archives_arc_49495_2759",
+"name": "gov_archives_arc_49495_6361",
 "url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
-"section": "276.0-283.6"
+"section": "636.1-641.6"
 },
 {
-"name": "gov_archives_arc_65508_19261",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "1926.1-1933.5"
-},
-{
-"name": "gov_dod_dimoc_26973_10471",
-"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "1047.2-1054.8"
-},
-{
-"name": "gov_archives_arc_68514_6361",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "636.1-642.7"
-},
-{
-"name": "gov_archives_arc_65508_32607",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "3260.7-3269.9"
-},
-{
-"name": "gov_archives_arc_28466_3560",
-"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
-"section": "356.1-361.5"
-},
-{
-"name": "gov_archives_arc_49511_3980",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "398.1-403.8"
-},
-{
-"name": "gov_archives_arc_65508_5389",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "539.0-545.0"
-},
-{
-"name": "gov_dod_dimoc_26973_7401",
-"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "740.1-746.1"
-},
-{
-"name": "gov_archives_arc_28466_1541",
-"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
-"section": "154.1-160.4"
-},
-{
-"name": "gov_archives_arc_49495_5821",
-"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
-"section": "582.1-587.8"
-},
-{
-"name": "gov_archives_arc_65508_4586",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "458.7-464.4"
-},
-{
-"name": "gov_archives_arc_2569836_14629",
-"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-"section": "1462.9-1467.9"
-},
-{
-"name": "gov_archives_arc_68514_1661",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "166.1-172.7"
-},
-{
-"name": "gov_archives_arc_65508_9341",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "934.1-940.0"
-},
-{
-"name": "OperationVittles_7431",
-"url": "https://archive.org/download/OperationVittles/Operation%20Vittles%201948.mp4",
-"section": "743.1-749.0"
-},
-{
-"name": "gov_archives_arc_49511_3867",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "386.7-392.6"
-},
-{
-"name": "gov_dod_dimoc_26973_10743",
-"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "1074.3-1081.0"
-},
-{
-"name": "gov_archives_arc_65508_27021",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "2702.1-2710.3"
-},
-{
-"name": "gov_archives_arc_28466_1401",
-"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
-"section": "140.1-147.3"
-},
-{
-"name": "gov_archives_arc_49495_4161",
-"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
-"section": "416.1-422.8"
-},
-{
-"name": "gov_archives_arc_49511_3685",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "368.6-374.2"
-},
-{
-"name": "111-lc-42619_4040",
+"name": "111-lc-42619_3923",
 "url": "https://archive.org/download/111-lc-42619/111-lc-42619.mp4",
-"section": "404.1-409.6"
+"section": "392.4-398.1"
 },
 {
-"name": "111-lc-44553_2525",
+"name": "gov_archives_arc_28466_1841",
+"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
+"section": "184.1-189.9"
+},
+{
+"name": "gov_archives_arc_2569795_4981",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "498.1-505.1"
+},
+{
+"name": "111-lc-33168_2733",
+"url": "https://archive.org/download/111-lc-33168/111-lc-33168.ia.mp4",
+"section": "273.3-281.3"
+},
+{
+"name": "gov_archives_arc_49511_11861",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "1186.1-1192.0"
+},
+{
+"name": "gov_archives_arc_65508_2001",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "200.1-206.2"
+},
+{
+"name": "gov_dod_dimoc_30140_10161",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "1016.1-1022.6"
+},
+{
+"name": "gov_archives_arc_49495_3123",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "312.4-318.2"
+},
+{
+"name": "111-lc-42619_5438",
+"url": "https://archive.org/download/111-lc-42619/111-lc-42619.mp4",
+"section": "543.9-549.6"
+},
+{
+"name": "gov_dod_dimoc_30139_2248",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "224.9-230.1"
+},
+{
+"name": "gov_archives_arc_65508_38041",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "3804.1-3809.6"
+},
+{
+"name": "gov_archives_arc_2569836_13730",
+"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
+"section": "1373.1-1378.5"
+},
+{
+"name": "gov_archives_arc_2569795_9901",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "990.1-996.6"
+},
+{
+"name": "gov_archives_arc_49495_7881",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "788.1-793.5"
+},
+{
+"name": "111-lc-42619_4821",
+"url": "https://archive.org/download/111-lc-42619/111-lc-42619.mp4",
+"section": "482.1-489.0"
+},
+{
+"name": "gov_archives_arc_49511_11981",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "1198.1-1205.0"
+},
+{
+"name": "gov_archives_arc_65508_30509",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "3051.0-3059.1"
+},
+{
+"name": "gov_archives_arc_2569795_2448",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "244.9-253.8"
+},
+{
+"name": "111-lc-33168_318",
+"url": "https://archive.org/download/111-lc-33168/111-lc-33168.ia.mp4",
+"section": "31.8-39.2"
+},
+{
+"name": "gov_archives_arc_49495_4429",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "443.0-448.7"
+},
+{
+"name": "gov_archives_arc_65508_35581",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "3558.1-3563.9"
+},
+{
+"name": "LC-44552_3810",
+"url": "https://archive.org/download/LC-44552/LC-44552.mp4",
+"section": "381.1-389.2"
+},
+{
+"name": "gov_archives_arc_2569795_14086",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "1408.7-1414.7"
+},
+{
+"name": "gov_archives_arc_2569836_1641",
+"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
+"section": "164.1-171.6"
+},
+{
+"name": "gov_archives_arc_49495_10561",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "1056.1-1063.1"
+},
+{
+"name": "gov_archives_arc_68514_7961",
+"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
+"section": "796.1-802.4"
+},
+{
+"name": "gov_dod_dimoc_30139_13130",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "1313.1-1318.9"
+},
+{
+"name": "gov_archives_arc_65508_14230",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "1423.0-1429.0"
+},
+{
+"name": "111-lc-33168_4322",
+"url": "https://archive.org/download/111-lc-33168/111-lc-33168.ia.mp4",
+"section": "432.2-441.0"
+},
+{
+"name": "111-lc-42619_2827",
+"url": "https://archive.org/download/111-lc-42619/111-lc-42619.mp4",
+"section": "282.7-289.5"
+},
+{
+"name": "gov_archives_arc_49511_18089",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "1808.9-1814.8"
+},
+{
+"name": "gov_archives_arc_49495_3697",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "369.7-376.3"
+},
+{
+"name": "gov_dod_dimoc_30140_10761",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "1076.1-1082.0"
+},
+{
+"name": "gov_archives_arc_68514_4642",
+"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
+"section": "464.3-470.9"
+},
+{
+"name": "gov_archives_arc_2569836_5164",
+"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
+"section": "516.5-521.1"
+},
+{
+"name": "gov_archives_arc_49495_6752",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "675.3-681.8"
+},
+{
+"name": "gov_dod_dimoc_30139_14541",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "1454.1-1460.7"
+},
+{
+"name": "gov_archives_arc_2569795_2776",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "277.7-283.8"
+},
+{
+"name": "gov_archives_arc_49495_4585",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "458.5-463.7"
+},
+{
+"name": "gov_archives_arc_28466_4761",
+"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
+"section": "476.1-480.8"
+},
+{
+"name": "111-lc-33168_1811",
+"url": "https://archive.org/download/111-lc-33168/111-lc-33168.ia.mp4",
+"section": "181.2-187.4"
+},
+{
+"name": "gov_dod_dimoc_30139_13520",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "1352.0-1358.5"
+},
+{
+"name": "gov_archives_arc_68514_9901",
+"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
+"section": "990.1-996.8"
+},
+{
+"name": "gov_archives_arc_49495_8181",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "818.1-826.5"
+},
+{
+"name": "gov_dod_dimoc_26973_3920",
+"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
+"section": "392.1-398.8"
+},
+{
+"name": "gov_archives_arc_49511_18761",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "1876.1-1883.0"
+},
+{
+"name": "gov_dod_dimoc_30140_12216",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "1221.6-1228.5"
+},
+{
+"name": "gov_dod_dimoc_30139_9387",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "938.7-944.4"
+},
+{
+"name": "gov_archives_arc_65508_32061",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "3206.1-3212.9"
+},
+{
+"name": "gov_archives_arc_49495_253",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "25.3-32.4"
+},
+{
+"name": "gov_dod_dimoc_30139_1209",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "121.0-126.9"
+},
+{
+"name": "LC-44802_2236",
+"url": "https://archive.org/download/LC-44802/LC-44802.mp4",
+"section": "223.6-230.3"
+},
+{
+"name": "gov_dod_dimoc_26973_611",
+"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
+"section": "61.2-68.0"
+},
+{
+"name": "111-lc-33168_2239",
+"url": "https://archive.org/download/111-lc-33168/111-lc-33168.ia.mp4",
+"section": "223.9-230.7"
+},
+{
+"name": "gov_archives_arc_28466_1121",
+"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
+"section": "112.1-119.7"
+},
+{
+"name": "gov_archives_arc_65508_16001",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "1600.1-1607.6"
+},
+{
+"name": "gov_dod_dimoc_26973_9281",
+"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
+"section": "928.1-935.3"
+},
+{
+"name": "gov_archives_arc_68514_8580",
+"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
+"section": "858.0-865.2"
+},
+{
+"name": "gov_archives_arc_49511_1621",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "162.1-169.2"
+},
+{
+"name": "gov_archives_arc_65508_5664",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "566.5-575.0"
+},
+{
+"name": "gov_archives_arc_2569795_16041",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "1604.1-1609.1"
+},
+{
+"name": "OperationVittles_8381",
+"url": "https://archive.org/download/OperationVittles/Operation%20Vittles%201948.mp4",
+"section": "838.1-842.5"
+},
+{
+"name": "gov_archives_arc_68514_1771",
+"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
+"section": "177.2-184.2"
+},
+{
+"name": "gov_dod_dimoc_30140_1121",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "112.1-120.1"
+},
+{
+"name": "gov_archives_arc_65508_24705",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "2470.6-2478.9"
+},
+{
+"name": "OperationVittles_5897",
+"url": "https://archive.org/download/OperationVittles/Operation%20Vittles%201948.mp4",
+"section": "589.8-595.5"
+},
+{
+"name": "111-lc-42619_2483",
+"url": "https://archive.org/download/111-lc-42619/111-lc-42619.mp4",
+"section": "248.3-253.8"
+},
+{
+"name": "gov_dod_dimoc_30140_4121",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "412.1-418.4"
+},
+{
+"name": "gov_archives_arc_28466_961",
+"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
+"section": "96.1-101.4"
+},
+{
+"name": "gov_archives_arc_49511_21601",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "2160.1-2167.4"
+},
+{
+"name": "gov_archives_arc_49495_5981",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "598.1-603.6"
+},
+{
+"name": "gov_archives_arc_65508_10490",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "1049.0-1055.1"
+},
+{
+"name": "LC-44802_3478",
+"url": "https://archive.org/download/LC-44802/LC-44802.mp4",
+"section": "347.9-355.2"
+},
+{
+"name": "gov_dod_dimoc_30140_12361",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "1236.1-1241.3"
+},
+{
+"name": "gov_archives_arc_49495_5221",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "522.1-527.7"
+},
+{
+"name": "gov_archives_arc_2569836_4790",
+"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
+"section": "479.1-484.6"
+},
+{
+"name": "gov_archives_arc_65508_31402",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "3140.3-3146.0"
+},
+{
+"name": "111-lc-42619_841",
+"url": "https://archive.org/download/111-lc-42619/111-lc-42619.mp4",
+"section": "84.1-89.3"
+},
+{
+"name": "gov_dod_dimoc_26973_4641",
+"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
+"section": "464.1-470.0"
+},
+{
+"name": "gov_archives_arc_65508_23560",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "2356.0-2361.9"
+},
+{
+"name": "gov_dod_dimoc_30140_681",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "68.1-72.8"
+},
+{
+"name": "gov_dod_dimoc_26973_9021",
+"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
+"section": "902.1-908.6"
+},
+{
+"name": "gov_archives_arc_2569836_2316",
+"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
+"section": "231.7-237.8"
+},
+{
+"name": "gov_archives_arc_2569795_13019",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "1301.9-1307.6"
+},
+{
+"name": "LC-44724_4000",
+"url": "https://archive.org/download/LC-44724/LC-44724.mp4",
+"section": "400.1-405.0"
+},
+{
+"name": "gov_archives_arc_65508_19581",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "1958.1-1964.1"
+},
+{
+"name": "gov_archives_arc_49511_4441",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "444.1-450.1"
+},
+{
+"name": "gov_archives_arc_28466_481",
+"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
+"section": "48.1-55.6"
+},
+{
+"name": "gov_archives_arc_28427_193",
+"url": "https://archive.org/download/gov.archives.arc.28427/gov.archives.arc.28427_512kb.mp4",
+"section": "19.4-25.7"
+},
+{
+"name": "gov_archives_arc_2569795_15699",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "1570.0-1575.5"
+},
+{
+"name": "1948-07-22_Berlin_Siege_401",
+"url": "https://archive.org/download/1948-07-22_Berlin_Siege/1948-07-22_Berlin_Siege.mp4",
+"section": "40.1-48.7"
+},
+{
+"name": "gov_dod_dimoc_26973_8805",
+"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
+"section": "880.6-885.0"
+},
+{
+"name": "gov_dod_dimoc_30140_5347",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "534.7-541.1"
+},
+{
+"name": "gov_archives_arc_65508_5505",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "550.5-557.9"
+},
+{
+"name": "gov_archives_arc_2569836_2821",
+"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
+"section": "282.2-289.3"
+},
+{
+"name": "LC-44552_2241",
+"url": "https://archive.org/download/LC-44552/LC-44552.mp4",
+"section": "224.1-229.9"
+},
+{
+"name": "gov_dod_dimoc_26973_6381",
+"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
+"section": "638.1-643.5"
+},
+{
+"name": "gov_archives_arc_65508_11001",
+"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
+"section": "1100.1-1104.0"
+},
+{
+"name": "gov_dod_dimoc_30140_13401",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "1340.1-1347.4"
+},
+{
+"name": "111-lc-42619_1615",
+"url": "https://archive.org/download/111-lc-42619/111-lc-42619.mp4",
+"section": "161.6-169.4"
+},
+{
+"name": "LC-44802_4683",
+"url": "https://archive.org/download/LC-44802/LC-44802.mp4",
+"section": "468.4-474.4"
+},
+{
+"name": "gov_archives_arc_2569795_12267",
+"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+"section": "1226.7-1234.5"
+},
+{
+"name": "gov_archives_arc_49511_20099",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "2010.0-2015.3"
+},
+{
+"name": "gov_dod_dimoc_26973_3340",
+"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
+"section": "334.1-339.9"
+},
+{
+"name": "gov_archives_arc_49495_4721",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "472.1-476.4"
+},
+{
+"name": "LC-44552_156",
+"url": "https://archive.org/download/LC-44552/LC-44552.mp4",
+"section": "15.7-22.0"
+},
+{
+"name": "gov_dod_dimoc_26973_6301",
+"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
+"section": "630.1-636.4"
+},
+{
+"name": "gov_archives_arc_49511_12858",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "1285.8-1291.5"
+},
+{
+"name": "gov_archives_arc_68514_11007",
+"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
+"section": "1100.8-1107.0"
+},
+{
+"name": "gov_dod_dimoc_30139_641",
+"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
+"section": "64.1-71.4"
+},
+{
+"name": "LC-44802_2681",
+"url": "https://archive.org/download/LC-44802/LC-44802.mp4",
+"section": "268.2-275.0"
+},
+{
+"name": "gov_archives_arc_49495_758",
+"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
+"section": "75.8-82.8"
+},
+{
+"name": "gov_dod_dimoc_30140_5657",
+"url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140_512kb.mp4",
+"section": "565.7-570.4"
+},
+{
+"name": "gov_dod_dimoc_26973_4379",
+"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
+"section": "437.9-444.2"
+},
+{
+"name": "1948-07-22_Berlin_Siege_521",
+"url": "https://archive.org/download/1948-07-22_Berlin_Siege/1948-07-22_Berlin_Siege.mp4",
+"section": "52.1-58.7"
+},
+{
+"name": "111-lc-44553_3580",
 "url": "https://archive.org/download/111-lc-44553/111-lc-44553.mp4",
-"section": "252.6-258.1"
+"section": "358.1-365.9"
 },
 {
-"name": "gov_dod_dimoc_26973_7481",
-"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "748.1-753.7"
-},
-{
-"name": "gov_dod_dimoc_30139_13701",
-"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
-"section": "1370.1-1375.7"
-},
-{
-"name": "gov_archives_arc_49511_4361",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "436.1-442.1"
-},
-{
-"name": "gov_archives_arc_49495_7428",
-"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
-"section": "742.8-748.8"
-},
-{
-"name": "gov_archives_arc_28466_61",
-"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
-"section": "6.1-13.7"
-},
-{
-"name": "gov_archives_arc_65508_2161",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "216.1-220.3"
-},
-{
-"name": "gov_archives_arc_49495_944",
-"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
-"section": "94.4-100.0"
-},
-{
-"name": "111-lc-42619_1381",
+"name": "111-lc-42619_2168",
 "url": "https://archive.org/download/111-lc-42619/111-lc-42619.mp4",
-"section": "138.1-143.8"
+"section": "216.9-224.6"
 },
 {
-"name": "gov_archives_arc_49511_12581",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "1258.1-1263.6"
+"name": "gov_archives_arc_28427_554",
+"url": "https://archive.org/download/gov.archives.arc.28427/gov.archives.arc.28427_512kb.mp4",
+"section": "55.5-63.7"
 },
 {
-"name": "gov_archives_arc_65508_5301",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "530.1-536.4"
-},
-{
-"name": "OperationVittles_2019",
-"url": "https://archive.org/download/OperationVittles/Operation%20Vittles%201948.mp4",
-"section": "202.0-206.4"
-},
-{
-"name": "LC-44802_3174",
-"url": "https://archive.org/download/LC-44802/LC-44802.mp4",
-"section": "317.4-323.6"
-},
-{
-"name": "gov_archives_arc_65508_38801",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "3880.1-3888.2"
-},
-{
-"name": "LC-44804_3260",
-"url": "https://archive.org/download/LC-44804/LC-44804.mp4",
-"section": "326.1-332.8"
-},
-{
-"name": "gov_archives_arc_28466_1313",
-"url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4",
-"section": "131.3-139.0"
-},
-{
-"name": "gov_archives_arc_65508_28121",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "2812.1-2820.2"
-},
-{
-"name": "LC-44802_461",
-"url": "https://archive.org/download/LC-44802/LC-44802.mp4",
-"section": "46.1-54.3"
-},
-{
-"name": "gov_dod_dimoc_26973_9381",
-"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "938.1-943.8"
-},
-{
-"name": "gov_archives_arc_65508_9241",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "924.1-929.9"
-},
-{
-"name": "LC-44804_2381",
-"url": "https://archive.org/download/LC-44804/LC-44804.mp4",
-"section": "238.1-243.7"
-},
-{
-"name": "OperationVittles_2800",
-"url": "https://archive.org/download/OperationVittles/Operation%20Vittles%201948.mp4",
-"section": "280.1-286.6"
-},
-{
-"name": "gov_archives_arc_65508_35066",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "3506.7-3513.5"
-},
-{
-"name": "LC-44552_3435",
+"name": "LC-44552_2620",
 "url": "https://archive.org/download/LC-44552/LC-44552.mp4",
-"section": "343.6-349.9"
+"section": "262.1-269.2"
 },
 {
-"name": "gov_archives_arc_65508_34981",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "3498.1-3504.7"
-},
-{
-"name": "gov_archives_arc_49511_5990",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "599.0-605.1"
-},
-{
-"name": "gov_archives_arc_2569795_11606",
+"name": "gov_archives_arc_2569795_12424",
 "url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
-"section": "1160.6-1166.8"
+"section": "1242.4-1250.2"
 },
 {
-"name": "gov_archives_arc_2569836_7151",
-"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-"section": "715.1-721.0"
+"name": "OperationVittles_3860",
+"url": "https://archive.org/download/OperationVittles/Operation%20Vittles%201948.mp4",
+"section": "386.1-393.9"
 },
 {
-"name": "gov_archives_arc_65508_28731",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "2873.2-2880.7"
-},
-{
-"name": "gov_dod_dimoc_26973_10627",
-"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "1062.8-1071.6"
-},
-{
-"name": "gov_archives_arc_49511_5841",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "584.1-592.4"
-},
-{
-"name": "gov_archives_arc_65508_18537",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "1853.7-1860.5"
-},
-{
-"name": "gov_dod_dimoc_26973_1701",
-"url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "170.1-176.9"
-},
-{
-"name": "gov_archives_arc_49495_11621",
+"name": "gov_archives_arc_49495_2647",
 "url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
-"section": "1162.1-1169.1"
+"section": "264.8-272.5"
 },
 {
-"name": "gov_archives_arc_65508_6115",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "611.6-620.2"
-},
-{
-"name": "gov_archives_arc_68514_11601",
-"url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514_512kb.mp4",
-"section": "1160.1-1168.7"
-},
-{
-"name": "gov_archives_arc_49495_451",
-"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
-"section": "45.2-53.5"
-},
-{
-"name": "gov_archives_arc_65508_10641",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "1064.1-1071.1"
-},
-{
-"name": "gov_archives_arc_2569795_1721",
-"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
-"section": "172.1-177.7"
-},
-{
-"name": "gov_dod_dimoc_30139_570",
-"url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139_512kb.mp4",
-"section": "57.1-62.5"
-},
-{
-"name": "gov_archives_arc_49511_5761",
+"name": "gov_archives_arc_49511_3780",
 "url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "576.1-581.8"
+"section": "378.1-385.0"
 },
 {
-"name": "gov_archives_arc_65508_18461",
+"name": "1948-07-22_Berlin_Siege_314",
+"url": "https://archive.org/download/1948-07-22_Berlin_Siege/1948-07-22_Berlin_Siege.mp4",
+"section": "31.4-38.2"
+},
+{
+"name": "gov_archives_arc_65508_29810",
 "url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "1846.1-1852.4"
+"section": "2981.0-2989.7"
 },
 {
-"name": "gov_archives_arc_2569836_8425",
-"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-"section": "842.6-850.0"
-},
-{
-"name": "1945-06-04_Allies_Sieze_German_Loot_and__3220",
-"url": "https://archive.org/download/1945-06-04_Allies_Sieze_German_Loot_and_Criminals/1945-06-04_Allies_Sieze_German_Loot_and_Criminals_512kb.mp4",
-"section": "322.1-327.8"
-},
-{
-"name": "gov_archives_arc_65508_5141",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "514.1-521.1"
-},
-{
-"name": "gov_archives_arc_49511_16481",
-"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-"section": "1648.1-1655.6"
-},
-{
-"name": "gov_archives_arc_49495_3248",
-"url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495_512kb.mp4",
-"section": "324.8-329.4"
-},
-{
-"name": "gov_archives_arc_65508_6041",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "604.1-609.3"
-},
-{
-"name": "gov_archives_arc_2569836_16293",
-"url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-"section": "1629.3-1635.0"
-},
-{
-"name": "gov_archives_arc_2569795_7500",
-"url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
-"section": "750.0-756.0"
-},
-{
-"name": "gov_archives_arc_65508_31741",
-"url": "https://archive.org/download/gov.archives.arc.65508/gov.archives.arc.65508_512kb.mp4",
-"section": "3174.1-3181.5"
-},
-{
-"name": "gov_dod_dimoc_26973_5581",
+"name": "gov_dod_dimoc_26973_11141",
 "url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4",
-"section": "558.1-564.8"
+"section": "1114.2-1122.0"
+},
+{
+"name": "LC-44802_3893",
+"url": "https://archive.org/download/LC-44802/LC-44802.mp4",
+"section": "389.4-397.3"
+},
+{
+"name": "gov_archives_arc_49511_4181",
+"url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+"section": "418.1-425.5"
 }
 ]
 }
