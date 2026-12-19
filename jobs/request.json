@@ -1,206 +1,86 @@
 {
-"id": "cb_ft2029",
+"id": "cb_ft2069",
 "exact": true,
 "items": [
 {
-"name": "s2029",
-"url": "https://archive.org/details/428-npc-3568",
-"section": "0:06:31.59-0:06:38.40"
-},
-{
-"name": "s2030",
-"url": "https://archive.org/details/gov.dod.dimoc.24380",
-"section": "0:13:59.07-0:14:06.94"
-},
-{
-"name": "s2031",
-"url": "https://archive.org/details/gov.dod.dimoc.24380",
-"section": "0:25:05.58-0:25:12.42"
-},
-{
-"name": "s2032",
-"url": "https://archive.org/details/gov.dod.dimoc.25371",
-"section": "0:06:11.56-0:06:16.76"
-},
-{
-"name": "s2033",
-"url": "https://archive.org/details/gov.dod.dimoc.25371",
-"section": "0:08:42.07-0:08:47.24"
-},
-{
-"name": "s2034",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:02:55.08-0:03:02.92"
-},
-{
-"name": "s2035",
-"url": "https://archive.org/details/NewspaperSto",
-"section": "0:08:23.67-0:08:30.33"
-},
-{
-"name": "s2036",
-"url": "https://archive.org/details/NewspaperSto",
-"section": "0:13:53.75-0:14:00.24"
-},
-{
-"name": "s2037",
-"url": "https://archive.org/details/428-npc-1111",
-"section": "0:03:47.61-0:03:54.38"
-},
-{
-"name": "s2038",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:05:27.49-0:05:31.93"
-},
-{
-"name": "s2039",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:09:07.52-0:09:14.49"
-},
-{
-"name": "s2040",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:19:15.86-0:19:19.80"
-},
-{
-"name": "s2041",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:04:14.13-0:04:21.10"
-},
-{
-"name": "s2042",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:07:36.09-0:07:41.49"
-},
-{
-"name": "s2043",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:08:28.58-0:08:52.03"
-},
-{
-"name": "s2044",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:14:42.85-0:14:47.39"
-},
-{
-"name": "s2045",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:15:50.18-0:15:57.13"
-},
-{
-"name": "s2046",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:16:47.64-0:16:54.36"
-},
-{
-"name": "s2047",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:09:07.63-0:09:14.37"
-},
-{
-"name": "s2048",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:24:21.60-0:24:28.40"
-},
-{
-"name": "s2049",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:03:57.34-0:04:04.48"
-},
-{
-"name": "s2050",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:04:57.65-0:05:04.34"
-},
-{
-"name": "s2051",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:05:50.82-0:05:56.46"
-},
-{
-"name": "s2052",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:09:08.95-0:09:15.69"
-},
-{
-"name": "s2053",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:02:07.55-0:02:14.45"
-},
-{
-"name": "s2054",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:03:13.88-0:03:20.13"
-},
-{
-"name": "s2055",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:04:16.26-0:04:36.39"
-},
-{
-"name": "s2056",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:07:45.52-0:07:52.48"
-},
-{
-"name": "s2057",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:08:28.37-0:08:33.63"
-},
-{
-"name": "s2058",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:10:13.65-0:10:20.35"
-},
-{
-"name": "s2059",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:10:41.56-0:10:48.44"
-},
-{
-"name": "s2060",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:00:43.63-0:00:50.37"
-},
-{
-"name": "s2061",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:11:18.88-0:11:25.44"
-},
-{
-"name": "s2062",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:12:00.06-0:12:05.94"
-},
-{
-"name": "s2063",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:15:35.56-0:15:42.43"
-},
-{
-"name": "s2064",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:21:26.95-0:21:33.97"
-},
-{
-"name": "s2065",
-"url": "https://archive.org/details/1956-11-01_War_in_Egypt",
-"section": "0:00:51.55-0:00:56.89"
-},
-{
-"name": "s2066",
-"url": "https://archive.org/details/1956-11-01_War_in_Egypt",
-"section": "0:01:27.31-0:01:34.69"
-},
-{
-"name": "s2067",
-"url": "https://archive.org/details/1956-11-01_War_in_Egypt",
-"section": "0:04:01.61-0:04:19.63"
-},
-{
-"name": "s2068",
+"name": "s2069",
 "url": "https://archive.org/details/111-lc-41530",
-"section": "0:14:05.46-0:14:12.54"
+"section": "0:15:31.57-0:15:38.43"
+},
+{
+"name": "s2070",
+"url": "https://archive.org/details/1956-10-24_Freedom_Road",
+"section": "0:03:19.53-0:03:26.47"
+},
+{
+"name": "s2071",
+"url": "https://archive.org/details/1956-10-24_Freedom_Road",
+"section": "0:05:45.63-0:05:52.37"
+},
+{
+"name": "s2072",
+"url": "https://archive.org/details/111-lc-45535_HD_2Mbps",
+"section": "0:00:59.58-0:01:06.42"
+},
+{
+"name": "s2073",
+"url": "https://archive.org/details/111-lc-45535_HD_2Mbps",
+"section": "0:02:48.83-0:02:55.85"
+},
+{
+"name": "s2074",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:01:37.53-0:01:44.95"
+},
+{
+"name": "s2075",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:03:21.48-0:03:28.51"
+},
+{
+"name": "s2076",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:08:33.31-0:08:40.37"
+},
+{
+"name": "s2077",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:11:15.68-0:11:22.32"
+},
+{
+"name": "s2078",
+"url": "https://archive.org/details/428-npc-31461",
+"section": "0:01:11.94-0:01:18.07"
+},
+{
+"name": "s2079",
+"url": "https://archive.org/details/SpiderEngine",
+"section": "0:11:57.02-0:12:02.59"
+},
+{
+"name": "s2080",
+"url": "https://archive.org/details/428-npc-3767",
+"section": "0:06:52.53-0:06:58.96"
+},
+{
+"name": "s2081",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Return_from_Crete_%281941%29.webm",
+"section": "0:01:13.59-0:01:20.42"
+},
+{
+"name": "s2082",
+"url": "https://archive.org/details/gov.dod.dimoc.26164",
+"section": "0:07:29.74-0:07:36.26"
+},
+{
+"name": "s2083",
+"url": "https://archive.org/details/111-adc-1765",
+"section": "0:02:07.70-0:02:14.29"
+},
+{
+"name": "s2084",
+"url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Gibraltar_%281941%29.webm",
+"section": "0:00:15.63-0:00:22.37"
 }
 ]
 }
