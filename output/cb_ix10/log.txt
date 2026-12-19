@@ -1,0 +1,6 @@
+OK c_gibraltar 147 s 73 frames 11 cuts
+OK c_sfdive 441 s 220 frames 40 cuts
+OK c_stalinfun 612 s 306 frames 16 cuts
+OK c_crete 461 s 231 frames 75 cuts
+OK c_itv 293 s 146 frames 48 cuts
+DONE
