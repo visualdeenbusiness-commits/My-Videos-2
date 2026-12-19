@@ -1,0 +1,8 @@
+OK a_gov_dod_dimoc_26164 1059 s 530 frames 215 cuts
+OK a_111_lc_43020 768 s 384 frames 77 cuts
+OK a_1956_11_01_War_in_Egypt 456 s 228 frames 46 cuts
+OK a_1956_07_30_Suez_Canal_Seized 41 s 20 frames 6 cuts
+OK a_111_lc_45535_HD_2Mbps 412 s 206 frames 17 cuts
+OK a_1956_10_24_Freedom_Road 390 s 195 frames 43 cuts
+OK a_gov_archives_arc_2049945 1101 s 550 frames 348 cuts
+DONE
