@@ -1,206 +1,111 @@
 {
-"id": "cb_ft1854",
+"id": "cb_ft1894",
 "exact": true,
 "items": [
 {
-"name": "s1854",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:15:13.51-0:15:20.49"
+"name": "s1894",
+"url": "https://archive.org/details/1956-10-24_Freedom_Road",
+"section": "0:00:25.86-0:00:32.23"
 },
 {
-"name": "s1855",
-"url": "https://archive.org/details/1955-07-18_At_the_Summit",
-"section": "0:03:29.46-0:03:36.55"
+"name": "s1895",
+"url": "https://archive.org/details/1956-10-24_Freedom_Road",
+"section": "0:00:56.03-0:01:03.73"
 },
 {
-"name": "s1856",
-"url": "https://archive.org/details/111-adc-10244",
-"section": "0:06:11.61-0:06:18.39"
+"name": "s1896",
+"url": "https://archive.org/details/111-lc-45535_HD_2Mbps",
+"section": "0:02:25.60-0:02:32.40"
 },
 {
-"name": "s1857",
-"url": "https://archive.org/details/NewspaperSto",
-"section": "0:09:58.77-0:10:03.97"
+"name": "s1897",
+"url": "https://archive.org/details/fc-fc-1101",
+"section": "0:00:37.58-0:01:12.41"
 },
 {
-"name": "s1858",
-"url": "https://archive.org/details/428-npc-1111",
-"section": "0:01:03.25-0:01:10.10"
+"name": "s1898",
+"url": "https://archive.org/details/fc-fc-1101",
+"section": "0:04:04.68-0:04:11.41"
 },
 {
-"name": "s1859",
-"url": "https://archive.org/details/428-npc-1111",
-"section": "0:03:57.58-0:04:04.42"
+"name": "s1899",
+"url": "https://archive.org/details/fc-fc-1101",
+"section": "0:04:43.67-0:04:50.37"
 },
 {
-"name": "s1860",
-"url": "https://archive.org/details/NewsMaga00_8",
-"section": "0:02:56.84-0:03:01.21"
+"name": "s1900",
+"url": "https://archive.org/details/fc-fc-1101",
+"section": "0:05:10.68-0:05:17.31"
 },
 {
-"name": "s1861",
-"url": "https://archive.org/details/NewsMaga00_8",
-"section": "0:17:09.69-0:17:16.31"
+"name": "s1901",
+"url": "https://archive.org/details/fc-fc-1101",
+"section": "0:07:20.20-0:07:26.88"
 },
 {
-"name": "s1862",
-"url": "https://archive.org/details/gov.archives.arc.38198",
-"section": "0:01:47.67-0:01:54.27"
+"name": "s1902",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:01:13.59-0:01:20.41"
 },
 {
-"name": "s1863",
-"url": "https://archive.org/details/gov.archives.arc.38198",
-"section": "0:17:15.77-0:17:22.22"
+"name": "s1903",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:04:33.04-0:04:39.84"
 },
 {
-"name": "s1864",
-"url": "https://archive.org/details/gov.archives.arc.38198",
-"section": "0:18:27.58-0:18:34.42"
+"name": "s1904",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:05:11.50-0:05:18.51"
 },
 {
-"name": "s1865",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:02:43.68-0:02:50.31"
+"name": "s1905",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:06:19.82-0:06:26.18"
 },
 {
-"name": "s1866",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:04:30.08-0:04:35.92"
+"name": "s1906",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:07:23.68-0:07:40.16"
 },
 {
-"name": "s1867",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:02:27.88-0:02:34.12"
+"name": "s1907",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:09:55.55-0:10:02.45"
 },
 {
-"name": "s1868",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:03:06.95-0:03:12.49"
+"name": "s1908",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:10:35.62-0:10:54.43"
 },
 {
-"name": "s1869",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:06:03.54-0:06:10.46"
+"name": "s1909",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:12:03.46-0:12:10.54"
 },
 {
-"name": "s1870",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:11:44.67-0:11:50.34"
+"name": "s1910",
+"url": "https://archive.org/details/fc-fc-1640",
+"section": "0:00:29.43-0:00:33.71"
 },
 {
-"name": "s1871",
-"url": "https://archive.org/details/gov.dod.dimoc.26164",
-"section": "0:04:40.88-0:04:45.82"
+"name": "s1911",
+"url": "https://archive.org/details/fc-fc-1640",
+"section": "0:02:13.56-0:02:20.44"
 },
 {
-"name": "s1872",
-"url": "https://archive.org/details/gov.dod.dimoc.26164",
-"section": "0:11:34.53-0:11:39.07"
+"name": "s1912",
+"url": "https://archive.org/details/fc-fc-1640",
+"section": "0:05:17.58-0:05:24.42"
 },
 {
-"name": "s1873",
-"url": "https://archive.org/details/gov.dod.dimoc.26164",
-"section": "0:13:17.43-0:13:23.53"
+"name": "s1913",
+"url": "https://archive.org/details/fc-fc-1640",
+"section": "0:05:47.61-0:05:54.39"
 },
 {
-"name": "s1874",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:01:36.23-0:01:43.03"
-},
-{
-"name": "s1875",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:02:37.49-0:02:44.51"
-},
-{
-"name": "s1876",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:06:39.61-0:07:02.57"
-},
-{
-"name": "s1877",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:08:11.59-0:08:18.42"
-},
-{
-"name": "s1878",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:02:01.56-0:02:08.44"
-},
-{
-"name": "s1879",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:07:01.65-0:07:08.35"
-},
-{
-"name": "s1880",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:20:23.34-0:20:30.66"
-},
-{
-"name": "s1881",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:01:01.58-0:01:08.41"
-},
-{
-"name": "s1882",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:03:21.06-0:03:28.94"
-},
-{
-"name": "s1883",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:06:11.93-0:06:18.07"
-},
-{
-"name": "s1884",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:10:56.32-0:11:03.08"
-},
-{
-"name": "s1885",
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
-"section": "0:00:27.67-0:00:34.37"
-},
-{
-"name": "s1886",
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
-"section": "0:02:30.38-0:03:11.65"
-},
-{
-"name": "s1887",
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
-"section": "0:11:21.59-0:11:28.41"
-},
-{
-"name": "s1888",
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
-"section": "0:12:19.41-0:12:26.12"
-},
-{
-"name": "s1889",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:00:59.66-0:01:06.34"
-},
-{
-"name": "s1890",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:04:00.04-0:04:04.84"
-},
-{
-"name": "s1891",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:10:40.07-0:10:44.97"
-},
-{
-"name": "s1892",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:13:13.46-0:13:18.73"
-},
-{
-"name": "s1893",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:14:52.83-0:14:57.50"
+"name": "s1914",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv",
+"section": "0:07:01.43-0:07:08.57"
 }
 ]
 }
