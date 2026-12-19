@@ -1,16 +1,16 @@
 {
- "id": "cb_fix1",
+ "id": "cb_fix2",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
  "instruct": "Speak in a calm, clear, serious voice like an experienced documentary narrator, steady unhurried pace, natural short pauses, clear pronunciation.",
  "whisper": "small.en",
  "lines": [
-  "On the night of the seventh to the eighth of December, nineteen forty-two, the Italians sent three human torpedoes from the Olterra against the warships in Gibraltar harbour.",
-  "On the night of the seventh to the eighth of December, nineteen forty-two, the Italians sent three human torpedoes from the Olterra against the warships in Gibraltar harbour.",
-  "He thought of himself, with some reason, as one of the most experienced diplomats in the world.",
-  "He thought of himself, with some reason, as one of the most experienced diplomats in the world.",
-  "He did not want anything to spoil it.",
-  "He did not want anything to spoil it."
+  "And it was through this process, according to the official inquiry, that ministers finally learned the truth.",
+  "And it was through this process, according to the official inquiry, that ministers finally learned the truth.",
+  "Lionel Crabb went into Portsmouth Harbour to find out what was under a Soviet ship.",
+  "Lionel Crabb went into Portsmouth Harbour to find out what was under a Soviet ship.",
+  "In nineteen forty-four Crabb was appointed Principal Diving Officer for Northern Italy.",
+  "In nineteen forty-four Crabb was appointed Principal Diving Officer for Northern Italy."
  ]
 }
