@@ -1,206 +1,81 @@
 {
-"id": "cb_ft0160",
+"id": "cb_ft0200",
 "exact": true,
 "items": [
 {
-"name": "s0160",
-"url": "https://archive.org/details/428-npc-3243",
-"section": "0:08:55.61-0:09:02.39"
-},
-{
-"name": "s0161",
-"url": "https://archive.org/details/428-npc-5078",
-"section": "0:00:08.48-0:00:15.60"
-},
-{
-"name": "s0162",
-"url": "https://archive.org/details/428-npc-5078",
-"section": "0:03:51.58-0:03:58.42"
-},
-{
-"name": "s0163",
-"url": "https://archive.org/details/428-npc-5078",
-"section": "0:04:37.56-0:04:54.48"
-},
-{
-"name": "s0164",
-"url": "https://archive.org/details/428-npc-5078",
-"section": "0:06:09.56-0:06:16.44"
-},
-{
-"name": "s0165",
-"url": "https://archive.org/details/111-adc-6013",
-"section": "0:02:19.96-0:02:41.21"
-},
-{
-"name": "s0166",
-"url": "https://archive.org/details/111-adc-6013",
-"section": "0:03:23.58-0:03:30.42"
-},
-{
-"name": "s0167",
-"url": "https://archive.org/details/111-adc-6013",
-"section": "0:04:29.58-0:04:50.71"
-},
-{
-"name": "s0168",
-"url": "https://archive.org/details/111-adc-2452",
-"section": "0:00:21.66-0:00:28.34"
-},
-{
-"name": "s0169",
-"url": "https://archive.org/details/111-adc-2452",
-"section": "0:05:47.61-0:05:54.39"
-},
-{
-"name": "s0170",
-"url": "https://archive.org/details/NewsMaga00_8",
-"section": "0:01:28.09-0:01:53.97"
-},
-{
-"name": "s0171",
-"url": "https://archive.org/details/NewsMaga00_8",
-"section": "0:02:41.60-0:02:48.40"
-},
-{
-"name": "s0172",
-"url": "https://archive.org/details/NewsMaga00_8",
-"section": "0:07:39.57-0:07:46.37"
-},
-{
-"name": "s0173",
-"url": "https://archive.org/details/NewsMaga00_8",
-"section": "0:12:19.71-0:12:26.41"
-},
-{
-"name": "s0174",
-"url": "https://archive.org/details/NewsMaga00_8",
-"section": "0:15:55.53-0:16:02.48"
-},
-{
-"name": "s0175",
-"url": "https://archive.org/details/428-npc-1832",
-"section": "0:01:14.23-0:01:20.18"
-},
-{
-"name": "s0176",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Return_from_Crete_%281941%29.webm",
-"section": "0:02:02.11-0:02:07.89"
-},
-{
-"name": "s0177",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Return_from_Crete_%281941%29.webm",
-"section": "0:03:07.97-0:03:26.32"
-},
-{
-"name": "s0178",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Return_from_Crete_%281941%29.webm",
-"section": "0:05:07.61-0:05:13.55"
-},
-{
-"name": "s0179",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:00:47.60-0:00:54.40"
-},
-{
-"name": "s0180",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:02:06.13-0:02:43.96"
-},
-{
-"name": "s0181",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:10:09.60-0:10:16.40"
-},
-{
-"name": "s0182",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:17:11.60-0:17:18.40"
-},
-{
-"name": "s0183",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:19:18.33-0:19:22.77"
-},
-{
-"name": "s0184",
-"url": "https://archive.org/details/428-npc-1049",
-"section": "0:01:12.28-0:01:19.16"
-},
-{
-"name": "s0185",
-"url": "https://archive.org/details/428-npc-1049",
-"section": "0:06:37.45-0:08:22.31"
-},
-{
-"name": "s0186",
-"url": "https://archive.org/details/428-npc-1049",
-"section": "0:08:51.63-0:09:11.02"
-},
-{
-"name": "s0187",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:00:11.60-0:00:18.40"
-},
-{
-"name": "s0188",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:00:48.40-0:01:20.40"
-},
-{
-"name": "s0189",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:03:00.52-0:03:07.32"
-},
-{
-"name": "s0190",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:04:11.60-0:04:28.40"
-},
-{
-"name": "s0191",
-"url": "https://archive.org/details/428-npc-1772",
-"section": "0:00:27.62-0:01:06.10"
-},
-{
-"name": "s0192",
-"url": "https://archive.org/details/428-npc-1772",
-"section": "0:05:23.34-0:05:29.82"
-},
-{
-"name": "s0193",
-"url": "https://archive.org/details/428-npc-1772",
-"section": "0:06:55.75-0:07:16.97"
-},
-{
-"name": "s0194",
-"url": "https://archive.org/details/111-adc-1765",
-"section": "0:00:30.47-0:01:02.49"
-},
-{
-"name": "s0195",
-"url": "https://archive.org/details/111-adc-1765",
-"section": "0:06:51.57-0:06:58.44"
-},
-{
-"name": "s0196",
-"url": "https://archive.org/details/428-npc-3250",
-"section": "0:08:37.35-0:08:42.12"
-},
-{
-"name": "s0197",
+"name": "s0200",
 "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:02:19.60-0:02:26.40"
+"section": "0:09:47.60-0:09:54.40"
 },
 {
-"name": "s0198",
+"name": "s0201",
 "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:03:57.60-0:04:04.40"
+"section": "0:10:34.04-0:10:40.84"
 },
 {
-"name": "s0199",
+"name": "s0202",
 "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:07:29.60-0:07:48.40"
+"section": "0:11:07.97-0:11:40.40"
+},
+{
+"name": "s0203",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
+"section": "0:21:05.60-0:21:12.40"
+},
+{
+"name": "s0204",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
+"section": "0:00:35.60-0:00:42.40"
+},
+{
+"name": "s0205",
+"url": "https://archive.org/details/111-lc-43020",
+"section": "0:03:35.47-0:03:41.90"
+},
+{
+"name": "s0206",
+"url": "https://archive.org/details/111-lc-43020",
+"section": "0:04:27.60-0:04:34.40"
+},
+{
+"name": "s0207",
+"url": "https://archive.org/details/GovernmentWo",
+"section": "0:04:24.17-0:04:30.97"
+},
+{
+"name": "s0208",
+"url": "https://archive.org/details/GovernmentWo",
+"section": "0:07:03.60-0:07:10.40"
+},
+{
+"name": "s0209",
+"url": "https://archive.org/details/GovernmentWo",
+"section": "0:10:27.60-0:10:34.40"
+},
+{
+"name": "s0210",
+"url": "https://archive.org/details/GovernmentWo",
+"section": "0:12:22.41-0:12:27.60"
+},
+{
+"name": "s0211",
+"url": "https://archive.org/details/GovernmentWo",
+"section": "0:12:55.60-0:13:02.40"
+},
+{
+"name": "s0212",
+"url": "https://archive.org/details/gov.dod.dimoc.26164",
+"section": "0:02:08.99-0:02:13.01"
+},
+{
+"name": "s0213",
+"url": "https://archive.org/details/gov.dod.dimoc.26164",
+"section": "0:03:18.03-0:03:22.50"
+},
+{
+"name": "s0214",
+"url": "https://archive.org/details/612Magic1958",
+"section": "0:09:21.60-0:09:28.40"
 }
 ]
 }
