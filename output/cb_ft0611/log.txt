@@ -1,0 +1,648 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s0611 https://archive.org/details/428-npc-3767
+DOWNLOAD  exit 0
+1.5%  L0:46.4% L1:50.2% BI: 3.3%
+[libx264 @ 0x55d2d4630f40] 8x8 transform intra:66.0% inter:81.7%
+[libx264 @ 0x55d2d4630f40] coded y,uvDC,uvAC intra: 39.0% 0.0% 0.0% inter: 6.2% 0.0% 0.0%
+[libx264 @ 0x55d2d4630f40] i16 v,h,dc,p: 19% 42% 11% 27%
+[libx264 @ 0x55d2d4630f40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 30% 26%  4%  4%  3%  6%  3%  7%
+[libx264 @ 0x55d2d4630f40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 29% 15%  5%  8%  6%  8%  5%  5%
+[libx264 @ 0x55d2d4630f40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55d2d4630f40] Weighted P-Frames: Y:12.8% UV:0.0%
+[libx264 @ 0x55d2d4630f40] ref P L0: 61.7% 15.9% 14.7%  6.7%  0.9%
+[libx264 @ 0x55d2d4630f40] ref B L0: 87.3%  9.8%  2.8%
+[libx264 @ 0x55d2d4630f40] ref B L1: 97.0%  3.0%
+[libx264 @ 0x55d2d4630f40] kb/s:811.94
+[aac @ 0x55d2d4d53140] Qavg: 407.731
+
+FILES ['video.mp4']
+=== ITEM s0612 https://archive.org/details/428-npc-3767
+DOWNLOAD  exit 0
+1.1%  L0:48.7% L1:47.5% BI: 3.9%
+[libx264 @ 0x564f936d7f40] 8x8 transform intra:63.6% inter:83.9%
+[libx264 @ 0x564f936d7f40] coded y,uvDC,uvAC intra: 43.7% 0.0% 0.0% inter: 7.1% 0.0% 0.0%
+[libx264 @ 0x564f936d7f40] i16 v,h,dc,p: 18% 33% 13% 37%
+[libx264 @ 0x564f936d7f40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 28% 22%  6%  4%  3%  6%  5% 10%
+[libx264 @ 0x564f936d7f40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 25% 17%  8%  7%  5%  7%  5%  7%
+[libx264 @ 0x564f936d7f40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x564f936d7f40] Weighted P-Frames: Y:4.5% UV:0.0%
+[libx264 @ 0x564f936d7f40] ref P L0: 63.2% 13.7% 15.2%  7.7%  0.3%
+[libx264 @ 0x564f936d7f40] ref B L0: 86.1% 10.0%  3.9%
+[libx264 @ 0x564f936d7f40] ref B L1: 97.2%  2.8%
+[libx264 @ 0x564f936d7f40] kb/s:1117.81
+[aac @ 0x564f93dfa140] Qavg: 722.981
+
+FILES ['video.mp4']
+=== ITEM s0613 https://archive.org/details/428-npc-3767
+DOWNLOAD  exit 0
+%  L0:45.8% L1:48.6% BI: 5.6%
+[libx264 @ 0x55a7eb02ff40] 8x8 transform intra:59.3% inter:74.1%
+[libx264 @ 0x55a7eb02ff40] coded y,uvDC,uvAC intra: 55.8% 0.0% 0.0% inter: 10.0% 0.0% 0.0%
+[libx264 @ 0x55a7eb02ff40] i16 v,h,dc,p: 14% 45% 10% 32%
+[libx264 @ 0x55a7eb02ff40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 38% 18%  4%  4%  3%  8%  3% 10%
+[libx264 @ 0x55a7eb02ff40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 33% 14%  6%  7%  5%  8%  5%  8%
+[libx264 @ 0x55a7eb02ff40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55a7eb02ff40] Weighted P-Frames: Y:23.0% UV:0.0%
+[libx264 @ 0x55a7eb02ff40] ref P L0: 60.3% 17.5% 14.3%  6.3%  1.6%
+[libx264 @ 0x55a7eb02ff40] ref B L0: 89.2%  8.1%  2.8%
+[libx264 @ 0x55a7eb02ff40] ref B L1: 97.2%  2.8%
+[libx264 @ 0x55a7eb02ff40] kb/s:1283.16
+[aac @ 0x55a7eb752140] Qavg: 1486.743
+
+FILES ['video.mp4']
+=== ITEM s0614 https://archive.org/details/428-npc-3767
+DOWNLOAD  exit 0
+%  L0:49.0% L1:45.5% BI: 5.6%
+[libx264 @ 0x564d928fdf40] 8x8 transform intra:62.2% inter:80.2%
+[libx264 @ 0x564d928fdf40] coded y,uvDC,uvAC intra: 61.2% 0.0% 0.0% inter: 11.5% 0.0% 0.0%
+[libx264 @ 0x564d928fdf40] i16 v,h,dc,p:  8% 58%  7% 27%
+[libx264 @ 0x564d928fdf40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  6% 50% 13%  3%  3%  2%  9%  2% 12%
+[libx264 @ 0x564d928fdf40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu:  7% 52% 11%  3%  5%  2% 10%  2%  8%
+[libx264 @ 0x564d928fdf40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x564d928fdf40] Weighted P-Frames: Y:11.9% UV:0.0%
+[libx264 @ 0x564d928fdf40] ref P L0: 60.2% 16.9% 14.7%  7.3%  0.9%
+[libx264 @ 0x564d928fdf40] ref B L0: 89.3%  7.9%  2.8%
+[libx264 @ 0x564d928fdf40] ref B L1: 98.0%  2.0%
+[libx264 @ 0x564d928fdf40] kb/s:1432.25
+[aac @ 0x564d93020140] Qavg: 1508.182
+
+FILES ['video.mp4']
+=== ITEM s0615 https://archive.org/details/428-npc-3767
+DOWNLOAD  exit 0
+2.5%  L0:44.3% L1:51.8% BI: 3.9%
+[libx264 @ 0x55d9337def40] 8x8 transform intra:67.8% inter:79.5%
+[libx264 @ 0x55d9337def40] coded y,uvDC,uvAC intra: 46.1% 0.0% 0.0% inter: 5.1% 0.0% 0.0%
+[libx264 @ 0x55d9337def40] i16 v,h,dc,p: 27% 47% 12% 14%
+[libx264 @ 0x55d9337def40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 39% 23%  2%  3%  3%  5%  2%  8%
+[libx264 @ 0x55d9337def40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 39% 11%  3%  6%  6%  7%  3%  7%
+[libx264 @ 0x55d9337def40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55d9337def40] Weighted P-Frames: Y:22.4% UV:0.0%
+[libx264 @ 0x55d9337def40] ref P L0: 59.9% 15.6% 16.0%  7.0%  1.6%
+[libx264 @ 0x55d9337def40] ref B L0: 86.3% 11.1%  2.6%
+[libx264 @ 0x55d9337def40] ref B L1: 94.8%  5.2%
+[libx264 @ 0x55d9337def40] kb/s:759.54
+[aac @ 0x55d933f01140] Qavg: 242.345
+
+FILES ['video.mp4']
+=== ITEM s0616 https://archive.org/details/428-npc-3767
+DOWNLOAD  exit 0
+1%  L0:40.7% L1:52.9% BI: 6.5%
+[libx264 @ 0x56320c112f40] 8x8 transform intra:59.9% inter:65.5%
+[libx264 @ 0x56320c112f40] coded y,uvDC,uvAC intra: 48.6% 0.0% 0.0% inter: 10.9% 0.0% 0.0%
+[libx264 @ 0x56320c112f40] i16 v,h,dc,p: 24% 41% 16% 19%
+[libx264 @ 0x56320c112f40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 28% 28%  3%  5%  4%  9%  3%  5%
+[libx264 @ 0x56320c112f40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 28% 13%  5%  8%  6% 12%  5%  7%
+[libx264 @ 0x56320c112f40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x56320c112f40] Weighted P-Frames: Y:43.2% UV:0.0%
+[libx264 @ 0x56320c112f40] ref P L0: 62.8% 18.4% 13.1%  4.1%  1.6%
+[libx264 @ 0x56320c112f40] ref B L0: 90.1%  8.1%  1.8%
+[libx264 @ 0x56320c112f40] ref B L1: 97.3%  2.7%
+[libx264 @ 0x56320c112f40] kb/s:1162.30
+[aac @ 0x56320c835140] Qavg: 793.798
+
+FILES ['video.mp4']
+=== ITEM s0617 https://archive.org/details/111-adc-2452
+DOWNLOAD  exit 0
+5.3%  L0:43.0% L1:53.5% BI: 3.5%
+[libx264 @ 0x55f50b4666c0] 8x8 transform intra:52.0% inter:76.4%
+[libx264 @ 0x55f50b4666c0] coded y,uvDC,uvAC intra: 32.6% 0.0% 0.0% inter: 8.3% 0.0% 0.0%
+[libx264 @ 0x55f50b4666c0] i16 v,h,dc,p: 18% 41% 13% 28%
+[libx264 @ 0x55f50b4666c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 31% 30%  2%  4%  2%  6%  2%  5%
+[libx264 @ 0x55f50b4666c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 33% 17%  3%  5%  3%  6%  3%  5%
+[libx264 @ 0x55f50b4666c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55f50b4666c0] Weighted P-Frames: Y:23.8% UV:0.0%
+[libx264 @ 0x55f50b4666c0] ref P L0: 58.4% 14.9% 17.9%  7.4%  1.5%
+[libx264 @ 0x55f50b4666c0] ref B L0: 85.8% 12.1%  2.1%
+[libx264 @ 0x55f50b4666c0] ref B L1: 95.7%  4.3%
+[libx264 @ 0x55f50b4666c0] kb/s:890.31
+[aac @ 0x55f50ba9bb80] Qavg: 217.001
+
+FILES ['video.mp4']
+=== ITEM s0618 https://archive.org/details/428-npc-3568
+DOWNLOAD  exit 0
+70.0%  L0:42.3% L1:55.5% BI: 2.2%
+[libx264 @ 0x55c37ec3a9c0] 8x8 transform intra:55.1% inter:82.4%
+[libx264 @ 0x55c37ec3a9c0] coded y,uvDC,uvAC intra: 42.8% 0.7% 0.0% inter: 7.3% 0.4% 0.0%
+[libx264 @ 0x55c37ec3a9c0] i16 v,h,dc,p:  8% 46% 12% 35%
+[libx264 @ 0x55c37ec3a9c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  9% 36% 22%  4%  5%  3% 10%  3%  9%
+[libx264 @ 0x55c37ec3a9c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 39% 17%  4%  6%  4%  9%  3%  6%
+[libx264 @ 0x55c37ec3a9c0] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x55c37ec3a9c0] Weighted P-Frames: Y:46.0% UV:5.3%
+[libx264 @ 0x55c37ec3a9c0] ref P L0: 56.8% 18.1% 16.3%  6.1%  2.8%
+[libx264 @ 0x55c37ec3a9c0] ref B L0: 92.2%  6.3%  1.5%
+[libx264 @ 0x55c37ec3a9c0] ref B L1: 96.2%  3.8%
+[libx264 @ 0x55c37ec3a9c0] kb/s:775.65
+[aac @ 0x55c37eddf800] Qavg: 199.236
+
+FILES ['video.mp4']
+=== ITEM s0619 https://archive.org/details/428-npc-3568
+DOWNLOAD  exit 0
+68.6%  L0:50.0% L1:46.8% BI: 3.2%
+[libx264 @ 0x555a892af9c0] 8x8 transform intra:52.2% inter:81.5%
+[libx264 @ 0x555a892af9c0] coded y,uvDC,uvAC intra: 20.6% 4.6% 0.0% inter: 5.4% 1.2% 0.0%
+[libx264 @ 0x555a892af9c0] i16 v,h,dc,p: 23% 29% 18% 30%
+[libx264 @ 0x555a892af9c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 23% 38%  3%  3%  3%  4%  3%  3%
+[libx264 @ 0x555a892af9c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 16% 31%  5%  8%  6%  6%  4%  3%
+[libx264 @ 0x555a892af9c0] i8c dc,h,v,p: 91%  5%  4%  0%
+[libx264 @ 0x555a892af9c0] Weighted P-Frames: Y:41.0% UV:3.3%
+[libx264 @ 0x555a892af9c0] ref P L0: 58.0%  8.5% 21.4%  9.6%  2.6%
+[libx264 @ 0x555a892af9c0] ref B L0: 83.9% 13.2%  2.9%
+[libx264 @ 0x555a892af9c0] ref B L1: 94.8%  5.2%
+[libx264 @ 0x555a892af9c0] kb/s:798.53
+[aac @ 0x555a89454800] Qavg: 399.466
+
+FILES ['video.mp4']
+=== ITEM s0620 https://archive.org/details/428-npc-3568
+DOWNLOAD  exit 0
+1.5%  L0:50.3% L1:48.5% BI: 1.2%
+[libx264 @ 0x563e62d6e9c0] 8x8 transform intra:58.6% inter:98.8%
+[libx264 @ 0x563e62d6e9c0] coded y,uvDC,uvAC intra: 14.7% 12.3% 0.1% inter: 2.8% 4.5% 0.0%
+[libx264 @ 0x563e62d6e9c0] i16 v,h,dc,p: 38% 19% 18% 24%
+[libx264 @ 0x563e62d6e9c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 37% 15% 39%  2%  2%  2%  2%  2%  1%
+[libx264 @ 0x563e62d6e9c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 17% 31%  3%  5%  5%  4%  2%  1%
+[libx264 @ 0x563e62d6e9c0] i8c dc,h,v,p: 77% 13% 10%  1%
+[libx264 @ 0x563e62d6e9c0] Weighted P-Frames: Y:24.8% UV:0.0%
+[libx264 @ 0x563e62d6e9c0] ref P L0: 57.3%  7.6% 22.6% 10.5%  2.0%
+[libx264 @ 0x563e62d6e9c0] ref B L0: 85.8% 11.3%  2.9%
+[libx264 @ 0x563e62d6e9c0] ref B L1: 93.9%  6.1%
+[libx264 @ 0x563e62d6e9c0] kb/s:525.28
+[aac @ 0x563e62f13800] Qavg: 197.180
+
+FILES ['video.mp4']
+=== ITEM s0621 https://archive.org/details/428-npc-3568
+DOWNLOAD  exit 0
+67.0%  L0:46.9% L1:50.1% BI: 3.0%
+[libx264 @ 0x5635fca0d9c0] 8x8 transform intra:48.1% inter:97.7%
+[libx264 @ 0x5635fca0d9c0] coded y,uvDC,uvAC intra: 20.7% 0.7% 0.0% inter: 5.8% 0.4% 0.0%
+[libx264 @ 0x5635fca0d9c0] i16 v,h,dc,p: 18% 27% 13% 42%
+[libx264 @ 0x5635fca0d9c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 24% 30%  4%  4%  3%  6%  3%  4%
+[libx264 @ 0x5635fca0d9c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 22% 29%  5%  8%  5%  6%  3%  2%
+[libx264 @ 0x5635fca0d9c0] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x5635fca0d9c0] Weighted P-Frames: Y:32.4% UV:2.9%
+[libx264 @ 0x5635fca0d9c0] ref P L0: 65.3%  6.8% 18.7%  7.8%  1.3%
+[libx264 @ 0x5635fca0d9c0] ref B L0: 88.3%  9.6%  2.1%
+[libx264 @ 0x5635fca0d9c0] ref B L1: 96.1%  3.9%
+[libx264 @ 0x5635fca0d9c0] kb/s:804.33
+[aac @ 0x5635fcbb2800] Qavg: 212.725
+
+FILES ['video.mp4']
+=== ITEM s0622 https://archive.org/details/428-npc-3568
+DOWNLOAD  exit 0
+8.2%  L0:42.3% L1:57.4% BI: 0.3%
+[libx264 @ 0x55d1ad5019c0] 8x8 transform intra:53.6% inter:87.3%
+[libx264 @ 0x55d1ad5019c0] coded y,uvDC,uvAC intra: 22.5% 11.8% 0.0% inter: 2.6% 2.2% 0.0%
+[libx264 @ 0x55d1ad5019c0] i16 v,h,dc,p: 19% 25% 21% 34%
+[libx264 @ 0x55d1ad5019c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 21% 46%  2%  3%  2%  6%  2%  2%
+[libx264 @ 0x55d1ad5019c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 24% 18%  4%  6%  3% 15% 13%  3%
+[libx264 @ 0x55d1ad5019c0] i8c dc,h,v,p: 78% 11% 11%  1%
+[libx264 @ 0x55d1ad5019c0] Weighted P-Frames: Y:36.6% UV:0.9%
+[libx264 @ 0x55d1ad5019c0] ref P L0: 55.3% 14.8% 18.8%  7.9%  3.2%
+[libx264 @ 0x55d1ad5019c0] ref B L0: 85.8% 10.8%  3.4%
+[libx264 @ 0x55d1ad5019c0] ref B L1: 96.0%  4.0%
+[libx264 @ 0x55d1ad5019c0] kb/s:370.88
+[aac @ 0x55d1ad6a6800] Qavg: 198.187
+
+FILES ['video.mp4']
+=== ITEM s0623 https://archive.org/details/428-npc-3568
+DOWNLOAD  exit 0
+68.7%  L0:47.2% L1:51.0% BI: 1.8%
+[libx264 @ 0x5560a1d9b9c0] 8x8 transform intra:52.0% inter:97.0%
+[libx264 @ 0x5560a1d9b9c0] coded y,uvDC,uvAC intra: 12.1% 7.4% 0.0% inter: 3.5% 2.2% 0.0%
+[libx264 @ 0x5560a1d9b9c0] i16 v,h,dc,p: 27% 32% 16% 25%
+[libx264 @ 0x5560a1d9b9c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 21% 45%  2%  1%  1%  2%  1%  1%
+[libx264 @ 0x5560a1d9b9c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 23% 26%  4%  6%  4%  5%  3%  3%
+[libx264 @ 0x5560a1d9b9c0] i8c dc,h,v,p: 86%  7%  6%  0%
+[libx264 @ 0x5560a1d9b9c0] Weighted P-Frames: Y:41.6% UV:2.1%
+[libx264 @ 0x5560a1d9b9c0] ref P L0: 57.2%  7.9% 22.2%  9.3%  3.4%
+[libx264 @ 0x5560a1d9b9c0] ref B L0: 82.0% 13.7%  4.3%
+[libx264 @ 0x5560a1d9b9c0] ref B L1: 94.3%  5.7%
+[libx264 @ 0x5560a1d9b9c0] kb/s:576.52
+[aac @ 0x5560a1f40800] Qavg: 269.930
+
+FILES ['video.mp4']
+=== ITEM s0624 https://archive.org/details/428-npc-3568
+DOWNLOAD  exit 0
+71.4%  L0:51.5% L1:47.3% BI: 1.2%
+[libx264 @ 0x5598f91c49c0] 8x8 transform intra:60.1% inter:98.7%
+[libx264 @ 0x5598f91c49c0] coded y,uvDC,uvAC intra: 7.1% 11.0% 0.0% inter: 2.0% 4.1% 0.0%
+[libx264 @ 0x5598f91c49c0] i16 v,h,dc,p: 31% 29% 19% 21%
+[libx264 @ 0x5598f91c49c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 17% 52%  0%  0%  0%  1%  0%  0%
+[libx264 @ 0x5598f91c49c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 37% 32%  1%  4%  1%  8%  1%  1%
+[libx264 @ 0x5598f91c49c0] i8c dc,h,v,p: 82%  9%  9%  0%
+[libx264 @ 0x5598f91c49c0] Weighted P-Frames: Y:54.4% UV:5.3%
+[libx264 @ 0x5598f91c49c0] ref P L0: 52.1%  5.6% 22.7% 12.1%  7.5%
+[libx264 @ 0x5598f91c49c0] ref B L0: 78.0% 15.6%  6.4%
+[libx264 @ 0x5598f91c49c0] ref B L1: 94.1%  5.9%
+[libx264 @ 0x5598f91c49c0] kb/s:451.43
+[aac @ 0x5598f9369800] Qavg: 398.910
+
+FILES ['video.mp4']
+=== ITEM s0625 https://archive.org/details/428-npc-3568
+DOWNLOAD  exit 0
+69.9%  L0:46.5% L1:51.8% BI: 1.8%
+[libx264 @ 0x561b3a3d90c0] 8x8 transform intra:49.6% inter:90.8%
+[libx264 @ 0x561b3a3d90c0] coded y,uvDC,uvAC intra: 14.3% 6.8% 0.0% inter: 3.8% 2.1% 0.0%
+[libx264 @ 0x561b3a3d90c0] i16 v,h,dc,p: 27% 29% 14% 30%
+[libx264 @ 0x561b3a3d90c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 23% 39%  1%  1%  1%  1%  1%  2%
+[libx264 @ 0x561b3a3d90c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 19% 32%  3%  3%  3%  3%  2%  2%
+[libx264 @ 0x561b3a3d90c0] i8c dc,h,v,p: 87%  7%  6%  0%
+[libx264 @ 0x561b3a3d90c0] Weighted P-Frames: Y:44.2% UV:3.3%
+[libx264 @ 0x561b3a3d90c0] ref P L0: 55.3% 12.4% 21.6%  7.8%  3.0%
+[libx264 @ 0x561b3a3d90c0] ref B L0: 88.5%  9.2%  2.3%
+[libx264 @ 0x561b3a3d90c0] ref B L1: 95.9%  4.1%
+[libx264 @ 0x561b3a3d90c0] kb/s:601.40
+[aac @ 0x561b3aa2c0c0] Qavg: 197.649
+
+FILES ['video.mp4']
+=== ITEM s0626 https://archive.org/details/428-npc-3568
+DOWNLOAD  exit 0
+69.3%  L0:49.2% L1:49.6% BI: 1.2%
+[libx264 @ 0x5611296989c0] 8x8 transform intra:52.6% inter:98.2%
+[libx264 @ 0x5611296989c0] coded y,uvDC,uvAC intra: 10.1% 5.6% 0.0% inter: 3.0% 1.7% 0.0%
+[libx264 @ 0x5611296989c0] i16 v,h,dc,p: 26% 37% 15% 22%
+[libx264 @ 0x5611296989c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 22% 48%  1%  1%  1%  2%  0%  1%
+[libx264 @ 0x5611296989c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 35% 23%  3%  4%  2%  8%  2%  2%
+[libx264 @ 0x5611296989c0] i8c dc,h,v,p: 91%  5%  4%  0%
+[libx264 @ 0x5611296989c0] Weighted P-Frames: Y:51.9% UV:1.3%
+[libx264 @ 0x5611296989c0] ref P L0: 55.7%  9.2% 22.7%  8.5%  3.9%
+[libx264 @ 0x5611296989c0] ref B L0: 83.1% 12.4%  4.5%
+[libx264 @ 0x5611296989c0] ref B L1: 94.0%  6.0%
+[libx264 @ 0x5611296989c0] kb/s:505.27
+[aac @ 0x56112983d800] Qavg: 318.197
+
+FILES ['video.mp4']
+=== ITEM s0627 https://archive.org/details/428-npc-3568
+DOWNLOAD  exit 0
+2.7%  L0:45.9% L1:52.2% BI: 1.9%
+[libx264 @ 0x5638bff589c0] 8x8 transform intra:42.4% inter:97.7%
+[libx264 @ 0x5638bff589c0] coded y,uvDC,uvAC intra: 17.0% 2.6% 0.0% inter: 3.0% 0.7% 0.0%
+[libx264 @ 0x5638bff589c0] i16 v,h,dc,p: 19% 31% 18% 31%
+[libx264 @ 0x5638bff589c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 27% 43%  3%  1%  1%  2%  1%  2%
+[libx264 @ 0x5638bff589c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 17% 40%  5%  3%  2%  2%  3%  1%
+[libx264 @ 0x5638bff589c0] i8c dc,h,v,p: 96%  2%  2%  0%
+[libx264 @ 0x5638bff589c0] Weighted P-Frames: Y:68.3% UV:11.4%
+[libx264 @ 0x5638bff589c0] ref P L0: 61.5%  7.4% 19.3%  7.2%  4.6%
+[libx264 @ 0x5638bff589c0] ref B L0: 81.8% 13.5%  4.7%
+[libx264 @ 0x5638bff589c0] ref B L1: 94.2%  5.8%
+[libx264 @ 0x5638bff589c0] kb/s:504.38
+[aac @ 0x5638c00fd800] Qavg: 200.249
+
+FILES ['video.mp4']
+=== ITEM s0628 https://upload.wikimedia.org/wikipedia/commons/3/30/Gibraltar_%281941%29.webm
+DOWNLOAD  exit 0
+: vp9, yuv420p(progressive), 640x480 [SAR 1:1 DAR 4:3], q=2-31, 25 fps, 1k tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 libvpx-vp9
+      DURATION        : 00:02:26.807000000
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1(eng): Audio: opus, 48000 Hz, stereo, flt, 96 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.11.100 libopus
+      DURATION        : 00:02:26.881000000
+[out#0/webm @ 0x564a87f20dc0] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[out#0/webm @ 0x564a87f20dc0] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)
+frame=    0 fps=0.0 q=0.0 Lsize=       1KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.01    
+
+CONVERT video.webm -> video.mp4 exit 187 0] Duplicate element
+[matroska,webm @ 0x55aba3599f80] 0x00 at pos 167 (0xa7) invalid as first byte of an EBML number
+[matroska,webm @ 0x55aba3599f80] Element at 0x5d ending at 0x7eec0100000066 exceeds containing master element ending at 0x1409
+[in#0 @ 0x55aba3599cc0] Error opening input: End of file
+Error opening input file output/cb_ft0611/s0628/video.webm.
+Error opening input files: End of file
+
+FILES none
+=== ITEM s0629 https://archive.org/details/NewsMaga_5
+DOWNLOAD  exit 0
+e correct buffer size
+Output #0, mpeg, to 'file:output/cb_ft0611/s0629/video.mpg.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: mpeg1video, yuv420p(tv, progressive), 352x240 [SAR 200:219 DAR 880:657], q=2-31, 200 kb/s, 29.97 fps, 90k tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 44100 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+[out#0/mpeg @ 0x55e5a0bd1e80] video:278KiB audio:320KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.407677%
+frame=  205 fps=0.0 q=9.0 Lsize=     606KiB time=00:00:06.78 bitrate= 731.2kbits/s dup=1 drop=0 speed=26.3x elapsed=0:00:00.25    
+
+FILES ['video.mp4']
+=== ITEM s0630 https://archive.org/details/NewsMaga_5
+DOWNLOAD  exit 0
+e correct buffer size
+Output #0, mpeg, to 'file:output/cb_ft0611/s0630/video.mpg.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: mpeg1video, yuv420p(tv, progressive), 352x240 [SAR 200:219 DAR 880:657], q=2-31, 200 kb/s, 29.97 fps, 90k tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 44100 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+[out#0/mpeg @ 0x564b8f030e80] video:264KiB audio:320KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.521802%
+frame=  212 fps=0.0 q=9.1 Lsize=     592KiB time=00:00:06.78 bitrate= 714.3kbits/s dup=8 drop=0 speed=28.8x elapsed=0:00:00.23    
+
+FILES ['video.mp4']
+=== ITEM s0631 https://archive.org/details/NewsMaga_5
+DOWNLOAD  exit 0
+re you set the correct buffer size
+Output #0, mpeg, to 'file:output/cb_ft0611/s0631/video.mpg.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: mpeg1video, yuv420p(tv, progressive), 352x240 [SAR 200:219 DAR 880:657], q=2-31, 200 kb/s, 29.97 fps, 90k tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 44100 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+[out#0/mpeg @ 0x561e80d0ee80] video:230KiB audio:320KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.528456%
+frame=  204 fps=0.0 q=9.3 Lsize=     558KiB time=00:00:06.77 bitrate= 674.9kbits/s speed=  29x elapsed=0:00:00.23    
+
+FILES ['video.mp4']
+=== ITEM s0632 https://archive.org/details/NewsMaga_5
+DOWNLOAD  exit 0
+
+  Stream #0:0: Video: mpeg1video, yuv420p(tv, progressive), 352x240 [SAR 200:219 DAR 880:657], q=2-31, 200 kb/s, 29.97 fps, 90k tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 44100 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+frame=  157 fps=0.0 q=31.0 size=     256KiB time=00:00:05.20 bitrate= 402.9kbits/s dup=11 drop=0 speed=10.4x elapsed=0:00:00.50    
+[out#0/mpeg @ 0x56198e4dfe80] video:246KiB audio:236KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.560160%
+frame=  163 fps=0.0 q=31.0 Lsize=     490KiB time=00:00:05.02 bitrate= 798.2kbits/s dup=11 drop=0 speed=8.79x elapsed=0:00:00.57    
+
+FILES ['video.mp4']
+=== ITEM s0633 https://archive.org/details/NewsMaga_5
+DOWNLOAD  exit 0
+ correct buffer size
+Output #0, mpeg, to 'file:output/cb_ft0611/s0633/video.mpg.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: mpeg1video, yuv420p(tv, progressive), 352x240 [SAR 200:219 DAR 880:657], q=2-31, 200 kb/s, 29.97 fps, 90k tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 44100 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+[out#0/mpeg @ 0x563e3f307e80] video:258KiB audio:299KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.353222%
+frame=  196 fps=0.0 q=10.6 Lsize=     564KiB time=00:00:06.34 bitrate= 727.7kbits/s dup=5 drop=0 speed=28.1x elapsed=0:00:00.22    
+
+FILES ['video.mp4']
+=== ITEM s0634 https://archive.org/details/NewsMaga_5
+DOWNLOAD  exit 0
+ correct buffer size
+Output #0, mpeg, to 'file:output/cb_ft0611/s0634/video.mpg.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: mpeg1video, yuv420p(tv, progressive), 352x240 [SAR 200:219 DAR 880:657], q=2-31, 200 kb/s, 29.97 fps, 90k tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 44100 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+[out#0/mpeg @ 0x56239513eec0] video:252KiB audio:332KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.446200%
+frame=  214 fps=0.0 q=22.4 Lsize=     592KiB time=00:00:07.04 bitrate= 688.0kbits/s dup=2 drop=0 speed=26.5x elapsed=0:00:00.26    
+
+FILES ['video.mp4']
+=== ITEM s0635 https://archive.org/details/NewsMaga_5
+DOWNLOAD  exit 0
+57], q=2-31, 200 kb/s, 29.97 fps, 90k tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 44100 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+frame=  418 fps=0.0 q=17.9 size=    1024KiB time=00:00:13.86 bitrate= 605.2kbits/s speed=27.7x elapsed=0:00:00.50    
+frame=  831 fps=831 q=19.1 size=    2048KiB time=00:00:27.60 bitrate= 607.9kbits/s speed=27.6x elapsed=0:00:01.00    
+[out#0/mpeg @ 0x5592a3cd1e80] video:960KiB audio:1536KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.057838%
+frame=  982 fps=747 q=28.3 Lsize=    2522KiB time=00:00:32.72 bitrate= 631.2kbits/s speed=24.9x elapsed=0:00:01.31    
+
+FILES ['video.mp4']
+=== ITEM s0636 https://archive.org/details/NewsMaga_5
+DOWNLOAD  exit 0
+orrect buffer size
+Output #0, mpeg, to 'file:output/cb_ft0611/s0636/video.mpg.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: mpeg1video, yuv420p(tv, progressive), 352x240 [SAR 200:219 DAR 880:657], q=2-31, 200 kb/s, 29.97 fps, 90k tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 44100 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+[out#0/mpeg @ 0x5588b1e1ee80] video:1078KiB audio:1676KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.092157%
+frame= 1075 fps=0.0 q=17.7 Lsize=    2784KiB time=00:00:35.74 bitrate= 638.0kbits/s dup=3 drop=0 speed=76.3x elapsed=0:00:00.46    
+
+FILES ['video.mp4']
+=== ITEM s0637 https://archive.org/details/NewsMaga_5
+DOWNLOAD  exit 0
+ correct buffer size
+Output #0, mpeg, to 'file:output/cb_ft0611/s0637/video.mpg.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: mpeg1video, yuv420p(tv, progressive), 352x240 [SAR 200:219 DAR 880:657], q=2-31, 200 kb/s, 29.97 fps, 90k tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 44100 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+[out#0/mpeg @ 0x557e1c84ee80] video:284KiB audio:318KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.336794%
+frame=  211 fps=0.0 q=15.3 Lsize=     610KiB time=00:00:06.76 bitrate= 738.2kbits/s dup=7 drop=0 speed=21.1x elapsed=0:00:00.32    
+
+FILES ['video.mp4']
+=== ITEM s0638 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+e not correctly marked.
+frame=  127 fps=0.0 q=-0.0 size=      31KiB time=00:00:01.26 bitrate= 200.6kbits/s speed=2.54x elapsed=0:00:00.50    
+[ogg @ 0x56216dd3e180] Broken file, keyframe not correctly marked.
+frame=  310 fps=310 q=-0.0 size=     235KiB time=00:00:07.19 bitrate= 267.4kbits/s speed=7.19x elapsed=0:00:01.00    
+[ogg @ 0x56216dd3e180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=  495 fps=330 q=-0.0 size=     256KiB time=00:00:13.73 bitrate= 152.6kbits/s speed=9.16x elapsed=0:00:01.50    
+[out#0/ogg @ 0x56216e353940] video:428KiB audio:152KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.178635%
+frame=  501 fps=326 q=-0.0 Lsize=     593KiB time=00:00:16.71 bitrate= 290.8kbits/s speed=10.9x elapsed=0:00:01.53    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0639 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+ctly marked.
+    Last message repeated 1 times
+frame=  691 fps=345 q=-0.0 size=     512KiB time=00:00:19.83 bitrate= 211.4kbits/s speed=9.92x elapsed=0:00:02.00    
+[libvorbis @ 0x555d49b63640] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x555d498a5180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame=  870 fps=348 q=-0.0 size=     768KiB time=00:00:24.57 bitrate= 256.0kbits/s speed=9.83x elapsed=0:00:02.50    
+[ogg @ 0x555d498a5180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x555d499edfc0] video:752KiB audio:281KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.644273%
+frame=  922 fps=343 q=-0.0 Lsize=    1050KiB time=00:00:30.75 bitrate= 279.6kbits/s speed=11.4x elapsed=0:00:02.68    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0640 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+4, current: 72192; changing to 72384. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x564dcdc750c0] Non-monotonic DTS; previous: 72384, current: 72320; changing to 72384. This may result in incorrect timestamps in the output file.
+frame=  142 fps=0.0 q=-0.0 size=      67KiB time=00:00:02.95 bitrate= 186.2kbits/s speed=5.92x elapsed=0:00:00.50    
+[ogg @ 0x564dcd8de180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x564dcdb8f480] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x564dcdef3940] video:165KiB audio:62KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.204909%
+frame=  195 fps=0.0 q=-0.0 Lsize=     236KiB time=00:00:06.50 bitrate= 296.8kbits/s speed= 9.9x elapsed=0:00:00.65    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0641 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+etadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: theora, yuv420p(tv, progressive), 400x300, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn
+    Metadata:
+      encoder         : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : U.S.S. Forrestal
+      LICENSE         : http://creativecommons.org/publicdomain/zero/1.0/
+      DATE            : 1956
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.38198
+[out#0/ogg @ 0x5645ca581280] video:195KiB audio:61KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.744622%
+frame=  200 fps=0.0 q=-0.0 Lsize=     266KiB time=00:00:06.66 bitrate= 327.0kbits/s speed=8.81x elapsed=0:00:00.75    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0642 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+ps in the output file.
+[aost#0:1/libvorbis @ 0x555a2d8ccf80] Non-monotonic DTS; previous: 1699392, current: 1699200; changing to 1699392. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x555a2d3099c0] Queue input is backward in time
+[ogg @ 0x555a2d2b4180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame= 1409 fps=352 q=-0.0 size=    1280KiB time=00:00:43.58 bitrate= 240.6kbits/s speed=10.9x elapsed=0:00:04.00    
+[ogg @ 0x555a2d2b4180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x555a2d789400] video:1268KiB audio:482KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.355733%
+frame= 1544 fps=352 q=-0.0 Lsize=    1774KiB time=00:00:51.51 bitrate= 282.1kbits/s speed=11.7x elapsed=0:00:04.39    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0643 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+856; changing to 186176. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55c996229a80] Non-monotonic DTS; previous: 186176, current: 185984; changing to 186176. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55c996229a80] Non-monotonic DTS; previous: 186176, current: 186112; changing to 186176. This may result in incorrect timestamps in the output file.
+frame=  132 fps=0.0 q=-0.0 size=     152KiB time=00:00:04.25 bitrate= 292.1kbits/s speed=8.51x elapsed=0:00:00.50    
+[out#0/ogg @ 0x55c9967e9940] video:136KiB audio:51KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.901100%
+frame=  153 fps=0.0 q=-0.0 Lsize=     196KiB time=00:00:05.10 bitrate= 314.8kbits/s speed=7.06x elapsed=0:00:00.72    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0644 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+30d140] Non-monotonic DTS; previous: 281280, current: 280960; changing to 281280. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x555acc30d140] Non-monotonic DTS; previous: 281280, current: 281088; changing to 281280. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x555acc30d140] Non-monotonic DTS; previous: 281280, current: 281216; changing to 281280. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x555acbdba680] Queue input is backward in time
+[out#0/ogg @ 0x555acc31f940] video:175KiB audio:65KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.007914%
+frame=  202 fps=0.0 q=-0.0 Lsize=     249KiB time=00:00:06.74 bitrate= 303.2kbits/s speed=8.99x elapsed=0:00:00.74    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0645 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+file.
+[aost#0:1/libvorbis @ 0x56003ee0cf80] Non-monotonic DTS; previous: 996416, current: 996224; changing to 996416. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x56003ee0cf80] Non-monotonic DTS; previous: 996416, current: 996352; changing to 996416. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x56003e8b14c0] Queue input is backward in time
+    Last message repeated 3 times
+[ogg @ 0x56003e7f4180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x56003e9dad80] video:678KiB audio:254KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.730069%
+frame=  824 fps=337 q=-0.0 Lsize=     948KiB time=00:00:27.49 bitrate= 282.6kbits/s speed=11.3x elapsed=0:00:02.44    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0646 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+s: 222016, current: 221696; changing to 222016. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55e077658f40] Non-monotonic DTS; previous: 222016, current: 221824; changing to 222016. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55e077658f40] Non-monotonic DTS; previous: 222016, current: 221952; changing to 222016. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55e077a2d540] Queue input is backward in time
+    Last message repeated 3 times
+[out#0/ogg @ 0x55e07770b280] video:176KiB audio:65KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.005476%
+frame=  206 fps=0.0 q=-0.0 Lsize=     251KiB time=00:00:06.86 bitrate= 299.5kbits/s speed=8.62x elapsed=0:00:00.79    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0647 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+speed=10.6x elapsed=0:00:03.50    
+[ogg @ 0x562741a52180] Broken file, keyframe not correctly marked.
+    Last message repeated 3 times
+frame= 1379 fps=345 q=-0.0 size=    1280KiB time=00:00:42.58 bitrate= 246.2kbits/s speed=10.6x elapsed=0:00:04.00    
+[libvorbis @ 0x562742013d80] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x562741a52180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[libvorbis @ 0x562742013d80] Queue input is backward in time
+    Last message repeated 2 times
+[out#0/ogg @ 0x562742067940] video:1270KiB audio:482KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.358666%
+frame= 1542 fps=345 q=-0.0 Lsize=    1776KiB time=00:00:51.45 bitrate= 282.7kbits/s speed=11.5x elapsed=0:00:04.46    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0648 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+ current: 1745851; changing to 1746171. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x56332896ad40] Non-monotonic DTS; previous: 1746171, current: 1745979; changing to 1746171. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x56332896ad40] Non-monotonic DTS; previous: 1746171, current: 1746107; changing to 1746171. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5633285057c0] Queue input is backward in time
+    Last message repeated 2 times
+[out#0/ogg @ 0x563328a7b940] video:1054KiB audio:416KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.464432%
+frame= 1293 fps=344 q=-0.0 Lsize=    1492KiB time=00:00:43.14 bitrate= 283.2kbits/s speed=11.5x elapsed=0:00:03.75    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0649 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+aebc00] Non-monotonic DTS; previous: 273216, current: 272896; changing to 273216. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x556e71d72f80] Queue input is backward in time
+[aost#0:1/libvorbis @ 0x556e71aebc00] Non-monotonic DTS; previous: 273216, current: 273024; changing to 273216. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x556e71aebc00] Non-monotonic DTS; previous: 273216, current: 273152; changing to 273216. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x556e71ce0700] video:171KiB audio:63KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.081446%
+frame=  203 fps=0.0 q=-0.0 Lsize=     244KiB time=00:00:06.77 bitrate= 295.0kbits/s speed=10.1x elapsed=0:00:00.67    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0650 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+ueue input is backward in time
+[aost#0:1/libvorbis @ 0x55d505341f80] Non-monotonic DTS; previous: 273984, current: 273664; changing to 273984. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55d505341f80] Non-monotonic DTS; previous: 273984, current: 273792; changing to 273984. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55d505341f80] Non-monotonic DTS; previous: 273984, current: 273920; changing to 273984. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x55d504fa7a00] video:176KiB audio:66KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.989869%
+frame=  207 fps=0.0 q=-0.0 Lsize=     251KiB time=00:00:06.90 bitrate= 297.7kbits/s speed=9.48x elapsed=0:00:00.72    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
