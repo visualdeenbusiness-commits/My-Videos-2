@@ -1,0 +1,608 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s0691 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ueue input is backward in time
+[aost#0:1/libvorbis @ 0x564d76dfee40] Non-monotonic DTS; previous: 280640, current: 280320; changing to 280640. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x564d76dfee40] Non-monotonic DTS; previous: 280640, current: 280448; changing to 280640. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x564d76dfee40] Non-monotonic DTS; previous: 280640, current: 280576; changing to 280640. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x564d76d0fec0] video:175KiB audio:69KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.935158%
+frame=  204 fps=0.0 q=-0.0 Lsize=     254KiB time=00:00:06.80 bitrate= 305.6kbits/s speed=7.85x elapsed=0:00:00.86    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0692 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ous: 504384, current: 504320; changing to 504384. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x56013476eb40] Queue input is backward in time
+    Last message repeated 1 times
+frame=  375 fps=250 q=-0.0 size=     256KiB time=00:00:12.24 bitrate= 171.3kbits/s speed=8.16x elapsed=0:00:01.50    
+[libvorbis @ 0x56013476eb40] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x560134320180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x56013476eb40] Queue input is backward in time
+[out#0/ogg @ 0x5601344f4840] video:386KiB audio:157KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.287033%
+frame=  461 fps=248 q=-0.0 Lsize=     555KiB time=00:00:15.38 bitrate= 295.8kbits/s speed=8.28x elapsed=0:00:01.85    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0693 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+48, current: 214656; changing to 214848. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x561f2f32b580] Non-monotonic DTS; previous: 214848, current: 214784; changing to 214848. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x561f2f604140] Queue input is backward in time
+    Last message repeated 1 times
+frame=  201 fps=201 q=-0.0 size=     178KiB time=00:00:06.04 bitrate= 240.6kbits/s speed=6.05x elapsed=0:00:01.00    
+[libvorbis @ 0x561f2f604140] Queue input is backward in time
+[out#0/ogg @ 0x561f2f027ec0] video:178KiB audio:73KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.875146%
+frame=  207 fps=203 q=-0.0 Lsize=     261KiB time=00:00:06.90 bitrate= 309.5kbits/s speed=6.78x elapsed=0:00:01.01    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0694 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ Last message repeated 1 times
+[aost#0:1/libvorbis @ 0x561be1c74800] Non-monotonic DTS; previous: 296768, current: 296448; changing to 296768. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x561be1c74800] Non-monotonic DTS; previous: 296768, current: 296576; changing to 296768. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x561be1c74800] Non-monotonic DTS; previous: 296768, current: 296704; changing to 296768. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x561be1b8fec0] video:182KiB audio:69KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.842463%
+frame=  204 fps=0.0 q=-0.0 Lsize=     261KiB time=00:00:06.80 bitrate= 314.4kbits/s speed=7.46x elapsed=0:00:00.91    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0695 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+@ 0x555ca320cf00] Non-monotonic DTS; previous: 220864, current: 220672; changing to 220864. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x555ca320cf00] Non-monotonic DTS; previous: 220864, current: 220800; changing to 220864. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x555ca36f0980] Queue input is backward in time
+[ogg @ 0x555ca30ff180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x555ca36f0980] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x555ca313dec0] video:174KiB audio:72KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.926955%
+frame=  205 fps=0.0 q=-0.0 Lsize=     256KiB time=00:00:06.83 bitrate= 307.1kbits/s speed=7.39x elapsed=0:00:00.92    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0696 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+output file.
+[libvorbis @ 0x556bb7ddddc0] Queue input is backward in time
+    Last message repeated 2 times
+[aost#0:1/libvorbis @ 0x556bb80ad940] Non-monotonic DTS; previous: 231872, current: 231552; changing to 231872. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x556bb80ad940] Non-monotonic DTS; previous: 231872, current: 231680; changing to 231872. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x556bb7ddddc0] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x556bb8193480] video:166KiB audio:65KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.125284%
+frame=  196 fps=0.0 q=-0.0 Lsize=     241KiB time=00:00:06.53 bitrate= 301.4kbits/s speed= 7.1x elapsed=0:00:00.92    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0697 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+s: 239424, current: 239104; changing to 239424. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55dfb5402340] Non-monotonic DTS; previous: 239424, current: 239232; changing to 239424. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55dfb5402340] Non-monotonic DTS; previous: 239424, current: 239360; changing to 239424. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55dfb53fc840] Queue input is backward in time
+    Last message repeated 2 times
+[out#0/ogg @ 0x55dfb51eaec0] video:177KiB audio:73KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.892279%
+frame=  213 fps=0.0 q=-0.0 Lsize=     259KiB time=00:00:07.10 bitrate= 299.0kbits/s speed= 9.4x elapsed=0:00:00.75    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0698 https://archive.org/details/WelcomeG1957
+DOWNLOAD  exit 0
+6.5%  L0:55.5% L1:42.7% BI: 1.8%
+[libx264 @ 0x561cd85838c0] 8x8 transform intra:53.1% inter:86.7%
+[libx264 @ 0x561cd85838c0] coded y,uvDC,uvAC intra: 41.7% 21.2% 0.1% inter: 12.0% 8.3% 0.0%
+[libx264 @ 0x561cd85838c0] i16 v,h,dc,p: 18% 41%  8% 34%
+[libx264 @ 0x561cd85838c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 32% 19%  4%  5%  5%  8%  4%  8%
+[libx264 @ 0x561cd85838c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 31% 14%  3%  5%  5%  8%  4%  4%
+[libx264 @ 0x561cd85838c0] i8c dc,h,v,p: 77% 13% 10%  0%
+[libx264 @ 0x561cd85838c0] Weighted P-Frames: Y:6.5% UV:0.0%
+[libx264 @ 0x561cd85838c0] ref P L0: 68.5% 10.2% 14.6%  5.9%  0.7%
+[libx264 @ 0x561cd85838c0] ref B L0: 88.5%  8.7%  2.8%
+[libx264 @ 0x561cd85838c0] ref B L1: 96.3%  3.7%
+[libx264 @ 0x561cd85838c0] kb/s:614.53
+[aac @ 0x561cd83b4d00] Qavg: 643.626
+
+FILES ['video.mp4']
+=== ITEM s0699 https://archive.org/details/WelcomeG1957
+DOWNLOAD  exit 0
+skip:49.3%  L0:46.0% L1:51.1% BI: 2.9%
+[libx264 @ 0x558f33ff1580] 8x8 transform intra:58.4% inter:80.4%
+[libx264 @ 0x558f33ff1580] coded y,uvDC,uvAC intra: 54.0% 13.1% 0.0% inter: 15.8% 3.0% 0.0%
+[libx264 @ 0x558f33ff1580] i16 v,h,dc,p: 47% 17%  5% 31%
+[libx264 @ 0x558f33ff1580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 14% 14%  5%  7% 10%  7%  9%  6%
+[libx264 @ 0x558f33ff1580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 37% 12% 15%  4%  8%  9%  6%  7%  3%
+[libx264 @ 0x558f33ff1580] i8c dc,h,v,p: 84%  8%  8%  0%
+[libx264 @ 0x558f33ff1580] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x558f33ff1580] ref P L0: 80.5% 12.5%  5.5%  1.5%
+[libx264 @ 0x558f33ff1580] ref B L0: 94.2%  5.0%  0.8%
+[libx264 @ 0x558f33ff1580] ref B L1: 99.5%  0.5%
+[libx264 @ 0x558f33ff1580] kb/s:785.28
+[aac @ 0x558f342df140] Qavg: 388.672
+
+FILES ['video.mp4']
+=== ITEM s0700 https://archive.org/details/WelcomeG1957
+DOWNLOAD  exit 0
+.8%  L0:52.1% L1:43.8% BI: 4.1%
+[libx264 @ 0x5627e2679580] 8x8 transform intra:65.1% inter:69.7%
+[libx264 @ 0x5627e2679580] coded y,uvDC,uvAC intra: 74.7% 18.7% 0.0% inter: 16.7% 3.0% 0.0%
+[libx264 @ 0x5627e2679580] i16 v,h,dc,p: 14% 50%  2% 34%
+[libx264 @ 0x5627e2679580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 37% 13%  5%  5%  5% 10%  5%  9%
+[libx264 @ 0x5627e2679580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11% 43% 13%  4%  5%  4%  9%  3%  7%
+[libx264 @ 0x5627e2679580] i8c dc,h,v,p: 79% 12%  9%  0%
+[libx264 @ 0x5627e2679580] Weighted P-Frames: Y:14.6% UV:0.0%
+[libx264 @ 0x5627e2679580] ref P L0: 69.1% 14.9% 12.0%  3.5%  0.5%
+[libx264 @ 0x5627e2679580] ref B L0: 95.4%  4.0%  0.5%
+[libx264 @ 0x5627e2679580] ref B L1: 98.8%  1.2%
+[libx264 @ 0x5627e2679580] kb/s:737.49
+[aac @ 0x5627e2967140] Qavg: 419.875
+
+FILES ['video.mp4']
+=== ITEM s0701 https://archive.org/details/WelcomeG1957
+DOWNLOAD  exit 0
+9.1%  L0:54.3% L1:44.6% BI: 1.2%
+[libx264 @ 0x55eb2f576580] 8x8 transform intra:67.1% inter:80.2%
+[libx264 @ 0x55eb2f576580] coded y,uvDC,uvAC intra: 62.1% 15.6% 0.1% inter: 18.3% 3.0% 0.0%
+[libx264 @ 0x55eb2f576580] i16 v,h,dc,p: 23% 41%  7% 29%
+[libx264 @ 0x55eb2f576580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  8% 39% 16%  5%  4%  2%  9%  3% 13%
+[libx264 @ 0x55eb2f576580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 35% 13%  4%  7%  4% 10%  3%  7%
+[libx264 @ 0x55eb2f576580] i8c dc,h,v,p: 82% 10%  8%  0%
+[libx264 @ 0x55eb2f576580] Weighted P-Frames: Y:4.6% UV:0.0%
+[libx264 @ 0x55eb2f576580] ref P L0: 79.3% 10.0%  7.8%  2.6%  0.3%
+[libx264 @ 0x55eb2f576580] ref B L0: 90.9%  7.8%  1.3%
+[libx264 @ 0x55eb2f576580] ref B L1: 98.9%  1.1%
+[libx264 @ 0x55eb2f576580] kb/s:714.06
+[aac @ 0x55eb2f864140] Qavg: 413.549
+
+FILES ['video.mp4']
+=== ITEM s0702 https://archive.org/details/WelcomeG1957
+DOWNLOAD  exit 0
+.3%  L0:53.7% L1:44.5% BI: 1.7%
+[libx264 @ 0x55578257d580] 8x8 transform intra:68.6% inter:83.1%
+[libx264 @ 0x55578257d580] coded y,uvDC,uvAC intra: 56.7% 19.0% 0.1% inter: 13.7% 5.3% 0.0%
+[libx264 @ 0x55578257d580] i16 v,h,dc,p: 26% 19% 10% 44%
+[libx264 @ 0x55578257d580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 18% 15%  7%  9%  6% 10%  9%  8%
+[libx264 @ 0x55578257d580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 20% 12%  6% 10%  7%  9%  7%  6%
+[libx264 @ 0x55578257d580] i8c dc,h,v,p: 78% 12% 10%  0%
+[libx264 @ 0x55578257d580] Weighted P-Frames: Y:27.9% UV:0.0%
+[libx264 @ 0x55578257d580] ref P L0: 57.4% 17.5% 16.0%  6.6%  2.5%
+[libx264 @ 0x55578257d580] ref B L0: 90.7%  7.6%  1.7%
+[libx264 @ 0x55578257d580] ref B L1: 96.3%  3.7%
+[libx264 @ 0x55578257d580] kb/s:675.72
+[aac @ 0x55578286b140] Qavg: 386.797
+
+FILES ['video.mp4']
+=== ITEM s0703 https://archive.org/details/WelcomeG1957
+DOWNLOAD  exit 0
+.9%  L0:49.0% L1:48.8% BI: 2.2%
+[libx264 @ 0x5572182fd580] 8x8 transform intra:69.3% inter:72.0%
+[libx264 @ 0x5572182fd580] coded y,uvDC,uvAC intra: 73.8% 10.4% 0.0% inter: 16.8% 1.4% 0.0%
+[libx264 @ 0x5572182fd580] i16 v,h,dc,p: 31% 29% 10% 31%
+[libx264 @ 0x5572182fd580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 23% 15%  6%  8%  7%  9%  6%  9%
+[libx264 @ 0x5572182fd580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 25% 12%  5% 10%  7% 11%  5%  7%
+[libx264 @ 0x5572182fd580] i8c dc,h,v,p: 84%  9%  6%  0%
+[libx264 @ 0x5572182fd580] Weighted P-Frames: Y:46.6% UV:0.0%
+[libx264 @ 0x5572182fd580] ref P L0: 54.7% 19.7% 17.1%  6.6%  1.9%
+[libx264 @ 0x5572182fd580] ref B L0: 90.9%  7.2%  1.8%
+[libx264 @ 0x5572182fd580] ref B L1: 96.0%  4.0%
+[libx264 @ 0x5572182fd580] kb/s:718.43
+[aac @ 0x5572185eb140] Qavg: 403.167
+
+FILES ['video.mp4']
+=== ITEM s0704 https://archive.org/details/WelcomeG1957
+DOWNLOAD  exit 0
+.9%  L0:56.4% L1:39.8% BI: 3.8%
+[libx264 @ 0x562d427f1580] 8x8 transform intra:52.8% inter:68.5%
+[libx264 @ 0x562d427f1580] coded y,uvDC,uvAC intra: 62.0% 10.0% 0.1% inter: 16.8% 1.3% 0.0%
+[libx264 @ 0x562d427f1580] i16 v,h,dc,p: 24% 49%  7% 21%
+[libx264 @ 0x562d427f1580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 27% 16%  5%  4%  5%  6%  5% 12%
+[libx264 @ 0x562d427f1580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 31% 10%  4%  5%  6%  7%  5%  6%
+[libx264 @ 0x562d427f1580] i8c dc,h,v,p: 86%  8%  6%  0%
+[libx264 @ 0x562d427f1580] Weighted P-Frames: Y:17.7% UV:0.0%
+[libx264 @ 0x562d427f1580] ref P L0: 70.6% 15.2% 10.4%  3.2%  0.7%
+[libx264 @ 0x562d427f1580] ref B L0: 94.4%  4.8%  0.8%
+[libx264 @ 0x562d427f1580] ref B L1: 97.9%  2.1%
+[libx264 @ 0x562d427f1580] kb/s:821.35
+[aac @ 0x562d42adf140] Qavg: 390.881
+
+FILES ['video.mp4']
+=== ITEM s0705 https://archive.org/details/WelcomeG1957
+DOWNLOAD  exit 0
+5.7%  L0:48.4% L1:50.6% BI: 1.0%
+[libx264 @ 0x562cc38dd580] 8x8 transform intra:55.0% inter:75.9%
+[libx264 @ 0x562cc38dd580] coded y,uvDC,uvAC intra: 42.2% 39.2% 0.7% inter: 6.9% 9.9% 0.0%
+[libx264 @ 0x562cc38dd580] i16 v,h,dc,p: 28% 20% 13% 39%
+[libx264 @ 0x562cc38dd580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 17% 27%  5%  7%  6%  9%  5%  8%
+[libx264 @ 0x562cc38dd580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 22% 12%  6% 10%  4% 16%  5%  7%
+[libx264 @ 0x562cc38dd580] i8c dc,h,v,p: 65% 18% 16%  1%
+[libx264 @ 0x562cc38dd580] Weighted P-Frames: Y:19.6% UV:0.0%
+[libx264 @ 0x562cc38dd580] ref P L0: 57.7% 12.0% 22.3%  7.0%  1.0%
+[libx264 @ 0x562cc38dd580] ref B L0: 89.7%  9.0%  1.3%
+[libx264 @ 0x562cc38dd580] ref B L1: 95.7%  4.3%
+[libx264 @ 0x562cc38dd580] kb/s:393.74
+[aac @ 0x562cc3bcb140] Qavg: 390.075
+
+FILES ['video.mp4']
+=== ITEM s0706 https://archive.org/details/WelcomeG1957
+DOWNLOAD  exit 0
+.6%  L0:54.5% L1:43.7% BI: 1.8%
+[libx264 @ 0x55db72679580] 8x8 transform intra:57.7% inter:88.3%
+[libx264 @ 0x55db72679580] coded y,uvDC,uvAC intra: 28.2% 33.6% 0.3% inter: 9.7% 18.6% 0.0%
+[libx264 @ 0x55db72679580] i16 v,h,dc,p: 31% 25% 13% 31%
+[libx264 @ 0x55db72679580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 21% 32%  3%  5%  6%  5%  2%  4%
+[libx264 @ 0x55db72679580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 25% 23%  3%  7%  8%  5%  2%  5%
+[libx264 @ 0x55db72679580] i8c dc,h,v,p: 66% 18% 16%  1%
+[libx264 @ 0x55db72679580] Weighted P-Frames: Y:11.0% UV:0.0%
+[libx264 @ 0x55db72679580] ref P L0: 67.2%  7.3% 17.1%  7.6%  0.8%
+[libx264 @ 0x55db72679580] ref B L0: 90.6%  7.8%  1.6%
+[libx264 @ 0x55db72679580] ref B L1: 96.7%  3.3%
+[libx264 @ 0x55db72679580] kb/s:575.81
+[aac @ 0x55db72967140] Qavg: 610.297
+
+FILES ['video.mp4']
+=== ITEM s0707 https://archive.org/details/gov.dod.dimoc.24396
+DOWNLOAD  exit 0
+ueue input is backward in time
+[aost#0:1/libvorbis @ 0x55bca46322c0] Non-monotonic DTS; previous: 242880, current: 242560; changing to 242880. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55bca46322c0] Non-monotonic DTS; previous: 242880, current: 242688; changing to 242880. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55bca46322c0] Non-monotonic DTS; previous: 242880, current: 242816; changing to 242880. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x55bca487adc0] video:151KiB audio:58KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.487465%
+frame=  172 fps=0.0 q=-0.0 Lsize=     218KiB time=00:00:05.73 bitrate= 311.4kbits/s speed=7.69x elapsed=0:00:00.74    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0708 https://archive.org/details/gov.dod.dimoc.24396
+DOWNLOAD  exit 0
+ Last message repeated 2 times
+[aost#0:1/libvorbis @ 0x5648de158580] Non-monotonic DTS; previous: 287680, current: 287360; changing to 287680. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5648de158580] Non-monotonic DTS; previous: 287680, current: 287488; changing to 287680. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5648de158580] Non-monotonic DTS; previous: 287680, current: 287616; changing to 287680. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x5648de08cb80] video:174KiB audio:67KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.980694%
+frame=  206 fps=0.0 q=-0.0 Lsize=     252KiB time=00:00:06.86 bitrate= 300.5kbits/s speed=7.68x elapsed=0:00:00.89    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0709 https://archive.org/details/gov.dod.dimoc.24396
+DOWNLOAD  exit 0
+ 0x55ebed1cf100] Non-monotonic DTS; previous: 580032, current: 579840; changing to 580032. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55ebed1cf100] Non-monotonic DTS; previous: 580032, current: 579968; changing to 580032. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55ebed139940] Queue input is backward in time
+[ogg @ 0x55ebecf1e180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x55ebed139940] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x55ebed533dc0] video:357KiB audio:140KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.427456%
+frame=  429 fps=255 q=-0.0 Lsize=     510KiB time=00:00:14.30 bitrate= 291.9kbits/s speed=8.51x elapsed=0:00:01.68    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0710 https://archive.org/details/gov.dod.dimoc.24396
+DOWNLOAD  exit 0
+9a980] Non-monotonic DTS; previous: 735808, current: 735488; changing to 735808. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x561422d9a980] Non-monotonic DTS; previous: 735808, current: 735616; changing to 735808. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x561422d9a980] Non-monotonic DTS; previous: 735808, current: 735744; changing to 735808. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x561422f12d00] Queue input is backward in time
+[out#0/ogg @ 0x561422fb8dc0] video:466KiB audio:184KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 2.079788%
+frame=  557 fps=260 q=-0.0 Lsize=     663KiB time=00:00:18.57 bitrate= 292.6kbits/s speed=8.67x elapsed=0:00:02.14    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0711 https://archive.org/details/gov.dod.dimoc.24396
+DOWNLOAD  exit 0
+80704. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x556d0ea97d80] Queue input is backward in time
+[aost#0:1/libvorbis @ 0x556d0eafcc00] Non-monotonic DTS; previous: 913344, current: 913024; changing to 913344. This may result in incorrect timestamps in the output file.
+frame=  812 fps=271 q=-0.0 size=     768KiB time=00:00:24.43 bitrate= 257.5kbits/s speed=8.14x elapsed=0:00:03.00    
+[ogg @ 0x556d0e79d180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x556d0ea97d80] Queue input is backward in time
+[out#0/ogg @ 0x556d0ecfba40] video:683KiB audio:265KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.713195%
+frame=  823 fps=269 q=-0.0 Lsize=     964KiB time=00:00:27.46 bitrate= 287.6kbits/s speed=8.97x elapsed=0:00:03.06    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0712 https://archive.org/details/gov.dod.dimoc.24396
+DOWNLOAD  exit 0
+ueue input is backward in time
+[aost#0:1/libvorbis @ 0x55a24ed66a80] Non-monotonic DTS; previous: 239424, current: 239104; changing to 239424. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55a24ed66a80] Non-monotonic DTS; previous: 239424, current: 239232; changing to 239424. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55a24ed66a80] Non-monotonic DTS; previous: 239424, current: 239360; changing to 239424. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x55a24eb9a940] video:166KiB audio:63KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.143511%
+frame=  196 fps=0.0 q=-0.0 Lsize=     239KiB time=00:00:06.53 bitrate= 299.2kbits/s speed=7.04x elapsed=0:00:00.92    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0713 https://archive.org/details/gov.dod.dimoc.24396
+DOWNLOAD  exit 0
+0x558562e462c0] Non-monotonic DTS; previous: 1964096, current: 1964032; changing to 1964096. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x558562fe1b40] Queue input is backward in time
+frame= 1436 fps=261 q=-0.0 size=    1280KiB time=00:00:45.17 bitrate= 232.1kbits/s speed=8.21x elapsed=0:00:05.50    
+[libvorbis @ 0x558562fe1b40] Queue input is backward in time
+    Last message repeated 1 times
+frame= 1579 fps=263 q=-0.0 size=    1536KiB time=00:00:50.30 bitrate= 250.1kbits/s speed=8.38x elapsed=0:00:06.00    
+[out#0/ogg @ 0x558562fe08c0] video:1301KiB audio:513KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.354894%
+frame= 1596 fps=262 q=-0.0 Lsize=    1839KiB time=00:00:53.25 bitrate= 282.8kbits/s speed=8.74x elapsed=0:00:06.09    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0714 https://archive.org/details/gov.dod.dimoc.24396
+DOWNLOAD  exit 0
+392, current: 211072; changing to 211392. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x557388564500] Non-monotonic DTS; previous: 211392, current: 211200; changing to 211392. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x557388564500] Non-monotonic DTS; previous: 211392, current: 211328; changing to 211392. This may result in incorrect timestamps in the output file.
+[ogg @ 0x557388217180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+[out#0/ogg @ 0x5573883f8100] video:179KiB audio:69KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.922171%
+frame=  212 fps=0.0 q=-0.0 Lsize=     258KiB time=00:00:07.07 bitrate= 298.5kbits/s speed=7.77x elapsed=0:00:00.91    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0715 https://archive.org/details/gov.dod.dimoc.24396
+DOWNLOAD  exit 0
+ps in the output file.
+[aost#0:1/libvorbis @ 0x557304477580] Non-monotonic DTS; previous: 101952, current: 101760; changing to 101952. This may result in incorrect timestamps in the output file.
+[ogg @ 0x557304135180] Broken file, keyframe not correctly marked.
+[ogg @ 0x557304135180] Broken file, non-keyframe not correctly marked.
+    Last message repeated 12 times
+frame=  205 fps=205 q=-0.0 size=     170KiB time=00:00:05.15 bitrate= 270.6kbits/s speed=5.15x elapsed=0:00:01.00    
+[libvorbis @ 0x55730426b800] Queue input is backward in time
+[out#0/ogg @ 0x557304173ec0] video:161KiB audio:64KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.239933%
+frame=  206 fps=199 q=-0.0 Lsize=     235KiB time=00:00:06.87 bitrate= 279.8kbits/s speed=6.65x elapsed=0:00:01.03    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0716 https://archive.org/details/Sciencei1956_9
+DOWNLOAD  exit 0
+7.9%  L0:50.2% L1:45.8% BI: 4.0%
+[libx264 @ 0x556409a6d0c0] 8x8 transform intra:57.8% inter:72.3%
+[libx264 @ 0x556409a6d0c0] coded y,uvDC,uvAC intra: 53.6% 17.0% 0.1% inter: 13.2% 5.5% 0.0%
+[libx264 @ 0x556409a6d0c0] i16 v,h,dc,p: 18% 35% 13% 35%
+[libx264 @ 0x556409a6d0c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 24% 19%  5%  7%  6% 10%  5%  8%
+[libx264 @ 0x556409a6d0c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 24% 15%  5%  9%  7% 11%  5%  6%
+[libx264 @ 0x556409a6d0c0] i8c dc,h,v,p: 84%  8%  7%  0%
+[libx264 @ 0x556409a6d0c0] Weighted P-Frames: Y:2.0% UV:0.0%
+[libx264 @ 0x556409a6d0c0] ref P L0: 74.6% 11.3% 10.4%  3.6%  0.1%
+[libx264 @ 0x556409a6d0c0] ref B L0: 93.7%  5.3%  0.9%
+[libx264 @ 0x556409a6d0c0] ref B L1: 97.9%  2.1%
+[libx264 @ 0x556409a6d0c0] kb/s:705.33
+[aac @ 0x556409daa000] Qavg: 360.847
+
+FILES ['video.mp4']
+=== ITEM s0717 https://archive.org/details/Sciencei1956_9
+DOWNLOAD  exit 0
+.6%  L0:52.1% L1:45.4% BI: 2.5%
+[libx264 @ 0x55660a2280c0] 8x8 transform intra:62.1% inter:84.8%
+[libx264 @ 0x55660a2280c0] coded y,uvDC,uvAC intra: 50.0% 17.9% 0.0% inter: 10.0% 6.6% 0.0%
+[libx264 @ 0x55660a2280c0] i16 v,h,dc,p: 11% 33%  5% 50%
+[libx264 @ 0x55660a2280c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 28% 16%  5%  5%  6%  6%  7%  8%
+[libx264 @ 0x55660a2280c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 34% 11%  5%  7%  7%  7%  5%  4%
+[libx264 @ 0x55660a2280c0] i8c dc,h,v,p: 82% 10%  8%  0%
+[libx264 @ 0x55660a2280c0] Weighted P-Frames: Y:14.9% UV:0.0%
+[libx264 @ 0x55660a2280c0] ref P L0: 64.2% 10.0% 18.7%  5.9%  1.2%
+[libx264 @ 0x55660a2280c0] ref B L0: 91.1%  7.6%  1.4%
+[libx264 @ 0x55660a2280c0] ref B L1: 96.2%  3.8%
+[libx264 @ 0x55660a2280c0] kb/s:551.81
+[aac @ 0x55660a565000] Qavg: 366.178
+
+FILES ['video.mp4']
+=== ITEM s0718 https://archive.org/details/Sciencei1956_9
+DOWNLOAD  exit 0
+46.3%  L0:50.5% L1:46.4% BI: 3.2%
+[libx264 @ 0x564df35860c0] 8x8 transform intra:64.4% inter:73.6%
+[libx264 @ 0x564df35860c0] coded y,uvDC,uvAC intra: 63.1% 5.5% 0.0% inter: 16.4% 1.2% 0.0%
+[libx264 @ 0x564df35860c0] i16 v,h,dc,p: 26% 14%  2% 57%
+[libx264 @ 0x564df35860c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 14% 13%  5% 12% 14% 10%  6%  6%
+[libx264 @ 0x564df35860c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 12% 14%  4% 14% 18%  8%  5%  3%
+[libx264 @ 0x564df35860c0] i8c dc,h,v,p: 94%  3%  3%  0%
+[libx264 @ 0x564df35860c0] Weighted P-Frames: Y:1.5% UV:0.0%
+[libx264 @ 0x564df35860c0] ref P L0: 79.8% 13.0%  5.7%  1.4%  0.1%
+[libx264 @ 0x564df35860c0] ref B L0: 94.9%  4.4%  0.7%
+[libx264 @ 0x564df35860c0] ref B L1: 99.0%  1.0%
+[libx264 @ 0x564df35860c0] kb/s:818.58
+[aac @ 0x564df38c3000] Qavg: 585.264
+
+FILES ['video.mp4']
+=== ITEM s0719 https://archive.org/details/Sciencei1956_9
+DOWNLOAD  exit 0
+9.7%  L0:51.0% L1:46.8% BI: 2.2%
+[libx264 @ 0x5641ac63d0c0] 8x8 transform intra:58.9% inter:84.1%
+[libx264 @ 0x5641ac63d0c0] coded y,uvDC,uvAC intra: 48.8% 21.0% 0.0% inter: 11.6% 5.4% 0.0%
+[libx264 @ 0x5641ac63d0c0] i16 v,h,dc,p: 15% 20%  5% 60%
+[libx264 @ 0x5641ac63d0c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 20% 16%  5%  7%  7%  9%  6%  7%
+[libx264 @ 0x5641ac63d0c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 20% 14%  5%  9%  8%  9%  6%  5%
+[libx264 @ 0x5641ac63d0c0] i8c dc,h,v,p: 80% 11%  9%  0%
+[libx264 @ 0x5641ac63d0c0] Weighted P-Frames: Y:8.7% UV:0.3%
+[libx264 @ 0x5641ac63d0c0] ref P L0: 74.6% 10.2% 11.7%  3.1%  0.5%
+[libx264 @ 0x5641ac63d0c0] ref B L0: 92.6%  6.5%  0.9%
+[libx264 @ 0x5641ac63d0c0] ref B L1: 97.9%  2.1%
+[libx264 @ 0x5641ac63d0c0] kb/s:572.60
+[aac @ 0x5641ac97a000] Qavg: 804.852
+
+FILES ['video.mp4']
+=== ITEM s0720 https://archive.org/details/Sciencei1956_9
+DOWNLOAD  exit 0
+2.1%  L0:48.7% L1:49.5% BI: 1.8%
+[libx264 @ 0x55c7532c50c0] 8x8 transform intra:61.1% inter:83.3%
+[libx264 @ 0x55c7532c50c0] coded y,uvDC,uvAC intra: 51.0% 24.4% 0.1% inter: 10.7% 6.2% 0.0%
+[libx264 @ 0x55c7532c50c0] i16 v,h,dc,p: 13% 22%  7% 58%
+[libx264 @ 0x55c7532c50c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 22% 16%  4%  8%  8% 11%  5%  8%
+[libx264 @ 0x55c7532c50c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 20% 14%  4% 10%  9% 10%  5%  5%
+[libx264 @ 0x55c7532c50c0] i8c dc,h,v,p: 79% 12%  9%  0%
+[libx264 @ 0x55c7532c50c0] Weighted P-Frames: Y:9.2% UV:0.0%
+[libx264 @ 0x55c7532c50c0] ref P L0: 69.3% 11.2% 15.0%  4.0%  0.5%
+[libx264 @ 0x55c7532c50c0] ref B L0: 92.9%  6.2%  0.9%
+[libx264 @ 0x55c7532c50c0] ref B L1: 97.4%  2.6%
+[libx264 @ 0x55c7532c50c0] kb/s:512.27
+[aac @ 0x55c753602000] Qavg: 771.065
+
+FILES ['video.mp4']
+=== ITEM s0721 https://archive.org/details/Sciencei1956_9
+DOWNLOAD  exit 0
+.6%  L0:49.3% L1:46.1% BI: 4.6%
+[libx264 @ 0x55dde4fe40c0] 8x8 transform intra:64.6% inter:68.1%
+[libx264 @ 0x55dde4fe40c0] coded y,uvDC,uvAC intra: 66.9% 19.4% 0.3% inter: 14.1% 3.5% 0.0%
+[libx264 @ 0x55dde4fe40c0] i16 v,h,dc,p: 16% 17%  9% 58%
+[libx264 @ 0x55dde4fe40c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 18% 13%  6%  8% 10%  9%  7%  7%
+[libx264 @ 0x55dde4fe40c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 17% 11%  5% 10% 11%  8%  6%  5%
+[libx264 @ 0x55dde4fe40c0] i8c dc,h,v,p: 81% 10%  9%  0%
+[libx264 @ 0x55dde4fe40c0] Weighted P-Frames: Y:20.8% UV:0.0%
+[libx264 @ 0x55dde4fe40c0] ref P L0: 59.5% 15.5% 18.9%  5.2%  0.9%
+[libx264 @ 0x55dde4fe40c0] ref B L0: 95.5%  4.0%  0.5%
+[libx264 @ 0x55dde4fe40c0] ref B L1: 98.0%  2.0%
+[libx264 @ 0x55dde4fe40c0] kb/s:752.03
+[aac @ 0x55dde5321000] Qavg: 372.665
+
+FILES ['video.mp4']
+=== ITEM s0722 https://archive.org/details/Sciencei1956_9
+DOWNLOAD  exit 0
+.3%  L0:51.3% L1:46.9% BI: 1.8%
+[libx264 @ 0x55db775190c0] 8x8 transform intra:65.2% inter:88.6%
+[libx264 @ 0x55db775190c0] coded y,uvDC,uvAC intra: 53.2% 22.9% 0.0% inter: 12.4% 7.3% 0.0%
+[libx264 @ 0x55db775190c0] i16 v,h,dc,p: 16% 26%  6% 52%
+[libx264 @ 0x55db775190c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 21% 18%  6%  7%  7%  9%  6%  7%
+[libx264 @ 0x55db775190c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 19% 17%  4%  9%  8%  8%  5%  3%
+[libx264 @ 0x55db775190c0] i8c dc,h,v,p: 79% 11% 10%  0%
+[libx264 @ 0x55db775190c0] Weighted P-Frames: Y:12.4% UV:0.0%
+[libx264 @ 0x55db775190c0] ref P L0: 68.8% 11.8% 13.8%  4.8%  0.8%
+[libx264 @ 0x55db775190c0] ref B L0: 91.4%  7.6%  1.0%
+[libx264 @ 0x55db775190c0] ref B L1: 97.3%  2.7%
+[libx264 @ 0x55db775190c0] kb/s:567.98
+[aac @ 0x55db77856000] Qavg: 371.881
+
+FILES ['video.mp4']
+=== ITEM s0723 https://archive.org/details/111-lc-41530
+DOWNLOAD  exit 0
+.2%  L0:43.7% L1:51.1% BI: 5.2%
+[libx264 @ 0x5613d7c06b40] 8x8 transform intra:56.7% inter:73.1%
+[libx264 @ 0x5613d7c06b40] coded y,uvDC,uvAC intra: 49.8% 2.0% 0.0% inter: 12.9% 0.4% 0.0%
+[libx264 @ 0x5613d7c06b40] i16 v,h,dc,p: 25% 46%  8% 21%
+[libx264 @ 0x5613d7c06b40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 23% 18%  4%  6%  6%  7%  6%  7%
+[libx264 @ 0x5613d7c06b40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 21% 13%  6%  9%  8%  8%  6%  6%
+[libx264 @ 0x5613d7c06b40] i8c dc,h,v,p: 96%  2%  3%  0%
+[libx264 @ 0x5613d7c06b40] Weighted P-Frames: Y:42.6% UV:0.9%
+[libx264 @ 0x5613d7c06b40] ref P L0: 55.1% 16.6% 17.6%  8.2%  2.6%
+[libx264 @ 0x5613d7c06b40] ref B L0: 88.8%  9.4%  1.8%
+[libx264 @ 0x5613d7c06b40] ref B L1: 95.3%  4.7%
+[libx264 @ 0x5613d7c06b40] kb/s:1306.02
+[aac @ 0x5613d85bce40] Qavg: 229.580
+
+FILES ['video.mp4']
+=== ITEM s0724 https://archive.org/details/111-lc-41530
+DOWNLOAD  exit 0
+.0%  L0:44.6% L1:50.8% BI: 4.6%
+[libx264 @ 0x55aa491f8b40] 8x8 transform intra:59.3% inter:83.1%
+[libx264 @ 0x55aa491f8b40] coded y,uvDC,uvAC intra: 34.5% 4.4% 0.1% inter: 12.0% 1.2% 0.0%
+[libx264 @ 0x55aa491f8b40] i16 v,h,dc,p: 23% 39%  5% 32%
+[libx264 @ 0x55aa491f8b40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 21% 23%  4%  5%  5%  6%  5%  5%
+[libx264 @ 0x55aa491f8b40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 23% 15%  5%  8%  7%  7%  5%  4%
+[libx264 @ 0x55aa491f8b40] i8c dc,h,v,p: 89%  5%  6%  0%
+[libx264 @ 0x55aa491f8b40] Weighted P-Frames: Y:21.5% UV:1.6%
+[libx264 @ 0x55aa491f8b40] ref P L0: 50.7% 15.8% 21.0% 10.5%  2.0%
+[libx264 @ 0x55aa491f8b40] ref B L0: 84.1% 13.1%  2.9%
+[libx264 @ 0x55aa491f8b40] ref B L1: 92.9%  7.1%
+[libx264 @ 0x55aa491f8b40] kb/s:1232.42
+[aac @ 0x55aa49baee40] Qavg: 291.366
+
+FILES ['video.mp4']
+=== ITEM s0725 https://archive.org/details/111-lc-41530
+DOWNLOAD  exit 0
+.9%  L0:44.8% L1:48.9% BI: 6.3%
+[libx264 @ 0x562c813feb40] 8x8 transform intra:58.2% inter:73.6%
+[libx264 @ 0x562c813feb40] coded y,uvDC,uvAC intra: 42.8% 2.6% 0.1% inter: 16.6% 0.5% 0.0%
+[libx264 @ 0x562c813feb40] i16 v,h,dc,p: 24% 43%  5% 28%
+[libx264 @ 0x562c813feb40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 24% 16%  3%  5%  5%  6%  4%  6%
+[libx264 @ 0x562c813feb40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 24% 14%  5%  7%  6%  7%  5%  6%
+[libx264 @ 0x562c813feb40] i8c dc,h,v,p: 92%  3%  4%  0%
+[libx264 @ 0x562c813feb40] Weighted P-Frames: Y:49.4% UV:5.7%
+[libx264 @ 0x562c813feb40] ref P L0: 50.0% 18.2% 17.7% 10.2%  4.0%
+[libx264 @ 0x562c813feb40] ref B L0: 84.5% 12.5%  3.0%
+[libx264 @ 0x562c813feb40] ref B L1: 94.0%  6.0%
+[libx264 @ 0x562c813feb40] kb/s:1589.99
+[aac @ 0x562c81db4e40] Qavg: 291.409
+
+FILES ['video.mp4']
+=== ITEM s0726 https://archive.org/details/111-lc-41530
+DOWNLOAD  exit 0
+.1%  L0:46.1% L1:47.0% BI: 6.9%
+[libx264 @ 0x5629b4f90b40] 8x8 transform intra:53.9% inter:68.5%
+[libx264 @ 0x5629b4f90b40] coded y,uvDC,uvAC intra: 44.1% 5.9% 0.4% inter: 18.4% 1.8% 0.0%
+[libx264 @ 0x5629b4f90b40] i16 v,h,dc,p: 26% 48%  6% 20%
+[libx264 @ 0x5629b4f90b40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 20% 23%  3%  3%  4%  3%  5%  6%
+[libx264 @ 0x5629b4f90b40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 20% 13%  7%  7%  7%  7%  7%  7%
+[libx264 @ 0x5629b4f90b40] i8c dc,h,v,p: 87%  6%  6%  0%
+[libx264 @ 0x5629b4f90b40] Weighted P-Frames: Y:63.6% UV:7.4%
+[libx264 @ 0x5629b4f90b40] ref P L0: 50.5% 20.0% 14.3%  9.7%  5.5%
+[libx264 @ 0x5629b4f90b40] ref B L0: 85.1% 10.4%  4.5%
+[libx264 @ 0x5629b4f90b40] ref B L1: 96.7%  3.3%
+[libx264 @ 0x5629b4f90b40] kb/s:1639.74
+[aac @ 0x5629b5946e40] Qavg: 218.024
+
+FILES ['video.mp4']
+=== ITEM s0727 https://archive.org/details/111-lc-41530
+DOWNLOAD  exit 0
+62.6%  L0:46.3% L1:50.9% BI: 2.8%
+[libx264 @ 0x55fa15307b40] 8x8 transform intra:55.7% inter:79.7%
+[libx264 @ 0x55fa15307b40] coded y,uvDC,uvAC intra: 26.6% 8.8% 0.1% inter: 7.7% 2.6% 0.0%
+[libx264 @ 0x55fa15307b40] i16 v,h,dc,p: 27% 41% 11% 21%
+[libx264 @ 0x55fa15307b40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 20% 37%  2%  2%  3%  3%  3%  4%
+[libx264 @ 0x55fa15307b40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 22% 14%  6%  6%  6%  6%  6%  6%
+[libx264 @ 0x55fa15307b40] i8c dc,h,v,p: 84%  8%  8%  0%
+[libx264 @ 0x55fa15307b40] Weighted P-Frames: Y:18.4% UV:1.0%
+[libx264 @ 0x55fa15307b40] ref P L0: 48.0% 11.9% 25.1% 12.5%  2.5%
+[libx264 @ 0x55fa15307b40] ref B L0: 81.1% 15.2%  3.7%
+[libx264 @ 0x55fa15307b40] ref B L1: 92.1%  7.9%
+[libx264 @ 0x55fa15307b40] kb/s:919.63
+[aac @ 0x55fa15cbde40] Qavg: 226.735
+
+FILES ['video.mp4']
+=== ITEM s0728 https://archive.org/details/111-lc-41530
+DOWNLOAD  exit 0
+.1%  L0:50.7% L1:40.0% BI: 9.4%
+[libx264 @ 0x563f41a43f00] 8x8 transform intra:57.1% inter:63.5%
+[libx264 @ 0x563f41a43f00] coded y,uvDC,uvAC intra: 44.9% 0.6% 0.0% inter: 19.6% 0.1% 0.0%
+[libx264 @ 0x563f41a43f00] i16 v,h,dc,p: 26% 41%  8% 25%
+[libx264 @ 0x563f41a43f00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 25% 21%  3%  4%  4%  5%  5%  7%
+[libx264 @ 0x563f41a43f00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 22% 16%  7%  9%  7%  8%  6%  7%
+[libx264 @ 0x563f41a43f00] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x563f41a43f00] Weighted P-Frames: Y:31.2% UV:2.4%
+[libx264 @ 0x563f41a43f00] ref P L0: 51.9% 13.5% 18.4% 12.2%  3.9%
+[libx264 @ 0x563f41a43f00] ref B L0: 83.2% 13.8%  3.0%
+[libx264 @ 0x563f41a43f00] ref B L1: 94.5%  5.5%
+[libx264 @ 0x563f41a43f00] kb/s:2019.49
+[aac @ 0x563f423f9b80] Qavg: 234.779
+
+FILES ['video.mp4']
+=== ITEM s0729 https://archive.org/details/111-lc-41530
+DOWNLOAD  exit 0
+.5%  L0:50.0% L1:46.2% BI: 3.8%
+[libx264 @ 0x557c3dccdb40] 8x8 transform intra:56.1% inter:91.0%
+[libx264 @ 0x557c3dccdb40] coded y,uvDC,uvAC intra: 35.1% 5.0% 0.0% inter: 13.6% 1.3% 0.0%
+[libx264 @ 0x557c3dccdb40] i16 v,h,dc,p: 20% 42%  7% 31%
+[libx264 @ 0x557c3dccdb40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 27% 19%  5%  5%  6%  7%  4%  7%
+[libx264 @ 0x557c3dccdb40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 28% 18%  4%  7%  6%  8%  3%  4%
+[libx264 @ 0x557c3dccdb40] i8c dc,h,v,p: 90%  5%  5%  0%
+[libx264 @ 0x557c3dccdb40] Weighted P-Frames: Y:47.8% UV:0.0%
+[libx264 @ 0x557c3dccdb40] ref P L0: 48.5% 13.9% 21.2% 12.1%  4.3%
+[libx264 @ 0x557c3dccdb40] ref B L0: 82.7% 12.1%  5.2%
+[libx264 @ 0x557c3dccdb40] ref B L1: 94.7%  5.3%
+[libx264 @ 0x557c3dccdb40] kb/s:1173.19
+[aac @ 0x557c3e683e40] Qavg: 214.394
+
+FILES ['video.mp4']
+=== ITEM s0730 https://archive.org/details/111-lc-41530
+DOWNLOAD  exit 0
+.6%  L0:42.9% L1:52.7% BI: 4.3%
+[libx264 @ 0x561a3130fb40] 8x8 transform intra:58.2% inter:69.4%
+[libx264 @ 0x561a3130fb40] coded y,uvDC,uvAC intra: 36.6% 5.3% 0.1% inter: 10.5% 2.0% 0.0%
+[libx264 @ 0x561a3130fb40] i16 v,h,dc,p: 35% 33%  8% 24%
+[libx264 @ 0x561a3130fb40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 17% 34%  2%  3%  4%  3%  3%  4%
+[libx264 @ 0x561a3130fb40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 18% 14%  6%  7%  7%  6%  6%  6%
+[libx264 @ 0x561a3130fb40] i8c dc,h,v,p: 88%  5%  6%  0%
+[libx264 @ 0x561a3130fb40] Weighted P-Frames: Y:29.4% UV:2.4%
+[libx264 @ 0x561a3130fb40] ref P L0: 53.8% 17.5% 18.4%  8.4%  1.9%
+[libx264 @ 0x561a3130fb40] ref B L0: 87.4% 10.6%  2.0%
+[libx264 @ 0x561a3130fb40] ref B L1: 93.8%  6.2%
+[libx264 @ 0x561a3130fb40] kb/s:1142.87
+[aac @ 0x561a31cc5e40] Qavg: 295.900
+
+FILES ['video.mp4']
