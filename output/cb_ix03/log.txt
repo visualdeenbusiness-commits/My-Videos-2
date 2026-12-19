@@ -1,8 +1,0 @@
-OK a_WelcomeG1957 1420 s 710 frames 115 cuts
-OK a_NewsMaga_5 1358 s 679 frames 233 cuts
-OK a_1955_07_18_At_the_Summit 263 s 131 frames 37 cuts
-OK a_un_un_v29_r11_s1_3ac_4_5 408 s 204 frames 74 cuts
-OK a_un_un_v30_r27 404 s 202 frames 73 cuts
-OK a_428_npc_1772 460 s 230 frames 118 cuts
-OK a_428_npc_1832 674 s 337 frames 43 cuts
-DONE
