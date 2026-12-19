@@ -1,13 +1,23 @@
 {
- "id": "zz1_music2",
+ "id": "cb_oa1",
+ "download_only": true,
+ "transcribe": true,
  "items": [
   {
-   "name": "track2",
-   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/768ae5c2-9cba-4685-b856-ab94d6acba04.mp3"
+   "name": "summit",
+   "url": "https://archive.org/download/1955-07-18_At_the_Summit/1955-07-18_At_the_Summit.mp4"
   },
   {
-   "name": "track3",
-   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/74dd9fe2-d4ef-4d1c-9483-bf8c33297959.mp3"
+   "name": "suez",
+   "url": "https://archive.org/download/1956-07-30_Suez_Canal_Seized/1956-07-30_Suez_Canal_Seized.mp4"
+  },
+  {
+   "name": "hungary",
+   "url": "https://archive.org/download/1956-10-24_Freedom_Road/1956-10-24_Freedom_Road.mp4"
+  },
+  {
+   "name": "egypt",
+   "url": "https://archive.org/download/1956-11-01_War_in_Egypt/1956-11-01_War_in_Egypt.mp4"
   }
  ]
 }
