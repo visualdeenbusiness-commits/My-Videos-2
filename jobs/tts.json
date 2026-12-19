@@ -2,20 +2,20 @@
  "speaker": "Ryan",
  "language": "German",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
- "instruct": "Speak clearly in a confident, energetic storyteller voice at a fast, brisk pace, smooth continuous flow with no long pauses.",
+ "instruct": "Speak clearly in a confident, energetic storyteller voice at a fast, brisk pace, smooth continuous flow with no long pauses. Pronounce Krakatoa as KRAK-uh-TOH-uh and Strasbourg as STRAHZ-boorg.",
  "whisper": "none",
- "id": "weird_wars",
+ "id": "weird_disasters",
  "lines": [
-  "Ten weird things you didn't know about the most ridiculous wars in history.",
-  "Ten. In eighteen thirty-five, Ohio and Michigan nearly went to war over a strip of land. The only injury was a sheriff stabbed with a pocketknife.",
-  "Nine. In eighteen thirty-eight, France blockaded Mexico, partly because a French pastry cook said his shop was looted. It's called the Pastry War.",
-  "Eight. A British captain reportedly waved his severed ear at Parliament, and Britain went to war with Spain. It's called the War of Jenkins' Ear.",
-  "Seven. In thirteen twenty-five, two Italian cities fought over a stolen wooden bucket. Thousands died, and the bucket never went home.",
-  "Six. In eighteen fifty-nine, an American farmer shot a British pig in his potato patch. Two empires nearly went to war, and the pig was the only casualty.",
-  "Five. In nineteen sixty-nine, El Salvador and Honduras went to war after a football match. It lasted about a hundred hours.",
-  "Four. The shortest war ever, Britain versus Zanzibar in eighteen ninety-six, lasted between thirty-eight and forty-five minutes.",
-  "Three. According to legend, an Austrian army attacked itself in the dark in seventeen eighty-eight, after soldiers panicked and shouted that the Turks had arrived.",
-  "Two. In nineteen twenty-five, a Greek soldier chased his dog across the Bulgarian border and was shot. Greece invaded. It's called the War of the Stray Dog.",
-  "One. In nineteen thirty-two, Australia sent soldiers with machine guns to fight emus. The birds mostly won."
+  "Ten weird things you didn't know about history's strangest disasters.",
+  "Ten. In eighteen fifty-eight, London's river smelled so awful that Parliament had to stop meeting. It led to the city's modern sewers.",
+  "Nine. In two thousand five, over a thousand toads near Hamburg swelled up and exploded. One theory blames crows pecking their livers.",
+  "Eight. In eighteen fourteen, a giant beer vat burst in London and flooded the streets with beer. About eight people died.",
+  "Seven. In eighteen seventy-six, chunks of meat fell from a clear sky in Kentucky. One theory says vultures threw up.",
+  "Six. In Honduras, locals say it rains fish every summer. They even throw a festival for it.",
+  "Five. In nineteen sixty-two, a school in Tanzania caught uncontrollable laughter. It spread to villages, hit over a thousand people, and lasted months.",
+  "Four. In nineteen seventy, officials in Oregon tried to get rid of a dead whale with dynamite. Chunks of blubber rained down and flattened a car.",
+  "Three. In nineteen nineteen, a giant tank of molasses burst in Boston. A sticky wave rushed through the streets and killed twenty-one people.",
+  "Two. When Krakatoa exploded in eighteen eighty-three, people reportedly heard it almost three thousand miles away.",
+  "One. In fifteen eighteen, hundreds of people in Strasbourg danced for days. Some reportedly died, and nobody has fully explained why."
  ]
 }
