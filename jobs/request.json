@@ -1,101 +1,206 @@
 {
-"id": "cb_ft0120",
+"id": "cb_ft0139",
 "exact": true,
 "items": [
 {
-"name": "s0120",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:02:47.64-0:02:54.36"
+"name": "s0139",
+"url": "https://archive.org/details/428-npc-18872",
+"section": "0:00:14.17-0:01:22.65"
 },
 {
-"name": "s0121",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:04:09.47-0:04:16.53"
+"name": "s0140",
+"url": "https://archive.org/details/428-npc-18872",
+"section": "0:02:03.60-0:02:10.40"
 },
 {
-"name": "s0122",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:04:39.79-0:04:46.21"
+"name": "s0141",
+"url": "https://archive.org/details/428-npc-18872",
+"section": "0:02:35.43-0:02:42.23"
 },
 {
-"name": "s0123",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:05:07.60-0:05:52.39"
+"name": "s0142",
+"url": "https://archive.org/details/428-npc-18872",
+"section": "0:03:38.83-0:03:43.73"
 },
 {
-"name": "s0124",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:06:37.66-0:06:44.33"
+"name": "s0143",
+"url": "https://archive.org/details/428-npc-18872",
+"section": "0:06:35.60-0:07:04.40"
 },
 {
-"name": "s0125",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:08:05.61-0:08:56.38"
+"name": "s0144",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:01:07.60-0:02:16.40"
 },
 {
-"name": "s0126",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:12:34.98-0:12:43.03"
+"name": "s0145",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:03:02.62-0:03:09.86"
 },
 {
-"name": "s0127",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:13:03.95-0:13:10.05"
+"name": "s0146",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:07:55.46-0:08:02.53"
 },
 {
-"name": "s0128",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:15:25.63-0:15:32.37"
+"name": "s0147",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:10:16.18-0:10:22.98"
 },
 {
-"name": "s0129",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:16:55.52-0:17:02.48"
+"name": "s0148",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:11:47.60-0:12:20.40"
 },
 {
-"name": "s0130",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:18:39.58-0:18:46.41"
+"name": "s0149",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:12:41.60-0:13:06.39"
 },
 {
-"name": "s0131",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:21:16.34-0:21:23.98"
+"name": "s0150",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:13:48.42-0:13:53.57"
 },
 {
-"name": "s0132",
-"url": "https://archive.org/details/un-un-v29-r11-s1-3ac-4-5",
-"section": "0:01:19.47-0:01:49.26"
+"name": "s0151",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:15:54.86-0:16:52.21"
 },
 {
-"name": "s0133",
-"url": "https://archive.org/details/un-un-v29-r11-s1-3ac-4-5",
-"section": "0:03:56.19-0:04:02.10"
+"name": "s0152",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:17:17.67-0:17:24.33"
 },
 {
-"name": "s0134",
-"url": "https://archive.org/details/un-un-v29-r11-s1-3ac-4-5",
-"section": "0:05:20.71-0:05:25.29"
+"name": "s0153",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:18:31.60-0:18:38.40"
 },
 {
-"name": "s0135",
-"url": "https://archive.org/details/un-un-v29-r11-s1-3ac-4-5",
-"section": "0:06:05.56-0:06:28.57"
+"name": "s0154",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:20:12.85-0:20:19.22"
 },
 {
-"name": "s0136",
-"url": "https://archive.org/details/1955-07-18_At_the_Summit",
-"section": "0:01:03.07-0:01:10.92"
+"name": "s0155",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:21:09.44-0:21:15.96"
 },
 {
-"name": "s0137",
-"url": "https://archive.org/details/1955-07-18_At_the_Summit",
-"section": "0:02:25.25-0:03:14.42"
+"name": "s0156",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:23:29.60-0:23:36.40"
 },
 {
-"name": "s0138",
-"url": "https://archive.org/details/1955-07-18_At_the_Summit",
-"section": "0:03:57.38-0:04:04.18"
+"name": "s0157",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:24:51.60-0:24:58.40"
+},
+{
+"name": "s0158",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:27:03.60-0:27:10.40"
+},
+{
+"name": "s0159",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:27:55.78-0:28:02.22"
+},
+{
+"name": "s0160",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:28:43.57-0:29:39.88"
+},
+{
+"name": "s0161",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv",
+"section": "0:00:15.60-0:00:52.60"
+},
+{
+"name": "s0162",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv",
+"section": "0:01:19.43-0:01:49.60"
+},
+{
+"name": "s0163",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv",
+"section": "0:02:17.37-0:03:22.40"
+},
+{
+"name": "s0164",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv",
+"section": "0:03:43.30-0:04:50.41"
+},
+{
+"name": "s0165",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv",
+"section": "0:05:14.43-0:05:56.27"
+},
+{
+"name": "s0166",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv",
+"section": "0:06:27.11-0:06:34.89"
+},
+{
+"name": "s0167",
+"url": "https://archive.org/details/428-npc-31461",
+"section": "0:02:11.39-0:02:18.61"
+},
+{
+"name": "s0168",
+"url": "https://archive.org/details/428-npc-31461",
+"section": "0:04:55.69-0:05:02.31"
+},
+{
+"name": "s0169",
+"url": "https://archive.org/details/428-npc-31461",
+"section": "0:07:33.60-0:08:00.41"
+},
+{
+"name": "s0170",
+"url": "https://archive.org/details/428-npc-31461",
+"section": "0:11:47.51-0:11:54.49"
+},
+{
+"name": "s0171",
+"url": "https://archive.org/details/428-npc-31461",
+"section": "0:13:57.53-0:14:20.41"
+},
+{
+"name": "s0172",
+"url": "https://archive.org/details/gov.dod.dimoc.24396",
+"section": "0:01:51.69-0:01:58.31"
+},
+{
+"name": "s0173",
+"url": "https://archive.org/details/gov.dod.dimoc.24396",
+"section": "0:04:15.60-0:04:22.40"
+},
+{
+"name": "s0174",
+"url": "https://archive.org/details/gov.dod.dimoc.24396",
+"section": "0:10:21.68-0:10:28.31"
+},
+{
+"name": "s0175",
+"url": "https://archive.org/details/gov.archives.arc.38198",
+"section": "0:01:15.78-0:02:20.04"
+},
+{
+"name": "s0176",
+"url": "https://archive.org/details/gov.archives.arc.38198",
+"section": "0:03:09.50-0:03:16.50"
+},
+{
+"name": "s0177",
+"url": "https://archive.org/details/gov.archives.arc.38198",
+"section": "0:05:53.61-0:06:00.39"
+},
+{
+"name": "s0178",
+"url": "https://archive.org/details/gov.archives.arc.38198",
+"section": "0:07:49.52-0:07:56.48"
 }
 ]
 }
