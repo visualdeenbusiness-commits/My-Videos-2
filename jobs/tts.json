@@ -2,20 +2,20 @@
  "speaker": "Ryan",
  "language": "German",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
- "instruct": "Speak clearly in a confident, energetic storyteller voice at a fast, brisk pace, smooth continuous flow with no long pauses. Pronounce Krakatoa as KRAK-uh-TOH-uh and Strasbourg as STRAHZ-boorg.",
+ "instruct": "Speak clearly in a confident, energetic storyteller voice at a fast, brisk pace, smooth continuous flow with no long pauses. Pronounce Vespasian as ves-PAY-zhun, Elagabalus as el-uh-GAB-uh-lus, Caligula as kuh-LIG-yoo-luh, Incitatus as in-sih-TAH-tus.",
  "whisper": "none",
- "id": "weird_disasters",
+ "id": "weird_rome",
  "lines": [
-  "Ten weird things you didn't know about history's strangest disasters.",
-  "Ten. In eighteen fifty-eight, London's river smelled so awful that Parliament had to stop meeting. It led to the city's modern sewers.",
-  "Nine. In two thousand five, over a thousand toads near Hamburg swelled up and exploded. One theory blames crows pecking their livers.",
-  "Eight. In eighteen fourteen, a giant beer vat burst in London and flooded the streets with beer. About eight people died.",
-  "Seven. In eighteen seventy-six, chunks of meat fell from a clear sky in Kentucky. One theory says vultures threw up.",
-  "Six. In Honduras, locals say it rains fish every summer. They even throw a festival for it.",
-  "Five. In nineteen sixty-two, a school in Tanzania caught uncontrollable laughter. It spread to villages, hit over a thousand people, and lasted months.",
-  "Four. In nineteen seventy, officials in Oregon tried to get rid of a dead whale with dynamite. Chunks of blubber rained down and flattened a car.",
-  "Three. In nineteen nineteen, a giant tank of molasses burst in Boston. A sticky wave rushed through the streets and killed twenty-one people.",
-  "Two. When Krakatoa exploded in eighteen eighty-three, people reportedly heard it almost three thousand miles away.",
-  "One. In fifteen eighteen, hundreds of people in Strasbourg danced for days. Some reportedly died, and nobody has fully explained why."
+  "Ten weird things you didn't know about ancient Rome.",
+  "Ten. Emperor Vespasian taxed urine, because laundries used it to clean clothes. When his son complained, he said money doesn't stink.",
+  "Nine. A vomitorium wasn't a room for throwing up. It was just the exit tunnel of a stadium.",
+  "Eight. Many historians think Romans shared one sponge on a stick instead of toilet paper.",
+  "Seven. Rich Romans ate fried dormice at banquets, and some even fattened them up in jars.",
+  "Six. Romans sweetened wine with syrup boiled in lead pots, which was poisonous.",
+  "Five. Emperor Elagabalus reportedly dropped so many rose petals on his guests that some suffocated. Historians doubt the story.",
+  "Four. Caligula reportedly planned to make his horse a consul. The horse was named Incitatus.",
+  "Three. Pirates once kidnapped Julius Caesar. They asked for twenty talents of silver, and he insisted on fifty.",
+  "Two. After he was freed, Caesar came back, captured the pirates, and had them crucified, just as he had joked he would.",
+  "One. Caligula reportedly ordered his army to attack the sea, then had them collect seashells as loot."
  ]
 }
