@@ -1,206 +1,101 @@
 {
-"id": "cb_ft1200",
+"id": "cb_ft1240",
 "exact": true,
 "items": [
 {
-"name": "s1200",
-"url": "https://archive.org/details/GovernmentWo",
-"section": "0:11:12.14-0:11:18.01"
+"name": "s1240",
+"url": "https://archive.org/details/gov.dod.dimoc.24396",
+"section": "0:01:29.51-0:01:36.49"
 },
 {
-"name": "s1201",
-"url": "https://archive.org/details/GovernmentWo",
-"section": "0:12:09.52-0:12:26.37"
+"name": "s1241",
+"url": "https://archive.org/details/gov.dod.dimoc.24396",
+"section": "0:02:07.62-0:02:14.38"
 },
 {
-"name": "s1202",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:01:22.92-0:01:29.70"
+"name": "s1242",
+"url": "https://archive.org/details/gov.dod.dimoc.24396",
+"section": "0:02:41.58-0:02:48.42"
 },
 {
-"name": "s1203",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:01:52.45-0:01:59.29"
+"name": "s1243",
+"url": "https://archive.org/details/gov.dod.dimoc.24396",
+"section": "0:15:31.33-0:15:37.17"
 },
 {
-"name": "s1204",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:03:03.59-0:03:10.42"
+"name": "s1244",
+"url": "https://archive.org/details/SpiderEngine",
+"section": "0:00:56.52-0:01:03.06"
 },
 {
-"name": "s1205",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:03:57.01-0:04:03.81"
+"name": "s1245",
+"url": "https://archive.org/details/SpiderEngine",
+"section": "0:03:36.68-0:03:41.92"
 },
 {
-"name": "s1206",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:07:53.14-0:07:57.68"
+"name": "s1246",
+"url": "https://archive.org/details/SpiderEngine",
+"section": "0:05:27.70-0:05:34.30"
 },
 {
-"name": "s1207",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:12:55.65-0:13:19.70"
+"name": "s1247",
+"url": "https://archive.org/details/SpiderEngine",
+"section": "0:11:05.00-0:11:11.80"
 },
 {
-"name": "s1208",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:17:03.02-0:17:09.26"
+"name": "s1248",
+"url": "https://archive.org/details/SpiderEngine",
+"section": "0:11:45.57-0:11:52.43"
 },
 {
-"name": "s1209",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:17:44.77-0:17:51.73"
+"name": "s1249",
+"url": "https://archive.org/details/SpiderEngine",
+"section": "0:13:21.78-0:13:28.22"
 },
 {
-"name": "s1210",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:18:51.95-0:18:58.04"
+"name": "s1250",
+"url": "https://archive.org/details/SpiderEngine",
+"section": "0:14:45.92-0:14:51.52"
 },
 {
-"name": "s1211",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:02:01.57-0:02:08.43"
+"name": "s1251",
+"url": "https://archive.org/details/gov.archives.arc.565967",
+"section": "0:13:23.68-0:13:30.32"
 },
 {
-"name": "s1212",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:06:54.38-0:07:00.94"
+"name": "s1252",
+"url": "https://archive.org/details/un-un-v30-r27",
+"section": "0:02:05.52-0:02:12.48"
 },
 {
-"name": "s1213",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:08:02.15-0:08:07.85"
+"name": "s1253",
+"url": "https://archive.org/details/un-un-v30-r27",
+"section": "0:06:16.90-0:06:23.65"
 },
 {
-"name": "s1214",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:08:29.65-0:08:50.35"
+"name": "s1254",
+"url": "https://archive.org/details/gov.dod.dimoc.25371",
+"section": "0:07:06.44-0:07:11.98"
 },
 {
-"name": "s1215",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:09:19.67-0:09:34.25"
+"name": "s1255",
+"url": "https://archive.org/details/gov.dod.dimoc.25371",
+"section": "0:11:49.26-0:11:53.66"
 },
 {
-"name": "s1216",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:11:24.15-0:11:43.27"
+"name": "s1256",
+"url": "https://archive.org/details/gov.dod.dimoc.25371",
+"section": "0:13:17.53-0:13:24.47"
 },
 {
-"name": "s1217",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:01:36.56-0:01:43.19"
+"name": "s1257",
+"url": "https://archive.org/details/gov.dod.dimoc.25371",
+"section": "0:19:12.97-0:19:18.17"
 },
 {
-"name": "s1218",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:04:37.62-0:04:44.39"
-},
-{
-"name": "s1219",
-"url": "https://archive.org/details/111-adc-10244",
-"section": "0:01:47.45-0:01:54.55"
-},
-{
-"name": "s1220",
-"url": "https://archive.org/details/111-adc-10244",
-"section": "0:04:18.94-0:04:25.58"
-},
-{
-"name": "s1221",
-"url": "https://archive.org/details/111-adc-10244",
-"section": "0:08:15.71-0:08:22.29"
-},
-{
-"name": "s1222",
-"url": "https://archive.org/details/111-adc-10244",
-"section": "0:10:19.61-0:10:26.39"
-},
-{
-"name": "s1223",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:05:16.84-0:05:23.56"
-},
-{
-"name": "s1224",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:08:38.69-0:08:51.59"
-},
-{
-"name": "s1225",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:09:24.10-0:09:43.12"
-},
-{
-"name": "s1226",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:10:30.16-0:10:35.36"
-},
-{
-"name": "s1227",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:15:57.62-0:16:04.38"
-},
-{
-"name": "s1228",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:19:05.18-0:19:11.72"
-},
-{
-"name": "s1229",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:19:34.27-0:19:40.98"
-},
-{
-"name": "s1230",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:20:31.63-0:20:38.37"
-},
-{
-"name": "s1231",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:02:31.59-0:02:36.66"
-},
-{
-"name": "s1232",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:01:19.67-0:01:26.34"
-},
-{
-"name": "s1233",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:05:19.67-0:05:26.34"
-},
-{
-"name": "s1234",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:09:53.60-0:10:00.40"
-},
-{
-"name": "s1235",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:10:45.58-0:10:52.42"
-},
-{
-"name": "s1236",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:08:39.60-0:08:46.40"
-},
-{
-"name": "s1237",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:10:19.12-0:10:25.26"
-},
-{
-"name": "s1238",
-"url": "https://archive.org/details/111-lc-45535_HD_2Mbps",
-"section": "0:01:09.41-0:01:16.59"
-},
-{
-"name": "s1239",
-"url": "https://archive.org/details/1956-10-24_Freedom_Road",
-"section": "0:02:55.57-0:03:02.43"
+"name": "s1258",
+"url": "https://archive.org/details/gov.dod.dimoc.25371",
+"section": "0:22:07.85-0:22:14.16"
 }
 ]
 }
