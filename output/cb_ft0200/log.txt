@@ -1,0 +1,225 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s0200 https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm
+DOWNLOAD  exit 0
+deo.webm.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: vp9, yuv420p(progressive), 640x480 [SAR 1:1 DAR 4:3], q=2-31, 29.97 fps, 1k tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 libvpx-vp9
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1(eng): Audio: opus, 48000 Hz, stereo, flt, 96 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.11.100 libopus
+[out#0/webm @ 0x562994d1f5c0] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[out#0/webm @ 0x562994d1f5c0] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)
+frame=    0 fps=0.0 q=0.0 Lsize=       1KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.01    
+
+CONVERT video.webm -> video.mp4 exit 187 0] Duplicate element
+[matroska,webm @ 0x563ad2677f80] 0x00 at pos 167 (0xa7) invalid as first byte of an EBML number
+[matroska,webm @ 0x563ad2677f80] Element at 0x5d ending at 0x7eec0100000066 exceeds containing master element ending at 0x1409
+[in#0 @ 0x563ad2677cc0] Error opening input: End of file
+Error opening input file output/cb_ft0200/s0200/video.webm.
+Error opening input files: End of file
+
+FILES none
+=== ITEM s0201 https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm
+[generic] Face_to_Face_with_Communism_(1951): Downloading webpage
+ERROR: [generic] Face_to_Face_with_Communism_(1951): Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0202 https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm
+[generic] Face_to_Face_with_Communism_(1951): Downloading webpage
+ERROR: [generic] Face_to_Face_with_Communism_(1951): Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0203 https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm
+[generic] Face_to_Face_with_Communism_(1951): Downloading webpage
+ERROR: [generic] Face_to_Face_with_Communism_(1951): Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0204 https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division...urope_%281951%29.ogv
+[generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Downloading webpage
+ERROR: [generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0205 https://archive.org/details/111-lc-43020
+DOWNLOAD  exit 0
+3.5%  L0:39.9% L1:58.3% BI: 1.9%
+[libx264 @ 0x55c65c2c0940] 8x8 transform intra:44.6% inter:92.6%
+[libx264 @ 0x55c65c2c0940] coded y,uvDC,uvAC intra: 28.5% 15.8% 0.0% inter: 3.8% 5.7% 0.0%
+[libx264 @ 0x55c65c2c0940] i16 v,h,dc,p: 27% 55%  9% 10%
+[libx264 @ 0x55c65c2c0940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 28% 24%  3%  3%  2%  4%  4%  3%
+[libx264 @ 0x55c65c2c0940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 36% 12%  3%  4%  4%  6%  3%  4%
+[libx264 @ 0x55c65c2c0940] i8c dc,h,v,p: 75% 12% 12%  1%
+[libx264 @ 0x55c65c2c0940] Weighted P-Frames: Y:35.2% UV:6.5%
+[libx264 @ 0x55c65c2c0940] ref P L0: 58.6% 21.4% 13.2%  5.7%  1.0%
+[libx264 @ 0x55c65c2c0940] ref B L0: 89.7%  8.2%  2.1%
+[libx264 @ 0x55c65c2c0940] ref B L1: 95.0%  5.0%
+[libx264 @ 0x55c65c2c0940] kb/s:521.81
+[aac @ 0x55c65c8e9d80] Qavg: 295.232
+
+FILES ['video.mp4']
+=== ITEM s0206 https://archive.org/details/111-lc-43020
+DOWNLOAD  exit 0
+8.7%  L0:42.5% L1:57.1% BI: 0.5%
+[libx264 @ 0x55e28d387940] 8x8 transform intra:50.3% inter:85.0%
+[libx264 @ 0x55e28d387940] coded y,uvDC,uvAC intra: 46.2% 27.2% 0.1% inter: 4.6% 3.2% 0.0%
+[libx264 @ 0x55e28d387940] i16 v,h,dc,p: 30% 47% 12% 12%
+[libx264 @ 0x55e28d387940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 38% 27% 17%  2%  2%  3%  4%  3%  4%
+[libx264 @ 0x55e28d387940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 38% 32% 11%  2%  3%  3%  5%  4%  3%
+[libx264 @ 0x55e28d387940] i8c dc,h,v,p: 65% 16% 18%  1%
+[libx264 @ 0x55e28d387940] Weighted P-Frames: Y:22.2% UV:0.0%
+[libx264 @ 0x55e28d387940] ref P L0: 59.9% 17.5% 13.9%  6.8%  2.0%
+[libx264 @ 0x55e28d387940] ref B L0: 88.9%  9.1%  2.0%
+[libx264 @ 0x55e28d387940] ref B L1: 95.8%  4.2%
+[libx264 @ 0x55e28d387940] kb/s:521.93
+[aac @ 0x55e28d9b0d80] Qavg: 295.828
+
+FILES ['video.mp4']
+=== ITEM s0207 https://archive.org/details/GovernmentWo
+DOWNLOAD  exit 0
+40.1%  L0:55.1% L1:41.1% BI: 3.7%
+[libx264 @ 0x55abd822a400] 8x8 transform intra:63.5% inter:58.5%
+[libx264 @ 0x55abd822a400] coded y,uvDC,uvAC intra: 68.2% 1.4% 0.0% inter: 15.4% 0.1% 0.0%
+[libx264 @ 0x55abd822a400] i16 v,h,dc,p: 13% 37% 10% 40%
+[libx264 @ 0x55abd822a400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 18% 22%  6%  8%  7%  8%  6%  9%
+[libx264 @ 0x55abd822a400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 17% 19%  7% 11%  7% 10%  6%  9%
+[libx264 @ 0x55abd822a400] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x55abd822a400] Weighted P-Frames: Y:5.4% UV:0.0%
+[libx264 @ 0x55abd822a400] ref P L0: 70.4% 12.0% 13.5%  3.8%  0.3%
+[libx264 @ 0x55abd822a400] ref B L0: 94.7%  4.5%  0.7%
+[libx264 @ 0x55abd822a400] ref B L1: 97.7%  2.3%
+[libx264 @ 0x55abd822a400] kb/s:890.81
+[aac @ 0x55abd8581140] Qavg: 595.740
+
+FILES ['video.mp4']
+=== ITEM s0208 https://archive.org/details/GovernmentWo
+DOWNLOAD  exit 0
+0.1%  L0:53.3% L1:42.4% BI: 4.3%
+[libx264 @ 0x55eb4752f400] 8x8 transform intra:58.4% inter:52.2%
+[libx264 @ 0x55eb4752f400] coded y,uvDC,uvAC intra: 59.6% 2.8% 0.0% inter: 15.3% 0.1% 0.0%
+[libx264 @ 0x55eb4752f400] i16 v,h,dc,p: 32% 27% 13% 28%
+[libx264 @ 0x55eb4752f400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 18% 26%  4%  6%  6%  5%  6%  6%
+[libx264 @ 0x55eb4752f400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 18% 13%  6%  8%  8%  8%  7%  7%
+[libx264 @ 0x55eb4752f400] i8c dc,h,v,p: 95%  3%  2%  0%
+[libx264 @ 0x55eb4752f400] Weighted P-Frames: Y:18.2% UV:0.0%
+[libx264 @ 0x55eb4752f400] ref P L0: 64.2% 10.6% 19.5%  4.8%  0.8%
+[libx264 @ 0x55eb4752f400] ref B L0: 94.8%  4.7%  0.5%
+[libx264 @ 0x55eb4752f400] ref B L1: 97.3%  2.7%
+[libx264 @ 0x55eb4752f400] kb/s:839.64
+[aac @ 0x55eb47886140] Qavg: 535.195
+
+FILES ['video.mp4']
+=== ITEM s0209 https://archive.org/details/GovernmentWo
+DOWNLOAD  exit 0
+3.3%  L0:51.9% L1:43.3% BI: 4.8%
+[libx264 @ 0x5596cc9be400] 8x8 transform intra:56.3% inter:56.3%
+[libx264 @ 0x5596cc9be400] coded y,uvDC,uvAC intra: 54.8% 0.8% 0.0% inter: 13.6% 0.0% 0.0%
+[libx264 @ 0x5596cc9be400] i16 v,h,dc,p: 27% 27% 13% 33%
+[libx264 @ 0x5596cc9be400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 18% 26%  4%  5%  6%  5%  5%  6%
+[libx264 @ 0x5596cc9be400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 17% 12%  7% 10% 10%  7%  7%  7%
+[libx264 @ 0x5596cc9be400] i8c dc,h,v,p: 99%  1%  0%  0%
+[libx264 @ 0x5596cc9be400] Weighted P-Frames: Y:12.8% UV:0.0%
+[libx264 @ 0x5596cc9be400] ref P L0: 70.4% 11.5% 13.0%  4.4%  0.7%
+[libx264 @ 0x5596cc9be400] ref B L0: 94.1%  5.2%  0.6%
+[libx264 @ 0x5596cc9be400] ref B L1: 97.9%  2.1%
+[libx264 @ 0x5596cc9be400] kb/s:778.54
+[aac @ 0x5596ccd15140] Qavg: 545.350
+
+FILES ['video.mp4']
+=== ITEM s0210 https://archive.org/details/GovernmentWo
+DOWNLOAD  exit 0
+42.4%  L0:52.2% L1:44.5% BI: 3.3%
+[libx264 @ 0x557a6769d400] 8x8 transform intra:60.0% inter:58.8%
+[libx264 @ 0x557a6769d400] coded y,uvDC,uvAC intra: 81.2% 1.3% 0.0% inter: 12.7% 0.1% 0.0%
+[libx264 @ 0x557a6769d400] i16 v,h,dc,p: 34% 22%  8% 36%
+[libx264 @ 0x557a6769d400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 17% 13%  5%  7%  8%  7%  8%  8%
+[libx264 @ 0x557a6769d400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 18% 11%  6%  8%  7%  9%  7%  7%
+[libx264 @ 0x557a6769d400] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x557a6769d400] Weighted P-Frames: Y:9.8% UV:2.4%
+[libx264 @ 0x557a6769d400] ref P L0: 67.0% 11.8% 16.8%  3.9%  0.4%
+[libx264 @ 0x557a6769d400] ref B L0: 94.8%  4.7%  0.5%
+[libx264 @ 0x557a6769d400] ref B L1: 97.2%  2.8%
+[libx264 @ 0x557a6769d400] kb/s:748.45
+[aac @ 0x557a679f4140] Qavg: 584.034
+
+FILES ['video.mp4']
+=== ITEM s0211 https://archive.org/details/GovernmentWo
+DOWNLOAD  exit 0
+.7%  L0:53.3% L1:40.4% BI: 6.2%
+[libx264 @ 0x55c7ff797400] 8x8 transform intra:66.0% inter:54.1%
+[libx264 @ 0x55c7ff797400] coded y,uvDC,uvAC intra: 61.3% 0.0% 0.0% inter: 19.3% 0.0% 0.0%
+[libx264 @ 0x55c7ff797400] i16 v,h,dc,p: 34% 28% 10% 28%
+[libx264 @ 0x55c7ff797400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 16% 21%  5%  6%  7%  6%  6%  7%
+[libx264 @ 0x55c7ff797400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 14% 17%  7% 11% 10%  8%  6%  5%
+[libx264 @ 0x55c7ff797400] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55c7ff797400] Weighted P-Frames: Y:28.6% UV:0.0%
+[libx264 @ 0x55c7ff797400] ref P L0: 61.0% 14.2% 19.1%  5.0%  0.6%
+[libx264 @ 0x55c7ff797400] ref B L0: 95.0%  4.4%  0.6%
+[libx264 @ 0x55c7ff797400] ref B L1: 98.4%  1.6%
+[libx264 @ 0x55c7ff797400] kb/s:995.05
+[aac @ 0x55c7ffaee140] Qavg: 596.700
+
+FILES ['video.mp4']
+=== ITEM s0212 https://archive.org/details/gov.dod.dimoc.26164
+DOWNLOAD  exit 0
+: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : AIR FORCE STORY, THE -- COLD WAR, 1948-1950
+      LICENSE         : http://creativecommons.org/publicdomain/zero/1.0/
+      DATE            : 1953
+      LOCATION        : http://www.archive.org/details/gov.dod.dimoc.26164
+[ogg @ 0x55a59d948180] Broken file, keyframe not correctly marked.
+    Last message repeated 5 times
+frame=  235 fps=0.0 q=-0.0 size=     109KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.50    
+[out#0/ogg @ 0x55a59daff080] video:104KiB audio:43KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 6.394244%
+frame=  241 fps=0.0 q=-0.0 Lsize=     156KiB time=00:00:04.02 bitrate= 317.5kbits/s speed=7.87x elapsed=0:00:00.51    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0213 https://archive.org/details/gov.dod.dimoc.26164
+DOWNLOAD  exit 0
+00 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : AIR FORCE STORY, THE -- COLD WAR, 1948-1950
+      LICENSE         : http://creativecommons.org/publicdomain/zero/1.0/
+      DATE            : 1953
+      LOCATION        : http://www.archive.org/details/gov.dod.dimoc.26164
+[ogg @ 0x556023906180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame=  222 fps=0.0 q=-0.0 size=     111KiB time=00:00:03.70 bitrate= 246.6kbits/s speed=7.41x elapsed=0:00:00.50    
+[out#0/ogg @ 0x556023abd080] video:118KiB audio:48KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 5.810790%
+frame=  268 fps=0.0 q=-0.0 Lsize=     175KiB time=00:00:04.47 bitrate= 321.6kbits/s speed= 7.5x elapsed=0:00:00.59    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0214 https://archive.org/details/612Magic1958
+DOWNLOAD  exit 0
+9%  L0:48.7% L1:49.2% BI: 2.1%
+[libx264 @ 0x555ede1f9dc0] 8x8 transform intra:61.5% inter:78.5%
+[libx264 @ 0x555ede1f9dc0] coded y,uvDC,uvAC intra: 73.8% 56.2% 1.0% inter: 16.5% 22.0% 0.0%
+[libx264 @ 0x555ede1f9dc0] i16 v,h,dc,p:  2% 64%  1% 33%
+[libx264 @ 0x555ede1f9dc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 29% 10%  4%  8%  6% 14%  6% 10%
+[libx264 @ 0x555ede1f9dc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 27% 10%  5%  8%  7% 11%  6%  8%
+[libx264 @ 0x555ede1f9dc0] i8c dc,h,v,p: 58% 29% 11%  1%
+[libx264 @ 0x555ede1f9dc0] Weighted P-Frames: Y:11.5% UV:2.7%
+[libx264 @ 0x555ede1f9dc0] ref P L0: 82.6% 11.0%  5.4%  0.9%  0.1%
+[libx264 @ 0x555ede1f9dc0] ref B L0: 97.3%  2.6%  0.1%
+[libx264 @ 0x555ede1f9dc0] ref B L1: 99.7%  0.3%
+[libx264 @ 0x555ede1f9dc0] kb/s:708.11
+[aac @ 0x555ede5dfa80] Qavg: 363.710
+
+FILES ['video.mp4']
