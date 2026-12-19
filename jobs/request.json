@@ -1,23 +1,206 @@
 {
- "id": "cb_oa1",
- "download_only": true,
- "transcribe": true,
- "items": [
-  {
-   "name": "summit",
-   "url": "https://archive.org/download/1955-07-18_At_the_Summit/1955-07-18_At_the_Summit.mp4"
-  },
-  {
-   "name": "suez",
-   "url": "https://archive.org/download/1956-07-30_Suez_Canal_Seized/1956-07-30_Suez_Canal_Seized.mp4"
-  },
-  {
-   "name": "hungary",
-   "url": "https://archive.org/download/1956-10-24_Freedom_Road/1956-10-24_Freedom_Road.mp4"
-  },
-  {
-   "name": "egypt",
-   "url": "https://archive.org/download/1956-11-01_War_in_Egypt/1956-11-01_War_in_Egypt.mp4"
-  }
- ]
+"id": "cb_ft0000",
+"exact": true,
+"items": [
+{
+"name": "s0000",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:00:23.60-0:00:30.40"
+},
+{
+"name": "s0001",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:08:13.60-0:08:36.40"
+},
+{
+"name": "s0002",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:09:19.69-0:09:22.32"
+},
+{
+"name": "s0003",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:09:45.60-0:09:52.40"
+},
+{
+"name": "s0004",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:11:39.60-0:11:55.45"
+},
+{
+"name": "s0005",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:13:59.60-0:14:06.40"
+},
+{
+"name": "s0006",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:19:39.60-0:20:02.40"
+},
+{
+"name": "s0007",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:25:19.60-0:25:26.40"
+},
+{
+"name": "s0008",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:26:27.60-0:26:34.40"
+},
+{
+"name": "s0009",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:27:25.60-0:27:32.40"
+},
+{
+"name": "s0010",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:28:01.60-0:28:08.40"
+},
+{
+"name": "s0011",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:29:32.04-0:29:37.58"
+},
+{
+"name": "s0012",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:30:57.60-0:31:04.40"
+},
+{
+"name": "s0013",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:35:39.60-0:35:46.40"
+},
+{
+"name": "s0014",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:42:11.60-0:42:18.40"
+},
+{
+"name": "s0015",
+"url": "https://archive.org/details/428-npc-3506",
+"section": "0:00:21.78-0:00:28.58"
+},
+{
+"name": "s0016",
+"url": "https://archive.org/details/428-npc-3506",
+"section": "0:00:57.55-0:01:04.35"
+},
+{
+"name": "s0017",
+"url": "https://archive.org/details/428-npc-3506",
+"section": "0:01:37.95-0:01:44.75"
+},
+{
+"name": "s0018",
+"url": "https://archive.org/details/428-npc-3506",
+"section": "0:02:19.72-0:02:59.13"
+},
+{
+"name": "s0019",
+"url": "https://archive.org/details/428-npc-3506",
+"section": "0:03:41.60-0:04:12.40"
+},
+{
+"name": "s0020",
+"url": "https://archive.org/details/428-npc-3506",
+"section": "0:04:44.29-0:05:42.40"
+},
+{
+"name": "s0021",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:00:55.60-0:01:02.40"
+},
+{
+"name": "s0022",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:08:27.71-0:08:34.51"
+},
+{
+"name": "s0023",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:16:35.60-0:16:42.40"
+},
+{
+"name": "s0024",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:17:05.39-0:17:09.99"
+},
+{
+"name": "s0025",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:19:25.27-0:19:32.07"
+},
+{
+"name": "s0026",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:21:17.60-0:21:24.40"
+},
+{
+"name": "s0027",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:23:10.52-0:23:15.02"
+},
+{
+"name": "s0028",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:24:23.60-0:24:30.40"
+},
+{
+"name": "s0029",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:24:59.87-0:25:26.40"
+},
+{
+"name": "s0030",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:27:21.52-0:27:28.48"
+},
+{
+"name": "s0031",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:28:20.44-0:28:27.24"
+},
+{
+"name": "s0032",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:30:43.60-0:30:50.40"
+},
+{
+"name": "s0033",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:31:11.60-0:31:18.40"
+},
+{
+"name": "s0034",
+"url": "https://archive.org/details/428-npc-18872",
+"section": "0:00:23.60-0:00:30.40"
+},
+{
+"name": "s0035",
+"url": "https://archive.org/details/428-npc-18872",
+"section": "0:00:57.45-0:01:04.25"
+},
+{
+"name": "s0036",
+"url": "https://archive.org/details/428-npc-18872",
+"section": "0:01:35.60-0:01:57.63"
+},
+{
+"name": "s0037",
+"url": "https://archive.org/details/428-npc-18872",
+"section": "0:02:19.60-0:02:26.40"
+},
+{
+"name": "s0038",
+"url": "https://archive.org/details/428-npc-18872",
+"section": "0:02:55.95-0:03:02.75"
+},
+{
+"name": "s0039",
+"url": "https://archive.org/details/428-npc-3767",
+"section": "0:02:13.60-0:02:46.40"
+}
+]
 }
