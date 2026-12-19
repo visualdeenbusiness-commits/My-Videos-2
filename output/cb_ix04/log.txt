@@ -1,8 +1,0 @@
-OK a_428_npc_1260 472 s 236 frames 77 cuts
-OK a_428_npc_3250 758 s 379 frames 79 cuts
-OK a_428_npc_3243 648 s 324 frames 2 cuts
-OK a_428_npc_1912 521 s 261 frames 35 cuts
-OK a_111_adc_1765 461 s 230 frames 71 cuts
-OK a_111_adc_6013 378 s 189 frames 76 cuts
-OK a_111_adc_4400 575 s 287 frames 128 cuts
-DONE
