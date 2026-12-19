@@ -1,206 +1,206 @@
 {
-"id": "cb_ft1120",
+"id": "cb_ft1160",
 "exact": true,
 "items": [
 {
-"name": "s1120",
-"url": "https://archive.org/details/gov.dod.dimoc.25246",
-"section": "0:06:03.74-0:06:10.26"
-},
-{
-"name": "s1121",
-"url": "https://archive.org/details/gov.dod.dimoc.25246",
-"section": "0:06:37.46-0:06:44.40"
-},
-{
-"name": "s1122",
-"url": "https://archive.org/details/gov.dod.dimoc.25246",
-"section": "0:11:17.45-0:11:24.55"
-},
-{
-"name": "s1123",
-"url": "https://archive.org/details/gov.dod.dimoc.25246",
-"section": "0:19:09.42-0:19:15.73"
-},
-{
-"name": "s1124",
-"url": "https://archive.org/details/gov.dod.dimoc.25246",
-"section": "0:27:49.67-0:27:56.48"
-},
-{
-"name": "s1125",
-"url": "https://archive.org/details/111-lc-41530",
-"section": "0:05:01.57-0:05:08.43"
-},
-{
-"name": "s1126",
-"url": "https://archive.org/details/111-lc-41530",
-"section": "0:07:41.45-0:07:48.55"
-},
-{
-"name": "s1127",
-"url": "https://archive.org/details/111-lc-41530",
-"section": "0:09:29.76-0:09:36.24"
-},
-{
-"name": "s1128",
-"url": "https://archive.org/details/111-lc-41530",
-"section": "0:10:29.57-0:10:36.43"
-},
-{
-"name": "s1129",
-"url": "https://archive.org/details/111-lc-41530",
-"section": "0:11:13.37-0:11:20.13"
-},
-{
-"name": "s1130",
-"url": "https://archive.org/details/111-lc-41530",
-"section": "0:12:53.62-0:13:00.38"
-},
-{
-"name": "s1131",
-"url": "https://archive.org/details/111-lc-41530",
-"section": "0:18:11.58-0:18:18.41"
-},
-{
-"name": "s1132",
-"url": "https://archive.org/details/111-lc-41530",
-"section": "0:18:47.76-0:18:54.24"
-},
-{
-"name": "s1133",
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm",
-"section": "0:07:47.52-0:07:54.48"
-},
-{
-"name": "s1134",
-"url": "https://archive.org/details/111-lc-43020",
-"section": "0:01:02.78-0:01:20.43"
-},
-{
-"name": "s1135",
-"url": "https://archive.org/details/111-lc-43020",
-"section": "0:02:38.22-0:02:44.79"
-},
-{
-"name": "s1136",
-"url": "https://archive.org/details/111-lc-43020",
-"section": "0:04:49.81-0:05:08.39"
-},
-{
-"name": "s1137",
-"url": "https://archive.org/details/111-lc-43020",
-"section": "0:07:55.56-0:08:12.56"
-},
-{
-"name": "s1138",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:01:21.56-0:01:28.43"
-},
-{
-"name": "s1139",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:02:17.46-0:02:24.54"
-},
-{
-"name": "s1140",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:06:09.68-0:06:36.00"
-},
-{
-"name": "s1141",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:07:11.65-0:07:34.56"
-},
-{
-"name": "s1142",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:08:21.41-0:08:28.28"
-},
-{
-"name": "s1143",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:10:26.59-0:10:52.85"
-},
-{
-"name": "s1144",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:14:51.56-0:14:58.43"
-},
-{
-"name": "s1145",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:21:01.90-0:21:08.10"
-},
-{
-"name": "s1146",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:21:47.37-0:22:06.45"
-},
-{
-"name": "s1147",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:22:27.18-0:22:34.08"
-},
-{
-"name": "s1148",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:01:58.04-0:02:28.28"
-},
-{
-"name": "s1149",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:03:45.61-0:03:52.38"
-},
-{
-"name": "s1150",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:06:11.62-0:06:18.38"
-},
-{
-"name": "s1151",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:08:17.44-0:08:24.56"
-},
-{
-"name": "s1152",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:10:05.71-0:10:12.29"
-},
-{
-"name": "s1153",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:16:53.53-0:17:00.47"
-},
-{
-"name": "s1154",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:18:27.57-0:18:34.43"
-},
-{
-"name": "s1155",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:20:02.87-0:20:52.51"
-},
-{
-"name": "s1156",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:23:13.17-0:23:20.83"
-},
-{
-"name": "s1157",
+"name": "s1160",
 "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
-"section": "0:00:14.43-0:00:19.57"
+"section": "0:02:15.52-0:02:22.49"
 },
 {
-"name": "s1158",
+"name": "s1161",
 "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
-"section": "0:00:40.35-0:00:45.65"
+"section": "0:02:55.98-0:03:01.32"
 },
 {
-"name": "s1159",
+"name": "s1162",
 "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
-"section": "0:01:49.44-0:01:55.08"
+"section": "0:04:02.20-0:04:09.38"
+},
+{
+"name": "s1163",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
+"section": "0:07:40.89-0:07:55.43"
+},
+{
+"name": "s1164",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
+"section": "0:11:00.56-0:11:07.54"
+},
+{
+"name": "s1165",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
+"section": "0:13:12.29-0:13:31.87"
+},
+{
+"name": "s1166",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
+"section": "0:16:32.73-0:16:37.47"
+},
+{
+"name": "s1167",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
+"section": "0:17:02.26-0:17:16.61"
+},
+{
+"name": "s1168",
+"url": "https://archive.org/details/gov.dod.dimoc.26164",
+"section": "0:06:39.80-0:06:44.44"
+},
+{
+"name": "s1169",
+"url": "https://archive.org/details/gov.dod.dimoc.26164",
+"section": "0:09:35.68-0:09:40.45"
+},
+{
+"name": "s1170",
+"url": "https://archive.org/details/gov.dod.dimoc.26164",
+"section": "0:10:45.56-0:10:52.44"
+},
+{
+"name": "s1171",
+"url": "https://archive.org/details/gov.dod.dimoc.26164",
+"section": "0:12:14.40-0:12:36.40"
+},
+{
+"name": "s1172",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:06:35.61-0:06:42.40"
+},
+{
+"name": "s1173",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:11:49.59-0:11:56.41"
+},
+{
+"name": "s1174",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:15:17.53-0:15:24.47"
+},
+{
+"name": "s1175",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:16:27.61-0:16:34.39"
+},
+{
+"name": "s1176",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:18:33.65-0:18:40.35"
+},
+{
+"name": "s1177",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:20:39.56-0:20:46.43"
+},
+{
+"name": "s1178",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:08:57.82-0:09:04.18"
+},
+{
+"name": "s1179",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:11:03.65-0:11:10.34"
+},
+{
+"name": "s1180",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:16:13.68-0:16:20.32"
+},
+{
+"name": "s1181",
+"url": "https://archive.org/details/111-adc-10246",
+"section": "0:00:07.36-0:00:14.00"
+},
+{
+"name": "s1182",
+"url": "https://archive.org/details/111-adc-10246",
+"section": "0:03:13.53-0:03:20.47"
+},
+{
+"name": "s1183",
+"url": "https://archive.org/details/111-adc-10246",
+"section": "0:04:17.37-0:04:24.64"
+},
+{
+"name": "s1184",
+"url": "https://archive.org/details/111-adc-10246",
+"section": "0:06:55.66-0:07:02.34"
+},
+{
+"name": "s1185",
+"url": "https://archive.org/details/111-adc-10246",
+"section": "0:07:33.62-0:07:48.18"
+},
+{
+"name": "s1186",
+"url": "https://archive.org/details/NewsMaga00_8",
+"section": "0:01:10.54-0:01:15.41"
+},
+{
+"name": "s1187",
+"url": "https://archive.org/details/NewsMaga00_8",
+"section": "0:03:04.75-0:03:09.12"
+},
+{
+"name": "s1188",
+"url": "https://archive.org/details/NewsMaga00_8",
+"section": "0:09:14.41-0:09:21.33"
+},
+{
+"name": "s1189",
+"url": "https://archive.org/details/NewsMaga00_8",
+"section": "0:11:00.29-0:11:30.33"
+},
+{
+"name": "s1190",
+"url": "https://archive.org/details/NewsMaga00_8",
+"section": "0:14:22.00-0:14:28.75"
+},
+{
+"name": "s1191",
+"url": "https://archive.org/details/NewsMaga00_8",
+"section": "0:15:57.44-0:16:04.56"
+},
+{
+"name": "s1192",
+"url": "https://archive.org/details/NewsMaga00_8",
+"section": "0:20:25.57-0:20:32.42"
+},
+{
+"name": "s1193",
+"url": "https://archive.org/details/NewspaperSto",
+"section": "0:00:40.18-0:00:45.82"
+},
+{
+"name": "s1194",
+"url": "https://archive.org/details/NewspaperSto",
+"section": "0:01:17.61-0:01:24.38"
+},
+{
+"name": "s1195",
+"url": "https://archive.org/details/NewspaperSto",
+"section": "0:11:20.85-0:11:28.35"
+},
+{
+"name": "s1196",
+"url": "https://archive.org/details/NewspaperSto",
+"section": "0:12:01.72-0:12:08.28"
+},
+{
+"name": "s1197",
+"url": "https://archive.org/details/NewspaperSto",
+"section": "0:15:57.69-0:16:04.32"
+},
+{
+"name": "s1198",
+"url": "https://archive.org/details/GovernmentWo",
+"section": "0:03:37.55-0:03:44.44"
+},
+{
+"name": "s1199",
+"url": "https://archive.org/details/GovernmentWo",
+"section": "0:08:11.50-0:08:18.51"
 }
 ]
 }
