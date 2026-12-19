@@ -1,0 +1,682 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s0771 https://archive.org/details/NewsMaga00_9
+DOWNLOAD  exit 0
+45.3%  L0:59.0% L1:38.8% BI: 2.2%
+[libx264 @ 0x563534913f00] 8x8 transform intra:72.1% inter:80.8%
+[libx264 @ 0x563534913f00] coded y,uvDC,uvAC intra: 65.2% 8.6% 0.0% inter: 18.8% 2.4% 0.0%
+[libx264 @ 0x563534913f00] i16 v,h,dc,p:  8% 41%  7% 43%
+[libx264 @ 0x563534913f00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11% 31% 17%  5%  6%  4% 10%  4% 11%
+[libx264 @ 0x563534913f00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 37% 15%  5%  7%  4% 10%  3%  7%
+[libx264 @ 0x563534913f00] i8c dc,h,v,p: 89%  6%  5%  0%
+[libx264 @ 0x563534913f00] Weighted P-Frames: Y:2.7% UV:0.0%
+[libx264 @ 0x563534913f00] ref P L0: 74.7% 16.3%  6.6%  2.3%  0.2%
+[libx264 @ 0x563534913f00] ref B L0: 93.3%  5.3%  1.5%
+[libx264 @ 0x563534913f00] ref B L1: 98.6%  1.4%
+[libx264 @ 0x563534913f00] kb/s:827.15
+[aac @ 0x563534a3b140] Qavg: 705.661
+
+FILES ['video.mp4']
+=== ITEM s0772 https://archive.org/details/NewsMaga00_9
+DOWNLOAD  exit 0
+.0%  L0:51.6% L1:45.8% BI: 2.6%
+[libx264 @ 0x55c491221f00] 8x8 transform intra:55.6% inter:68.7%
+[libx264 @ 0x55c491221f00] coded y,uvDC,uvAC intra: 50.8% 20.9% 0.3% inter: 11.2% 3.2% 0.0%
+[libx264 @ 0x55c491221f00] i16 v,h,dc,p: 26% 28% 13% 33%
+[libx264 @ 0x55c491221f00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 22% 28%  4%  5%  4%  6%  4%  7%
+[libx264 @ 0x55c491221f00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 25% 14%  5%  7%  6%  7%  5%  8%
+[libx264 @ 0x55c491221f00] i8c dc,h,v,p: 78% 12% 10%  0%
+[libx264 @ 0x55c491221f00] Weighted P-Frames: Y:20.6% UV:0.0%
+[libx264 @ 0x55c491221f00] ref P L0: 59.5% 12.3% 20.3%  6.5%  1.4%
+[libx264 @ 0x55c491221f00] ref B L0: 91.6%  7.3%  1.1%
+[libx264 @ 0x55c491221f00] ref B L1: 96.1%  3.9%
+[libx264 @ 0x55c491221f00] kb/s:617.67
+[aac @ 0x55c491349140] Qavg: 511.278
+
+FILES ['video.mp4']
+=== ITEM s0773 https://archive.org/details/NewsMaga00_9
+DOWNLOAD  exit 0
+.2%  L0:55.2% L1:42.2% BI: 2.7%
+[libx264 @ 0x55dba82aef00] 8x8 transform intra:61.0% inter:68.7%
+[libx264 @ 0x55dba82aef00] coded y,uvDC,uvAC intra: 62.2% 19.6% 0.1% inter: 14.2% 4.4% 0.0%
+[libx264 @ 0x55dba82aef00] i16 v,h,dc,p: 18% 25%  9% 48%
+[libx264 @ 0x55dba82aef00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 21% 24%  6%  6%  5%  7%  5% 11%
+[libx264 @ 0x55dba82aef00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 23% 14%  6%  8%  6%  9%  6%  9%
+[libx264 @ 0x55dba82aef00] i8c dc,h,v,p: 78% 11% 10%  0%
+[libx264 @ 0x55dba82aef00] Weighted P-Frames: Y:29.7% UV:2.7%
+[libx264 @ 0x55dba82aef00] ref P L0: 59.5% 10.0% 20.4%  8.2%  1.9%
+[libx264 @ 0x55dba82aef00] ref B L0: 89.5%  9.0%  1.5%
+[libx264 @ 0x55dba82aef00] ref B L1: 97.0%  3.0%
+[libx264 @ 0x55dba82aef00] kb/s:742.66
+[aac @ 0x55dba83d6140] Qavg: 371.783
+
+FILES ['video.mp4']
+=== ITEM s0774 https://archive.org/details/NewsMaga00_9
+DOWNLOAD  exit 0
+.5%  L0:53.6% L1:42.1% BI: 4.3%
+[libx264 @ 0x561977c35f00] 8x8 transform intra:63.1% inter:68.9%
+[libx264 @ 0x561977c35f00] coded y,uvDC,uvAC intra: 51.3% 12.4% 0.3% inter: 16.0% 4.1% 0.0%
+[libx264 @ 0x561977c35f00] i16 v,h,dc,p: 38% 29%  9% 25%
+[libx264 @ 0x561977c35f00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 17% 27%  4%  7%  7%  6%  5%  6%
+[libx264 @ 0x561977c35f00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 19% 14%  5% 10%  9%  8%  6%  6%
+[libx264 @ 0x561977c35f00] i8c dc,h,v,p: 86%  7%  6%  0%
+[libx264 @ 0x561977c35f00] Weighted P-Frames: Y:34.6% UV:0.5%
+[libx264 @ 0x561977c35f00] ref P L0: 60.1% 14.1% 16.7%  6.4%  2.6%
+[libx264 @ 0x561977c35f00] ref B L0: 92.4%  6.2%  1.4%
+[libx264 @ 0x561977c35f00] ref B L1: 97.3%  2.7%
+[libx264 @ 0x561977c35f00] kb/s:810.09
+[aac @ 0x561977d5d140] Qavg: 631.476
+
+FILES ['video.mp4']
+=== ITEM s0775 https://archive.org/details/NewsMaga00_9
+DOWNLOAD  exit 0
+.2%  L0:58.4% L1:39.0% BI: 2.6%
+[libx264 @ 0x557d98dbcb40] 8x8 transform intra:65.8% inter:78.8%
+[libx264 @ 0x557d98dbcb40] coded y,uvDC,uvAC intra: 50.8% 13.4% 0.0% inter: 18.3% 4.1% 0.0%
+[libx264 @ 0x557d98dbcb40] i16 v,h,dc,p: 11% 27%  8% 54%
+[libx264 @ 0x557d98dbcb40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 25% 24%  5%  6%  5%  7%  4%  7%
+[libx264 @ 0x557d98dbcb40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 24% 21%  6%  9%  6%  9%  5%  4%
+[libx264 @ 0x557d98dbcb40] i8c dc,h,v,p: 83%  9%  8%  0%
+[libx264 @ 0x557d98dbcb40] Weighted P-Frames: Y:17.0% UV:1.0%
+[libx264 @ 0x557d98dbcb40] ref P L0: 70.0% 10.2% 13.2%  5.2%  1.5%
+[libx264 @ 0x557d98dbcb40] ref B L0: 88.3%  8.1%  3.6%
+[libx264 @ 0x557d98dbcb40] ref B L1: 98.5%  1.5%
+[libx264 @ 0x557d98dbcb40] kb/s:816.32
+[aac @ 0x557d99416e00] Qavg: 370.001
+
+FILES ['video.mp4']
+=== ITEM s0776 https://archive.org/details/NewsMaga00_9
+DOWNLOAD  exit 0
+0.6%  L0:51.6% L1:45.0% BI: 3.4%
+[libx264 @ 0x55ed2c221f00] 8x8 transform intra:70.0% inter:78.0%
+[libx264 @ 0x55ed2c221f00] coded y,uvDC,uvAC intra: 67.3% 11.7% 0.0% inter: 19.0% 2.5% 0.0%
+[libx264 @ 0x55ed2c221f00] i16 v,h,dc,p: 10% 33%  6% 51%
+[libx264 @ 0x55ed2c221f00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 26% 15%  6%  8%  6% 10%  6% 10%
+[libx264 @ 0x55ed2c221f00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 27% 14%  6%  9%  6% 11%  5%  8%
+[libx264 @ 0x55ed2c221f00] i8c dc,h,v,p: 86%  8%  6%  0%
+[libx264 @ 0x55ed2c221f00] Weighted P-Frames: Y:7.0% UV:0.0%
+[libx264 @ 0x55ed2c221f00] ref P L0: 75.7% 13.7%  7.8%  2.4%  0.5%
+[libx264 @ 0x55ed2c221f00] ref B L0: 93.5%  5.5%  1.0%
+[libx264 @ 0x55ed2c221f00] ref B L1: 98.5%  1.5%
+[libx264 @ 0x55ed2c221f00] kb/s:871.51
+[aac @ 0x55ed2c349140] Qavg: 334.873
+
+FILES ['video.mp4']
+=== ITEM s0777 https://archive.org/details/NewsMaga00_9
+DOWNLOAD  exit 0
+.8%  L0:50.6% L1:42.9% BI: 6.5%
+[libx264 @ 0x560611a7cf00] 8x8 transform intra:71.7% inter:54.9%
+[libx264 @ 0x560611a7cf00] coded y,uvDC,uvAC intra: 67.1% 13.1% 0.6% inter: 21.5% 1.0% 0.0%
+[libx264 @ 0x560611a7cf00] i16 v,h,dc,p: 14% 65%  4% 17%
+[libx264 @ 0x560611a7cf00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 26% 22%  4%  6%  5%  8%  5% 10%
+[libx264 @ 0x560611a7cf00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 27% 10%  6%  9%  7% 11%  6% 10%
+[libx264 @ 0x560611a7cf00] i8c dc,h,v,p: 81% 11%  7%  0%
+[libx264 @ 0x560611a7cf00] Weighted P-Frames: Y:38.0% UV:1.4%
+[libx264 @ 0x560611a7cf00] ref P L0: 57.3% 21.6% 16.1%  3.9%  1.1%
+[libx264 @ 0x560611a7cf00] ref B L0: 96.9%  2.7%  0.4%
+[libx264 @ 0x560611a7cf00] ref B L1: 98.3%  1.7%
+[libx264 @ 0x560611a7cf00] kb/s:947.50
+[aac @ 0x560611ba4140] Qavg: 573.719
+
+FILES ['video.mp4']
+=== ITEM s0778 https://archive.org/details/NewsMaga00_9
+DOWNLOAD  exit 0
+5%  L0:52.1% L1:42.1% BI: 5.7%
+[libx264 @ 0x55c0ac992f00] 8x8 transform intra:59.0% inter:53.8%
+[libx264 @ 0x55c0ac992f00] coded y,uvDC,uvAC intra: 59.6% 10.7% 0.2% inter: 20.6% 1.5% 0.0%
+[libx264 @ 0x55c0ac992f00] i16 v,h,dc,p: 29% 33% 13% 25%
+[libx264 @ 0x55c0ac992f00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 21% 24%  4%  6%  5%  7%  5%  8%
+[libx264 @ 0x55c0ac992f00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 22% 13%  7%  9%  8% 11%  6%  9%
+[libx264 @ 0x55c0ac992f00] i8c dc,h,v,p: 88%  6%  5%  0%
+[libx264 @ 0x55c0ac992f00] Weighted P-Frames: Y:21.2% UV:0.2%
+[libx264 @ 0x55c0ac992f00] ref P L0: 67.5% 17.8% 11.3%  2.9%  0.6%
+[libx264 @ 0x55c0ac992f00] ref B L0: 96.4%  3.2%  0.4%
+[libx264 @ 0x55c0ac992f00] ref B L1: 98.4%  1.6%
+[libx264 @ 0x55c0ac992f00] kb/s:1083.85
+[aac @ 0x55c0acaba140] Qavg: 756.360
+
+FILES ['video.mp4']
+=== ITEM s0779 https://archive.org/details/NewsMaga00_9
+DOWNLOAD  exit 0
+9.0%  L0:52.9% L1:42.8% BI: 4.3%
+[libx264 @ 0x559be0f49f00] 8x8 transform intra:60.1% inter:58.2%
+[libx264 @ 0x559be0f49f00] coded y,uvDC,uvAC intra: 67.6% 9.0% 0.2% inter: 17.4% 1.4% 0.0%
+[libx264 @ 0x559be0f49f00] i16 v,h,dc,p: 34% 26% 12% 28%
+[libx264 @ 0x559be0f49f00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 19% 18%  5% 10%  8% 10%  6%  9%
+[libx264 @ 0x559be0f49f00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 23% 13%  7% 10%  7% 10%  7%  8%
+[libx264 @ 0x559be0f49f00] i8c dc,h,v,p: 90%  5%  5%  0%
+[libx264 @ 0x559be0f49f00] Weighted P-Frames: Y:25.5% UV:0.0%
+[libx264 @ 0x559be0f49f00] ref P L0: 60.8% 16.8% 15.8%  5.3%  1.2%
+[libx264 @ 0x559be0f49f00] ref B L0: 94.3%  5.0%  0.7%
+[libx264 @ 0x559be0f49f00] ref B L1: 96.9%  3.1%
+[libx264 @ 0x559be0f49f00] kb/s:935.57
+[aac @ 0x559be1071140] Qavg: 521.770
+
+FILES ['video.mp4']
+=== ITEM s0780 https://archive.org/details/NewsMaga00_9
+DOWNLOAD  exit 0
+.3%  L0:53.4% L1:42.4% BI: 4.2%
+[libx264 @ 0x556b34140f00] 8x8 transform intra:61.3% inter:59.2%
+[libx264 @ 0x556b34140f00] coded y,uvDC,uvAC intra: 67.6% 10.6% 0.1% inter: 20.2% 1.7% 0.0%
+[libx264 @ 0x556b34140f00] i16 v,h,dc,p: 10% 41%  8% 41%
+[libx264 @ 0x556b34140f00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 29% 14%  6%  5%  3%  9%  4% 12%
+[libx264 @ 0x556b34140f00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 27% 11%  7%  8%  5% 11%  5% 13%
+[libx264 @ 0x556b34140f00] i8c dc,h,v,p: 88%  7%  5%  0%
+[libx264 @ 0x556b34140f00] Weighted P-Frames: Y:52.9% UV:0.0%
+[libx264 @ 0x556b34140f00] ref P L0: 59.7% 18.0% 14.9%  5.1%  2.3%
+[libx264 @ 0x556b34140f00] ref B L0: 94.6%  4.9%  0.5%
+[libx264 @ 0x556b34140f00] ref B L1: 97.8%  2.2%
+[libx264 @ 0x556b34140f00] kb/s:903.89
+[aac @ 0x556b34268140] Qavg: 441.072
+
+FILES ['video.mp4']
+=== ITEM s0781 https://archive.org/details/NewsMaga00_9
+DOWNLOAD  exit 0
+.7%  L0:53.3% L1:41.8% BI: 4.9%
+[libx264 @ 0x564e74597f00] 8x8 transform intra:62.3% inter:62.9%
+[libx264 @ 0x564e74597f00] coded y,uvDC,uvAC intra: 59.0% 11.4% 0.2% inter: 17.4% 2.6% 0.0%
+[libx264 @ 0x564e74597f00] i16 v,h,dc,p: 31% 33% 10% 26%
+[libx264 @ 0x564e74597f00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 31% 25%  4%  4%  3%  8%  3% 10%
+[libx264 @ 0x564e74597f00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 39% 12%  4%  5%  4%  9%  3% 10%
+[libx264 @ 0x564e74597f00] i8c dc,h,v,p: 87%  7%  6%  0%
+[libx264 @ 0x564e74597f00] Weighted P-Frames: Y:28.2% UV:0.0%
+[libx264 @ 0x564e74597f00] ref P L0: 60.0% 14.9% 17.9%  6.0%  1.2%
+[libx264 @ 0x564e74597f00] ref B L0: 94.8%  4.5%  0.7%
+[libx264 @ 0x564e74597f00] ref B L1: 97.6%  2.4%
+[libx264 @ 0x564e74597f00] kb/s:868.72
+[aac @ 0x564e746bf140] Qavg: 736.002
+
+FILES ['video.mp4']
+=== ITEM s0782 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+.8%  L0:50.3% L1:42.9% BI: 6.8%
+[libx264 @ 0x55faa3fb5900] 8x8 transform intra:54.7% inter:51.6%
+[libx264 @ 0x55faa3fb5900] coded y,uvDC,uvAC intra: 58.3% 1.4% 0.0% inter: 17.3% 0.1% 0.0%
+[libx264 @ 0x55faa3fb5900] i16 v,h,dc,p: 34% 34%  6% 25%
+[libx264 @ 0x55faa3fb5900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 19% 21%  5%  5%  5%  4%  6%  7%
+[libx264 @ 0x55faa3fb5900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 18% 12%  7%  8%  8%  7%  7%  6%
+[libx264 @ 0x55faa3fb5900] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x55faa3fb5900] Weighted P-Frames: Y:37.3% UV:1.5%
+[libx264 @ 0x55faa3fb5900] ref P L0: 61.9% 12.9% 19.2%  5.1%  0.9%
+[libx264 @ 0x55faa3fb5900] ref B L0: 96.0%  3.6%  0.4%
+[libx264 @ 0x55faa3fb5900] ref B L1: 97.9%  2.1%
+[libx264 @ 0x55faa3fb5900] kb/s:1009.17
+[aac @ 0x55faa42f8300] Qavg: 630.550
+
+FILES ['video.mp4']
+=== ITEM s0783 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+3.8%  L0:54.9% L1:38.7% BI: 6.5%
+[libx264 @ 0x55a68fb39900] 8x8 transform intra:64.9% inter:52.1%
+[libx264 @ 0x55a68fb39900] coded y,uvDC,uvAC intra: 64.0% 0.5% 0.0% inter: 23.7% 0.0% 0.0%
+[libx264 @ 0x55a68fb39900] i16 v,h,dc,p: 28% 29% 12% 31%
+[libx264 @ 0x55a68fb39900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 16% 18%  5%  7% 10%  6%  6%  8%
+[libx264 @ 0x55a68fb39900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 16% 15%  5% 10% 13%  7%  5%  6%
+[libx264 @ 0x55a68fb39900] i8c dc,h,v,p: 99%  1%  0%  0%
+[libx264 @ 0x55a68fb39900] Weighted P-Frames: Y:8.5% UV:0.0%
+[libx264 @ 0x55a68fb39900] ref P L0: 72.8% 19.8%  5.9%  1.4%  0.1%
+[libx264 @ 0x55a68fb39900] ref B L0: 98.0%  1.8%  0.2%
+[libx264 @ 0x55a68fb39900] ref B L1: 99.6%  0.4%
+[libx264 @ 0x55a68fb39900] kb/s:1186.96
+[aac @ 0x55a68fe7c300] Qavg: 562.788
+
+FILES ['video.mp4']
+=== ITEM s0784 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+.2%  L0:52.8% L1:41.4% BI: 5.8%
+[libx264 @ 0x55a6cc6f9900] 8x8 transform intra:57.5% inter:54.0%
+[libx264 @ 0x55a6cc6f9900] coded y,uvDC,uvAC intra: 70.3% 1.1% 0.0% inter: 17.4% 0.1% 0.0%
+[libx264 @ 0x55a6cc6f9900] i16 v,h,dc,p: 28% 30%  9% 33%
+[libx264 @ 0x55a6cc6f9900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 18% 16%  5%  8%  8% 10%  7%  8%
+[libx264 @ 0x55a6cc6f9900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 18% 13%  6%  9%  9%  9%  7%  7%
+[libx264 @ 0x55a6cc6f9900] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x55a6cc6f9900] Weighted P-Frames: Y:11.9% UV:0.0%
+[libx264 @ 0x55a6cc6f9900] ref P L0: 67.4% 13.7% 15.4%  3.3%  0.2%
+[libx264 @ 0x55a6cc6f9900] ref B L0: 95.2%  4.4%  0.4%
+[libx264 @ 0x55a6cc6f9900] ref B L1: 97.6%  2.4%
+[libx264 @ 0x55a6cc6f9900] kb/s:1084.19
+[aac @ 0x55a6cca3c300] Qavg: 547.673
+
+FILES ['video.mp4']
+=== ITEM s0785 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+2.9%  L0:51.4% L1:43.0% BI: 5.6%
+[libx264 @ 0x556af5c44900] 8x8 transform intra:58.7% inter:56.6%
+[libx264 @ 0x556af5c44900] coded y,uvDC,uvAC intra: 58.1% 0.4% 0.0% inter: 15.2% 0.0% 0.0%
+[libx264 @ 0x556af5c44900] i16 v,h,dc,p: 32% 33%  9% 27%
+[libx264 @ 0x556af5c44900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 17% 22%  5%  6%  7%  6%  8%  7%
+[libx264 @ 0x556af5c44900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 17% 15%  6%  9%  8%  8%  8%  6%
+[libx264 @ 0x556af5c44900] i8c dc,h,v,p: 99%  1%  0%  0%
+[libx264 @ 0x556af5c44900] Weighted P-Frames: Y:16.2% UV:0.0%
+[libx264 @ 0x556af5c44900] ref P L0: 64.0% 14.2% 17.0%  4.3%  0.4%
+[libx264 @ 0x556af5c44900] ref B L0: 94.3%  4.9%  0.8%
+[libx264 @ 0x556af5c44900] ref B L1: 97.5%  2.5%
+[libx264 @ 0x556af5c44900] kb/s:868.32
+[aac @ 0x556af5f87300] Qavg: 639.704
+
+FILES ['video.mp4']
+=== ITEM s0786 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+51.2%  L0:51.3% L1:46.8% BI: 1.9%
+[libx264 @ 0x55d6476c5900] 8x8 transform intra:51.5% inter:67.0%
+[libx264 @ 0x55d6476c5900] coded y,uvDC,uvAC intra: 48.8% 3.1% 0.0% inter: 8.0% 0.3% 0.0%
+[libx264 @ 0x55d6476c5900] i16 v,h,dc,p: 20% 34% 11% 35%
+[libx264 @ 0x55d6476c5900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 24% 28%  3%  5%  4%  8%  3%  4%
+[libx264 @ 0x55d6476c5900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 22% 13%  6%  9%  6% 14%  6%  6%
+[libx264 @ 0x55d6476c5900] i8c dc,h,v,p: 93%  5%  2%  0%
+[libx264 @ 0x55d6476c5900] Weighted P-Frames: Y:14.3% UV:0.0%
+[libx264 @ 0x55d6476c5900] ref P L0: 63.3%  7.3% 22.9%  5.9%  0.6%
+[libx264 @ 0x55d6476c5900] ref B L0: 91.3%  7.8%  1.0%
+[libx264 @ 0x55d6476c5900] ref B L1: 96.2%  3.8%
+[libx264 @ 0x55d6476c5900] kb/s:521.45
+[aac @ 0x55d647a08300] Qavg: 564.138
+
+FILES ['video.mp4']
+=== ITEM s0787 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+4.9%  L0:53.9% L1:41.8% BI: 4.4%
+[libx264 @ 0x562045a73900] 8x8 transform intra:58.3% inter:61.3%
+[libx264 @ 0x562045a73900] coded y,uvDC,uvAC intra: 54.1% 1.4% 0.0% inter: 13.9% 0.2% 0.0%
+[libx264 @ 0x562045a73900] i16 v,h,dc,p: 13% 39% 10% 38%
+[libx264 @ 0x562045a73900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 22% 27%  5%  6%  5%  8%  5%  7%
+[libx264 @ 0x562045a73900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 21% 16%  6%  9%  7% 11%  6%  7%
+[libx264 @ 0x562045a73900] i8c dc,h,v,p: 97%  2%  1%  0%
+[libx264 @ 0x562045a73900] Weighted P-Frames: Y:20.7% UV:0.0%
+[libx264 @ 0x562045a73900] ref P L0: 61.0% 11.4% 19.2%  7.0%  1.4%
+[libx264 @ 0x562045a73900] ref B L0: 92.6%  6.2%  1.1%
+[libx264 @ 0x562045a73900] ref B L1: 97.2%  2.8%
+[libx264 @ 0x562045a73900] kb/s:780.52
+[aac @ 0x562045db6300] Qavg: 654.626
+
+FILES ['video.mp4']
+=== ITEM s0788 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+7.7%  L0:50.0% L1:46.4% BI: 3.7%
+[libx264 @ 0x5625511de900] 8x8 transform intra:62.0% inter:63.6%
+[libx264 @ 0x5625511de900] coded y,uvDC,uvAC intra: 59.6% 1.0% 0.0% inter: 10.1% 0.1% 0.0%
+[libx264 @ 0x5625511de900] i16 v,h,dc,p: 33% 27% 11% 29%
+[libx264 @ 0x5625511de900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 19% 23%  5%  6%  6%  5%  9%  6%
+[libx264 @ 0x5625511de900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 15% 13%  6%  8%  9%  6%  9%  4%
+[libx264 @ 0x5625511de900] i8c dc,h,v,p: 98%  2%  1%  0%
+[libx264 @ 0x5625511de900] Weighted P-Frames: Y:10.3% UV:0.0%
+[libx264 @ 0x5625511de900] ref P L0: 65.0% 11.5% 19.5%  3.6%  0.4%
+[libx264 @ 0x5625511de900] ref B L0: 93.9%  5.5%  0.6%
+[libx264 @ 0x5625511de900] ref B L1: 96.9%  3.1%
+[libx264 @ 0x5625511de900] kb/s:605.26
+[aac @ 0x562551521300] Qavg: 622.074
+
+FILES ['video.mp4']
+=== ITEM s0789 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+43.3%  L0:51.1% L1:44.7% BI: 4.3%
+[libx264 @ 0x56213969f900] 8x8 transform intra:51.5% inter:59.7%
+[libx264 @ 0x56213969f900] coded y,uvDC,uvAC intra: 54.4% 1.5% 0.0% inter: 14.2% 0.2% 0.0%
+[libx264 @ 0x56213969f900] i16 v,h,dc,p: 25% 30% 11% 34%
+[libx264 @ 0x56213969f900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 22% 25%  4%  5%  5%  6%  5%  6%
+[libx264 @ 0x56213969f900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 22% 16%  6%  9%  7% 11%  5%  6%
+[libx264 @ 0x56213969f900] i8c dc,h,v,p: 97%  2%  1%  0%
+[libx264 @ 0x56213969f900] Weighted P-Frames: Y:9.1% UV:0.0%
+[libx264 @ 0x56213969f900] ref P L0: 69.1% 12.9% 14.0%  3.8%  0.2%
+[libx264 @ 0x56213969f900] ref B L0: 93.6%  5.6%  0.8%
+[libx264 @ 0x56213969f900] ref B L1: 97.4%  2.6%
+[libx264 @ 0x56213969f900] kb/s:825.14
+[aac @ 0x5621399e2300] Qavg: 479.095
+
+FILES ['video.mp4']
+=== ITEM s0790 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+47.8%  L0:52.5% L1:44.9% BI: 2.6%
+[libx264 @ 0x555e78ee2900] 8x8 transform intra:61.0% inter:71.4%
+[libx264 @ 0x555e78ee2900] coded y,uvDC,uvAC intra: 51.2% 1.4% 0.0% inter: 11.3% 0.3% 0.0%
+[libx264 @ 0x555e78ee2900] i16 v,h,dc,p: 21% 31% 10% 38%
+[libx264 @ 0x555e78ee2900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 20% 25%  6%  5%  5%  6%  6%  7%
+[libx264 @ 0x555e78ee2900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 19% 20%  7%  8%  6%  9%  6%  6%
+[libx264 @ 0x555e78ee2900] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x555e78ee2900] Weighted P-Frames: Y:7.5% UV:0.0%
+[libx264 @ 0x555e78ee2900] ref P L0: 71.5%  8.7% 14.1%  5.1%  0.5%
+[libx264 @ 0x555e78ee2900] ref B L0: 90.9%  7.4%  1.7%
+[libx264 @ 0x555e78ee2900] ref B L1: 96.8%  3.2%
+[libx264 @ 0x555e78ee2900] kb/s:676.36
+[aac @ 0x555e79225300] Qavg: 629.945
+
+FILES ['video.mp4']
+=== ITEM s0791 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+9.7%  L0:50.4% L1:44.1% BI: 5.5%
+[libx264 @ 0x556db0a26900] 8x8 transform intra:61.0% inter:51.7%
+[libx264 @ 0x556db0a26900] coded y,uvDC,uvAC intra: 42.3% 1.1% 0.0% inter: 15.1% 0.1% 0.0%
+[libx264 @ 0x556db0a26900] i16 v,h,dc,p: 25% 33% 18% 25%
+[libx264 @ 0x556db0a26900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 20% 35%  3%  4%  4%  6%  4%  5%
+[libx264 @ 0x556db0a26900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 25% 13%  6%  7%  6%  9%  5%  7%
+[libx264 @ 0x556db0a26900] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x556db0a26900] Weighted P-Frames: Y:16.3% UV:0.0%
+[libx264 @ 0x556db0a26900] ref P L0: 59.1% 14.8% 20.5%  5.0%  0.6%
+[libx264 @ 0x556db0a26900] ref B L0: 95.2%  4.2%  0.6%
+[libx264 @ 0x556db0a26900] ref B L1: 97.4%  2.6%
+[libx264 @ 0x556db0a26900] kb/s:878.28
+[aac @ 0x556db0d69300] Qavg: 625.331
+
+FILES ['video.mp4']
+=== ITEM s0792 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+46.4%  L0:51.8% L1:44.0% BI: 4.2%
+[libx264 @ 0x5590bbb0c900] 8x8 transform intra:59.8% inter:60.9%
+[libx264 @ 0x5590bbb0c900] coded y,uvDC,uvAC intra: 57.1% 1.4% 0.0% inter: 12.0% 0.1% 0.0%
+[libx264 @ 0x5590bbb0c900] i16 v,h,dc,p: 24% 33% 10% 32%
+[libx264 @ 0x5590bbb0c900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 18% 25%  4%  7%  7%  6%  6%  6%
+[libx264 @ 0x5590bbb0c900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 17% 13%  6% 10%  9%  8%  7%  6%
+[libx264 @ 0x5590bbb0c900] i8c dc,h,v,p: 97%  2%  1%  0%
+[libx264 @ 0x5590bbb0c900] Weighted P-Frames: Y:9.6% UV:0.0%
+[libx264 @ 0x5590bbb0c900] ref P L0: 65.8% 12.5% 17.5%  3.9%  0.4%
+[libx264 @ 0x5590bbb0c900] ref B L0: 94.1%  5.3%  0.7%
+[libx264 @ 0x5590bbb0c900] ref B L1: 97.2%  2.8%
+[libx264 @ 0x5590bbb0c900] kb/s:704.98
+[aac @ 0x5590bbe4f300] Qavg: 727.076
+
+FILES ['video.mp4']
+=== ITEM s0793 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+44.5%  L0:53.5% L1:41.9% BI: 4.6%
+[libx264 @ 0x55cdd06c3900] 8x8 transform intra:66.8% inter:60.0%
+[libx264 @ 0x55cdd06c3900] coded y,uvDC,uvAC intra: 57.4% 1.6% 0.0% inter: 14.2% 0.2% 0.0%
+[libx264 @ 0x55cdd06c3900] i16 v,h,dc,p: 25% 31% 14% 30%
+[libx264 @ 0x55cdd06c3900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 19% 23%  4%  7%  7%  9%  5%  7%
+[libx264 @ 0x55cdd06c3900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 18% 13%  5% 12%  9% 10%  5%  7%
+[libx264 @ 0x55cdd06c3900] i8c dc,h,v,p: 97%  2%  1%  0%
+[libx264 @ 0x55cdd06c3900] Weighted P-Frames: Y:5.6% UV:0.0%
+[libx264 @ 0x55cdd06c3900] ref P L0: 67.5% 14.3% 14.7%  3.5%  0.1%
+[libx264 @ 0x55cdd06c3900] ref B L0: 95.0%  4.4%  0.6%
+[libx264 @ 0x55cdd06c3900] ref B L1: 97.3%  2.7%
+[libx264 @ 0x55cdd06c3900] kb/s:835.72
+[aac @ 0x55cdd0a06300] Qavg: 745.137
+
+FILES ['video.mp4']
+=== ITEM s0794 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+43.0%  L0:50.5% L1:45.7% BI: 3.8%
+[libx264 @ 0x55bd3766b900] 8x8 transform intra:57.4% inter:55.7%
+[libx264 @ 0x55bd3766b900] coded y,uvDC,uvAC intra: 67.9% 2.2% 0.0% inter: 13.7% 0.2% 0.0%
+[libx264 @ 0x55bd3766b900] i16 v,h,dc,p: 27% 28% 10% 34%
+[libx264 @ 0x55bd3766b900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 18% 20%  5%  7%  6%  8%  7%  7%
+[libx264 @ 0x55bd3766b900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 14% 14%  6% 10%  9%  9%  7%  6%
+[libx264 @ 0x55bd3766b900] i8c dc,h,v,p: 96%  3%  1%  0%
+[libx264 @ 0x55bd3766b900] Weighted P-Frames: Y:5.3% UV:0.0%
+[libx264 @ 0x55bd3766b900] ref P L0: 68.9% 13.2% 14.5%  3.2%  0.2%
+[libx264 @ 0x55bd3766b900] ref B L0: 92.9%  6.3%  0.8%
+[libx264 @ 0x55bd3766b900] ref B L1: 96.0%  4.0%
+[libx264 @ 0x55bd3766b900] kb/s:878.70
+[aac @ 0x55bd379ae300] Qavg: 629.493
+
+FILES ['video.mp4']
+=== ITEM s0795 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+:49.9%  L0:49.3% L1:47.8% BI: 2.9%
+[libx264 @ 0x55e1ac011900] 8x8 transform intra:64.8% inter:64.6%
+[libx264 @ 0x55e1ac011900] coded y,uvDC,uvAC intra: 55.3% 0.8% 0.0% inter: 9.9% 0.0% 0.0%
+[libx264 @ 0x55e1ac011900] i16 v,h,dc,p: 35% 21% 15% 30%
+[libx264 @ 0x55e1ac011900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 15% 24%  4% 10%  5%  8%  5%  5%
+[libx264 @ 0x55e1ac011900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 15% 16%  5% 14%  6% 10%  6%  5%
+[libx264 @ 0x55e1ac011900] i8c dc,h,v,p: 99%  0%  0%  0%
+[libx264 @ 0x55e1ac011900] Weighted P-Frames: Y:1.9% UV:0.0%
+[libx264 @ 0x55e1ac011900] ref P L0: 65.4% 12.4% 19.1%  3.0%  0.1%
+[libx264 @ 0x55e1ac011900] ref B L0: 94.5%  5.0%  0.6%
+[libx264 @ 0x55e1ac011900] ref B L1: 97.0%  3.0%
+[libx264 @ 0x55e1ac011900] kb/s:535.83
+[aac @ 0x55e1ac354300] Qavg: 346.197
+
+FILES ['video.mp4']
+=== ITEM s0796 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+37.1%  L0:55.7% L1:40.1% BI: 4.2%
+[libx264 @ 0x56234f100900] 8x8 transform intra:63.7% inter:58.8%
+[libx264 @ 0x56234f100900] coded y,uvDC,uvAC intra: 65.3% 1.1% 0.0% inter: 16.8% 0.1% 0.0%
+[libx264 @ 0x56234f100900] i16 v,h,dc,p: 20% 32%  8% 41%
+[libx264 @ 0x56234f100900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 18% 17%  4% 10%  9% 15%  5%  7%
+[libx264 @ 0x56234f100900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 21% 15%  5% 10%  9% 13%  4%  5%
+[libx264 @ 0x56234f100900] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x56234f100900] Weighted P-Frames: Y:5.0% UV:0.0%
+[libx264 @ 0x56234f100900] ref P L0: 68.3% 13.0% 14.0%  4.5%  0.3%
+[libx264 @ 0x56234f100900] ref B L0: 93.7%  5.2%  1.1%
+[libx264 @ 0x56234f100900] ref B L1: 97.9%  2.1%
+[libx264 @ 0x56234f100900] kb/s:962.08
+[aac @ 0x56234f443300] Qavg: 579.716
+
+FILES ['video.mp4']
+=== ITEM s0797 https://archive.org/details/NewspaperSto
+DOWNLOAD  exit 0
+8.4%  L0:49.0% L1:46.0% BI: 4.9%
+[libx264 @ 0x55f41b4e6900] 8x8 transform intra:60.4% inter:56.0%
+[libx264 @ 0x55f41b4e6900] coded y,uvDC,uvAC intra: 39.5% 0.8% 0.0% inter: 13.7% 0.1% 0.0%
+[libx264 @ 0x55f41b4e6900] i16 v,h,dc,p: 31% 27% 13% 29%
+[libx264 @ 0x55f41b4e6900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 16% 29%  5%  5%  4%  5%  5%  4%
+[libx264 @ 0x55f41b4e6900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 13% 18% 10% 10%  6% 10%  8%  5%
+[libx264 @ 0x55f41b4e6900] i8c dc,h,v,p: 99%  1%  0%  0%
+[libx264 @ 0x55f41b4e6900] Weighted P-Frames: Y:18.8% UV:0.0%
+[libx264 @ 0x55f41b4e6900] ref P L0: 63.9% 13.6% 16.5%  5.1%  0.9%
+[libx264 @ 0x55f41b4e6900] ref B L0: 93.9%  5.4%  0.7%
+[libx264 @ 0x55f41b4e6900] ref B L1: 96.8%  3.2%
+[libx264 @ 0x55f41b4e6900] kb/s:735.34
+[aac @ 0x55f41b829300] Qavg: 452.040
+
+FILES ['video.mp4']
+=== ITEM s0798 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+2%  L0:55.6% L1:38.5% BI: 5.8%
+[libx264 @ 0x5561103a5400] 8x8 transform intra:55.7% inter:54.8%
+[libx264 @ 0x5561103a5400] coded y,uvDC,uvAC intra: 49.6% 22.1% 1.0% inter: 21.1% 2.5% 0.0%
+[libx264 @ 0x5561103a5400] i16 v,h,dc,p: 41% 27% 14% 18%
+[libx264 @ 0x5561103a5400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 19% 27%  4%  4%  6%  4%  4%  6%
+[libx264 @ 0x5561103a5400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 31% 15%  4%  6%  6%  6%  3%  9%
+[libx264 @ 0x5561103a5400] i8c dc,h,v,p: 78% 13%  9%  1%
+[libx264 @ 0x5561103a5400] Weighted P-Frames: Y:20.8% UV:0.0%
+[libx264 @ 0x5561103a5400] ref P L0: 62.3% 13.6% 17.2%  6.0%  1.0%
+[libx264 @ 0x5561103a5400] ref B L0: 95.7%  3.6%  0.7%
+[libx264 @ 0x5561103a5400] ref B L1: 98.3%  1.7%
+[libx264 @ 0x5561103a5400] kb/s:1106.62
+[aac @ 0x55611098a780] Qavg: 478.888
+
+FILES ['video.mp4']
+=== ITEM s0799 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+.7%  L0:55.4% L1:41.0% BI: 3.6%
+[libx264 @ 0x5576aba78400] 8x8 transform intra:54.6% inter:63.4%
+[libx264 @ 0x5576aba78400] coded y,uvDC,uvAC intra: 55.3% 12.8% 0.2% inter: 12.7% 4.5% 0.0%
+[libx264 @ 0x5576aba78400] i16 v,h,dc,p: 29% 33% 11% 27%
+[libx264 @ 0x5576aba78400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 20% 22%  5%  5%  6%  6%  6%  7%
+[libx264 @ 0x5576aba78400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 18% 13%  7%  8%  8%  8%  7%  6%
+[libx264 @ 0x5576aba78400] i8c dc,h,v,p: 86%  8%  6%  0%
+[libx264 @ 0x5576aba78400] Weighted P-Frames: Y:14.4% UV:0.6%
+[libx264 @ 0x5576aba78400] ref P L0: 62.8%  9.4% 19.7%  7.1%  1.1%
+[libx264 @ 0x5576aba78400] ref B L0: 93.1%  5.7%  1.2%
+[libx264 @ 0x5576aba78400] ref B L1: 97.2%  2.8%
+[libx264 @ 0x5576aba78400] kb/s:894.78
+[aac @ 0x5576ac05d780] Qavg: 718.945
+
+FILES ['video.mp4']
+=== ITEM s0800 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+.3%  L0:54.4% L1:40.8% BI: 4.8%
+[libx264 @ 0x56287ff2e400] 8x8 transform intra:60.4% inter:60.0%
+[libx264 @ 0x56287ff2e400] coded y,uvDC,uvAC intra: 58.0% 11.6% 0.5% inter: 19.3% 2.0% 0.0%
+[libx264 @ 0x56287ff2e400] i16 v,h,dc,p: 30% 33% 12% 25%
+[libx264 @ 0x56287ff2e400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 25% 26%  4%  5%  5%  8%  4%  8%
+[libx264 @ 0x56287ff2e400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 27% 13%  5%  7%  6%  9%  5%  8%
+[libx264 @ 0x56287ff2e400] i8c dc,h,v,p: 88%  7%  5%  0%
+[libx264 @ 0x56287ff2e400] Weighted P-Frames: Y:12.1% UV:0.4%
+[libx264 @ 0x56287ff2e400] ref P L0: 69.0% 16.2% 10.5%  3.7%  0.6%
+[libx264 @ 0x56287ff2e400] ref B L0: 95.0%  4.2%  0.8%
+[libx264 @ 0x56287ff2e400] ref B L1: 97.9%  2.1%
+[libx264 @ 0x56287ff2e400] kb/s:977.76
+[aac @ 0x562880513780] Qavg: 722.310
+
+FILES ['video.mp4']
+=== ITEM s0801 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+41.7%  L0:52.3% L1:44.2% BI: 3.5%
+[libx264 @ 0x55906aded400] 8x8 transform intra:64.7% inter:68.7%
+[libx264 @ 0x55906aded400] coded y,uvDC,uvAC intra: 69.8% 6.5% 0.1% inter: 20.4% 0.7% 0.0%
+[libx264 @ 0x55906aded400] i16 v,h,dc,p: 26% 29%  8% 36%
+[libx264 @ 0x55906aded400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 21% 16%  5%  7%  7%  8%  6%  9%
+[libx264 @ 0x55906aded400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 23% 13%  6%  8%  7%  9%  6%  7%
+[libx264 @ 0x55906aded400] i8c dc,h,v,p: 93%  4%  3%  0%
+[libx264 @ 0x55906aded400] Weighted P-Frames: Y:9.0% UV:0.0%
+[libx264 @ 0x55906aded400] ref P L0: 75.8% 15.4%  6.6%  1.8%  0.4%
+[libx264 @ 0x55906aded400] ref B L0: 96.1%  3.3%  0.6%
+[libx264 @ 0x55906aded400] ref B L1: 98.5%  1.5%
+[libx264 @ 0x55906aded400] kb/s:958.99
+[aac @ 0x55906b3d2780] Qavg: 786.295
+
+FILES ['video.mp4']
+=== ITEM s0802 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+8.7%  L0:54.0% L1:43.9% BI: 2.0%
+[libx264 @ 0x56456c874400] 8x8 transform intra:62.1% inter:80.2%
+[libx264 @ 0x56456c874400] coded y,uvDC,uvAC intra: 48.5% 14.3% 0.2% inter: 13.2% 2.9% 0.0%
+[libx264 @ 0x56456c874400] i16 v,h,dc,p: 22% 26%  7% 45%
+[libx264 @ 0x56456c874400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 22% 22%  4%  6%  6%  8%  5%  8%
+[libx264 @ 0x56456c874400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 18% 13%  5% 11%  8% 11%  6%  6%
+[libx264 @ 0x56456c874400] i8c dc,h,v,p: 85%  8%  6%  0%
+[libx264 @ 0x56456c874400] Weighted P-Frames: Y:8.4% UV:0.0%
+[libx264 @ 0x56456c874400] ref P L0: 75.3% 11.4% 10.0%  3.1%  0.3%
+[libx264 @ 0x56456c874400] ref B L0: 93.1%  6.0%  0.9%
+[libx264 @ 0x56456c874400] ref B L1: 98.2%  1.8%
+[libx264 @ 0x56456c874400] kb/s:709.42
+[aac @ 0x56456ce59780] Qavg: 464.753
+
+FILES ['video.mp4']
+=== ITEM s0803 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+4.3%  L0:54.2% L1:41.8% BI: 4.0%
+[libx264 @ 0x559e4be8c400] 8x8 transform intra:59.8% inter:65.9%
+[libx264 @ 0x559e4be8c400] coded y,uvDC,uvAC intra: 59.5% 10.7% 0.3% inter: 17.6% 1.2% 0.0%
+[libx264 @ 0x559e4be8c400] i16 v,h,dc,p: 30% 27% 12% 31%
+[libx264 @ 0x559e4be8c400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 17% 21%  5%  7%  8%  8%  7%  8%
+[libx264 @ 0x559e4be8c400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 17% 15%  6% 10%  9%  9%  7%  6%
+[libx264 @ 0x559e4be8c400] i8c dc,h,v,p: 89%  6%  4%  0%
+[libx264 @ 0x559e4be8c400] Weighted P-Frames: Y:3.6% UV:0.0%
+[libx264 @ 0x559e4be8c400] ref P L0: 76.9% 15.0%  6.2%  1.8%  0.1%
+[libx264 @ 0x559e4be8c400] ref B L0: 95.4%  4.0%  0.5%
+[libx264 @ 0x559e4be8c400] ref B L1: 98.9%  1.1%
+[libx264 @ 0x559e4be8c400] kb/s:919.44
+[aac @ 0x559e4c471780] Qavg: 770.189
+
+FILES ['video.mp4']
+=== ITEM s0804 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+8%  L0:55.2% L1:39.9% BI: 4.9%
+[libx264 @ 0x55cc351bd400] 8x8 transform intra:61.0% inter:60.4%
+[libx264 @ 0x55cc351bd400] coded y,uvDC,uvAC intra: 63.8% 10.6% 0.3% inter: 20.3% 1.5% 0.0%
+[libx264 @ 0x55cc351bd400] i16 v,h,dc,p: 26% 30% 12% 32%
+[libx264 @ 0x55cc351bd400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 22% 22%  5%  6%  6%  8%  6%  9%
+[libx264 @ 0x55cc351bd400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 21% 14%  6%  9%  8% 10%  6%  8%
+[libx264 @ 0x55cc351bd400] i8c dc,h,v,p: 89%  6%  5%  0%
+[libx264 @ 0x55cc351bd400] Weighted P-Frames: Y:26.4% UV:0.2%
+[libx264 @ 0x55cc351bd400] ref P L0: 66.1% 15.0% 13.7%  4.2%  1.0%
+[libx264 @ 0x55cc351bd400] ref B L0: 95.5%  3.8%  0.7%
+[libx264 @ 0x55cc351bd400] ref B L1: 98.5%  1.5%
+[libx264 @ 0x55cc351bd400] kb/s:1049.60
+[aac @ 0x55cc357a2780] Qavg: 764.985
+
+FILES ['video.mp4']
+=== ITEM s0805 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+.7%  L0:57.6% L1:35.6% BI: 6.8%
+[libx264 @ 0x559aa4737400] 8x8 transform intra:59.5% inter:44.6%
+[libx264 @ 0x559aa4737400] coded y,uvDC,uvAC intra: 72.2% 8.6% 0.3% inter: 24.6% 0.9% 0.0%
+[libx264 @ 0x559aa4737400] i16 v,h,dc,p: 32% 20% 13% 36%
+[libx264 @ 0x559aa4737400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 15% 20%  7%  5%  6%  5%  8%  8%
+[libx264 @ 0x559aa4737400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 12% 13%  9%  6%  8%  5% 10%  7%
+[libx264 @ 0x559aa4737400] i8c dc,h,v,p: 91%  4%  5%  0%
+[libx264 @ 0x559aa4737400] Weighted P-Frames: Y:11.2% UV:0.0%
+[libx264 @ 0x559aa4737400] ref P L0: 76.0% 14.4%  7.1%  2.2%  0.3%
+[libx264 @ 0x559aa4737400] ref B L0: 97.4%  2.1%  0.4%
+[libx264 @ 0x559aa4737400] ref B L1: 99.5%  0.5%
+[libx264 @ 0x559aa4737400] kb/s:1551.93
+[aac @ 0x559aa4d1c780] Qavg: 815.759
+
+FILES ['video.mp4']
+=== ITEM s0806 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+6.5%  L0:52.2% L1:45.9% BI: 1.9%
+[libx264 @ 0x55fcdfce6400] 8x8 transform intra:56.6% inter:79.9%
+[libx264 @ 0x55fcdfce6400] coded y,uvDC,uvAC intra: 40.2% 19.9% 0.2% inter: 10.6% 4.5% 0.0%
+[libx264 @ 0x55fcdfce6400] i16 v,h,dc,p: 28% 22% 10% 40%
+[libx264 @ 0x55fcdfce6400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 19% 23%  4%  6%  6%  6%  5%  5%
+[libx264 @ 0x55fcdfce6400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 17% 15%  5% 10% 10%  9%  4%  4%
+[libx264 @ 0x55fcdfce6400] i8c dc,h,v,p: 81% 10%  8%  0%
+[libx264 @ 0x55fcdfce6400] Weighted P-Frames: Y:3.5% UV:0.0%
+[libx264 @ 0x55fcdfce6400] ref P L0: 74.0%  9.7% 12.3%  3.8%  0.3%
+[libx264 @ 0x55fcdfce6400] ref B L0: 89.0%  9.0%  2.0%
+[libx264 @ 0x55fcdfce6400] ref B L1: 94.9%  5.1%
+[libx264 @ 0x55fcdfce6400] kb/s:617.38
+[aac @ 0x55fce02cb780] Qavg: 369.808
+
+FILES ['video.mp4']
+=== ITEM s0807 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+.1%  L0:56.4% L1:40.9% BI: 2.7%
+[libx264 @ 0x560e614b0400] 8x8 transform intra:60.3% inter:70.9%
+[libx264 @ 0x560e614b0400] coded y,uvDC,uvAC intra: 52.5% 26.4% 0.2% inter: 18.0% 4.7% 0.0%
+[libx264 @ 0x560e614b0400] i16 v,h,dc,p: 27% 33% 10% 30%
+[libx264 @ 0x560e614b0400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 21% 26%  5%  7%  6%  6%  5%  6%
+[libx264 @ 0x560e614b0400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 29% 13%  5%  8%  6% 11%  5%  9%
+[libx264 @ 0x560e614b0400] i8c dc,h,v,p: 74% 14% 12%  0%
+[libx264 @ 0x560e614b0400] Weighted P-Frames: Y:44.2% UV:0.0%
+[libx264 @ 0x560e614b0400] ref P L0: 55.4% 13.6% 19.9%  7.8%  3.4%
+[libx264 @ 0x560e614b0400] ref B L0: 91.8%  6.7%  1.5%
+[libx264 @ 0x560e614b0400] ref B L1: 97.7%  2.3%
+[libx264 @ 0x560e614b0400] kb/s:837.37
+[aac @ 0x560e61a95780] Qavg: 870.114
+
+FILES ['video.mp4']
+=== ITEM s0808 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+2%  L0:55.8% L1:38.5% BI: 5.7%
+[libx264 @ 0x56397d15e400] 8x8 transform intra:52.7% inter:49.5%
+[libx264 @ 0x56397d15e400] coded y,uvDC,uvAC intra: 69.1% 12.4% 0.3% inter: 25.0% 0.8% 0.0%
+[libx264 @ 0x56397d15e400] i16 v,h,dc,p: 28% 35% 14% 24%
+[libx264 @ 0x56397d15e400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 22% 18%  5%  7%  6%  8%  6%  9%
+[libx264 @ 0x56397d15e400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 18% 13%  7% 10%  9% 10%  7%  8%
+[libx264 @ 0x56397d15e400] i8c dc,h,v,p: 88%  6%  5%  0%
+[libx264 @ 0x56397d15e400] Weighted P-Frames: Y:27.4% UV:0.0%
+[libx264 @ 0x56397d15e400] ref P L0: 69.6% 15.5% 12.6%  1.7%  0.6%
+[libx264 @ 0x56397d15e400] ref B L0: 96.0%  3.6%  0.4%
+[libx264 @ 0x56397d15e400] ref B L1: 98.2%  1.8%
+[libx264 @ 0x56397d15e400] kb/s:1318.84
+[aac @ 0x56397d743780] Qavg: 443.854
+
+FILES ['video.mp4']
+=== ITEM s0809 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+ skip:54.9%  L0:56.8% L1:41.2% BI: 2.0%
+[libx264 @ 0x557cb18f0400] 8x8 transform intra:57.9% inter:82.5%
+[libx264 @ 0x557cb18f0400] coded y,uvDC,uvAC intra: 31.0% 24.1% 0.5% inter: 9.7% 3.9% 0.0%
+[libx264 @ 0x557cb18f0400] i16 v,h,dc,p: 18% 50% 10% 22%
+[libx264 @ 0x557cb18f0400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 32% 36%  2%  3%  2%  6%  2%  5%
+[libx264 @ 0x557cb18f0400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11% 35% 21%  3%  6%  4% 10%  3%  6%
+[libx264 @ 0x557cb18f0400] i8c dc,h,v,p: 79% 11%  9%  1%
+[libx264 @ 0x557cb18f0400] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x557cb18f0400] ref P L0: 81.2%  8.7%  7.4%  2.7%
+[libx264 @ 0x557cb18f0400] ref B L0: 90.6%  8.2%  1.2%
+[libx264 @ 0x557cb18f0400] ref B L1: 98.0%  2.0%
+[libx264 @ 0x557cb18f0400] kb/s:554.56
+[aac @ 0x557cb1ed5780] Qavg: 473.014
+
+FILES ['video.mp4']
+=== ITEM s0810 https://archive.org/details/NewsMaga00_8
+DOWNLOAD  exit 0
+6.2%  L0:57.4% L1:39.1% BI: 3.5%
+[libx264 @ 0x55f53eeac400] 8x8 transform intra:60.6% inter:71.0%
+[libx264 @ 0x55f53eeac400] coded y,uvDC,uvAC intra: 54.2% 16.0% 0.3% inter: 12.8% 2.6% 0.0%
+[libx264 @ 0x55f53eeac400] i16 v,h,dc,p: 25% 26% 14% 35%
+[libx264 @ 0x55f53eeac400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 18% 20%  5%  8% 10%  6%  5%  6%
+[libx264 @ 0x55f53eeac400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 19% 16%  5% 10%  9%  8%  5%  6%
+[libx264 @ 0x55f53eeac400] i8c dc,h,v,p: 84%  8%  7%  0%
+[libx264 @ 0x55f53eeac400] Weighted P-Frames: Y:1.1% UV:0.0%
+[libx264 @ 0x55f53eeac400] ref P L0: 76.3% 11.5%  9.6%  2.5%  0.0%
+[libx264 @ 0x55f53eeac400] ref B L0: 94.5%  5.0%  0.5%
+[libx264 @ 0x55f53eeac400] ref B L1: 98.4%  1.6%
+[libx264 @ 0x55f53eeac400] kb/s:729.19
+[aac @ 0x55f53f491780] Qavg: 586.957
+
+FILES ['video.mp4']
