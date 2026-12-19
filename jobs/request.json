@@ -1,206 +1,206 @@
 {
-"id": "cb_ft1774",
+"id": "cb_ft1814",
 "exact": true,
 "items": [
 {
-"name": "s1774",
-"url": "https://archive.org/details/gov.dod.dimoc.25246",
-"section": "0:26:22.28-0:26:28.22"
-},
-{
-"name": "s1775",
-"url": "https://archive.org/details/gov.dod.dimoc.25246",
-"section": "0:26:50.41-0:26:57.19"
-},
-{
-"name": "s1776",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:03:51.61-0:04:08.42"
-},
-{
-"name": "s1777",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:05:22.86-0:05:27.98"
-},
-{
-"name": "s1778",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:07:55.63-0:08:02.37"
-},
-{
-"name": "s1779",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:08:36.38-0:08:43.29"
-},
-{
-"name": "s1780",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:11:57.95-0:12:05.27"
-},
-{
-"name": "s1781",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:13:39.72-0:13:46.29"
-},
-{
-"name": "s1782",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:15:43.06-0:15:49.82"
-},
-{
-"name": "s1783",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:20:37.58-0:20:44.41"
-},
-{
-"name": "s1784",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:21:17.87-0:21:24.13"
-},
-{
-"name": "s1785",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:25:17.68-0:25:24.31"
-},
-{
-"name": "s1786",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:26:13.69-0:26:30.47"
-},
-{
-"name": "s1787",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:28:07.54-0:28:14.46"
-},
-{
-"name": "s1788",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:29:45.69-0:29:52.31"
-},
-{
-"name": "s1789",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:30:38.09-0:30:43.90"
-},
-{
-"name": "s1790",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:32:09.74-0:32:16.26"
-},
-{
-"name": "s1791",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:33:26.50-0:33:33.44"
-},
-{
-"name": "s1792",
-"url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:39:33.62-0:39:40.38"
-},
-{
-"name": "s1793",
-"url": "https://archive.org/details/gov.dod.dimoc.24396",
-"section": "0:03:17.79-0:03:24.21"
-},
-{
-"name": "s1794",
-"url": "https://archive.org/details/gov.dod.dimoc.24396",
-"section": "0:06:45.40-0:06:52.60"
-},
-{
-"name": "s1795",
-"url": "https://archive.org/details/gov.dod.dimoc.24396",
-"section": "0:09:11.43-0:09:32.44"
-},
-{
-"name": "s1796",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:00:11.64-0:00:18.36"
-},
-{
-"name": "s1797",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:02:38.33-0:02:58.42"
-},
-{
-"name": "s1798",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:06:46.11-0:06:52.32"
-},
-{
-"name": "s1799",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:07:45.08-0:07:52.07"
-},
-{
-"name": "s1800",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:09:00.57-0:09:04.81"
-},
-{
-"name": "s1801",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:09:45.67-0:09:52.34"
-},
-{
-"name": "s1802",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:11:50.44-0:11:57.38"
-},
-{
-"name": "s1803",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:13:23.43-0:13:30.58"
-},
-{
-"name": "s1804",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:16:09.58-0:16:36.87"
-},
-{
-"name": "s1805",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:16:59.89-0:17:26.33"
-},
-{
-"name": "s1806",
+"name": "s1814",
 "url": "https://archive.org/details/WelcomeG1957",
-"section": "0:00:57.24-0:01:04.76"
+"section": "0:22:07.16-0:22:40.53"
 },
 {
-"name": "s1807",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:01:39.77-0:01:46.23"
+"name": "s1815",
+"url": "https://archive.org/details/428-npc-31461",
+"section": "0:02:03.42-0:02:10.18"
 },
 {
-"name": "s1808",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:05:03.86-0:05:32.40"
+"name": "s1816",
+"url": "https://archive.org/details/428-npc-31461",
+"section": "0:13:42.44-0:13:47.56"
 },
 {
-"name": "s1809",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:06:01.40-0:06:31.35"
+"name": "s1817",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:00:20.10-0:00:25.90"
 },
 {
-"name": "s1810",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:08:27.53-0:08:56.55"
+"name": "s1818",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:01:25.69-0:01:32.31"
 },
 {
-"name": "s1811",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:12:31.65-0:12:55.11"
+"name": "s1819",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:05:59.73-0:06:06.26"
 },
 {
-"name": "s1812",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:13:37.59-0:13:56.41"
+"name": "s1820",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:08:25.65-0:08:32.35"
 },
 {
-"name": "s1813",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:16:43.60-0:16:50.54"
+"name": "s1821",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:14:25.65-0:14:32.34"
+},
+{
+"name": "s1822",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:15:02.43-0:15:07.57"
+},
+{
+"name": "s1823",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:16:37.69-0:16:44.31"
+},
+{
+"name": "s1824",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:18:39.64-0:18:46.35"
+},
+{
+"name": "s1825",
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm",
+"section": "0:00:09.60-0:00:34.86"
+},
+{
+"name": "s1826",
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm",
+"section": "0:03:41.54-0:04:03.21"
+},
+{
+"name": "s1827",
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm",
+"section": "0:05:01.59-0:05:20.18"
+},
+{
+"name": "s1828",
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm",
+"section": "0:06:51.61-0:07:08.45"
+},
+{
+"name": "s1829",
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm",
+"section": "0:08:19.52-0:08:26.48"
+},
+{
+"name": "s1830",
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm",
+"section": "0:09:09.41-0:09:16.21"
+},
+{
+"name": "s1831",
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm",
+"section": "0:09:45.55-0:10:00.89"
+},
+{
+"name": "s1832",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:00:14.97-0:00:19.03"
+},
+{
+"name": "s1833",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:05:07.09-0:05:10.92"
+},
+{
+"name": "s1834",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:06:02.54-0:06:09.70"
+},
+{
+"name": "s1835",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:10:05.56-0:10:12.44"
+},
+{
+"name": "s1836",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:10:51.77-0:10:58.23"
+},
+{
+"name": "s1837",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:13:01.28-0:13:08.72"
+},
+{
+"name": "s1838",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:14:37.74-0:14:44.25"
+},
+{
+"name": "s1839",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:15:31.64-0:15:38.36"
+},
+{
+"name": "s1840",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:16:51.67-0:16:58.34"
+},
+{
+"name": "s1841",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"section": "0:17:57.66-0:18:04.34"
+},
+{
+"name": "s1842",
+"url": "https://archive.org/details/111-adc-10246",
+"section": "0:02:57.62-0:03:04.39"
+},
+{
+"name": "s1843",
+"url": "https://archive.org/details/111-adc-10246",
+"section": "0:06:25.78-0:06:32.22"
+},
+{
+"name": "s1844",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:01:08.20-0:01:13.80"
+},
+{
+"name": "s1845",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:10:28.15-0:10:33.85"
+},
+{
+"name": "s1846",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:13:53.92-0:14:24.24"
+},
+{
+"name": "s1847",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:17:37.53-0:18:08.36"
+},
+{
+"name": "s1848",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:19:01.51-0:19:06.85"
+},
+{
+"name": "s1849",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:19:37.78-0:19:44.23"
+},
+{
+"name": "s1850",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:20:23.62-0:20:30.38"
+},
+{
+"name": "s1851",
+"url": "https://archive.org/details/NewsMaga00_9",
+"section": "0:00:39.07-0:00:44.14"
+},
+{
+"name": "s1852",
+"url": "https://archive.org/details/NewsMaga00_9",
+"section": "0:10:43.56-0:10:50.44"
+},
+{
+"name": "s1853",
+"url": "https://archive.org/details/NewsMaga00_9",
+"section": "0:14:30.12-0:14:36.98"
 }
 ]
 }
