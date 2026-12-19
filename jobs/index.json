@@ -1,34 +1,26 @@
 {
- "id": "cb_ix09",
+ "id": "cb_ix10",
  "step": 2.0,
  "items": [
   {
-   "name": "a_NewsMaga00_9",
-   "url": "https://archive.org/download/NewsMaga00_9/50517_512kb.mp4"
+   "name": "c_gibraltar",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Gibraltar_%281941%29.webm"
   },
   {
-   "name": "c_nasser",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv"
+   "name": "c_sfdive",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv"
   },
   {
-   "name": "c_suezafter",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv"
+   "name": "c_stalinfun",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm"
   },
   {
-   "name": "c_suez",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv"
+   "name": "c_crete",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Return_from_Crete_%281941%29.webm"
   },
   {
-   "name": "c_facecomm",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm"
-  },
-  {
-   "name": "c_objberlin",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv"
-  },
-  {
-   "name": "c_phantom",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv"
+   "name": "c_itv",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm"
   }
  ]
 }
