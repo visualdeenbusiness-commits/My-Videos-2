@@ -1,8 +1,0 @@
-OK a_NewsMaga00_9 1277 s 639 frames 113 cuts
-OK c_nasser 1162 s 581 frames 66 cuts
-OK c_suezafter 670 s 335 frames 66 cuts
-OK c_suez 675 s 338 frames 46 cuts
-OK c_facecomm 1522 s 761 frames 64 cuts
-OK c_objberlin 1193 s 596 frames 369 cuts
-OK c_phantom 1638 s 819 frames 208 cuts
-DONE
