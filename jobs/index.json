@@ -1,10 +1,1 @@
-{
- "id": "zz1_ix9",
- "step": 2.0,
- "items": [
-  {
-   "name": "gov_dod_dimoc_26973",
-   "url": "https://archive.org/download/gov.dod.dimoc.26973/gov.dod.dimoc.26973_512kb.mp4"
-  }
- ]
-}
+{"id": "pan_idx1", "step": 2.0, "items": [{"name": "nara_r1", "url": "https://archive.org/download/yt_Dnfz8e0ij7U/Dnfz8e0ij7U.mp4"}, {"name": "nara_r2", "url": "https://archive.org/download/yt_rA9kPfDM2gs/rA9kPfDM2gs.mp4"}, {"name": "loc1919", "url": "https://archive.org/download/loc-film-mp76000322-panama-canal-scenes-of-the-finished-canal/01903682.mp4"}]}
