@@ -1,0 +1,487 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s1989 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+ueue input is backward in time
+[aost#0:1/libvorbis @ 0x558db6c28a80] Non-monotonic DTS; previous: 323264, current: 322944; changing to 323264. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x558db6c28a80] Non-monotonic DTS; previous: 323264, current: 323072; changing to 323264. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x558db6c28a80] Non-monotonic DTS; previous: 323264, current: 323200; changing to 323264. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x558db6e8dbc0] video:195KiB audio:75KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.678873%
+frame=  235 fps=0.0 q=-0.0 Lsize=     280KiB time=00:00:07.84 bitrate= 292.4kbits/s speed=11.9x elapsed=0:00:00.65    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1990 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+ This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x560aa484ae00] Non-monotonic DTS; previous: 115648, current: 115456; changing to 115648. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x560aa4c70cc0] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x560aa4796180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=  190 fps=0.0 q=-0.0 size=     144KiB time=00:00:04.61 bitrate= 255.3kbits/s speed=9.24x elapsed=0:00:00.50    
+[out#0/ogg @ 0x560aa494d080] video:179KiB audio:64KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.948716%
+frame=  204 fps=0.0 q=-0.0 Lsize=     253KiB time=00:00:06.80 bitrate= 304.3kbits/s speed=12.5x elapsed=0:00:00.54    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1991 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+    : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : Soviet Naval Ships, ca. 1965 - ca. 1975
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.565967
+[ogg @ 0x559f9efbb180] Broken file, keyframe not correctly marked.
+frame=  144 fps=0.0 q=-0.0 size=     154KiB time=00:00:04.80 bitrate= 262.6kbits/s speed=9.61x elapsed=0:00:00.50    
+[out#0/ogg @ 0x559f9efc95c0] video:176KiB audio:85KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.775492%
+frame=  205 fps=0.0 q=-0.0 Lsize=     271KiB time=00:00:06.83 bitrate= 324.7kbits/s speed=9.83x elapsed=0:00:00.69    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1992 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+ream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : Soviet Naval Ships, ca. 1965 - ca. 1975
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.565967
+[ogg @ 0x55c182437180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=  169 fps=0.0 q=-0.0 size=     186KiB time=00:00:05.67 bitrate= 269.2kbits/s speed=11.3x elapsed=0:00:00.50    
+[out#0/ogg @ 0x55c182462600] video:182KiB audio:89KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.673415%
+frame=  215 fps=0.0 q=-0.0 Lsize=     281KiB time=00:00:07.17 bitrate= 321.1kbits/s speed=11.4x elapsed=0:00:00.62    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1993 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+    : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : Soviet Naval Ships, ca. 1965 - ca. 1975
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.565967
+[ogg @ 0x5650e3655180] Broken file, keyframe not correctly marked.
+frame=  146 fps=0.0 q=-0.0 size=     154KiB time=00:00:04.87 bitrate= 259.8kbits/s speed=9.74x elapsed=0:00:00.50    
+[out#0/ogg @ 0x5650e3af3a40] video:171KiB audio:82KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.873107%
+frame=  200 fps=0.0 q=-0.0 Lsize=     262KiB time=00:00:06.67 bitrate= 322.1kbits/s speed=10.3x elapsed=0:00:00.64    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1994 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+    : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : Soviet Naval Ships, ca. 1965 - ca. 1975
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.565967
+[ogg @ 0x562e6c231180] Broken file, keyframe not correctly marked.
+frame=  180 fps=0.0 q=-0.0 size=     187KiB time=00:00:06.00 bitrate= 255.6kbits/s speed=  12x elapsed=0:00:00.50    
+[out#0/ogg @ 0x562e6c26fe40] video:174KiB audio:83KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.817337%
+frame=  203 fps=0.0 q=-0.0 Lsize=     267KiB time=00:00:06.77 bitrate= 322.6kbits/s speed=12.2x elapsed=0:00:00.55    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1995 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+    : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : Soviet Naval Ships, ca. 1965 - ca. 1975
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.565967
+[ogg @ 0x563f283fe180] Broken file, keyframe not correctly marked.
+frame=  178 fps=0.0 q=-0.0 size=     186KiB time=00:00:05.93 bitrate= 256.7kbits/s speed=11.9x elapsed=0:00:00.50    
+[out#0/ogg @ 0x563f284ca800] video:172KiB audio:83KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.833774%
+frame=  203 fps=0.0 q=-0.0 Lsize=     265KiB time=00:00:06.77 bitrate= 320.8kbits/s speed=  12x elapsed=0:00:00.56    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1996 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+    : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : Soviet Naval Ships, ca. 1965 - ca. 1975
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.565967
+[ogg @ 0x55597a56a180] Broken file, keyframe not correctly marked.
+frame=  178 fps=0.0 q=-0.0 size=     189KiB time=00:00:05.93 bitrate= 260.7kbits/s speed=11.9x elapsed=0:00:00.50    
+[out#0/ogg @ 0x55597a571ec0] video:177KiB audio:86KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.759879%
+frame=  207 fps=0.0 q=-0.0 Lsize=     273KiB time=00:00:06.90 bitrate= 323.6kbits/s speed=  12x elapsed=0:00:00.57    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1997 https://archive.org/details/un-un-v29-r11-s1-3ac-4-5
+DOWNLOAD  exit 0
+3%  L0:44.7% L1:52.1% BI: 3.3%
+[libx264 @ 0x55d701112cc0] 8x8 transform intra:80.6% inter:90.7%
+[libx264 @ 0x55d701112cc0] coded y,uvDC,uvAC intra: 51.3% 0.0% 0.0% inter: 16.1% 0.0% 0.0%
+[libx264 @ 0x55d701112cc0] i16 v,h,dc,p: 53% 13%  9% 25%
+[libx264 @ 0x55d701112cc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 15% 23%  5%  4%  5%  5%  6%  5%
+[libx264 @ 0x55d701112cc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 34% 19%  9%  5%  8%  8%  8%  6%  4%
+[libx264 @ 0x55d701112cc0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55d701112cc0] Weighted P-Frames: Y:22.7% UV:0.0%
+[libx264 @ 0x55d701112cc0] ref P L0: 50.7% 18.2% 20.3%  9.4%  1.5%
+[libx264 @ 0x55d701112cc0] ref B L0: 81.2% 15.9%  2.9%
+[libx264 @ 0x55d701112cc0] ref B L1: 91.4%  8.6%
+[libx264 @ 0x55d701112cc0] kb/s:2964.70
+[aac @ 0x55d7011145c0] Qavg: 761.537
+
+FILES ['video.mp4']
+=== ITEM s1998 https://archive.org/details/un-un-v29-r11-s1-3ac-4-5
+DOWNLOAD  exit 0
+7%  L0:44.5% L1:46.8% BI: 8.8%
+[libx264 @ 0x55a431702380] 8x8 transform intra:86.4% inter:87.3%
+[libx264 @ 0x55a431702380] coded y,uvDC,uvAC intra: 68.1% 0.0% 0.0% inter: 14.7% 0.0% 0.0%
+[libx264 @ 0x55a431702380] i16 v,h,dc,p: 36% 22%  9% 32%
+[libx264 @ 0x55a431702380] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 17% 19%  5%  6%  7%  8%  7%  7%
+[libx264 @ 0x55a431702380] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 20%  9%  5%  9%  9%  9%  7%  5%
+[libx264 @ 0x55a431702380] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55a431702380] Weighted P-Frames: Y:25.7% UV:0.0%
+[libx264 @ 0x55a431702380] ref P L0: 59.2% 23.8% 13.3%  3.3%  0.4%
+[libx264 @ 0x55a431702380] ref B L0: 83.9% 15.3%  0.8%
+[libx264 @ 0x55a431702380] ref B L1: 99.0%  1.0%
+[libx264 @ 0x55a431702380] kb/s:4231.08
+[aac @ 0x55a431615bc0] Qavg: 720.299
+
+FILES ['video.mp4']
+=== ITEM s1999 https://archive.org/details/un-un-v29-r11-s1-3ac-4-5
+DOWNLOAD  exit 0
+.9%  L0:47.9% L1:48.9% BI: 3.1%
+[libx264 @ 0x563d57881cc0] 8x8 transform intra:81.1% inter:89.4%
+[libx264 @ 0x563d57881cc0] coded y,uvDC,uvAC intra: 50.9% 0.0% 0.0% inter: 17.1% 0.0% 0.0%
+[libx264 @ 0x563d57881cc0] i16 v,h,dc,p: 16% 28%  9% 47%
+[libx264 @ 0x563d57881cc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 23% 25%  4%  6%  4%  8%  3%  6%
+[libx264 @ 0x563d57881cc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 27% 10%  4%  9%  6%  9%  4%  4%
+[libx264 @ 0x563d57881cc0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x563d57881cc0] Weighted P-Frames: Y:9.7% UV:0.0%
+[libx264 @ 0x563d57881cc0] ref P L0: 61.2% 17.9% 14.6%  6.2%  0.2%
+[libx264 @ 0x563d57881cc0] ref B L0: 84.0% 13.1%  2.9%
+[libx264 @ 0x563d57881cc0] ref B L1: 96.6%  3.4%
+[libx264 @ 0x563d57881cc0] kb/s:3544.62
+[aac @ 0x563d578835c0] Qavg: 556.884
+
+FILES ['video.mp4']
+=== ITEM s2000 https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division...urope_%281951%29.ogv
+[generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Downloading webpage
+ERROR: [generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2001 https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division...urope_%281951%29.ogv
+[generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Downloading webpage
+ERROR: [generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2002 https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division...urope_%281951%29.ogv
+[generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Downloading webpage
+ERROR: [generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2003 https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division...urope_%281951%29.ogv
+[generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Downloading webpage
+ERROR: [generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2004 https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division...urope_%281951%29.ogv
+[generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Downloading webpage
+ERROR: [generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2005 https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division...urope_%281951%29.ogv
+[generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Downloading webpage
+ERROR: [generic] Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_(1951): Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2006 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2007 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2008 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2009 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2010 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2011 https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm
+[generic] Manhoff_film_of_Stalin's_funeral_procession: Downloading webpage
+ERROR: [generic] Manhoff_film_of_Stalin's_funeral_procession: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2012 https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm
+[generic] Manhoff_film_of_Stalin's_funeral_procession: Downloading webpage
+ERROR: [generic] Manhoff_film_of_Stalin's_funeral_procession: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2013 https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm
+[generic] Manhoff_film_of_Stalin's_funeral_procession: Downloading webpage
+ERROR: [generic] Manhoff_film_of_Stalin's_funeral_procession: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2014 https://archive.org/details/ThisIsYo1951
+DOWNLOAD  exit 0
+.0%  L0:58.4% L1:34.5% BI: 7.0%
+[libx264 @ 0x5632b97dd240] 8x8 transform intra:51.2% inter:36.9%
+[libx264 @ 0x5632b97dd240] coded y,uvDC,uvAC intra: 84.7% 1.8% 0.0% inter: 23.3% 0.3% 0.0%
+[libx264 @ 0x5632b97dd240] i16 v,h,dc,p: 20% 39% 19% 22%
+[libx264 @ 0x5632b97dd240] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 18% 11%  6%  6%  8%  6% 12% 10%
+[libx264 @ 0x5632b97dd240] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 16% 12%  8%  7%  8%  6% 10%  8%
+[libx264 @ 0x5632b97dd240] i8c dc,h,v,p: 97%  1%  1%  0%
+[libx264 @ 0x5632b97dd240] Weighted P-Frames: Y:15.4% UV:1.5%
+[libx264 @ 0x5632b97dd240] ref P L0: 71.3% 13.9% 11.6%  2.9%  0.4%
+[libx264 @ 0x5632b97dd240] ref B L0: 97.5%  2.1%  0.4%
+[libx264 @ 0x5632b97dd240] ref B L1: 98.6%  1.4%
+[libx264 @ 0x5632b97dd240] kb/s:1716.38
+[aac @ 0x5632b98ce2c0] Qavg: 364.985
+
+FILES ['video.mp4']
+=== ITEM s2015 https://archive.org/details/ThisIsYo1951
+DOWNLOAD  exit 0
+40.3%  L0:47.5% L1:48.2% BI: 4.3%
+[libx264 @ 0x55b934f82240] 8x8 transform intra:49.9% inter:59.3%
+[libx264 @ 0x55b934f82240] coded y,uvDC,uvAC intra: 79.3% 7.5% 0.0% inter: 17.2% 0.6% 0.0%
+[libx264 @ 0x55b934f82240] i16 v,h,dc,p:  9% 60%  3% 29%
+[libx264 @ 0x55b934f82240] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11% 35% 11%  4%  6%  5% 11%  4% 12%
+[libx264 @ 0x55b934f82240] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 30% 12%  5%  9%  6% 11%  5%  9%
+[libx264 @ 0x55b934f82240] i8c dc,h,v,p: 92%  5%  3%  0%
+[libx264 @ 0x55b934f82240] Weighted P-Frames: Y:7.8% UV:0.0%
+[libx264 @ 0x55b934f82240] ref P L0: 73.5% 19.1%  6.0%  1.3%  0.1%
+[libx264 @ 0x55b934f82240] ref B L0: 97.6%  2.3%  0.1%
+[libx264 @ 0x55b934f82240] ref B L1: 98.7%  1.3%
+[libx264 @ 0x55b934f82240] kb/s:909.71
+[aac @ 0x55b9350732c0] Qavg: 374.133
+
+FILES ['video.mp4']
+=== ITEM s2016 https://archive.org/details/ThisIsYo1951
+DOWNLOAD  exit 0
+0.0%  L0:57.9% L1:35.1% BI: 7.0%
+[libx264 @ 0x564c54181240] 8x8 transform intra:59.6% inter:44.4%
+[libx264 @ 0x564c54181240] coded y,uvDC,uvAC intra: 71.3% 6.8% 0.1% inter: 21.5% 0.9% 0.0%
+[libx264 @ 0x564c54181240] i16 v,h,dc,p: 17% 29% 13% 40%
+[libx264 @ 0x564c54181240] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 22% 17%  6%  6%  7%  7%  8%  9%
+[libx264 @ 0x564c54181240] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 19% 16%  6%  8%  7%  8%  8%  7%
+[libx264 @ 0x564c54181240] i8c dc,h,v,p: 91%  5%  4%  0%
+[libx264 @ 0x564c54181240] Weighted P-Frames: Y:6.4% UV:0.0%
+[libx264 @ 0x564c54181240] ref P L0: 76.3% 11.6%  9.3%  2.5%  0.3%
+[libx264 @ 0x564c54181240] ref B L0: 97.3%  2.3%  0.4%
+[libx264 @ 0x564c54181240] ref B L1: 99.0%  1.0%
+[libx264 @ 0x564c54181240] kb/s:1413.07
+[aac @ 0x564c542722c0] Qavg: 355.184
+
+FILES ['video.mp4']
+=== ITEM s2017 https://archive.org/details/111-adc-6013
+DOWNLOAD  exit 0
+0.0%  L0:43.4% L1:53.1% BI: 3.5%
+[libx264 @ 0x559b144c28c0] 8x8 transform intra:57.1% inter:72.8%
+[libx264 @ 0x559b144c28c0] coded y,uvDC,uvAC intra: 44.1% 0.0% 0.0% inter: 6.7% 0.0% 0.0%
+[libx264 @ 0x559b144c28c0] i16 v,h,dc,p: 39% 31% 14% 16%
+[libx264 @ 0x559b144c28c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 20% 27%  2%  2%  5%  3%  5%  3%
+[libx264 @ 0x559b144c28c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 38% 14% 13%  5%  5%  9%  4%  8%  4%
+[libx264 @ 0x559b144c28c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x559b144c28c0] Weighted P-Frames: Y:21.4% UV:0.0%
+[libx264 @ 0x559b144c28c0] ref P L0: 56.6% 19.5% 15.7%  7.0%  1.2%
+[libx264 @ 0x559b144c28c0] ref B L0: 87.6% 10.4%  2.0%
+[libx264 @ 0x559b144c28c0] ref B L1: 95.2%  4.8%
+[libx264 @ 0x559b144c28c0] kb/s:804.02
+[aac @ 0x559b14759800] Qavg: 259.084
+
+FILES ['video.mp4']
+=== ITEM s2018 https://archive.org/details/111-adc-6013
+DOWNLOAD  exit 0
+8.2%  L0:39.6% L1:57.1% BI: 3.3%
+[libx264 @ 0x55c0491188c0] 8x8 transform intra:65.1% inter:72.2%
+[libx264 @ 0x55c0491188c0] coded y,uvDC,uvAC intra: 51.3% 0.0% 0.0% inter: 8.1% 0.0% 0.0%
+[libx264 @ 0x55c0491188c0] i16 v,h,dc,p: 20% 37% 18% 24%
+[libx264 @ 0x55c0491188c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 25% 27%  3%  5%  5%  9%  3%  5%
+[libx264 @ 0x55c0491188c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 25% 13%  4%  8%  7% 10%  4%  5%
+[libx264 @ 0x55c0491188c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55c0491188c0] Weighted P-Frames: Y:16.4% UV:0.0%
+[libx264 @ 0x55c0491188c0] ref P L0: 61.9% 19.9% 13.4%  4.3%  0.5%
+[libx264 @ 0x55c0491188c0] ref B L0: 92.6%  6.4%  1.0%
+[libx264 @ 0x55c0491188c0] ref B L1: 96.5%  3.5%
+[libx264 @ 0x55c0491188c0] kb/s:951.94
+[aac @ 0x55c0493af800] Qavg: 196.747
+
+FILES ['video.mp4']
+=== ITEM s2019 https://archive.org/details/612Magic1958
+DOWNLOAD  exit 0
+.6%  L0:53.1% L1:44.2% BI: 2.7%
+[libx264 @ 0x55bdc2618c40] 8x8 transform intra:61.6% inter:69.7%
+[libx264 @ 0x55bdc2618c40] coded y,uvDC,uvAC intra: 59.4% 62.4% 4.4% inter: 15.0% 18.8% 0.0%
+[libx264 @ 0x55bdc2618c40] i16 v,h,dc,p: 26% 30%  9% 35%
+[libx264 @ 0x55bdc2618c40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 21% 18%  5%  6%  6%  7%  7%  7%
+[libx264 @ 0x55bdc2618c40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 22% 16%  6%  8%  7%  9%  6%  6%
+[libx264 @ 0x55bdc2618c40] i8c dc,h,v,p: 58% 18% 18%  6%
+[libx264 @ 0x55bdc2618c40] Weighted P-Frames: Y:2.3% UV:1.6%
+[libx264 @ 0x55bdc2618c40] ref P L0: 77.0% 14.1%  6.7%  2.1%  0.1%
+[libx264 @ 0x55bdc2618c40] ref B L0: 94.6%  4.7%  0.7%
+[libx264 @ 0x55bdc2618c40] ref B L1: 98.6%  1.4%
+[libx264 @ 0x55bdc2618c40] kb/s:917.45
+[aac @ 0x55bdc2a73100] Qavg: 353.994
+
+FILES ['video.mp4']
+=== ITEM s2020 https://archive.org/details/612Magic1958
+DOWNLOAD  exit 0
+8%  L0:47.6% L1:50.0% BI: 2.5%
+[libx264 @ 0x557c10383c40] 8x8 transform intra:62.8% inter:65.9%
+[libx264 @ 0x557c10383c40] coded y,uvDC,uvAC intra: 65.2% 69.6% 9.0% inter: 10.8% 17.2% 0.0%
+[libx264 @ 0x557c10383c40] i16 v,h,dc,p: 15% 20% 14% 51%
+[libx264 @ 0x557c10383c40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 20% 19%  6%  6%  6%  7%  7%  9%
+[libx264 @ 0x557c10383c40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 17% 13%  6% 12% 10% 10%  7%  7%
+[libx264 @ 0x557c10383c40] i8c dc,h,v,p: 55% 23% 17%  5%
+[libx264 @ 0x557c10383c40] Weighted P-Frames: Y:16.7% UV:5.0%
+[libx264 @ 0x557c10383c40] ref P L0: 64.5% 11.8% 17.6%  5.1%  1.1%
+[libx264 @ 0x557c10383c40] ref B L0: 93.4%  5.8%  0.8%
+[libx264 @ 0x557c10383c40] ref B L1: 96.8%  3.2%
+[libx264 @ 0x557c10383c40] kb/s:606.01
+[aac @ 0x557c107de100] Qavg: 371.963
+
+FILES ['video.mp4']
+=== ITEM s2021 https://archive.org/details/Sciencei1956_9
+DOWNLOAD  exit 0
+2.1%  L0:52.3% L1:44.4% BI: 3.3%
+[libx264 @ 0x555ea6b54dc0] 8x8 transform intra:57.2% inter:69.5%
+[libx264 @ 0x555ea6b54dc0] coded y,uvDC,uvAC intra: 54.2% 13.4% 0.1% inter: 13.2% 3.3% 0.0%
+[libx264 @ 0x555ea6b54dc0] i16 v,h,dc,p: 23% 31% 11% 35%
+[libx264 @ 0x555ea6b54dc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 22% 18%  6%  7%  7%  8%  7%  8%
+[libx264 @ 0x555ea6b54dc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 23% 13%  6%  9%  8% 10%  6%  6%
+[libx264 @ 0x555ea6b54dc0] i8c dc,h,v,p: 87%  7%  6%  0%
+[libx264 @ 0x555ea6b54dc0] Weighted P-Frames: Y:7.6% UV:0.0%
+[libx264 @ 0x555ea6b54dc0] ref P L0: 71.7% 11.7% 12.2%  3.9%  0.6%
+[libx264 @ 0x555ea6b54dc0] ref B L0: 93.1%  5.7%  1.2%
+[libx264 @ 0x555ea6b54dc0] ref B L1: 97.0%  3.0%
+[libx264 @ 0x555ea6b54dc0] kb/s:840.00
+[aac @ 0x555ea6ee5c80] Qavg: 350.549
+
+FILES ['video.mp4']
+=== ITEM s2022 https://archive.org/details/Sciencei1956_9
+DOWNLOAD  exit 0
+.7%  L0:51.9% L1:43.7% BI: 4.4%
+[libx264 @ 0x56041b4f6dc0] 8x8 transform intra:62.7% inter:70.8%
+[libx264 @ 0x56041b4f6dc0] coded y,uvDC,uvAC intra: 59.6% 15.9% 0.0% inter: 17.1% 3.8% 0.0%
+[libx264 @ 0x56041b4f6dc0] i16 v,h,dc,p: 12% 13%  6% 70%
+[libx264 @ 0x56041b4f6dc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 16% 18%  6%  8%  9%  7%  8%  8%
+[libx264 @ 0x56041b4f6dc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 14% 13%  7% 10% 10%  8%  8%  5%
+[libx264 @ 0x56041b4f6dc0] i8c dc,h,v,p: 84%  8%  8%  0%
+[libx264 @ 0x56041b4f6dc0] Weighted P-Frames: Y:13.0% UV:1.1%
+[libx264 @ 0x56041b4f6dc0] ref P L0: 70.9% 11.4% 12.9%  4.1%  0.7%
+[libx264 @ 0x56041b4f6dc0] ref B L0: 93.5%  5.5%  0.9%
+[libx264 @ 0x56041b4f6dc0] ref B L1: 97.6%  2.4%
+[libx264 @ 0x56041b4f6dc0] kb/s:835.51
+[aac @ 0x56041b887c80] Qavg: 374.472
+
+FILES ['video.mp4']
+=== ITEM s2023 https://archive.org/details/Sciencei1956_9
+DOWNLOAD  exit 0
+8.2%  L0:51.9% L1:43.5% BI: 4.6%
+[libx264 @ 0x560ae8703dc0] 8x8 transform intra:62.1% inter:67.9%
+[libx264 @ 0x560ae8703dc0] coded y,uvDC,uvAC intra: 69.9% 6.5% 0.0% inter: 17.4% 1.6% 0.0%
+[libx264 @ 0x560ae8703dc0] i16 v,h,dc,p: 20% 11%  3% 66%
+[libx264 @ 0x560ae8703dc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 13% 13%  5%  9% 11% 10%  9%  7%
+[libx264 @ 0x560ae8703dc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 12% 12%  6% 11% 12%  9%  8%  5%
+[libx264 @ 0x560ae8703dc0] i8c dc,h,v,p: 92%  4%  4%  0%
+[libx264 @ 0x560ae8703dc0] Weighted P-Frames: Y:10.0% UV:0.0%
+[libx264 @ 0x560ae8703dc0] ref P L0: 72.4% 13.4% 10.2%  3.1%  0.8%
+[libx264 @ 0x560ae8703dc0] ref B L0: 95.4%  3.9%  0.6%
+[libx264 @ 0x560ae8703dc0] ref B L1: 98.0%  2.0%
+[libx264 @ 0x560ae8703dc0] kb/s:932.10
+[aac @ 0x560ae8a94c80] Qavg: 366.171
+
+FILES ['video.mp4']
+=== ITEM s2024 https://archive.org/details/Sciencei1956_9
+DOWNLOAD  exit 0
+39.0%  L0:51.7% L1:45.0% BI: 3.2%
+[libx264 @ 0x5569be627dc0] 8x8 transform intra:56.7% inter:75.6%
+[libx264 @ 0x5569be627dc0] coded y,uvDC,uvAC intra: 58.3% 6.4% 0.0% inter: 17.0% 1.2% 0.0%
+[libx264 @ 0x5569be627dc0] i16 v,h,dc,p: 14% 44%  2% 40%
+[libx264 @ 0x5569be627dc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 26% 14%  4%  7%  6% 10%  6%  7%
+[libx264 @ 0x5569be627dc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 26% 10%  4%  9%  5% 15%  5%  4%
+[libx264 @ 0x5569be627dc0] i8c dc,h,v,p: 92%  5%  3%  0%
+[libx264 @ 0x5569be627dc0] Weighted P-Frames: Y:4.2% UV:0.0%
+[libx264 @ 0x5569be627dc0] ref P L0: 78.1% 11.6%  8.0%  2.2%  0.2%
+[libx264 @ 0x5569be627dc0] ref B L0: 95.1%  4.2%  0.8%
+[libx264 @ 0x5569be627dc0] ref B L1: 98.2%  1.8%
+[libx264 @ 0x5569be627dc0] kb/s:785.36
+[aac @ 0x5569be9b8c80] Qavg: 588.120
+
+FILES ['video.mp4']
+=== ITEM s2025 https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv
+[generic] US_Army-The_Big_Picture-Phantom_Fighters-circa_1959: Downloading webpage
+ERROR: [generic] US_Army-The_Big_Picture-Phantom_Fighters-circa_1959: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2026 https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv
+[generic] US_Army-The_Big_Picture-Phantom_Fighters-circa_1959: Downloading webpage
+ERROR: [generic] US_Army-The_Big_Picture-Phantom_Fighters-circa_1959: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2027 https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv
+[generic] US_Army-The_Big_Picture-Phantom_Fighters-circa_1959: Downloading webpage
+ERROR: [generic] US_Army-The_Big_Picture-Phantom_Fighters-circa_1959: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s2028 https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv
+[generic] US_Army-The_Big_Picture-Phantom_Fighters-circa_1959: Downloading webpage
+ERROR: [generic] US_Army-The_Big_Picture-Phantom_Fighters-circa_1959: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
