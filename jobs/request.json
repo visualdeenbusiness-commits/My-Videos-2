@@ -1,206 +1,36 @@
 {
-"id": "cb_ft0299",
+"id": "cb_ft0339",
 "exact": true,
 "items": [
 {
-"name": "s0299",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:02:25.60-0:02:32.40"
-},
-{
-"name": "s0300",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:03:21.61-0:03:42.05"
-},
-{
-"name": "s0301",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:05:33.60-0:05:40.40"
-},
-{
-"name": "s0302",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:06:00.53-0:06:20.38"
-},
-{
-"name": "s0303",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:06:51.07-0:06:54.93"
-},
-{
-"name": "s0304",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:07:19.27-0:07:26.05"
-},
-{
-"name": "s0305",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:08:53.80-0:08:58.40"
-},
-{
-"name": "s0306",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:10:41.04-0:11:16.27"
-},
-{
-"name": "s0307",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:12:39.59-0:12:45.63"
-},
-{
-"name": "s0308",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:14:38.45-0:14:44.05"
-},
-{
-"name": "s0309",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:17:47.90-0:18:25.44"
-},
-{
-"name": "s0310",
-"url": "https://archive.org/details/111-adc-4400",
-"section": "0:03:46.58-0:03:53.38"
-},
-{
-"name": "s0311",
-"url": "https://archive.org/details/111-adc-4400",
-"section": "0:05:14.10-0:05:32.78"
-},
-{
-"name": "s0312",
-"url": "https://archive.org/details/428-npc-1049",
-"section": "0:01:12.28-0:01:36.40"
-},
-{
-"name": "s0313",
-"url": "https://archive.org/details/428-npc-1049",
-"section": "0:06:30.28-0:06:34.75"
-},
-{
-"name": "s0314",
-"url": "https://archive.org/details/428-npc-1049",
-"section": "0:08:03.60-0:09:11.02"
-},
-{
-"name": "s0315",
-"url": "https://archive.org/details/428-npc-1049",
-"section": "0:09:39.60-0:09:46.40"
-},
-{
-"name": "s0316",
-"url": "https://archive.org/details/111-adc-6013",
-"section": "0:01:40.45-0:01:47.25"
-},
-{
-"name": "s0317",
-"url": "https://archive.org/details/111-adc-6013",
-"section": "0:02:35.55-0:02:42.46"
-},
-{
-"name": "s0318",
-"url": "https://archive.org/details/111-adc-6013",
-"section": "0:03:23.68-0:03:30.32"
-},
-{
-"name": "s0319",
-"url": "https://archive.org/details/111-adc-6013",
-"section": "0:04:43.75-0:04:50.71"
-},
-{
-"name": "s0320",
-"url": "https://archive.org/details/111-adc-6013",
-"section": "0:05:29.55-0:05:36.31"
-},
-{
-"name": "s0321",
-"url": "https://archive.org/details/111-adc-1765",
-"section": "0:01:15.58-0:01:22.42"
-},
-{
-"name": "s0322",
-"url": "https://archive.org/details/111-adc-1765",
-"section": "0:04:16.28-0:04:23.08"
-},
-{
-"name": "s0323",
-"url": "https://archive.org/details/111-adc-1765",
-"section": "0:06:05.60-0:06:22.40"
-},
-{
-"name": "s0324",
-"url": "https://archive.org/details/428-npc-3250",
-"section": "0:01:51.63-0:01:58.37"
-},
-{
-"name": "s0325",
-"url": "https://archive.org/details/428-npc-3250",
-"section": "0:07:19.60-0:07:26.40"
-},
-{
-"name": "s0326",
-"url": "https://archive.org/details/428-npc-3250",
-"section": "0:08:37.35-0:09:02.40"
-},
-{
-"name": "s0327",
-"url": "https://archive.org/details/428-npc-5078",
-"section": "0:00:45.60-0:01:08.21"
-},
-{
-"name": "s0328",
-"url": "https://archive.org/details/428-npc-5078",
-"section": "0:03:23.62-0:03:46.40"
-},
-{
-"name": "s0329",
-"url": "https://archive.org/details/428-npc-3243",
-"section": "0:01:51.53-0:01:58.47"
-},
-{
-"name": "s0330",
-"url": "https://archive.org/details/428-npc-3243",
-"section": "0:03:15.60-0:03:46.55"
-},
-{
-"name": "s0331",
-"url": "https://archive.org/details/428-npc-3243",
-"section": "0:05:35.60-0:05:42.40"
-},
-{
-"name": "s0332",
-"url": "https://archive.org/details/428-npc-3243",
-"section": "0:09:57.60-0:10:14.40"
-},
-{
-"name": "s0333",
-"url": "https://archive.org/details/428-npc-1832",
-"section": "0:05:55.60-0:06:02.40"
-},
-{
-"name": "s0334",
-"url": "https://archive.org/details/428-npc-1832",
-"section": "0:06:37.51-0:06:44.48"
-},
-{
-"name": "s0335",
-"url": "https://archive.org/details/428-npc-1832",
-"section": "0:08:45.60-0:09:04.40"
-},
-{
-"name": "s0336",
-"url": "https://archive.org/details/428-npc-1832",
-"section": "0:10:29.60-0:10:36.40"
-},
-{
-"name": "s0337",
+"name": "s0339",
 "url": "https://archive.org/details/428-npc-3506",
-"section": "0:00:47.60-0:01:20.40"
+"section": "0:03:09.60-0:03:31.43"
 },
 {
-"name": "s0338",
+"name": "s0340",
 "url": "https://archive.org/details/428-npc-3506",
-"section": "0:01:48.00-0:01:54.80"
+"section": "0:04:23.76-0:04:29.72"
+},
+{
+"name": "s0341",
+"url": "https://archive.org/details/428-npc-1260",
+"section": "0:05:47.00-0:05:53.80"
+},
+{
+"name": "s0342",
+"url": "https://archive.org/details/428-npc-1260",
+"section": "0:07:33.68-0:07:40.48"
+},
+{
+"name": "s0343",
+"url": "https://archive.org/details/SpiderEngine",
+"section": "0:08:29.14-0:08:35.94"
+},
+{
+"name": "s0344",
+"url": "https://archive.org/details/un-un-v30-r27",
+"section": "0:04:27.32-0:04:32.60"
 }
 ]
 }
