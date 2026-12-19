@@ -1,0 +1,21 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM c_objberlin https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv
+DOWNLOAD  exit 0
+53.0% of   98.15MiB at   26.24MiB/s ETA 00:01
+[download]  57.1% of   98.15MiB at   26.41MiB/s ETA 00:01
+[download]  61.1% of   98.15MiB at   26.58MiB/s ETA 00:01
+[download]  65.2% of   98.15MiB at   26.73MiB/s ETA 00:01
+[download]  69.3% of   98.15MiB at   26.86MiB/s ETA 00:01
+[download]  73.4% of   98.15MiB at   26.97MiB/s ETA 00:00
+[download]  77.4% of   98.15MiB at   27.09MiB/s ETA 00:00
+[download]  81.5% of   98.15MiB at   27.17MiB/s ETA 00:00
+[download]  85.6% of   98.15MiB at   27.26MiB/s ETA 00:00
+[download]  89.7% of   98.15MiB at   27.34MiB/s ETA 00:00
+[download]  93.7% of   98.15MiB at   27.42MiB/s ETA 00:00
+[download]  97.8% of   98.15MiB at   27.49MiB/s ETA 00:00
+[download] 100.0% of   98.15MiB at   27.52MiB/s ETA 00:00
+[download] 100% of   98.15MiB in 00:00:04 at 23.09MiB/s  
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
