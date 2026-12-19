@@ -1,0 +1,21 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM c_nasser https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 0
+50.3% of   95.34MiB at   27.45MiB/s ETA 00:01
+[download]  54.5% of   95.34MiB at   27.56MiB/s ETA 00:01
+[download]  58.7% of   95.34MiB at   27.68MiB/s ETA 00:01
+[download]  62.9% of   95.34MiB at   27.77MiB/s ETA 00:01
+[download]  67.1% of   95.34MiB at   27.86MiB/s ETA 00:01
+[download]  71.3% of   95.34MiB at   27.92MiB/s ETA 00:00
+[download]  75.5% of   95.34MiB at   27.98MiB/s ETA 00:00
+[download]  79.7% of   95.34MiB at   28.05MiB/s ETA 00:00
+[download]  83.9% of   95.34MiB at   28.10MiB/s ETA 00:00
+[download]  88.1% of   95.34MiB at   28.15MiB/s ETA 00:00
+[download]  92.3% of   95.34MiB at   28.19MiB/s ETA 00:00
+[download]  96.5% of   95.34MiB at   28.23MiB/s ETA 00:00
+[download] 100.0% of   95.34MiB at   28.25MiB/s ETA 00:00
+[download] 100% of   95.34MiB in 00:00:03 at 26.89MiB/s  
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
