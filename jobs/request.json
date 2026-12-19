@@ -1,206 +1,206 @@
 {
-"id": "cb_ft0851",
+"id": "cb_ft0949",
 "exact": true,
 "items": [
 {
-"name": "s0851",
+"name": "s0949",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:08:13.22-0:08:20.77"
+},
+{
+"name": "s0950",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:35:39.60-0:35:46.40"
+},
+{
+"name": "s0951",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:42:07.60-0:42:14.40"
+},
+{
+"name": "s0952",
+"url": "https://archive.org/details/428-npc-3243",
+"section": "0:02:39.60-0:03:06.40"
+},
+{
+"name": "s0953",
+"url": "https://archive.org/details/428-npc-3243",
+"section": "0:03:39.60-0:03:46.40"
+},
+{
+"name": "s0954",
+"url": "https://archive.org/details/428-npc-5078",
+"section": "0:02:55.60-0:03:02.40"
+},
+{
+"name": "s0955",
+"url": "https://archive.org/details/111-adc-4400",
+"section": "0:06:27.60-0:06:34.40"
+},
+{
+"name": "s0956",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:04:18.69-0:04:23.79"
+},
+{
+"name": "s0957",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:08:19.60-0:08:26.40"
+},
+{
+"name": "s0958",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:20:26.93-0:20:31.60"
+},
+{
+"name": "s0959",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:21:23.16-0:21:29.96"
+},
+{
+"name": "s0960",
+"url": "https://archive.org/details/gov.dod.dimoc.23574",
+"section": "0:27:03.60-0:27:28.40"
+},
+{
+"name": "s0961",
+"url": "https://archive.org/details/111-adc-6013",
+"section": "0:03:20.18-0:03:25.81"
+},
+{
+"name": "s0962",
+"url": "https://archive.org/details/428-npc-3568",
+"section": "0:02:35.60-0:02:42.40"
+},
+{
+"name": "s0963",
+"url": "https://archive.org/details/428-npc-3568",
+"section": "0:03:52.52-0:03:59.32"
+},
+{
+"name": "s0964",
+"url": "https://archive.org/details/428-npc-3568",
+"section": "0:07:44.33-0:07:49.53"
+},
+{
+"name": "s0965",
+"url": "https://archive.org/details/428-npc-3568",
+"section": "0:10:29.60-0:10:36.40"
+},
+{
+"name": "s0966",
+"url": "https://archive.org/details/gov.archives.arc.38198",
+"section": "0:03:37.60-0:03:44.40"
+},
+{
+"name": "s0967",
+"url": "https://archive.org/details/gov.archives.arc.38198",
+"section": "0:16:10.34-0:16:16.01"
+},
+{
+"name": "s0968",
+"url": "https://archive.org/details/gov.archives.arc.38198",
+"section": "0:17:51.60-0:17:58.40"
+},
+{
+"name": "s0969",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv",
+"section": "0:02:45.50-0:02:50.90"
+},
+{
+"name": "s0970",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv",
+"section": "0:03:48.90-0:03:55.70"
+},
+{
+"name": "s0971",
+"url": "https://archive.org/details/428-npc-3506",
+"section": "0:00:21.78-0:00:28.58"
+},
+{
+"name": "s0972",
+"url": "https://archive.org/details/428-npc-3506",
+"section": "0:01:00.49-0:01:05.50"
+},
+{
+"name": "s0973",
+"url": "https://archive.org/details/428-npc-3506",
+"section": "0:03:01.28-0:03:07.63"
+},
+{
+"name": "s0974",
+"url": "https://archive.org/details/428-npc-483",
+"section": "0:06:03.60-0:06:22.40"
+},
+{
+"name": "s0975",
+"url": "https://archive.org/details/Sciencei1956_9",
+"section": "0:00:13.60-0:00:20.40"
+},
+{
+"name": "s0976",
+"url": "https://archive.org/details/Sciencei1956_9",
+"section": "0:06:39.60-0:06:46.40"
+},
+{
+"name": "s0977",
+"url": "https://archive.org/details/428-npc-4980",
+"section": "0:03:39.60-0:03:46.40"
+},
+{
+"name": "s0978",
+"url": "https://archive.org/details/428-npc-4980",
+"section": "0:06:35.60-0:06:42.40"
+},
+{
+"name": "s0979",
 "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:10:53.60-0:11:26.08"
+"section": "0:02:05.60-0:02:12.40"
 },
 {
-"name": "s0852",
+"name": "s0980",
 "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:11:56.86-0:12:16.50"
+"section": "0:03:07.60-0:03:14.40"
 },
 {
-"name": "s0853",
+"name": "s0981",
 "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:12:39.67-0:12:46.33"
+"section": "0:04:33.60-0:04:40.40"
 },
 {
-"name": "s0854",
+"name": "s0982",
 "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:13:58.78-0:14:52.75"
+"section": "0:08:36.05-0:08:42.85"
 },
 {
-"name": "s0855",
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:16:04.86-0:16:28.44"
+"name": "s0983",
+"url": "https://archive.org/details/gov.dod.dimoc.24543",
+"section": "0:14:20.40-0:14:25.60"
 },
 {
-"name": "s0856",
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:18:53.65-0:19:00.35"
-},
-{
-"name": "s0857",
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:19:33.73-0:19:40.28"
-},
-{
-"name": "s0858",
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:20:04.88-0:20:11.68"
-},
-{
-"name": "s0859",
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:20:39.60-0:21:09.23"
-},
-{
-"name": "s0860",
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:26:35.60-0:26:42.40"
-},
-{
-"name": "s0861",
-"url": "https://archive.org/details/SpiderEngine",
-"section": "0:02:21.60-0:02:28.40"
-},
-{
-"name": "s0862",
-"url": "https://archive.org/details/SpiderEngine",
-"section": "0:03:05.58-0:03:12.42"
-},
-{
-"name": "s0863",
-"url": "https://archive.org/details/SpiderEngine",
-"section": "0:05:36.50-0:05:52.40"
-},
-{
-"name": "s0864",
-"url": "https://archive.org/details/SpiderEngine",
-"section": "0:08:29.60-0:08:36.40"
-},
-{
-"name": "s0865",
-"url": "https://archive.org/details/SpiderEngine",
-"section": "0:09:10.69-0:09:36.05"
-},
-{
-"name": "s0866",
-"url": "https://archive.org/details/SpiderEngine",
-"section": "0:10:21.79-0:10:48.33"
-},
-{
-"name": "s0867",
-"url": "https://archive.org/details/SpiderEngine",
-"section": "0:11:13.60-0:11:36.31"
-},
-{
-"name": "s0868",
-"url": "https://archive.org/details/SpiderEngine",
-"section": "0:15:03.60-0:15:10.40"
-},
-{
-"name": "s0869",
-"url": "https://archive.org/details/428-npc-18872",
-"section": "0:01:25.82-0:01:40.37"
-},
-{
-"name": "s0870",
-"url": "https://archive.org/details/428-npc-18872",
-"section": "0:02:03.67-0:02:42.65"
-},
-{
-"name": "s0871",
-"url": "https://archive.org/details/428-npc-18872",
-"section": "0:03:03.53-0:03:36.40"
-},
-{
-"name": "s0872",
-"url": "https://archive.org/details/428-npc-18872",
-"section": "0:06:09.55-0:06:16.45"
-},
-{
-"name": "s0873",
-"url": "https://archive.org/details/428-npc-18872",
-"section": "0:06:51.34-0:07:08.28"
-},
-{
-"name": "s0874",
-"url": "https://archive.org/details/428-npc-18872",
-"section": "0:07:31.60-0:07:38.40"
-},
-{
-"name": "s0875",
-"url": "https://archive.org/details/gov.dod.dimoc.25371",
-"section": "0:05:47.60-0:05:54.40"
-},
-{
-"name": "s0876",
-"url": "https://archive.org/details/gov.dod.dimoc.25371",
-"section": "0:07:57.56-0:08:20.33"
-},
-{
-"name": "s0877",
-"url": "https://archive.org/details/gov.dod.dimoc.25371",
-"section": "0:09:54.04-0:09:59.08"
-},
-{
-"name": "s0878",
-"url": "https://archive.org/details/gov.dod.dimoc.25371",
-"section": "0:16:51.50-0:16:58.50"
-},
-{
-"name": "s0879",
-"url": "https://archive.org/details/gov.dod.dimoc.25371",
-"section": "0:19:33.72-0:19:49.10"
-},
-{
-"name": "s0880",
-"url": "https://archive.org/details/gov.dod.dimoc.25371",
-"section": "0:25:05.72-0:25:31.45"
-},
-{
-"name": "s0881",
-"url": "https://archive.org/details/111-adc-10246",
-"section": "0:00:18.33-0:01:27.32"
-},
-{
-"name": "s0882",
-"url": "https://archive.org/details/111-adc-10246",
-"section": "0:02:33.69-0:02:54.40"
-},
-{
-"name": "s0883",
-"url": "https://archive.org/details/111-adc-10246",
-"section": "0:04:31.10-0:04:38.90"
-},
-{
-"name": "s0884",
-"url": "https://archive.org/details/111-adc-10246",
-"section": "0:04:58.95-0:05:57.63"
-},
-{
-"name": "s0885",
-"url": "https://archive.org/details/111-adc-10246",
-"section": "0:07:05.60-0:07:12.40"
-},
-{
-"name": "s0886",
+"name": "s0984",
 "url": "https://archive.org/details/gov.dod.dimoc.24505",
-"section": "0:00:49.60-0:00:56.40"
+"section": "0:03:49.60-0:03:56.40"
 },
 {
-"name": "s0887",
-"url": "https://archive.org/details/gov.dod.dimoc.24505",
-"section": "0:03:18.07-0:03:23.97"
+"name": "s0985",
+"url": "https://archive.org/details/428-npc-31461",
+"section": "0:13:12.51-0:13:19.31"
 },
 {
-"name": "s0888",
-"url": "https://archive.org/details/gov.dod.dimoc.24505",
-"section": "0:06:23.81-0:06:30.18"
+"name": "s0986",
+"url": "https://archive.org/details/111-adc-10246",
+"section": "0:06:05.60-0:06:12.40"
 },
 {
-"name": "s0889",
-"url": "https://archive.org/details/gov.dod.dimoc.24505",
-"section": "0:09:17.61-0:09:24.39"
+"name": "s0987",
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
+"section": "0:02:07.03-0:02:12.53"
 },
 {
-"name": "s0890",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:00:19.96-0:00:42.20"
+"name": "s0988",
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
+"section": "0:08:41.60-0:08:48.40"
 }
 ]
 }
