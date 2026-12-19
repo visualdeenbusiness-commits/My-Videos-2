@@ -1,8 +1,0 @@
-OK a_NewsMaga00_7 1299 s 650 frames 150 cuts
-OK a_gov_dod_dimoc_25371 1733 s 867 frames 322 cuts
-OK a_428_npc_4980 562 s 281 frames 5 cuts
-OK a_428_npc_1111 529 s 265 frames 54 cuts
-OK a_gov_archives_arc_565967 2434 s 1217 frames 131 cuts
-OK a_gov_dod_dimoc_25246 1720 s 860 frames 288 cuts
-OK a_111_lc_41530 1221 s 611 frames 23 cuts
-DONE
