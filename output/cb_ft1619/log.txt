@@ -1,0 +1,594 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s1619 https://archive.org/details/1956-10-24_Freedom_Road
+DOWNLOAD  exit 0
+8%  L0:47.4% L1:47.2% BI: 5.5%
+[libx264 @ 0x55620d1a9a40] 8x8 transform intra:52.5% inter:72.2%
+[libx264 @ 0x55620d1a9a40] coded y,uvDC,uvAC intra: 20.4% 54.0% 2.2% inter: 12.9% 21.8% 0.0%
+[libx264 @ 0x55620d1a9a40] i16 v,h,dc,p: 36% 30% 17% 17%
+[libx264 @ 0x55620d1a9a40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 21% 43%  2%  2%  2%  3%  2%  2%
+[libx264 @ 0x55620d1a9a40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 31% 13%  3%  6%  6%  8%  4%  5%
+[libx264 @ 0x55620d1a9a40] i8c dc,h,v,p: 61% 20% 18%  1%
+[libx264 @ 0x55620d1a9a40] Weighted P-Frames: Y:58.9% UV:5.4%
+[libx264 @ 0x55620d1a9a40] ref P L0: 54.1% 12.0% 18.2% 10.1%  5.5%
+[libx264 @ 0x55620d1a9a40] ref B L0: 78.9% 14.8%  6.3%
+[libx264 @ 0x55620d1a9a40] ref B L1: 94.8%  5.2%
+[libx264 @ 0x55620d1a9a40] kb/s:710.06
+[aac @ 0x55620d1d46c0] Qavg: 571.033
+
+FILES ['video.mp4']
+=== ITEM s1620 https://archive.org/details/1956-10-24_Freedom_Road
+DOWNLOAD  exit 0
+7%  L0:45.2% L1:49.1% BI: 5.8%
+[libx264 @ 0x5599b480da40] 8x8 transform intra:51.2% inter:65.3%
+[libx264 @ 0x5599b480da40] coded y,uvDC,uvAC intra: 36.1% 35.9% 1.5% inter: 13.8% 14.3% 0.1%
+[libx264 @ 0x5599b480da40] i16 v,h,dc,p: 30% 42% 10% 19%
+[libx264 @ 0x5599b480da40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 30% 29%  2%  3%  3%  8%  3%  4%
+[libx264 @ 0x5599b480da40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 35% 14%  3%  5%  4% 12%  4%  5%
+[libx264 @ 0x5599b480da40] i8c dc,h,v,p: 71% 16% 13%  1%
+[libx264 @ 0x5599b480da40] Weighted P-Frames: Y:27.6% UV:5.2%
+[libx264 @ 0x5599b480da40] ref P L0: 50.5% 13.4% 23.6% 11.4%  1.1%
+[libx264 @ 0x5599b480da40] ref B L0: 77.8% 18.3%  3.9%
+[libx264 @ 0x5599b480da40] ref B L1: 94.3%  5.7%
+[libx264 @ 0x5599b480da40] kb/s:823.57
+[aac @ 0x5599b48386c0] Qavg: 984.636
+
+FILES ['video.mp4']
+=== ITEM s1621 https://archive.org/details/1956-10-24_Freedom_Road
+DOWNLOAD  exit 0
+4%  L0:47.3% L1:49.2% BI: 3.5%
+[libx264 @ 0x55719da34a40] 8x8 transform intra:51.4% inter:72.0%
+[libx264 @ 0x55719da34a40] coded y,uvDC,uvAC intra: 28.4% 51.7% 3.7% inter: 12.3% 16.5% 0.1%
+[libx264 @ 0x55719da34a40] i16 v,h,dc,p: 34% 34% 17% 15%
+[libx264 @ 0x55719da34a40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 20% 39%  2%  5%  4%  6%  2%  4%
+[libx264 @ 0x55719da34a40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 23% 14%  5%  9%  7% 10%  5%  6%
+[libx264 @ 0x55719da34a40] i8c dc,h,v,p: 64% 19% 15%  1%
+[libx264 @ 0x55719da34a40] Weighted P-Frames: Y:50.0% UV:5.3%
+[libx264 @ 0x55719da34a40] ref P L0: 48.8%  9.7% 22.8% 12.4%  6.3%
+[libx264 @ 0x55719da34a40] ref B L0: 79.6% 17.9%  2.5%
+[libx264 @ 0x55719da34a40] ref B L1: 93.5%  6.5%
+[libx264 @ 0x55719da34a40] kb/s:715.94
+[aac @ 0x55719da5f6c0] Qavg: 467.786
+
+FILES ['video.mp4']
+=== ITEM s1622 https://archive.org/details/1956-11-01_War_in_Egypt
+DOWNLOAD  exit 0
+9%  L0:42.7% L1:48.5% BI: 8.8%
+[libx264 @ 0x559746454140] 8x8 transform intra:51.1% inter:53.3%
+[libx264 @ 0x559746454140] coded y,uvDC,uvAC intra: 43.3% 59.2% 4.4% inter: 15.3% 27.9% 0.7%
+[libx264 @ 0x559746454140] i16 v,h,dc,p: 30% 31% 14% 25%
+[libx264 @ 0x559746454140] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 22% 29%  3%  5%  5%  5%  3%  4%
+[libx264 @ 0x559746454140] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 28% 12%  4%  6%  7%  8%  4%  5%
+[libx264 @ 0x559746454140] i8c dc,h,v,p: 64% 19% 16%  1%
+[libx264 @ 0x559746454140] Weighted P-Frames: Y:44.4% UV:3.7%
+[libx264 @ 0x559746454140] ref P L0: 49.2% 12.0% 25.0% 12.6%  1.2%
+[libx264 @ 0x559746454140] ref B L0: 77.8% 20.5%  1.7%
+[libx264 @ 0x559746454140] ref B L1: 92.2%  7.8%
+[libx264 @ 0x559746454140] kb/s:845.03
+[aac @ 0x5597468d0280] Qavg: 446.680
+
+FILES ['video.mp4']
+=== ITEM s1623 https://archive.org/details/1956-11-01_War_in_Egypt
+DOWNLOAD  exit 0
+%  L0:50.5% L1:44.4% BI: 5.1%
+[libx264 @ 0x561c82305140] 8x8 transform intra:60.7% inter:73.0%
+[libx264 @ 0x561c82305140] coded y,uvDC,uvAC intra: 42.7% 48.8% 1.1% inter: 23.5% 26.8% 0.1%
+[libx264 @ 0x561c82305140] i16 v,h,dc,p: 22% 29% 15% 34%
+[libx264 @ 0x561c82305140] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 27% 27%  4%  4%  3%  6%  3%  6%
+[libx264 @ 0x561c82305140] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 44% 15%  3%  4%  2%  8%  2%  6%
+[libx264 @ 0x561c82305140] i8c dc,h,v,p: 68% 17% 14%  1%
+[libx264 @ 0x561c82305140] Weighted P-Frames: Y:39.0% UV:1.7%
+[libx264 @ 0x561c82305140] ref P L0: 57.8% 10.5% 19.2% 10.8%  1.6%
+[libx264 @ 0x561c82305140] ref B L0: 75.7% 17.3%  7.0%
+[libx264 @ 0x561c82305140] ref B L1: 94.2%  5.8%
+[libx264 @ 0x561c82305140] kb/s:1007.25
+[aac @ 0x561c82781280] Qavg: 879.703
+
+FILES ['video.mp4']
+=== ITEM s1624 https://archive.org/details/1956-11-01_War_in_Egypt
+DOWNLOAD  exit 0
+%  L0:51.9% L1:43.3% BI: 4.8%
+[libx264 @ 0x55b22ab30140] 8x8 transform intra:65.7% inter:81.0%
+[libx264 @ 0x55b22ab30140] coded y,uvDC,uvAC intra: 53.3% 31.1% 0.3% inter: 22.2% 12.9% 0.0%
+[libx264 @ 0x55b22ab30140] i16 v,h,dc,p: 17% 31%  6% 46%
+[libx264 @ 0x55b22ab30140] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 29% 15%  5%  7%  5% 10%  4% 10%
+[libx264 @ 0x55b22ab30140] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 35% 12%  5%  8%  5% 10%  4%  7%
+[libx264 @ 0x55b22ab30140] i8c dc,h,v,p: 76% 12% 11%  0%
+[libx264 @ 0x55b22ab30140] Weighted P-Frames: Y:14.0% UV:1.8%
+[libx264 @ 0x55b22ab30140] ref P L0: 51.1% 13.0% 24.3% 10.4%  1.2%
+[libx264 @ 0x55b22ab30140] ref B L0: 78.1% 16.0%  5.9%
+[libx264 @ 0x55b22ab30140] ref B L1: 96.6%  3.4%
+[libx264 @ 0x55b22ab30140] kb/s:1055.09
+[aac @ 0x55b22afac280] Qavg: 863.977
+
+FILES ['video.mp4']
+=== ITEM s1625 https://archive.org/details/1956-07-30_Suez_Canal_Seized
+DOWNLOAD  exit 0
+1%  L0:48.5% L1:48.4% BI: 3.0%
+[libx264 @ 0x557924841080] 8x8 transform intra:46.3% inter:81.6%
+[libx264 @ 0x557924841080] coded y,uvDC,uvAC intra: 29.9% 65.6% 3.9% inter: 11.0% 24.1% 0.0%
+[libx264 @ 0x557924841080] i16 v,h,dc,p: 33% 26% 18% 23%
+[libx264 @ 0x557924841080] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 18% 34%  3%  3%  4%  4%  4%  4%
+[libx264 @ 0x557924841080] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 23% 10%  6%  8%  7%  9%  7%  8%
+[libx264 @ 0x557924841080] i8c dc,h,v,p: 61% 20% 17%  1%
+[libx264 @ 0x557924841080] Weighted P-Frames: Y:32.7% UV:0.0%
+[libx264 @ 0x557924841080] ref P L0: 57.9% 11.1% 19.5%  9.3%  2.2%
+[libx264 @ 0x557924841080] ref B L0: 83.1% 11.6%  5.2%
+[libx264 @ 0x557924841080] ref B L1: 96.7%  3.3%
+[libx264 @ 0x557924841080] kb/s:600.72
+[aac @ 0x5579249a0140] Qavg: 860.189
+
+FILES ['video.mp4']
+=== ITEM s1626 https://archive.org/details/GovernmentWo
+DOWNLOAD  exit 0
+4.5%  L0:55.5% L1:40.5% BI: 4.0%
+[libx264 @ 0x55b5034b4a80] 8x8 transform intra:62.4% inter:58.6%
+[libx264 @ 0x55b5034b4a80] coded y,uvDC,uvAC intra: 86.2% 1.1% 0.0% inter: 19.2% 0.1% 0.0%
+[libx264 @ 0x55b5034b4a80] i16 v,h,dc,p: 19% 33%  4% 44%
+[libx264 @ 0x55b5034b4a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 12% 14%  7%  9% 10%  8% 10%  9%
+[libx264 @ 0x55b5034b4a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 14% 15%  7% 10%  9%  8%  8%  7%
+[libx264 @ 0x55b5034b4a80] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x55b5034b4a80] Weighted P-Frames: Y:41.1% UV:0.0%
+[libx264 @ 0x55b5034b4a80] ref P L0: 56.8% 14.0% 20.7%  6.8%  1.7%
+[libx264 @ 0x55b5034b4a80] ref B L0: 94.8%  4.7%  0.5%
+[libx264 @ 0x55b5034b4a80] ref B L1: 98.2%  1.8%
+[libx264 @ 0x55b5034b4a80] kb/s:963.68
+[aac @ 0x55b50351c880] Qavg: 733.856
+
+FILES ['video.mp4']
+=== ITEM s1627 https://archive.org/details/GovernmentWo
+DOWNLOAD  exit 0
+1.0%  L0:53.3% L1:42.7% BI: 4.0%
+[libx264 @ 0x55f759f53a80] 8x8 transform intra:59.8% inter:55.4%
+[libx264 @ 0x55f759f53a80] coded y,uvDC,uvAC intra: 58.3% 1.2% 0.0% inter: 15.7% 0.1% 0.0%
+[libx264 @ 0x55f759f53a80] i16 v,h,dc,p: 27% 28% 15% 30%
+[libx264 @ 0x55f759f53a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 18% 26%  5%  6%  7%  5%  5%  6%
+[libx264 @ 0x55f759f53a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 16% 16%  7%  9%  9%  8%  6%  7%
+[libx264 @ 0x55f759f53a80] i8c dc,h,v,p: 98%  1%  1%  0%
+[libx264 @ 0x55f759f53a80] Weighted P-Frames: Y:10.0% UV:0.0%
+[libx264 @ 0x55f759f53a80] ref P L0: 67.9% 12.4% 14.6%  4.7%  0.4%
+[libx264 @ 0x55f759f53a80] ref B L0: 94.4%  5.0%  0.7%
+[libx264 @ 0x55f759f53a80] ref B L1: 97.7%  2.3%
+[libx264 @ 0x55f759f53a80] kb/s:873.26
+[aac @ 0x55f759fbb880] Qavg: 760.352
+
+FILES ['video.mp4']
+=== ITEM s1628 https://archive.org/details/GovernmentWo
+DOWNLOAD  exit 0
+2.1%  L0:53.0% L1:44.4% BI: 2.6%
+[libx264 @ 0x5649ad608a80] 8x8 transform intra:56.7% inter:58.4%
+[libx264 @ 0x5649ad608a80] coded y,uvDC,uvAC intra: 68.7% 1.2% 0.0% inter: 13.3% 0.1% 0.0%
+[libx264 @ 0x5649ad608a80] i16 v,h,dc,p: 30% 34%  8% 28%
+[libx264 @ 0x5649ad608a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 20% 21%  5%  6%  6%  7%  6%  7%
+[libx264 @ 0x5649ad608a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 20% 13%  6%  8%  7%  9%  6%  7%
+[libx264 @ 0x5649ad608a80] i8c dc,h,v,p: 98%  2%  1%  0%
+[libx264 @ 0x5649ad608a80] Weighted P-Frames: Y:20.8% UV:0.0%
+[libx264 @ 0x5649ad608a80] ref P L0: 62.0% 10.8% 21.0%  5.2%  1.0%
+[libx264 @ 0x5649ad608a80] ref B L0: 93.8%  5.5%  0.7%
+[libx264 @ 0x5649ad608a80] ref B L1: 96.9%  3.1%
+[libx264 @ 0x5649ad608a80] kb/s:701.73
+[aac @ 0x5649ad670880] Qavg: 336.860
+
+FILES ['video.mp4']
+=== ITEM s1629 https://archive.org/details/612Magic1958
+DOWNLOAD  exit 0
+.2%  L0:53.7% L1:44.2% BI: 2.1%
+[libx264 @ 0x564c12fdc580] 8x8 transform intra:47.8% inter:81.5%
+[libx264 @ 0x564c12fdc580] coded y,uvDC,uvAC intra: 31.7% 60.4% 3.5% inter: 8.7% 21.4% 0.0%
+[libx264 @ 0x564c12fdc580] i16 v,h,dc,p: 30% 36% 11% 22%
+[libx264 @ 0x564c12fdc580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 25% 36%  3%  3%  3%  4%  2%  4%
+[libx264 @ 0x564c12fdc580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 36% 13%  4%  5%  4%  4%  5%  4%
+[libx264 @ 0x564c12fdc580] i8c dc,h,v,p: 55% 26% 17%  3%
+[libx264 @ 0x564c12fdc580] Weighted P-Frames: Y:22.6% UV:6.5%
+[libx264 @ 0x564c12fdc580] ref P L0: 62.3%  8.8% 19.7%  7.8%  1.4%
+[libx264 @ 0x564c12fdc580] ref B L0: 91.2%  7.2%  1.6%
+[libx264 @ 0x564c12fdc580] ref B L1: 96.9%  3.1%
+[libx264 @ 0x564c12fdc580] kb/s:554.03
+[aac @ 0x564c13432440] Qavg: 350.570
+
+FILES ['video.mp4']
+=== ITEM s1630 https://archive.org/details/612Magic1958
+DOWNLOAD  exit 0
+.7%  L0:49.7% L1:49.3% BI: 1.0%
+[libx264 @ 0x5633d7ce6580] 8x8 transform intra:47.2% inter:73.9%
+[libx264 @ 0x5633d7ce6580] coded y,uvDC,uvAC intra: 46.8% 68.3% 6.2% inter: 7.8% 14.8% 0.0%
+[libx264 @ 0x5633d7ce6580] i16 v,h,dc,p: 17% 42% 11% 30%
+[libx264 @ 0x5633d7ce6580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 33% 27%  3%  3%  3%  5%  3%  9%
+[libx264 @ 0x5633d7ce6580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 42%  7%  4%  4%  4%  8%  3% 12%
+[libx264 @ 0x5633d7ce6580] i8c dc,h,v,p: 53% 29% 14%  4%
+[libx264 @ 0x5633d7ce6580] Weighted P-Frames: Y:18.8% UV:0.0%
+[libx264 @ 0x5633d7ce6580] ref P L0: 60.5% 13.0% 18.0%  6.8%  1.6%
+[libx264 @ 0x5633d7ce6580] ref B L0: 92.2%  6.7%  1.2%
+[libx264 @ 0x5633d7ce6580] ref B L1: 96.2%  3.8%
+[libx264 @ 0x5633d7ce6580] kb/s:458.46
+[aac @ 0x5633d813c440] Qavg: 608.971
+
+FILES ['video.mp4']
+=== ITEM s1631 https://archive.org/details/612Magic1958
+DOWNLOAD  exit 0
+.6%  L0:57.3% L1:40.1% BI: 2.6%
+[libx264 @ 0x562230fa0580] 8x8 transform intra:49.8% inter:78.6%
+[libx264 @ 0x562230fa0580] coded y,uvDC,uvAC intra: 35.4% 56.3% 3.8% inter: 13.6% 25.5% 0.0%
+[libx264 @ 0x562230fa0580] i16 v,h,dc,p: 15% 37% 12% 36%
+[libx264 @ 0x562230fa0580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 33% 29%  3%  3%  3%  4%  2%  5%
+[libx264 @ 0x562230fa0580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 38% 13%  4%  5%  4%  7%  4%  6%
+[libx264 @ 0x562230fa0580] i8c dc,h,v,p: 60% 24% 13%  2%
+[libx264 @ 0x562230fa0580] Weighted P-Frames: Y:5.5% UV:0.0%
+[libx264 @ 0x562230fa0580] ref P L0: 71.7% 11.6% 12.1%  4.4%  0.2%
+[libx264 @ 0x562230fa0580] ref B L0: 92.2%  6.4%  1.4%
+[libx264 @ 0x562230fa0580] ref B L1: 97.7%  2.3%
+[libx264 @ 0x562230fa0580] kb/s:708.34
+[aac @ 0x5622313f6440] Qavg: 589.581
+
+FILES ['video.mp4']
+=== ITEM s1632 https://archive.org/details/612Magic1958
+DOWNLOAD  exit 0
+.8%  L0:49.2% L1:47.8% BI: 2.9%
+[libx264 @ 0x5610e9329580] 8x8 transform intra:40.5% inter:56.8%
+[libx264 @ 0x5610e9329580] coded y,uvDC,uvAC intra: 68.7% 67.5% 6.0% inter: 11.7% 12.8% 0.0%
+[libx264 @ 0x5610e9329580] i16 v,h,dc,p: 13% 37% 15% 35%
+[libx264 @ 0x5610e9329580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 26% 22%  5%  5%  5%  8%  5%  8%
+[libx264 @ 0x5610e9329580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 25% 10%  6%  8%  6%  9%  6%  9%
+[libx264 @ 0x5610e9329580] i8c dc,h,v,p: 53% 26% 17%  4%
+[libx264 @ 0x5610e9329580] Weighted P-Frames: Y:9.8% UV:1.6%
+[libx264 @ 0x5610e9329580] ref P L0: 67.4% 10.2% 18.0%  4.1%  0.2%
+[libx264 @ 0x5610e9329580] ref B L0: 93.6%  5.7%  0.7%
+[libx264 @ 0x5610e9329580] ref B L1: 96.7%  3.3%
+[libx264 @ 0x5610e9329580] kb/s:727.59
+[aac @ 0x5610e977f440] Qavg: 362.106
+
+FILES ['video.mp4']
+=== ITEM s1633 https://archive.org/details/fc-fc-1101
+DOWNLOAD  exit 0
+9.2%  L0:45.3% L1:53.5% BI: 1.2%
+[libx264 @ 0x55bbfb28fec0] 8x8 transform intra:50.1% inter:76.4%
+[libx264 @ 0x55bbfb28fec0] coded y,uvDC,uvAC intra: 35.3% 31.2% 1.4% inter: 5.2% 7.9% 0.0%
+[libx264 @ 0x55bbfb28fec0] i16 v,h,dc,p: 23% 34% 13% 30%
+[libx264 @ 0x55bbfb28fec0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 28% 26%  3%  3%  5%  4%  4%  5%
+[libx264 @ 0x55bbfb28fec0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 25% 12%  5%  7%  8%  6%  5%  6%
+[libx264 @ 0x55bbfb28fec0] i8c dc,h,v,p: 66% 17% 16%  1%
+[libx264 @ 0x55bbfb28fec0] Weighted P-Frames: Y:20.8% UV:2.8%
+[libx264 @ 0x55bbfb28fec0] ref P L0: 56.8% 17.3% 17.8%  6.3%  1.8%
+[libx264 @ 0x55bbfb28fec0] ref B L0: 87.8%  9.9%  2.3%
+[libx264 @ 0x55bbfb28fec0] ref B L1: 93.9%  6.1%
+[libx264 @ 0x55bbfb28fec0] kb/s:707.62
+[aac @ 0x55bbfb141e80] Qavg: 377.151
+
+FILES ['video.mp4']
+=== ITEM s1634 https://archive.org/details/fc-fc-1101
+DOWNLOAD  exit 0
+1.3%  L0:44.5% L1:53.2% BI: 2.3%
+[libx264 @ 0x55874031aec0] 8x8 transform intra:52.5% inter:76.9%
+[libx264 @ 0x55874031aec0] coded y,uvDC,uvAC intra: 30.0% 25.6% 1.1% inter: 8.1% 6.2% 0.0%
+[libx264 @ 0x55874031aec0] i16 v,h,dc,p: 14% 52% 12% 23%
+[libx264 @ 0x55874031aec0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 40% 31%  2%  2%  2%  3%  2%  4%
+[libx264 @ 0x55874031aec0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 49% 12%  3%  4%  4%  6%  3%  5%
+[libx264 @ 0x55874031aec0] i8c dc,h,v,p: 69% 16% 13%  1%
+[libx264 @ 0x55874031aec0] Weighted P-Frames: Y:25.4% UV:7.6%
+[libx264 @ 0x55874031aec0] ref P L0: 57.5% 16.3% 16.3%  7.9%  2.1%
+[libx264 @ 0x55874031aec0] ref B L0: 80.8% 16.4%  2.8%
+[libx264 @ 0x55874031aec0] ref B L1: 91.3%  8.7%
+[libx264 @ 0x55874031aec0] kb/s:977.91
+[aac @ 0x5587401cce80] Qavg: 383.939
+
+FILES ['video.mp4']
+=== ITEM s1635 https://archive.org/details/fc-fc-1101
+DOWNLOAD  exit 0
+9%  L0:42.2% L1:55.7% BI: 2.1%
+[libx264 @ 0x55d20bc3cec0] 8x8 transform intra:51.2% inter:68.8%
+[libx264 @ 0x55d20bc3cec0] coded y,uvDC,uvAC intra: 46.0% 34.5% 3.4% inter: 8.2% 8.6% 0.1%
+[libx264 @ 0x55d20bc3cec0] i16 v,h,dc,p: 23% 35% 13% 29%
+[libx264 @ 0x55d20bc3cec0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 24% 24%  4%  4%  5%  5%  5%  6%
+[libx264 @ 0x55d20bc3cec0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 24% 11%  6%  7%  7%  7%  6%  6%
+[libx264 @ 0x55d20bc3cec0] i8c dc,h,v,p: 66% 17% 16%  2%
+[libx264 @ 0x55d20bc3cec0] Weighted P-Frames: Y:13.4% UV:2.6%
+[libx264 @ 0x55d20bc3cec0] ref P L0: 57.7% 22.0% 15.3%  4.6%  0.5%
+[libx264 @ 0x55d20bc3cec0] ref B L0: 91.8%  7.1%  1.1%
+[libx264 @ 0x55d20bc3cec0] ref B L1: 93.9%  6.1%
+[libx264 @ 0x55d20bc3cec0] kb/s:1007.90
+[aac @ 0x55d20baeee80] Qavg: 9747.559
+
+FILES ['video.mp4']
+=== ITEM s1636 https://archive.org/details/fc-fc-1101
+DOWNLOAD  exit 0
+68.8%  L0:42.5% L1:55.4% BI: 2.2%
+[libx264 @ 0x5623cd3a3ec0] 8x8 transform intra:47.7% inter:70.8%
+[libx264 @ 0x5623cd3a3ec0] coded y,uvDC,uvAC intra: 30.9% 29.3% 2.9% inter: 5.9% 9.4% 0.2%
+[libx264 @ 0x5623cd3a3ec0] i16 v,h,dc,p: 26% 34% 10% 30%
+[libx264 @ 0x5623cd3a3ec0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 23% 35%  2%  3%  3%  3%  2%  3%
+[libx264 @ 0x5623cd3a3ec0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 26% 12%  4%  6%  6%  6%  5%  4%
+[libx264 @ 0x5623cd3a3ec0] i8c dc,h,v,p: 65% 17% 16%  2%
+[libx264 @ 0x5623cd3a3ec0] Weighted P-Frames: Y:5.9% UV:2.6%
+[libx264 @ 0x5623cd3a3ec0] ref P L0: 60.2% 16.1% 17.7%  5.7%  0.4%
+[libx264 @ 0x5623cd3a3ec0] ref B L0: 88.2%  9.9%  1.9%
+[libx264 @ 0x5623cd3a3ec0] ref B L1: 93.0%  7.0%
+[libx264 @ 0x5623cd3a3ec0] kb/s:865.29
+[aac @ 0x5623cd255e80] Qavg: 601.288
+
+FILES ['video.mp4']
+=== ITEM s1637 https://archive.org/details/fc-fc-1101
+DOWNLOAD  exit 0
+6.4%  L0:39.8% L1:59.0% BI: 1.2%
+[libx264 @ 0x5617c0835ec0] 8x8 transform intra:50.2% inter:76.8%
+[libx264 @ 0x5617c0835ec0] coded y,uvDC,uvAC intra: 45.6% 38.1% 2.5% inter: 6.3% 6.5% 0.0%
+[libx264 @ 0x5617c0835ec0] i16 v,h,dc,p: 18% 48% 11% 22%
+[libx264 @ 0x5617c0835ec0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 32% 20%  4%  4%  4%  5%  4%  7%
+[libx264 @ 0x5617c0835ec0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 44%  9%  3%  5%  5%  6%  4%  5%
+[libx264 @ 0x5617c0835ec0] i8c dc,h,v,p: 66% 17% 16%  1%
+[libx264 @ 0x5617c0835ec0] Weighted P-Frames: Y:11.2% UV:2.8%
+[libx264 @ 0x5617c0835ec0] ref P L0: 59.8% 18.3% 16.3%  5.2%  0.4%
+[libx264 @ 0x5617c0835ec0] ref B L0: 91.5%  7.3%  1.1%
+[libx264 @ 0x5617c0835ec0] ref B L1: 93.3%  6.7%
+[libx264 @ 0x5617c0835ec0] kb/s:759.44
+[aac @ 0x5617c06e7e80] Qavg: 373.762
+
+FILES ['video.mp4']
+=== ITEM s1638 https://archive.org/details/fc-fc-1101
+DOWNLOAD  exit 0
+%  L0:46.7% L1:49.4% BI: 3.9%
+[libx264 @ 0x5608627e8ec0] 8x8 transform intra:49.0% inter:68.3%
+[libx264 @ 0x5608627e8ec0] coded y,uvDC,uvAC intra: 43.2% 15.7% 1.3% inter: 11.1% 7.4% 0.1%
+[libx264 @ 0x5608627e8ec0] i16 v,h,dc,p:  8% 66%  7% 20%
+[libx264 @ 0x5608627e8ec0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 42% 18%  3%  3%  4%  4%  3%  6%
+[libx264 @ 0x5608627e8ec0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 36% 14%  4%  6%  6%  6%  4%  5%
+[libx264 @ 0x5608627e8ec0] i8c dc,h,v,p: 80% 11%  9%  1%
+[libx264 @ 0x5608627e8ec0] Weighted P-Frames: Y:32.7% UV:11.2%
+[libx264 @ 0x5608627e8ec0] ref P L0: 54.7% 17.4% 17.5%  8.1%  2.3%
+[libx264 @ 0x5608627e8ec0] ref B L0: 87.8%  9.1%  3.1%
+[libx264 @ 0x5608627e8ec0] ref B L1: 95.2%  4.8%
+[libx264 @ 0x5608627e8ec0] kb/s:1367.13
+[aac @ 0x56086269ae80] Qavg: 373.422
+
+FILES ['video.mp4']
+=== ITEM s1639 https://archive.org/details/Pennsylv1953
+DOWNLOAD  exit 0
+9%  L0:44.3% L1:50.8% BI: 4.9%
+[libx264 @ 0x5580da916c80] 8x8 transform intra:61.1% inter:66.7%
+[libx264 @ 0x5580da916c80] coded y,uvDC,uvAC intra: 76.1% 62.4% 4.3% inter: 18.8% 12.1% 0.0%
+[libx264 @ 0x5580da916c80] i16 v,h,dc,p: 23% 32% 11% 33%
+[libx264 @ 0x5580da916c80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 27% 11%  4%  8%  6% 14%  6% 10%
+[libx264 @ 0x5580da916c80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 26% 12%  5% 10%  7% 13%  5%  8%
+[libx264 @ 0x5580da916c80] i8c dc,h,v,p: 56% 25% 13%  6%
+[libx264 @ 0x5580da916c80] Weighted P-Frames: Y:0.7% UV:0.0%
+[libx264 @ 0x5580da916c80] ref P L0: 79.5% 14.5%  4.6%  1.4%  0.0%
+[libx264 @ 0x5580da916c80] ref B L0: 96.8%  2.6%  0.6%
+[libx264 @ 0x5580da916c80] ref B L1: 98.8%  1.2%
+[libx264 @ 0x5580da916c80] kb/s:1034.29
+[aac @ 0x5580dac0e080] Qavg: 365.448
+
+FILES ['video.mp4']
+=== ITEM s1640 https://archive.org/details/Pennsylv1953
+DOWNLOAD  exit 0
+8%  L0:55.9% L1:39.4% BI: 4.7%
+[libx264 @ 0x55f25381ec80] 8x8 transform intra:72.5% inter:73.5%
+[libx264 @ 0x55f25381ec80] coded y,uvDC,uvAC intra: 81.7% 63.2% 2.7% inter: 18.8% 14.0% 0.0%
+[libx264 @ 0x55f25381ec80] i16 v,h,dc,p: 10% 47%  4% 39%
+[libx264 @ 0x55f25381ec80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 24% 10%  7%  8%  7% 11%  8% 13%
+[libx264 @ 0x55f25381ec80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 23% 13%  6% 10%  8% 11%  7%  7%
+[libx264 @ 0x55f25381ec80] i8c dc,h,v,p: 59% 25% 11%  5%
+[libx264 @ 0x55f25381ec80] Weighted P-Frames: Y:1.1% UV:1.1%
+[libx264 @ 0x55f25381ec80] ref P L0: 75.3% 14.0%  7.9%  2.7%  0.0%
+[libx264 @ 0x55f25381ec80] ref B L0: 96.2%  3.2%  0.6%
+[libx264 @ 0x55f25381ec80] ref B L1: 99.1%  0.9%
+[libx264 @ 0x55f25381ec80] kb/s:1026.50
+[aac @ 0x55f253b16080] Qavg: 363.350
+
+FILES ['video.mp4']
+=== ITEM s1641 https://archive.org/details/Pennsylv1953
+DOWNLOAD  exit 0
+3%  L0:49.8% L1:47.0% BI: 3.2%
+[libx264 @ 0x55b7e3c79c80] 8x8 transform intra:59.0% inter:77.8%
+[libx264 @ 0x55b7e3c79c80] coded y,uvDC,uvAC intra: 46.2% 61.8% 6.3% inter: 11.9% 20.7% 0.0%
+[libx264 @ 0x55b7e3c79c80] i16 v,h,dc,p: 31% 22% 23% 24%
+[libx264 @ 0x55b7e3c79c80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 19% 27%  4%  4%  5%  5%  6%  7%
+[libx264 @ 0x55b7e3c79c80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 17% 11%  6%  7%  9%  7%  9%  6%
+[libx264 @ 0x55b7e3c79c80] i8c dc,h,v,p: 57% 20% 19%  4%
+[libx264 @ 0x55b7e3c79c80] Weighted P-Frames: Y:11.0% UV:4.1%
+[libx264 @ 0x55b7e3c79c80] ref P L0: 72.4% 11.5% 12.5%  3.4%  0.2%
+[libx264 @ 0x55b7e3c79c80] ref B L0: 93.5%  5.5%  0.9%
+[libx264 @ 0x55b7e3c79c80] ref B L1: 97.1%  2.9%
+[libx264 @ 0x55b7e3c79c80] kb/s:690.67
+[aac @ 0x55b7e3f71080] Qavg: 702.864
+
+FILES ['video.mp4']
+=== ITEM s1642 https://archive.org/details/Pennsylv1953
+DOWNLOAD  exit 0
+.3%  L0:50.4% L1:44.9% BI: 4.6%
+[libx264 @ 0x55fa5e328c80] 8x8 transform intra:61.6% inter:77.5%
+[libx264 @ 0x55fa5e328c80] coded y,uvDC,uvAC intra: 58.5% 57.7% 3.4% inter: 16.2% 17.4% 0.0%
+[libx264 @ 0x55fa5e328c80] i16 v,h,dc,p: 19% 44% 14% 23%
+[libx264 @ 0x55fa5e328c80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 31% 16%  4%  5%  5%  8%  5%  9%
+[libx264 @ 0x55fa5e328c80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 30% 11%  5%  8%  7% 10%  6%  6%
+[libx264 @ 0x55fa5e328c80] i8c dc,h,v,p: 61% 21% 15%  3%
+[libx264 @ 0x55fa5e328c80] Weighted P-Frames: Y:4.8% UV:3.8%
+[libx264 @ 0x55fa5e328c80] ref P L0: 76.8% 13.7%  7.4%  2.1%  0.0%
+[libx264 @ 0x55fa5e328c80] ref B L0: 94.9%  4.2%  0.8%
+[libx264 @ 0x55fa5e328c80] ref B L1: 98.7%  1.3%
+[libx264 @ 0x55fa5e328c80] kb/s:976.50
+[aac @ 0x55fa5e620080] Qavg: 580.073
+
+FILES ['video.mp4']
+=== ITEM s1643 https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv
+DOWNLOAD  exit 0
+  vendor_id       : [0][0][0][0]
+      major_brand     : mp42
+      minor_version   : 0
+      compatible_brands: mp41isom
+  Stream #0:1(und): Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      creation_time   : 2022-10-09T17:35:20.000000Z
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+      major_brand     : mp42
+      minor_version   : 0
+      compatible_brands: mp41isom
+[out#0/ogg @ 0x55fb0bd23a40] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: unknown
+[out#0/ogg @ 0x55fb0bd23a40] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)
+frame=    0 fps=0.0 q=0.0 Lsize=       8KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.02    
+
+CONVERT video.ogv -> video.mp4 exit 187 [in#0 @ 0x56327c63ccc0] Error opening input: End of file
+Error opening input file output/cb_ft1619/s1643/video.ogv.
+Error opening input files: End of file
+
+FILES none
+=== ITEM s1644 https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv
+[generic] US_Army_Special_Forces_Dive_Team-1956: Downloading webpage
+ERROR: [generic] US_Army_Special_Forces_Dive_Team-1956: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s1645 https://archive.org/details/un-un-v30-r27
+DOWNLOAD  exit 0
+1%  L0:46.7% L1:49.7% BI: 3.5%
+[libx264 @ 0x55f97a468300] 8x8 transform intra:75.1% inter:88.9%
+[libx264 @ 0x55f97a468300] coded y,uvDC,uvAC intra: 46.8% 0.0% 0.0% inter: 10.6% 0.0% 0.0%
+[libx264 @ 0x55f97a468300] i16 v,h,dc,p: 50% 18%  7% 25%
+[libx264 @ 0x55f97a468300] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 17% 18%  4%  8%  8%  9%  5%  4%
+[libx264 @ 0x55f97a468300] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 20% 10%  4% 10%  8%  8%  5%  3%
+[libx264 @ 0x55f97a468300] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55f97a468300] Weighted P-Frames: Y:10.3% UV:0.0%
+[libx264 @ 0x55f97a468300] ref P L0: 52.4% 11.7% 24.2% 11.1%  0.7%
+[libx264 @ 0x55f97a468300] ref B L0: 79.0% 16.3%  4.8%
+[libx264 @ 0x55f97a468300] ref B L1: 90.8%  9.2%
+[libx264 @ 0x55f97a468300] kb/s:3192.78
+[aac @ 0x55f97a6fdb40] Qavg: 686.643
+
+FILES ['video.mp4']
+=== ITEM s1646 https://archive.org/details/un-un-v30-r27
+DOWNLOAD  exit 0
+skip:55.2%  L0:50.1% L1:47.1% BI: 2.9%
+[libx264 @ 0x558dfa523300] 8x8 transform intra:74.5% inter:95.7%
+[libx264 @ 0x558dfa523300] coded y,uvDC,uvAC intra: 43.8% 0.0% 0.0% inter: 9.7% 0.1% 0.0%
+[libx264 @ 0x558dfa523300] i16 v,h,dc,p: 39% 18%  6% 37%
+[libx264 @ 0x558dfa523300] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 19% 17%  4%  6%  6%  6%  5%  5%
+[libx264 @ 0x558dfa523300] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 38% 22% 11%  4%  7%  6%  6%  4%  2%
+[libx264 @ 0x558dfa523300] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x558dfa523300] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x558dfa523300] ref P L0: 63.0%  7.4% 19.4% 10.2%
+[libx264 @ 0x558dfa523300] ref B L0: 77.9% 17.8%  4.3%
+[libx264 @ 0x558dfa523300] ref B L1: 92.8%  7.2%
+[libx264 @ 0x558dfa523300] kb/s:3072.48
+[aac @ 0x558dfa7b8b40] Qavg: 379.497
+
+FILES ['video.mp4']
+=== ITEM s1647 https://archive.org/details/un-un-v30-r27
+DOWNLOAD  exit 0
+skip:58.0%  L0:46.4% L1:49.8% BI: 3.8%
+[libx264 @ 0x564bc1351300] 8x8 transform intra:69.3% inter:92.5%
+[libx264 @ 0x564bc1351300] coded y,uvDC,uvAC intra: 34.2% 0.0% 0.0% inter: 8.6% 0.0% 0.0%
+[libx264 @ 0x564bc1351300] i16 v,h,dc,p: 25% 36%  9% 30%
+[libx264 @ 0x564bc1351300] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 30% 19%  3%  3%  3%  5%  3%  4%
+[libx264 @ 0x564bc1351300] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 29%  9%  3%  6%  5%  7%  4%  3%
+[libx264 @ 0x564bc1351300] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x564bc1351300] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x564bc1351300] ref P L0: 60.9% 10.2% 18.6% 10.3%
+[libx264 @ 0x564bc1351300] ref B L0: 80.9% 15.7%  3.4%
+[libx264 @ 0x564bc1351300] ref B L1: 96.4%  3.6%
+[libx264 @ 0x564bc1351300] kb/s:2789.32
+[aac @ 0x564bc15e6b40] Qavg: 837.761
+
+FILES ['video.mp4']
+=== ITEM s1648 https://archive.org/details/un-un-v30-r27
+DOWNLOAD  exit 0
+skip:58.1%  L0:50.6% L1:46.3% BI: 3.1%
+[libx264 @ 0x555ff0f44300] 8x8 transform intra:70.0% inter:93.7%
+[libx264 @ 0x555ff0f44300] coded y,uvDC,uvAC intra: 34.5% 0.0% 0.0% inter: 8.6% 0.2% 0.0%
+[libx264 @ 0x555ff0f44300] i16 v,h,dc,p: 19% 42% 10% 29%
+[libx264 @ 0x555ff0f44300] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 33% 21%  3%  3%  3%  6%  3%  4%
+[libx264 @ 0x555ff0f44300] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 31% 11%  3%  6%  5%  7%  4%  3%
+[libx264 @ 0x555ff0f44300] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x555ff0f44300] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x555ff0f44300] ref P L0: 61.9%  9.6% 19.5%  9.1%
+[libx264 @ 0x555ff0f44300] ref B L0: 82.9% 14.2%  2.9%
+[libx264 @ 0x555ff0f44300] ref B L1: 96.8%  3.2%
+[libx264 @ 0x555ff0f44300] kb/s:2622.15
+[aac @ 0x555ff11d9b40] Qavg: 549.542
+
+FILES ['video.mp4']
+=== ITEM s1649 https://archive.org/details/fc-fc-1640
+DOWNLOAD  exit 0
+4.7%  L0:43.2% L1:54.9% BI: 2.0%
+[libx264 @ 0x557a2f656a40] 8x8 transform intra:47.1% inter:77.8%
+[libx264 @ 0x557a2f656a40] coded y,uvDC,uvAC intra: 37.3% 0.0% 0.0% inter: 7.5% 0.0% 0.0%
+[libx264 @ 0x557a2f656a40] i16 v,h,dc,p: 18% 57% 14% 11%
+[libx264 @ 0x557a2f656a40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 23% 27%  3%  3%  4%  5%  4%  6%
+[libx264 @ 0x557a2f656a40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 28% 12%  4%  7%  6%  8%  5%  5%
+[libx264 @ 0x557a2f656a40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x557a2f656a40] Weighted P-Frames: Y:42.9% UV:0.0%
+[libx264 @ 0x557a2f656a40] ref P L0: 53.5% 19.1% 15.8%  7.1%  4.4%
+[libx264 @ 0x557a2f656a40] ref B L0: 87.2%  9.7%  3.1%
+[libx264 @ 0x557a2f656a40] ref B L1: 94.4%  5.6%
+[libx264 @ 0x557a2f656a40] kb/s:814.21
+[aac @ 0x557a2f3ed440] Qavg: 317.524
+
+FILES ['video.mp4']
+=== ITEM s1650 https://archive.org/details/fc-fc-1640
+DOWNLOAD  exit 0
+8.5%  L0:47.2% L1:51.0% BI: 1.9%
+[libx264 @ 0x55888078ca40] 8x8 transform intra:52.0% inter:89.7%
+[libx264 @ 0x55888078ca40] coded y,uvDC,uvAC intra: 18.6% 0.0% 0.0% inter: 5.8% 0.0% 0.0%
+[libx264 @ 0x55888078ca40] i16 v,h,dc,p: 22% 47% 15% 17%
+[libx264 @ 0x55888078ca40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 23% 41%  2%  2%  2%  2%  2%  2%
+[libx264 @ 0x55888078ca40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 32% 21%  3%  4%  5%  3%  3%  3%
+[libx264 @ 0x55888078ca40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55888078ca40] Weighted P-Frames: Y:44.9% UV:0.0%
+[libx264 @ 0x55888078ca40] ref P L0: 54.7% 13.1% 18.7%  9.3%  4.1%
+[libx264 @ 0x55888078ca40] ref B L0: 81.3% 13.0%  5.7%
+[libx264 @ 0x55888078ca40] ref B L1: 94.8%  5.2%
+[libx264 @ 0x55888078ca40] kb/s:632.56
+[aac @ 0x558880523440] Qavg: 560.861
+
+FILES ['video.mp4']
+=== ITEM s1651 https://archive.org/details/fc-fc-1640
+DOWNLOAD  exit 0
+5.1%  L0:46.0% L1:52.3% BI: 1.6%
+[libx264 @ 0x55f797b5fa40] 8x8 transform intra:54.1% inter:86.0%
+[libx264 @ 0x55f797b5fa40] coded y,uvDC,uvAC intra: 30.0% 0.0% 0.0% inter: 7.8% 0.0% 0.0%
+[libx264 @ 0x55f797b5fa40] i16 v,h,dc,p: 15% 49% 15% 22%
+[libx264 @ 0x55f797b5fa40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 22% 35%  4%  4%  3%  4%  3%  5%
+[libx264 @ 0x55f797b5fa40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 33% 24%  4%  5%  4%  5%  3%  4%
+[libx264 @ 0x55f797b5fa40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55f797b5fa40] Weighted P-Frames: Y:22.9% UV:0.0%
+[libx264 @ 0x55f797b5fa40] ref P L0: 56.2% 14.4% 17.3%  9.9%  2.2%
+[libx264 @ 0x55f797b5fa40] ref B L0: 84.4% 10.0%  5.6%
+[libx264 @ 0x55f797b5fa40] ref B L1: 96.0%  4.0%
+[libx264 @ 0x55f797b5fa40] kb/s:783.60
+[aac @ 0x55f7978f6440] Qavg: 517.234
+
+FILES ['video.mp4']
+=== ITEM s1652 https://archive.org/details/fc-fc-1640
+DOWNLOAD  exit 0
+8.6%  L0:49.7% L1:47.7% BI: 2.6%
+[libx264 @ 0x5626a4008ec0] 8x8 transform intra:57.0% inter:92.8%
+[libx264 @ 0x5626a4008ec0] coded y,uvDC,uvAC intra: 32.1% 0.0% 0.0% inter: 8.3% 0.0% 0.0%
+[libx264 @ 0x5626a4008ec0] i16 v,h,dc,p: 15% 44% 19% 22%
+[libx264 @ 0x5626a4008ec0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 32% 32%  3%  3%  2%  5%  2%  4%
+[libx264 @ 0x5626a4008ec0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 45% 20%  3%  4%  2%  6%  1%  4%
+[libx264 @ 0x5626a4008ec0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5626a4008ec0] Weighted P-Frames: Y:23.3% UV:0.0%
+[libx264 @ 0x5626a4008ec0] ref P L0: 57.9% 12.1% 17.9% 10.4%  1.7%
+[libx264 @ 0x5626a4008ec0] ref B L0: 80.8% 11.8%  7.4%
+[libx264 @ 0x5626a4008ec0] ref B L1: 97.1%  2.9%
+[libx264 @ 0x5626a4008ec0] kb/s:880.49
+[aac @ 0x5626a3ed8c80] Qavg: 317.035
+
+FILES ['video.mp4']
+=== ITEM s1653 https://archive.org/details/fc-fc-1640
+DOWNLOAD  exit 0
+4.3%  L0:47.7% L1:49.4% BI: 2.9%
+[libx264 @ 0x555aa67aca40] 8x8 transform intra:55.3% inter:86.5%
+[libx264 @ 0x555aa67aca40] coded y,uvDC,uvAC intra: 29.5% 0.0% 0.0% inter: 9.3% 0.0% 0.0%
+[libx264 @ 0x555aa67aca40] i16 v,h,dc,p: 22% 37% 17% 24%
+[libx264 @ 0x555aa67aca40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 27% 30%  3%  2%  3%  4%  2%  3%
+[libx264 @ 0x555aa67aca40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 30% 17%  2%  3%  6%  4%  3%  3%
+[libx264 @ 0x555aa67aca40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x555aa67aca40] Weighted P-Frames: Y:31.3% UV:0.0%
+[libx264 @ 0x555aa67aca40] ref P L0: 54.3% 13.8% 18.5%  9.8%  3.6%
+[libx264 @ 0x555aa67aca40] ref B L0: 80.4% 12.4%  7.2%
+[libx264 @ 0x555aa67aca40] ref B L1: 96.3%  3.7%
+[libx264 @ 0x555aa67aca40] kb/s:973.69
+[aac @ 0x555aa6543440] Qavg: 418.172
+
+FILES ['video.mp4']
