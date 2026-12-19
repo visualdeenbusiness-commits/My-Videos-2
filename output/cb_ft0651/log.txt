@@ -1,0 +1,499 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s0651 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+s: 271424, current: 271104; changing to 271424. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5593420a1f80] Non-monotonic DTS; previous: 271424, current: 271232; changing to 271424. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5593420a1f80] Non-monotonic DTS; previous: 271424, current: 271360; changing to 271424. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x559341a9e5c0] Queue input is backward in time
+    Last message repeated 1 times
+[out#0/ogg @ 0x559341e9bcc0] video:176KiB audio:66KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.004426%
+frame=  206 fps=0.0 q=-0.0 Lsize=     251KiB time=00:00:06.87 bitrate= 299.7kbits/s speed=8.97x elapsed=0:00:00.76    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0652 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+6, current: 59904; changing to 60096. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x559d866355c0] Non-monotonic DTS; previous: 60096, current: 60032; changing to 60096. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x559d862ff280] Queue input is backward in time
+frame=  133 fps=0.0 q=-0.0 size=      73KiB time=00:00:02.13 bitrate= 281.6kbits/s speed=4.27x elapsed=0:00:00.50    
+[ogg @ 0x559d86114180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x559d86729940] video:150KiB audio:56KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.493241%
+frame=  180 fps=0.0 q=-0.0 Lsize=     216KiB time=00:00:06.00 bitrate= 294.9kbits/s speed= 9.2x elapsed=0:00:00.65    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0653 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+e.
+[aost#0:1/libvorbis @ 0x55d454abde00] Non-monotonic DTS; previous: 42688, current: 42624; changing to 42688. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55d4546a0b00] Queue input is backward in time
+    Last message repeated 1 times
+frame=   98 fps=0.0 q=-0.0 size=      76KiB time=00:00:02.06 bitrate= 301.7kbits/s speed=4.12x elapsed=0:00:00.50    
+[ogg @ 0x55d4544a7180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x55d4546a0b00] Queue input is backward in time
+    Last message repeated 2 times
+[out#0/ogg @ 0x55d454880740] video:173KiB audio:65KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.031242%
+frame=  204 fps=0.0 q=-0.0 Lsize=     248KiB time=00:00:06.80 bitrate= 298.2kbits/s speed=8.34x elapsed=0:00:00.81    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0654 https://archive.org/details/gov.archives.arc.38198
+DOWNLOAD  exit 0
+n incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5586d7c3f300] Non-monotonic DTS; previous: 603456, current: 603392; changing to 603456. This may result in incorrect timestamps in the output file.
+frame=  499 fps=333 q=-0.0 size=     256KiB time=00:00:13.70 bitrate= 153.0kbits/s speed=9.13x elapsed=0:00:01.50    
+[libvorbis @ 0x5586d7857280] Queue input is backward in time
+    Last message repeated 3 times
+frame=  665 fps=332 q=-0.0 size=     512KiB time=00:00:20.82 bitrate= 201.4kbits/s speed=10.4x elapsed=0:00:02.00    
+[out#0/ogg @ 0x5586d7df6940] video:568KiB audio:215KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.879386%
+frame=  692 fps=331 q=-0.0 Lsize=     798KiB time=00:00:23.08 bitrate= 283.0kbits/s speed=11.1x elapsed=0:00:02.08    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0655 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+e not correctly marked.
+frame=  293 fps=293 q=-0.0 size=     256KiB time=00:00:09.77 bitrate= 214.5kbits/s speed=9.77x elapsed=0:00:01.00    
+[ogg @ 0x55b12baf8180] Broken file, keyframe not correctly marked.
+frame=  461 fps=307 q=-0.0 size=     512KiB time=00:00:15.38 bitrate= 272.7kbits/s speed=10.3x elapsed=0:00:01.50    
+frame=  631 fps=315 q=-0.0 size=     512KiB time=00:00:21.05 bitrate= 199.2kbits/s speed=10.5x elapsed=0:00:02.00    
+[ogg @ 0x55b12baf8180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x55b12bb36ec0] video:613KiB audio:307KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.763204%
+frame=  746 fps=322 q=-0.0 Lsize=     937KiB time=00:00:24.89 bitrate= 308.3kbits/s speed=10.7x elapsed=0:00:02.31    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0656 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+z, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : Soviet Naval Ships, ca. 1965 - ca. 1975
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.565967
+[ogg @ 0x563bfaf59180] Broken file, keyframe not correctly marked.
+frame=  105 fps=0.0 q=-0.0 size=     112KiB time=00:00:03.50 bitrate= 262.6kbits/s speed=7.01x elapsed=0:00:00.50    
+[ogg @ 0x563bfaf59180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x563bfb4c0bc0] video:178KiB audio:84KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.759578%
+frame=  205 fps=0.0 q=-0.0 Lsize=     272KiB time=00:00:06.84 bitrate= 326.0kbits/s speed=8.59x elapsed=0:00:00.79    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0657 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+    : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : Soviet Naval Ships, ca. 1965 - ca. 1975
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.565967
+frame=  131 fps=0.0 q=-0.0 size=     154KiB time=00:00:04.37 bitrate= 287.7kbits/s speed=8.74x elapsed=0:00:00.50    
+[ogg @ 0x55eb9b789180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x55eb9b9ffb80] video:171KiB audio:81KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.888054%
+frame=  197 fps=0.0 q=-0.0 Lsize=     261KiB time=00:00:06.57 bitrate= 325.8kbits/s speed=9.82x elapsed=0:00:00.66    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0658 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+    : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : Soviet Naval Ships, ca. 1965 - ca. 1975
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.565967
+[ogg @ 0x55da5ab16180] Broken file, keyframe not correctly marked.
+frame=  155 fps=0.0 q=-0.0 size=     184KiB time=00:00:05.17 bitrate= 291.1kbits/s speed=10.3x elapsed=0:00:00.50    
+[out#0/ogg @ 0x55da5ad8cb80] video:175KiB audio:84KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.799907%
+frame=  205 fps=0.0 q=-0.0 Lsize=     269KiB time=00:00:06.83 bitrate= 322.5kbits/s speed=10.6x elapsed=0:00:00.64    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0659 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+ream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : Soviet Naval Ships, ca. 1965 - ca. 1975
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.565967
+[ogg @ 0x5618b4185180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+frame=   97 fps=0.0 q=-0.0 size=     115KiB time=00:00:03.23 bitrate= 291.8kbits/s speed=6.47x elapsed=0:00:00.50    
+[out#0/ogg @ 0x5618b41c3ec0] video:175KiB audio:85KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.786021%
+frame=  206 fps=0.0 q=-0.0 Lsize=     271KiB time=00:00:06.87 bitrate= 322.7kbits/s speed=8.36x elapsed=0:00:00.82    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0660 https://archive.org/details/gov.archives.arc.565967
+DOWNLOAD  exit 0
+31, 200 kb/s, 29.97 fps, 29.97 tbn
+    Metadata:
+      encoder         : Lavc62.11.100 libtheora
+  Stream #0:1: Audio: vorbis, 44100 Hz, stereo, fltp
+    Metadata:
+      encoder         : Lavc62.11.100 libvorbis
+      TITLE           : Soviet Naval Ships, ca. 1965 - ca. 1975
+      LICENSE         : http://creativecommons.org/licenses/publicdomain/
+      LOCATION        : http://www.archive.org/details/gov.archives.arc.565967
+frame=  112 fps=0.0 q=-0.0 size=     112KiB time=00:00:03.73 bitrate= 245.7kbits/s speed=7.47x elapsed=0:00:00.50    
+[out#0/ogg @ 0x5559ece0cec0] video:172KiB audio:84KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.828751%
+frame=  204 fps=0.0 q=-0.0 Lsize=     266KiB time=00:00:06.80 bitrate= 320.2kbits/s speed=8.77x elapsed=0:00:00.77    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0661 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 0
+ora (libtheora))
+Press [q] to stop, [?] for help
+[vf#0:0 @ 0x56238d708640] No filtered frames for output stream, trying to initialize anyway.
+Output #0, ogg, to 'file:output/cb_ft0651/s0661/video.ogv.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: theora, yuv420p(progressive), 512x384, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn
+    Metadata:
+      encoder         : Lavc62.11.100 libtheora
+      SOURCE_OSHASH   : 771c0619925233d4
+[out#0/ogg @ 0x56238d420340] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:3KiB muxing overhead: unknown
+[out#0/ogg @ 0x56238d420340] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)
+frame=    0 fps=0.0 q=0.0 Lsize=       3KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.00    
+
+CONVERT video.ogv -> video.mp4 exit 187 [in#0 @ 0x5620be425cc0] Error opening input: End of file
+Error opening input file output/cb_ft0651/s0661/video.ogv.
+Error opening input files: End of file
+
+FILES none
+=== ITEM s0662 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0663 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0664 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0665 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0666 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests (f061ab2) (caused by <HTTPError 429: Too many requests (f061ab2)>)
+
+FILES none
+=== ITEM s0667 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0668 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0669 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0670 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0671 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0672 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0673 https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv
+[generic] Soviet_Union_Welcomes_Nasser: Downloading webpage
+ERROR: [generic] Soviet_Union_Welcomes_Nasser: Unable to download webpage: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) (caused by <HTTPError 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)>)
+
+FILES none
+=== ITEM s0674 https://archive.org/details/428-npc-31461
+DOWNLOAD  exit 0
+0.4%  L0:46.8% L1:48.9% BI: 4.3%
+[libx264 @ 0x5614af3136c0] 8x8 transform intra:51.2% inter:73.1%
+[libx264 @ 0x5614af3136c0] coded y,uvDC,uvAC intra: 21.9% 0.0% 0.0% inter: 6.8% 0.0% 0.0%
+[libx264 @ 0x5614af3136c0] i16 v,h,dc,p: 23% 36% 14% 27%
+[libx264 @ 0x5614af3136c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 22% 38%  2%  2%  2%  2%  2%  2%
+[libx264 @ 0x5614af3136c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 23% 18%  4%  5%  6%  4%  6%  3%
+[libx264 @ 0x5614af3136c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5614af3136c0] Weighted P-Frames: Y:20.0% UV:0.0%
+[libx264 @ 0x5614af3136c0] ref P L0: 57.9% 19.7% 14.8%  6.6%  0.9%
+[libx264 @ 0x5614af3136c0] ref B L0: 86.2% 12.3%  1.5%
+[libx264 @ 0x5614af3136c0] ref B L1: 95.9%  4.1%
+[libx264 @ 0x5614af3136c0] kb/s:748.42
+[aac @ 0x5614af46bbc0] Qavg: 507.066
+
+FILES ['video.mp4']
+=== ITEM s0675 https://archive.org/details/428-npc-31461
+DOWNLOAD  exit 0
+3.0%  L0:43.7% L1:51.8% BI: 4.5%
+[libx264 @ 0x55bdcdbe76c0] 8x8 transform intra:55.5% inter:74.6%
+[libx264 @ 0x55bdcdbe76c0] coded y,uvDC,uvAC intra: 27.4% 0.0% 0.0% inter: 8.1% 0.0% 0.0%
+[libx264 @ 0x55bdcdbe76c0] i16 v,h,dc,p: 25% 33% 12% 30%
+[libx264 @ 0x55bdcdbe76c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 34% 21% 29%  2%  3%  3%  3%  4%  2%
+[libx264 @ 0x55bdcdbe76c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 18% 17%  4%  7%  7%  5%  7%  3%
+[libx264 @ 0x55bdcdbe76c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55bdcdbe76c0] Weighted P-Frames: Y:33.6% UV:0.0%
+[libx264 @ 0x55bdcdbe76c0] ref P L0: 57.7% 18.6% 15.3%  7.0%  1.4%
+[libx264 @ 0x55bdcdbe76c0] ref B L0: 83.9% 14.1%  2.0%
+[libx264 @ 0x55bdcdbe76c0] ref B L1: 95.3%  4.7%
+[libx264 @ 0x55bdcdbe76c0] kb/s:913.10
+[aac @ 0x55bdcdd3fbc0] Qavg: 504.510
+
+FILES ['video.mp4']
+=== ITEM s0676 https://archive.org/details/428-npc-31461
+DOWNLOAD  exit 0
+.8%  L0:47.9% L1:48.0% BI: 4.2%
+[libx264 @ 0x5635a9bec6c0] 8x8 transform intra:58.3% inter:83.0%
+[libx264 @ 0x5635a9bec6c0] coded y,uvDC,uvAC intra: 43.5% 0.0% 0.0% inter: 8.9% 0.0% 0.0%
+[libx264 @ 0x5635a9bec6c0] i16 v,h,dc,p: 12% 38% 14% 37%
+[libx264 @ 0x5635a9bec6c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 32% 27%  3%  3%  4%  5%  3%  6%
+[libx264 @ 0x5635a9bec6c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 34% 18%  3%  6%  7%  7%  3%  4%
+[libx264 @ 0x5635a9bec6c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5635a9bec6c0] Weighted P-Frames: Y:48.2% UV:0.0%
+[libx264 @ 0x5635a9bec6c0] ref P L0: 59.5% 16.8% 14.9%  6.2%  2.6%
+[libx264 @ 0x5635a9bec6c0] ref B L0: 87.5% 10.9%  1.5%
+[libx264 @ 0x5635a9bec6c0] ref B L1: 95.3%  4.7%
+[libx264 @ 0x5635a9bec6c0] kb/s:889.31
+[aac @ 0x5635a9d44bc0] Qavg: 1305.703
+
+FILES ['video.mp4']
+=== ITEM s0677 https://archive.org/details/428-npc-31461
+DOWNLOAD  exit 0
+6.0%  L0:48.5% L1:49.0% BI: 2.4%
+[libx264 @ 0x55eb172b06c0] 8x8 transform intra:56.8% inter:88.2%
+[libx264 @ 0x55eb172b06c0] coded y,uvDC,uvAC intra: 43.2% 0.0% 0.0% inter: 6.8% 0.0% 0.0%
+[libx264 @ 0x55eb172b06c0] i16 v,h,dc,p: 14% 34% 12% 40%
+[libx264 @ 0x55eb172b06c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 31% 27%  3%  3%  3%  5%  3%  6%
+[libx264 @ 0x55eb172b06c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 31% 21%  4%  5%  4%  5%  3%  4%
+[libx264 @ 0x55eb172b06c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55eb172b06c0] Weighted P-Frames: Y:36.3% UV:0.0%
+[libx264 @ 0x55eb172b06c0] ref P L0: 59.2% 14.4% 17.2%  7.3%  1.9%
+[libx264 @ 0x55eb172b06c0] ref B L0: 90.8%  8.1%  1.1%
+[libx264 @ 0x55eb172b06c0] ref B L1: 95.7%  4.3%
+[libx264 @ 0x55eb172b06c0] kb/s:693.68
+[aac @ 0x55eb17408bc0] Qavg: 874.684
+
+FILES ['video.mp4']
+=== ITEM s0678 https://archive.org/details/428-npc-31461
+DOWNLOAD  exit 0
+0%  L0:46.7% L1:46.3% BI: 7.0%
+[libx264 @ 0x562a48192e40] 8x8 transform intra:64.5% inter:62.9%
+[libx264 @ 0x562a48192e40] coded y,uvDC,uvAC intra: 44.4% 0.0% 0.0% inter: 11.5% 0.0% 0.0%
+[libx264 @ 0x562a48192e40] i16 v,h,dc,p: 26% 38% 14% 22%
+[libx264 @ 0x562a48192e40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 29% 30%  2%  2%  1%  4%  1%  5%
+[libx264 @ 0x562a48192e40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu:  9% 51% 14%  3%  3%  2%  8%  2%  8%
+[libx264 @ 0x562a48192e40] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x562a48192e40] Weighted P-Frames: Y:45.2% UV:0.0%
+[libx264 @ 0x562a48192e40] ref P L0: 57.0% 17.6% 16.1%  6.2%  3.2%
+[libx264 @ 0x562a48192e40] ref B L0: 89.2%  9.4%  1.4%
+[libx264 @ 0x562a48192e40] ref B L1: 94.2%  5.8%
+[libx264 @ 0x562a48192e40] kb/s:1281.96
+[aac @ 0x562a488fc200] Qavg: 564.843
+
+FILES ['video.mp4']
+=== ITEM s0679 https://archive.org/details/428-npc-31461
+DOWNLOAD  exit 0
+9%  L0:46.6% L1:46.3% BI: 7.2%
+[libx264 @ 0x565379e7a6c0] 8x8 transform intra:57.9% inter:54.8%
+[libx264 @ 0x565379e7a6c0] coded y,uvDC,uvAC intra: 51.6% 0.0% 0.0% inter: 14.2% 0.0% 0.0%
+[libx264 @ 0x565379e7a6c0] i16 v,h,dc,p: 30% 28% 17% 25%
+[libx264 @ 0x565379e7a6c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 20% 26%  3%  4%  4%  4%  4%  6%
+[libx264 @ 0x565379e7a6c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 18% 17%  5%  6%  7%  5%  6%  5%
+[libx264 @ 0x565379e7a6c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x565379e7a6c0] Weighted P-Frames: Y:49.3% UV:0.0%
+[libx264 @ 0x565379e7a6c0] ref P L0: 55.2% 20.1% 14.5%  7.0%  3.2%
+[libx264 @ 0x565379e7a6c0] ref B L0: 89.3%  9.3%  1.4%
+[libx264 @ 0x565379e7a6c0] ref B L1: 94.3%  5.7%
+[libx264 @ 0x565379e7a6c0] kb/s:1712.73
+[aac @ 0x565379fd2bc0] Qavg: 866.219
+
+FILES ['video.mp4']
+=== ITEM s0680 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+e.
+[aost#0:1/libvorbis @ 0x55985fd21d80] Non-monotonic DTS; previous: 72640, current: 72576; changing to 72640. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5598600393c0] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x55985fb1a180] Broken file, keyframe not correctly marked.
+frame=  117 fps=0.0 q=-0.0 size=      37KiB time=00:00:01.86 bitrate= 160.6kbits/s speed=3.73x elapsed=0:00:00.50    
+[libvorbis @ 0x5598600393c0] Queue input is backward in time
+    Last message repeated 2 times
+[out#0/ogg @ 0x55985fb58ec0] video:116KiB audio:46KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 5.479403%
+frame=  133 fps=0.0 q=-0.0 Lsize=     171KiB time=00:00:04.43 bitrate= 316.0kbits/s speed=8.04x elapsed=0:00:00.55    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0681 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+2; changing to 2704064. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55fb246d7b00] Non-monotonic DTS; previous: 2704064, current: 2704000; changing to 2704064. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55fb24297180] Broken file, keyframe not correctly marked.
+    Last message repeated 2 times
+frame= 1958 fps=356 q=-0.0 size=    2048KiB time=00:01:02.44 bitrate= 268.7kbits/s speed=11.4x elapsed=0:00:05.50    
+[ogg @ 0x55fb24297180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x55fb242d5ec0] video:1684KiB audio:687KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 1.242471%
+frame= 2054 fps=357 q=-0.0 Lsize=    2400KiB time=00:01:08.53 bitrate= 286.9kbits/s speed=11.9x elapsed=0:00:05.75    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0682 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ file.
+[aost#0:1/libvorbis @ 0x55d858192f00] Non-monotonic DTS; previous: 251200, current: 251008; changing to 251200. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55d858192f00] Non-monotonic DTS; previous: 251200, current: 251136; changing to 251200. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x55d857f747c0] Queue input is backward in time
+    Last message repeated 2 times
+[ogg @ 0x55d857c7b180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[out#0/ogg @ 0x55d857feb880] video:182KiB audio:69KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.850192%
+frame=  208 fps=0.0 q=-0.0 Lsize=     261KiB time=00:00:06.94 bitrate= 307.9kbits/s speed=8.47x elapsed=0:00:00.81    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0683 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+  102 fps=0.0 q=-0.0 size=     113KiB time=00:00:03.39 bitrate= 272.6kbits/s speed=6.79x elapsed=0:00:00.50    
+[ogg @ 0x55b03095a180] Broken file, keyframe not correctly marked.
+    Last message repeated 1 times
+[libvorbis @ 0x55b030c54d80] Queue input is backward in time
+    Last message repeated 4 times
+[aost#0:1/libvorbis @ 0x55b030e51b80] Non-monotonic DTS; previous: 256320, current: 256000; changing to 256320. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55b03095a180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x55b030cca980] video:169KiB audio:64KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 4.067730%
+frame=  181 fps=0.0 q=-0.0 Lsize=     243KiB time=00:00:06.03 bitrate= 329.2kbits/s speed=8.34x elapsed=0:00:00.72    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0684 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5607630bb0c0] Non-monotonic DTS; previous: 223424, current: 223232; changing to 223424. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5607630bb0c0] Non-monotonic DTS; previous: 223424, current: 223360; changing to 223424. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5607632e6200] Queue input is backward in time
+    Last message repeated 1 times
+[ogg @ 0x560762ea1180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x560762edfec0] video:173KiB audio:70KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.966590%
+frame=  199 fps=0.0 q=-0.0 Lsize=     252KiB time=00:00:06.63 bitrate= 311.2kbits/s speed=8.33x elapsed=0:00:00.79    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0685 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ct timestamps in the output file.
+[aost#0:1/libvorbis @ 0x557fd55fdd80] Non-monotonic DTS; previous: 160704, current: 160640; changing to 160704. This may result in incorrect timestamps in the output file.
+frame=  114 fps=0.0 q=-0.0 size=     113KiB time=00:00:03.73 bitrate= 246.9kbits/s speed=7.47x elapsed=0:00:00.50    
+[libvorbis @ 0x557fd59153c0] Queue input is backward in time
+[ogg @ 0x557fd53f6180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x557fd59153c0] Queue input is backward in time
+    Last message repeated 2 times
+[out#0/ogg @ 0x557fd5434ec0] video:191KiB audio:75KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.692329%
+frame=  217 fps=0.0 q=-0.0 Lsize=     276KiB time=00:00:07.24 bitrate= 312.3kbits/s speed=8.55x elapsed=0:00:00.84    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0686 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ output file.
+[aost#0:1/libvorbis @ 0x5597b74cba80] Non-monotonic DTS; previous: 200384, current: 200192; changing to 200384. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x5597b74cba80] Non-monotonic DTS; previous: 200384, current: 200320; changing to 200384. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5597b7769840] Queue input is backward in time
+[ogg @ 0x5597b7228180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x5597b7769840] Queue input is backward in time
+[out#0/ogg @ 0x5597b72f7540] video:172KiB audio:69KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.979697%
+frame=  204 fps=0.0 q=-0.0 Lsize=     250KiB time=00:00:06.80 bitrate= 301.3kbits/s speed=9.69x elapsed=0:00:00.70    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0687 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+ueue input is backward in time
+[aost#0:1/libvorbis @ 0x55ce0a4eca80] Non-monotonic DTS; previous: 289344, current: 289024; changing to 289344. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55ce0a4eca80] Non-monotonic DTS; previous: 289344, current: 289152; changing to 289344. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55ce0a4eca80] Non-monotonic DTS; previous: 289344, current: 289280; changing to 289344. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x55ce0a3a8ec0] video:180KiB audio:72KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.835707%
+frame=  204 fps=0.0 q=-0.0 Lsize=     262KiB time=00:00:06.80 bitrate= 315.3kbits/s speed=8.28x elapsed=0:00:00.82    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0688 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+its/s speed=6.93x elapsed=0:00:00.50    
+[ogg @ 0x558d74121180] Broken file, keyframe not correctly marked.
+[libvorbis @ 0x558d742d25c0] Queue input is backward in time
+    Last message repeated 3 times
+[aost#0:1/libvorbis @ 0x558d741d50c0] Non-monotonic DTS; previous: 197824, current: 197504; changing to 197824. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x558d741d50c0] Non-monotonic DTS; previous: 197824, current: 197632; changing to 197824. This may result in incorrect timestamps in the output file.
+[out#0/ogg @ 0x558d7415fec0] video:177KiB audio:68KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.930382%
+frame=  201 fps=0.0 q=-0.0 Lsize=     255KiB time=00:00:06.70 bitrate= 311.1kbits/s speed=9.36x elapsed=0:00:00.71    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0689 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+] Non-monotonic DTS; previous: 211776, current: 211456; changing to 211776. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55d52bcd8cc0] Non-monotonic DTS; previous: 211776, current: 211584; changing to 211776. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55d52bcd8cc0] Non-monotonic DTS; previous: 211776, current: 211712; changing to 211776. This may result in incorrect timestamps in the output file.
+[ogg @ 0x55d52ba82180] Broken file, keyframe not correctly marked.
+[out#0/ogg @ 0x55d52bed7700] video:170KiB audio:70KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 3.985994%
+frame=  204 fps=0.0 q=-0.0 Lsize=     250KiB time=00:00:06.80 bitrate= 301.2kbits/s speed=9.06x elapsed=0:00:00.75    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0690 https://archive.org/details/gov.dod.dimoc.25246
+DOWNLOAD  exit 0
+80c680] Non-monotonic DTS; previous: 149312, current: 148992; changing to 149312. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55580380c680] Non-monotonic DTS; previous: 149312, current: 149120; changing to 149312. This may result in incorrect timestamps in the output file.
+[aost#0:1/libvorbis @ 0x55580380c680] Non-monotonic DTS; previous: 149312, current: 149248; changing to 149312. This may result in incorrect timestamps in the output file.
+[libvorbis @ 0x5558035650c0] Queue input is backward in time
+[out#0/ogg @ 0x555803438ec0] video:122KiB audio:47KiB subtitle:0KiB other streams:0KiB global headers:7KiB muxing overhead: 5.254551%
+frame=  144 fps=0.0 q=-0.0 Lsize=     178KiB time=00:00:04.80 bitrate= 304.6kbits/s speed=6.92x elapsed=0:00:00.69    
+
+CONVERT video.ogv -> video.mp4 exit 0 
+FILES ['video.mp4']
