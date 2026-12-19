@@ -1,8 +1,0 @@
-OK a_428_npc_18872 509 s 255 frames 73 cuts
-OK a_428_npc_3568 674 s 337 frames 140 cuts
-OK a_428_npc_3506 352 s 176 frames 83 cuts
-OK a_SpiderEngine 936 s 468 frames 89 cuts
-OK a_gov_dod_dimoc_24380 2653 s 1326 frames 194 cuts
-OK a_gov_dod_dimoc_23574 1932 s 966 frames 97 cuts
-OK a_428_npc_3767 683 s 341 frames 203 cuts
-DONE
