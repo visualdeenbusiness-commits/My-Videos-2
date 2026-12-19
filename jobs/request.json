@@ -1,206 +1,61 @@
 {
-"id": "cb_ft0891",
+"id": "cb_ft0989",
 "exact": true,
 "items": [
 {
-"name": "s0891",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:01:24.92-0:01:31.72"
+"name": "s0989",
+"url": "https://archive.org/details/NewspaperSto",
+"section": "0:01:53.60-0:02:00.40"
 },
 {
-"name": "s0892",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:02:19.16-0:02:41.08"
+"name": "s0990",
+"url": "https://archive.org/details/NewspaperSto",
+"section": "0:12:36.69-0:13:09.69"
 },
 {
-"name": "s0893",
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
-"section": "0:03:09.60-0:04:10.04"
+"name": "s0991",
+"url": "https://archive.org/details/NewspaperSto",
+"section": "0:15:49.12-0:15:55.92"
 },
 {
-"name": "s0894",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:01:31.49-0:01:56.75"
+"name": "s0992",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:06:27.13-0:06:33.93"
 },
 {
-"name": "s0895",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:02:58.11-0:03:02.65"
+"name": "s0993",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:07:53.65-0:08:00.35"
 },
 {
-"name": "s0896",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:03:23.60-0:03:30.40"
+"name": "s0994",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:20:51.60-0:20:58.40"
 },
 {
-"name": "s0897",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:04:13.60-0:05:41.94"
+"name": "s0995",
+"url": "https://archive.org/details/GovernmentWo",
+"section": "0:01:43.60-0:01:50.40"
 },
 {
-"name": "s0898",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:06:15.53-0:06:43.87"
+"name": "s0996",
+"url": "https://archive.org/details/GovernmentWo",
+"section": "0:12:29.60-0:13:00.40"
 },
 {
-"name": "s0899",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:07:19.66-0:07:36.33"
+"name": "s0997",
+"url": "https://archive.org/details/111-adc-10244",
+"section": "0:06:59.60-0:07:06.40"
 },
 {
-"name": "s0900",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:08:20.63-0:08:26.83"
+"name": "s0998",
+"url": "https://archive.org/details/111-adc-10244",
+"section": "0:09:01.60-0:09:08.40"
 },
 {
-"name": "s0901",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:09:49.43-0:10:46.37"
-},
-{
-"name": "s0902",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:11:14.64-0:11:20.01"
-},
-{
-"name": "s0903",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:01:49.60-0:01:56.40"
-},
-{
-"name": "s0904",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:04:19.60-0:04:26.40"
-},
-{
-"name": "s0905",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:06:39.60-0:06:46.40"
-},
-{
-"name": "s0906",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:09:15.93-0:09:33.07"
-},
-{
-"name": "s0907",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:11:51.60-0:12:08.22"
-},
-{
-"name": "s0908",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:12:41.60-0:12:48.40"
-},
-{
-"name": "s0909",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:13:55.60-0:14:02.40"
-},
-{
-"name": "s0910",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:21:19.60-0:21:26.40"
-},
-{
-"name": "s0911",
-"url": "https://archive.org/details/1956-10-24_Freedom_Road",
-"section": "0:00:16.65-0:00:23.42"
-},
-{
-"name": "s0912",
-"url": "https://archive.org/details/1956-10-24_Freedom_Road",
-"section": "0:01:05.67-0:02:09.26"
-},
-{
-"name": "s0913",
-"url": "https://archive.org/details/1956-10-24_Freedom_Road",
-"section": "0:03:08.29-0:03:13.93"
-},
-{
-"name": "s0914",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:01:01.60-0:01:24.36"
-},
-{
-"name": "s0915",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:05:13.69-0:05:20.32"
-},
-{
-"name": "s0916",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:07:39.63-0:07:46.37"
-},
-{
-"name": "s0917",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:08:25.58-0:08:32.42"
-},
-{
-"name": "s0918",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:08:54.03-0:09:46.41"
-},
-{
-"name": "s0919",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:10:07.51-0:10:14.51"
-},
-{
-"name": "s0920",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:00:15.63-0:00:40.42"
-},
-{
-"name": "s0921",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:01:44.07-0:01:50.52"
-},
-{
-"name": "s0922",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:05:29.63-0:05:36.37"
-},
-{
-"name": "s0923",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:06:19.66-0:06:53.05"
-},
-{
-"name": "s0924",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:07:22.86-0:08:30.48"
-},
-{
-"name": "s0925",
-"url": "https://archive.org/details/1956-07-30_Suez_Canal_Seized",
-"section": "0:00:26.66-0:00:31.53"
-},
-{
-"name": "s0926",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:02:42.06-0:02:46.86"
-},
-{
-"name": "s0927",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:06:12.39-0:06:19.35"
-},
-{
-"name": "s0928",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:09:08.88-0:09:13.38"
-},
-{
-"name": "s0929",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:16:08.06-0:16:32.12"
-},
-{
-"name": "s0930",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:16:56.78-0:17:02.45"
+"name": "s0999",
+"url": "https://archive.org/details/NewsMaga00_9",
+"section": "0:07:41.33-0:07:48.13"
 }
 ]
 }
