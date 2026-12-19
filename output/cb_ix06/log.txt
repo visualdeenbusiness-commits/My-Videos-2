@@ -1,8 +1,0 @@
-OK a_612Magic1958 751 s 375 frames 64 cuts
-OK a_NewspaperSto 988 s 494 frames 75 cuts
-OK a_gov_dod_dimoc_24396 968 s 484 frames 59 cuts
-OK a_gov_archives_arc_38198 1170 s 585 frames 129 cuts
-OK a_428_npc_483 673 s 336 frames 61 cuts
-OK a_428_npc_31461 872 s 436 frames 83 cuts
-OK a_gov_dod_dimoc_24543 1141 s 570 frames 171 cuts
-DONE
