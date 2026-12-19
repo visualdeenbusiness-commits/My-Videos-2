@@ -1,0 +1,8 @@
+OK a_111_adc_2452 472 s 236 frames 91 cuts
+OK a_428_npc_5078 433 s 216 frames 76 cuts
+OK a_gov_dod_dimoc_20341 1194 s 597 frames 415 cuts
+OK a_fc_fc_1101 473 s 236 frames 51 cuts
+OK a_428_npc_1049 607 s 303 frames 113 cuts
+OK a_111_adc_10246 492 s 246 frames 81 cuts
+OK a_111_adc_10244 645 s 323 frames 66 cuts
+DONE
