@@ -1,0 +1,21 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM c_facecomm https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm
+DOWNLOAD  exit 0
+61.7% of  123.23MiB at   28.56MiB/s ETA 00:01
+[download]  64.9% of  123.23MiB at   28.59MiB/s ETA 00:01
+[download]  68.2% of  123.23MiB at   28.62MiB/s ETA 00:01
+[download]  71.4% of  123.23MiB at   28.64MiB/s ETA 00:01
+[download]  74.7% of  123.23MiB at   28.65MiB/s ETA 00:01
+[download]  77.9% of  123.23MiB at   28.67MiB/s ETA 00:00
+[download]  81.2% of  123.23MiB at   28.69MiB/s ETA 00:00
+[download]  84.4% of  123.23MiB at   28.71MiB/s ETA 00:00
+[download]  87.6% of  123.23MiB at   28.72MiB/s ETA 00:00
+[download]  90.9% of  123.23MiB at   28.74MiB/s ETA 00:00
+[download]  94.1% of  123.23MiB at   28.75MiB/s ETA 00:00
+[download]  97.4% of  123.23MiB at   28.77MiB/s ETA 00:00
+[download] 100.0% of  123.23MiB at   28.76MiB/s ETA 00:00
+[download] 100% of  123.23MiB in 00:00:04 at 24.76MiB/s  
+
+CONVERT video.webm -> video.mp4 exit 0 
+FILES ['video.mp4']
