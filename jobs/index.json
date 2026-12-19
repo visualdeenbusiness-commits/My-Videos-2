@@ -1,34 +1,34 @@
 {
- "id": "cb_ix08",
+ "id": "cb_ix09",
  "step": 2.0,
  "items": [
   {
-   "name": "a_GovernmentWo",
-   "url": "https://archive.org/download/GovernmentWo/GovernmentWo_512kb.mp4"
+   "name": "a_NewsMaga00_9",
+   "url": "https://archive.org/download/NewsMaga00_9/50517_512kb.mp4"
   },
   {
-   "name": "a_Pennsylv1953",
-   "url": "https://archive.org/download/Pennsylv1953/Pennsylv1953_512kb.mp4"
+   "name": "c_nasser",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv"
   },
   {
-   "name": "a_fc_fc_1640",
-   "url": "https://archive.org/download/fc-fc-1640/fc-fc-1640.mp4"
+   "name": "c_suezafter",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv"
   },
   {
-   "name": "a_Sciencei1956_9",
-   "url": "https://archive.org/download/Sciencei1956_9/Sciencei1956_9_512kb.mp4"
+   "name": "c_suez",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv"
   },
   {
-   "name": "a_gov_dod_dimoc_24505",
-   "url": "https://archive.org/download/gov.dod.dimoc.24505/gov.dod.dimoc.24505_512kb.mp4"
+   "name": "c_facecomm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm"
   },
   {
-   "name": "a_ThisIsYo1951",
-   "url": "https://archive.org/download/ThisIsYo1951/ThisIsYo1951_512kb.mp4"
+   "name": "c_objberlin",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv"
   },
   {
-   "name": "a_NewsMaga00_8",
-   "url": "https://archive.org/download/NewsMaga00_8/NewsMaga00_8_512kb.mp4"
+   "name": "c_phantom",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv"
   }
  ]
 }
