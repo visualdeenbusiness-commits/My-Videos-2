@@ -1,86 +1,60 @@
 {
-"id": "cb_ft2069",
-"exact": true,
+"id": "cb_cfull",
 "items": [
 {
-"name": "s2069",
-"url": "https://archive.org/details/111-lc-41530",
-"section": "0:15:31.57-0:15:38.43"
+"name": "c_itv",
+"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm",
+"part_seconds": 150
 },
 {
-"name": "s2070",
-"url": "https://archive.org/details/1956-10-24_Freedom_Road",
-"section": "0:03:19.53-0:03:26.47"
+"name": "c_phantom",
+"url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
+"part_seconds": 150
 },
 {
-"name": "s2071",
-"url": "https://archive.org/details/1956-10-24_Freedom_Road",
-"section": "0:05:45.63-0:05:52.37"
+"name": "c_sfdive",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv",
+"part_seconds": 150
 },
 {
-"name": "s2072",
-"url": "https://archive.org/details/111-lc-45535_HD_2Mbps",
-"section": "0:00:59.58-0:01:06.42"
-},
-{
-"name": "s2073",
-"url": "https://archive.org/details/111-lc-45535_HD_2Mbps",
-"section": "0:02:48.83-0:02:55.85"
-},
-{
-"name": "s2074",
-"url": "https://archive.org/details/Pennsylv1953",
-"section": "0:01:37.53-0:01:44.95"
-},
-{
-"name": "s2075",
-"url": "https://archive.org/details/Pennsylv1953",
-"section": "0:03:21.48-0:03:28.51"
-},
-{
-"name": "s2076",
-"url": "https://archive.org/details/Pennsylv1953",
-"section": "0:08:33.31-0:08:40.37"
-},
-{
-"name": "s2077",
-"url": "https://archive.org/details/Pennsylv1953",
-"section": "0:11:15.68-0:11:22.32"
-},
-{
-"name": "s2078",
-"url": "https://archive.org/details/428-npc-31461",
-"section": "0:01:11.94-0:01:18.07"
-},
-{
-"name": "s2079",
-"url": "https://archive.org/details/SpiderEngine",
-"section": "0:11:57.02-0:12:02.59"
-},
-{
-"name": "s2080",
-"url": "https://archive.org/details/428-npc-3767",
-"section": "0:06:52.53-0:06:58.96"
-},
-{
-"name": "s2081",
+"name": "c_crete",
 "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Return_from_Crete_%281941%29.webm",
-"section": "0:01:13.59-0:01:20.42"
+"part_seconds": 150
 },
 {
-"name": "s2082",
-"url": "https://archive.org/details/gov.dod.dimoc.26164",
-"section": "0:07:29.74-0:07:36.26"
+"name": "c_stalinfun",
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm",
+"part_seconds": 150
 },
 {
-"name": "s2083",
-"url": "https://archive.org/details/111-adc-1765",
-"section": "0:02:07.70-0:02:14.29"
+"name": "c_objberlin",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
+"part_seconds": 150
 },
 {
-"name": "s2084",
+"name": "c_suezafter",
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
+"part_seconds": 150
+},
+{
+"name": "c_facecomm",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
+"part_seconds": 150
+},
+{
+"name": "c_suez",
+"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
+"part_seconds": 150
+},
+{
+"name": "c_nasser",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Soviet_Union_Welcomes_Nasser.ogv",
+"part_seconds": 150
+},
+{
+"name": "c_gibraltar",
 "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Gibraltar_%281941%29.webm",
-"section": "0:00:15.63-0:00:22.37"
+"part_seconds": 150
 }
 ]
 }
