@@ -1,61 +1,96 @@
 {
-"id": "cb_ft0989",
+"id": "cb_ft0931",
 "exact": true,
 "items": [
 {
-"name": "s0989",
-"url": "https://archive.org/details/NewspaperSto",
-"section": "0:01:53.60-0:02:00.40"
+"name": "s0931",
+"url": "https://archive.org/details/gov.archives.arc.2049945",
+"section": "0:17:28.72-0:17:32.92"
 },
 {
-"name": "s0990",
-"url": "https://archive.org/details/NewspaperSto",
-"section": "0:12:36.69-0:13:09.69"
+"name": "s0932",
+"url": "https://archive.org/details/gov.archives.arc.2049945",
+"section": "0:17:54.98-0:18:01.35"
 },
 {
-"name": "s0991",
-"url": "https://archive.org/details/NewspaperSto",
-"section": "0:15:49.12-0:15:55.92"
+"name": "s0933",
+"url": "https://archive.org/details/1956-11-01_War_in_Egypt",
+"section": "0:00:35.74-0:00:42.26"
 },
 {
-"name": "s0992",
-"url": "https://archive.org/details/ThisIsYo1951",
-"section": "0:06:27.13-0:06:33.93"
+"name": "s0934",
+"url": "https://archive.org/details/1956-11-01_War_in_Egypt",
+"section": "0:02:36.37-0:02:54.08"
 },
 {
-"name": "s0993",
-"url": "https://archive.org/details/ThisIsYo1951",
-"section": "0:07:53.65-0:08:00.35"
+"name": "s0935",
+"url": "https://archive.org/details/1956-11-01_War_in_Egypt",
+"section": "0:04:23.62-0:04:30.38"
 },
 {
-"name": "s0994",
-"url": "https://archive.org/details/ThisIsYo1951",
-"section": "0:20:51.60-0:20:58.40"
+"name": "s0936",
+"url": "https://archive.org/details/1956-11-01_War_in_Egypt",
+"section": "0:04:59.70-0:05:15.38"
 },
 {
-"name": "s0995",
-"url": "https://archive.org/details/GovernmentWo",
-"section": "0:01:43.60-0:01:50.40"
+"name": "s0937",
+"url": "https://archive.org/details/111-lc-45535_HD_2Mbps",
+"section": "0:01:33.77-0:01:40.23"
 },
 {
-"name": "s0996",
-"url": "https://archive.org/details/GovernmentWo",
-"section": "0:12:29.60-0:13:00.40"
+"name": "s0938",
+"url": "https://archive.org/details/111-lc-45535_HD_2Mbps",
+"section": "0:03:03.82-0:03:10.84"
 },
 {
-"name": "s0997",
-"url": "https://archive.org/details/111-adc-10244",
-"section": "0:06:59.60-0:07:06.40"
+"name": "s0939",
+"url": "https://archive.org/details/111-lc-45535_HD_2Mbps",
+"section": "0:06:13.67-0:06:20.33"
 },
 {
-"name": "s0998",
-"url": "https://archive.org/details/111-adc-10244",
-"section": "0:09:01.60-0:09:08.40"
+"name": "s0940",
+"url": "https://archive.org/details/fc-fc-1640",
+"section": "0:01:21.82-0:01:28.62"
 },
 {
-"name": "s0999",
-"url": "https://archive.org/details/NewsMaga00_9",
-"section": "0:07:41.33-0:07:48.13"
+"name": "s0941",
+"url": "https://archive.org/details/fc-fc-1640",
+"section": "0:02:24.98-0:03:50.04"
+},
+{
+"name": "s0942",
+"url": "https://archive.org/details/fc-fc-1640",
+"section": "0:04:44.20-0:05:00.12"
+},
+{
+"name": "s0943",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:01:47.52-0:01:54.48"
+},
+{
+"name": "s0944",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:05:28.36-0:05:34.16"
+},
+{
+"name": "s0945",
+"url": "https://archive.org/details/Pennsylv1953",
+"section": "0:09:20.37-0:09:48.30"
+},
+{
+"name": "s0946",
+"url": "https://archive.org/details/un-un-v29-r11-s1-3ac-4-5",
+"section": "0:01:44.73-0:01:49.26"
+},
+{
+"name": "s0947",
+"url": "https://archive.org/details/un-un-v29-r11-s1-3ac-4-5",
+"section": "0:03:11.77-0:03:16.93"
+},
+{
+"name": "s0948",
+"url": "https://archive.org/details/un-un-v29-r11-s1-3ac-4-5",
+"section": "0:06:18.15-0:06:22.93"
 }
 ]
 }
