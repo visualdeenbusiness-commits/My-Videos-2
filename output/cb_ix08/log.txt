@@ -1,8 +1,0 @@
-OK a_GovernmentWo 810 s 405 frames 55 cuts
-OK a_Pennsylv1953 774 s 387 frames 58 cuts
-OK a_fc_fc_1640 404 s 202 frames 37 cuts
-OK a_Sciencei1956_9 856 s 428 frames 26 cuts
-OK a_gov_dod_dimoc_24505 831 s 416 frames 44 cuts
-OK a_ThisIsYo1951 1480 s 740 frames 43 cuts
-OK a_NewsMaga00_8 1304 s 652 frames 217 cuts
-DONE
