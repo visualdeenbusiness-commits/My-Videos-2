@@ -1,0 +1,4 @@
+OK nara_r1 3056 s 1528 frames 25 cuts
+OK nara_r2 2850 s 1425 frames 38 cuts
+OK loc1919 1005 s 502 frames 67 cuts
+DONE
