@@ -1,231 +1,201 @@
 {
-"id": "pan_fx4",
+"id": "pan_fx5",
 "exact": true,
 "items": [
 {
-"name": "x0604",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:01:14.88-0:01:24.62"
-},
-{
-"name": "x0629",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:05:29.31-0:05:38.19"
-},
-{
-"name": "x0630",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:05:40.52-0:05:50.98"
-},
-{
-"name": "x0631",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:05:59.01-0:06:08.49"
-},
-{
-"name": "x0632",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:06:11.19-0:06:20.31"
-},
-{
-"name": "x0633",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:06:20.18-0:06:31.33"
-},
-{
-"name": "x0634",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:06:34.59-0:06:44.92"
-},
-{
-"name": "x0635",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:06:47.55-0:06:58.82"
-},
-{
-"name": "x0636",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:06:57.86-0:07:09.63"
-},
-{
-"name": "x0637",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:07:10.83-0:07:23.07"
-},
-{
-"name": "x0638",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:07:20.95-0:07:30.54"
-},
-{
-"name": "x0639",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:07:31.05-0:07:40.44"
-},
-{
-"name": "x0640",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:07:38.66-0:07:48.85"
-},
-{
-"name": "x0641",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:07:47.91-0:07:55.59"
-},
-{
-"name": "x0642",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:07:53.36-0:08:02.14"
-},
-{
-"name": "x0643",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:08:00.00-0:08:11.51"
-},
-{
-"name": "x0644",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:08:15.31-0:08:28.19"
-},
-{
-"name": "x0645",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:08:27.01-0:08:36.50"
-},
-{
-"name": "x0646",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:08:36.42-0:08:47.09"
-},
-{
-"name": "x0647",
-"url": "https://archive.org/details/0385_Panama_Canal_16_45_30_00",
-"section": "0:08:45.78-0:08:57.72"
-},
-{
-"name": "x0677",
-"url": "https://archive.org/details/loc-film-mp76000322-panama-canal-scenes-of-the-finished-canal",
-"section": "0:05:54.25-0:06:01.25"
-},
-{
-"name": "x0688",
-"url": "https://archive.org/details/loc-film-mp76000322-panama-canal-scenes-of-the-finished-canal",
-"section": "0:07:39.69-0:07:51.82"
-},
-{
-"name": "x0694",
-"url": "https://archive.org/details/loc-film-mp76000322-panama-canal-scenes-of-the-finished-canal",
-"section": "0:08:35.14-0:08:44.36"
-},
-{
-"name": "x0713",
-"url": "https://archive.org/details/loc-film-mp76000322-panama-canal-scenes-of-the-finished-canal",
-"section": "0:12:06.91-0:12:16.59"
-},
-{
-"name": "x0740",
-"url": "https://archive.org/details/111-adc-9988",
-"section": "0:02:09.57-0:02:17.93"
-},
-{
-"name": "x0744",
-"url": "https://archive.org/details/111-adc-9988",
-"section": "0:02:51.54-0:03:02.10"
-},
-{
-"name": "x0756",
-"url": "https://archive.org/details/111-adc-9988",
-"section": "0:04:44.91-0:04:54.58"
-},
-{
-"name": "x0796",
-"url": "https://archive.org/details/StoryofJ1915",
-"section": "0:01:45.84-0:01:53.65"
-},
-{
-"name": "x0797",
-"url": "https://archive.org/details/StoryofJ1915",
-"section": "0:02:00.28-0:02:11.22"
-},
-{
-"name": "x0798",
-"url": "https://archive.org/details/StoryofJ1915",
-"section": "0:02:37.77-0:02:49.74"
-},
-{
-"name": "x0806",
-"url": "https://archive.org/details/StoryofJ1915",
-"section": "0:07:17.02-0:07:28.65"
-},
-{
-"name": "x0808",
-"url": "https://archive.org/details/SilentWa1945",
-"section": "0:00:26.57-0:00:36.93"
-},
-{
-"name": "x0809",
-"url": "https://archive.org/details/SilentWa1945",
-"section": "0:00:38.88-0:00:48.61"
-},
-{
-"name": "x0812",
-"url": "https://archive.org/details/SilentWa1945",
-"section": "0:01:55.21-0:02:04.96"
-},
-{
-"name": "x0815",
-"url": "https://archive.org/details/SilentWa1945",
-"section": "0:03:05.22-0:03:14.85"
-},
-{
-"name": "x0822",
-"url": "https://archive.org/details/SilentWa1945",
-"section": "0:04:39.92-0:04:51.32"
-},
-{
-"name": "x0824",
-"url": "https://archive.org/details/SilentWa1945",
-"section": "0:05:11.39-0:05:20.11"
-},
-{
-"name": "x0833",
-"url": "https://archive.org/details/SilentWa1945",
-"section": "0:07:03.12-0:07:12.37"
-},
-{
-"name": "x0836",
-"url": "https://archive.org/details/SilentWa1945",
-"section": "0:07:35.82-0:07:45.57"
-},
-{
-"name": "x0837",
-"url": "https://archive.org/details/SilentWa1945",
-"section": "0:07:46.87-0:07:56.62"
-},
-{
-"name": "x0839",
-"url": "https://archive.org/details/SilentWa1945",
-"section": "0:08:21.52-0:08:33.99"
-},
-{
-"name": "x0842",
+"name": "x0846",
 "url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
-"section": "0:00:27.31-0:00:36.19"
+"section": "0:01:08.11-0:01:19.40"
 },
 {
-"name": "x0843",
+"name": "x0847",
 "url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
-"section": "0:00:35.89-0:00:47.62"
+"section": "0:01:17.02-0:01:26.49"
 },
 {
-"name": "x0844",
+"name": "x0848",
 "url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
-"section": "0:00:47.05-0:00:56.44"
+"section": "0:01:27.42-0:01:36.08"
 },
 {
-"name": "x0845",
+"name": "x0849",
 "url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
-"section": "0:00:54.26-0:01:05.25"
+"section": "0:01:35.00-0:01:44.97"
+},
+{
+"name": "x0850",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:01:47.11-0:01:59.22"
+},
+{
+"name": "x0851",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:01:58.63-0:02:08.87"
+},
+{
+"name": "x0852",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:02:13.37-0:02:22.14"
+},
+{
+"name": "x0853",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:02:26.27-0:02:37.23"
+},
+{
+"name": "x0854",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:02:37.59-0:02:45.91"
+},
+{
+"name": "x0855",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:02:51.75-0:03:03.76"
+},
+{
+"name": "x0856",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:03:05.36-0:03:14.14"
+},
+{
+"name": "x0857",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:03:18.80-0:03:29.56"
+},
+{
+"name": "x0858",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:03:28.21-0:03:37.38"
+},
+{
+"name": "x0859",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:03:40.96-0:03:50.50"
+},
+{
+"name": "x0860",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:03:51.83-0:04:03.67"
+},
+{
+"name": "x0861",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:04:01.18-0:04:10.32"
+},
+{
+"name": "x0862",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:04:08.98-0:04:18.51"
+},
+{
+"name": "x0863",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:04:16.92-0:04:26.57"
+},
+{
+"name": "x0864",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:04:28.92-0:04:38.57"
+},
+{
+"name": "x0865",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:04:37.34-0:04:46.15"
+},
+{
+"name": "x0866",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:04:51.45-0:05:00.06"
+},
+{
+"name": "x0867",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:05:09.89-0:05:17.60"
+},
+{
+"name": "x0868",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:05:21.45-0:05:30.05"
+},
+{
+"name": "x0869",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:05:28.91-0:05:38.60"
+},
+{
+"name": "x0870",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:05:41.08-0:05:50.41"
+},
+{
+"name": "x0871",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:05:49.33-0:06:02.17"
+},
+{
+"name": "x0872",
+"url": "https://archive.org/details/0385_Panama_Canal_16_37_51_00",
+"section": "0:06:04.66-0:06:14.85"
+},
+{
+"name": "x0875",
+"url": "https://archive.org/details/Throught1912",
+"section": "0:00:48.46-0:00:59.03"
+},
+{
+"name": "x0907",
+"url": "https://archive.org/details/fc-fc-2445",
+"section": "0:03:42.16-0:03:53.34"
+},
+{
+"name": "x0923",
+"url": "https://archive.org/details/life_cycle_of_the_mosquito",
+"section": "0:01:35.38-0:01:44.12"
+},
+{
+"name": "x0924",
+"url": "https://archive.org/details/life_cycle_of_the_mosquito",
+"section": "0:01:44.27-0:01:55.24"
+},
+{
+"name": "x0929",
+"url": "https://archive.org/details/life_cycle_of_the_mosquito",
+"section": "0:03:21.64-0:03:29.86"
+},
+{
+"name": "x0932",
+"url": "https://archive.org/details/life_cycle_of_the_mosquito",
+"section": "0:04:03.36-0:04:12.14"
+},
+{
+"name": "x0937",
+"url": "https://archive.org/details/life_cycle_of_the_mosquito",
+"section": "0:05:35.51-0:05:44.00"
+},
+{
+"name": "x0938",
+"url": "https://archive.org/details/life_cycle_of_the_mosquito",
+"section": "0:05:45.09-0:05:54.41"
+},
+{
+"name": "x0942",
+"url": "https://archive.org/details/life_cycle_of_the_mosquito",
+"section": "0:07:22.64-0:07:31.38"
+},
+{
+"name": "x0943",
+"url": "https://archive.org/details/life_cycle_of_the_mosquito",
+"section": "0:08:41.04-0:08:50.46"
+},
+{
+"name": "x0946",
+"url": "https://archive.org/details/life_cycle_of_the_mosquito",
+"section": "0:10:28.14-0:10:39.36"
+},
+{
+"name": "x0948",
+"url": "https://archive.org/details/life_cycle_of_the_mosquito",
+"section": "0:10:56.88-0:11:06.63"
 }
 ]
 }
