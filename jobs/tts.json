@@ -1,12 +1,21 @@
 {
- "id": "zz2_vofix4",
+ "id": "weird_blackdeath",
  "speaker": "Ryan",
- "language": "German",
+ "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "Speak clearly in a calm, confident German history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
+ "instruct": "Speak clearly in a calm, confident history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
  "lines": [
-  "Im Jahr neunzehnhundertachtundsiebzig, nach Umbauten an den Signalen, wurde die Grenze auf fünfundzwanzig angehoben. Langsame Züge, so hieß es, machten es leichter, auf sie aufzuspringen. Einmal hatte genau das ein Ost-Berliner Polizist versucht.",
-  "Im Jahr neunzehnhundertachtundsiebzig, nach Umbauten an den Signalen, wurde die Grenze auf fünfundzwanzig angehoben. Langsame Züge, so hieß es, machten es leichter, auf sie aufzuspringen. Einmal hatte genau das ein Ost-Berliner Polizist versucht.",
-  "Im Jahr neunzehnhundertachtundsiebzig, nach Umbauten an den Signalen, wurde die Grenze auf fünfundzwanzig angehoben. Langsame Züge, so hieß es, machten es leichter, auf sie aufzuspringen. Einmal hatte genau das ein Ost-Berliner Polizist versucht."
+  "The Black Death was way more horrifying than you were taught.",
+  "First off, it reportedly began in thirteen forty-seven, when a fleet of ships docked in Sicily carrying sailors who were dead or dying.",
+  "Locals rushed to help them, and within days the sickness was racing through the entire town.",
+  "Soon, you would notice a swelling in your groin or armpit, called a bubo, that could grow as big as an egg.",
+  "Then your skin would turn dark, and most victims died within about a week.",
+  "Doctors had no idea what caused it, so some wore long beaked masks stuffed with herbs, hoping to block the bad air.",
+  "Panicking towns even killed their cats, which probably left more rats to spread the infected fleas.",
+  "Soon there were so many bodies that people were dumped into giant pits, layer after layer, because there were too few left to dig graves.",
+  "Families were locked inside their own homes, and some ports made ships wait forty days before landing, which is where the word quarantine comes from.",
+  "Even worse, mobs blamed innocent minorities for the plague, and thousands of them were murdered.",
+  "By the time it faded, it had killed an estimated third of Europe, wiping out tens of millions of people.",
+  "But here is the strangest twist, because so many workers had died, survivors could demand higher pay, which helped end the system of serfdom."
  ]
 }
