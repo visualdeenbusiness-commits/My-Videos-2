@@ -1,26 +1,78 @@
 {
- "id": "cb_ix10",
+ "id": "zz2_ix1",
  "step": 2.0,
  "items": [
   {
-   "name": "c_gibraltar",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Gibraltar_%281941%29.webm"
+   "name": "u61berlin",
+   "url": "https://archive.org/download/1961-08-31_Berlin/1961-08-31_Berlin.mp4"
   },
   {
-   "name": "c_sfdive",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv"
+   "name": "u62wall",
+   "url": "https://archive.org/download/1962-08-16_The_Wall/1962-08-16_The_Wall.mp4"
   },
   {
-   "name": "c_stalinfun",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Manhoff_film_of_Stalin%27s_funeral_procession.webm"
+   "name": "lc44724",
+   "url": "https://archive.org/download/LC-44724/LC-44724.mp4"
   },
   {
-   "name": "c_crete",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Return_from_Crete_%281941%29.webm"
+   "name": "lc44552",
+   "url": "https://archive.org/download/LC-44552/LC-44552.mp4"
   },
   {
-   "name": "c_itv",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ITV_opening_night_broadcast.webm"
+   "name": "lc44804",
+   "url": "https://archive.org/download/LC-44804/LC-44804.mp4"
+  },
+  {
+   "name": "lc45288",
+   "url": "https://archive.org/download/111-lc-45288/111-lc-45288.mp4"
+  },
+  {
+   "name": "lc45965",
+   "url": "https://archive.org/download/111-lc-45965/111-lc-45965.mp4"
+  },
+  {
+   "name": "arc28466",
+   "url": "https://archive.org/download/gov.archives.arc.28466/gov.archives.arc.28466_512kb.mp4"
+  },
+  {
+   "name": "arc28427",
+   "url": "https://archive.org/download/gov.archives.arc.28427/gov.archives.arc.28427_512kb.mp4"
+  },
+  {
+   "name": "journey",
+   "url": "https://archive.org/download/gov.archives.arc.49495/gov.archives.arc.49495.ogv"
+  },
+  {
+   "name": "berldoc",
+   "url": "https://archive.org/download/gov.archives.arc.68514/gov.archives.arc.68514.ogv"
+  },
+  {
+   "name": "army30139",
+   "url": "https://archive.org/download/gov.dod.dimoc.30139/gov.dod.dimoc.30139.ogv"
+  },
+  {
+   "name": "army30140",
+   "url": "https://archive.org/download/gov.dod.dimoc.30140/gov.dod.dimoc.30140.ogv"
+  },
+  {
+   "name": "roadwall",
+   "url": "https://archive.org/download/gov.ntis.ava07848vnb1/gov.ntis.ava07848vnb1.ogv"
+  },
+  {
+   "name": "wall62",
+   "url": "https://archive.org/download/the_wall_1962/the_wall_1962_512kb.mp4"
+  },
+  {
+   "name": "un63rally",
+   "url": "https://archive.org/download/un-un-v36-r51-s1-3/un-un-v36-r51-s1-3.mp4"
+  },
+  {
+   "name": "lc46974",
+   "url": "https://archive.org/download/111-LC-46974/111-LC-46974SelectedScenesFromUSIAForProject37232000ca1945-ca1949.mp4"
+  },
+  {
+   "name": "symph27",
+   "url": "https://archive.org/download/berlin-symphony-of-a-great-city-1927-tmdb222/Berlin%20-%20Symphony%20of%20a%20Great%20City%20%281927%29.mp4"
   }
  ]
 }
