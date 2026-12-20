@@ -1,206 +1,51 @@
 {
-"id": "cb_ft2384",
+"id": "cb_ft2424",
 "exact": true,
 "items": [
 {
-"name": "s2384",
-"url": "https://archive.org/details/111-lc-37074",
-"section": "0:07:01.60-0:07:08.20"
-},
-{
-"name": "s2385",
-"url": "https://archive.org/details/gov.archives.arc.35957.r2.ush",
-"section": "0:08:24.70-0:08:32.60"
-},
-{
-"name": "s2386",
-"url": "https://archive.org/details/gov.archives.arc.35957.r3.ger",
-"section": "0:02:54.30-0:03:04.80"
-},
-{
-"name": "s2387",
-"url": "https://archive.org/details/gov.archives.arc.35957.r4.ush",
-"section": "0:03:48.40-0:03:58.30"
-},
-{
-"name": "s2388",
-"url": "https://archive.org/details/111-adc-8712",
-"section": "0:03:45.90-0:03:52.20"
-},
-{
-"name": "s2389",
-"url": "https://archive.org/details/111-adc-8374",
-"section": "0:00:59.90-0:01:04.90"
-},
-{
-"name": "s2390",
-"url": "https://archive.org/details/111-adc-9232",
-"section": "0:08:19.60-0:08:27.40"
-},
-{
-"name": "s2391",
-"url": "https://archive.org/details/OfficeEt1950",
-"section": "0:10:49.00-0:10:53.60"
-},
-{
-"name": "s2392",
-"url": "https://archive.org/details/freedom_to_learn",
-"section": "0:22:24.10-0:22:31.10"
-},
-{
-"name": "s2393",
-"url": "https://archive.org/details/OfficeEt1950",
-"section": "0:06:17.70-0:06:22.80"
-},
-{
-"name": "s2394",
-"url": "https://archive.org/details/HighwayH1956_2",
-"section": "0:11:39.70-0:11:52.80"
-},
-{
-"name": "s2395",
-"url": "https://archive.org/details/gov.archives.arc.2019",
-"section": "0:01:59.60-0:02:36.20"
-},
-{
-"name": "s2396",
-"url": "https://archive.org/details/111-adc-3083",
-"section": "0:04:46.60-0:04:56.50"
-},
-{
-"name": "s2397",
-"url": "https://archive.org/details/428-npc-11173",
-"section": "0:05:30.50-0:05:40.80"
-},
-{
-"name": "s2398",
-"url": "https://archive.org/details/428-npc-11016",
-"section": "0:03:17.00-0:03:26.60"
-},
-{
-"name": "s2399",
-"url": "https://archive.org/details/428-npc-4767",
-"section": "0:05:28.60-0:05:37.50"
-},
-{
-"name": "s2400",
-"url": "https://archive.org/details/428-npc-584",
-"section": "0:09:45.40-0:09:55.90"
-},
-{
-"name": "s2401",
-"url": "https://archive.org/details/Californ1946",
-"section": "0:03:36.00-0:03:45.50"
-},
-{
-"name": "s2402",
-"url": "https://archive.org/details/Streamli1936",
-"section": "0:01:03.80-0:01:08.90"
-},
-{
-"name": "s2403",
-"url": "https://archive.org/details/OilTodayPowe",
-"section": "0:13:03.50-0:13:10.40"
-},
-{
-"name": "s2404",
-"url": "https://archive.org/details/Streamli1936",
-"section": "0:00:50.00-0:00:59.00"
-},
-{
-"name": "s2405",
-"url": "https://archive.org/details/428-npc-588",
-"section": "0:00:47.60-0:00:56.80"
-},
-{
-"name": "s2406",
+"name": "s2424",
 "url": "https://archive.org/details/428-npc-3125",
-"section": "0:04:59.10-0:05:04.90"
+"section": "0:07:01.90-0:07:11.60"
 },
 {
-"name": "s2407",
-"url": "https://archive.org/details/428-npc-588",
-"section": "0:01:16.20-0:01:22.50"
+"name": "s2425",
+"url": "https://archive.org/details/ThisIsYo1951",
+"section": "0:05:32.50-0:05:38.50"
 },
 {
-"name": "s2408",
-"url": "https://archive.org/details/428-npc-493",
-"section": "0:08:52.10-0:09:10.30"
+"name": "s2426",
+"url": "https://archive.org/details/CoolHotRodA",
+"section": "0:08:08.70-0:08:19.20"
 },
 {
-"name": "s2409",
-"url": "https://archive.org/details/111-adc-10244",
-"section": "0:07:45.90-0:07:51.70"
+"name": "s2427",
+"url": "https://archive.org/details/gov.dod.dimoc.25889",
+"section": "0:30:16.50-0:30:25.40"
 },
 {
-"name": "s2410",
-"url": "https://archive.org/details/gov.archives.arc.54752",
-"section": "0:13:31.20-0:13:39.90"
+"name": "s2428",
+"url": "https://archive.org/details/gov.dod.dimoc.25889",
+"section": "0:29:04.50-0:29:16.40"
 },
 {
-"name": "s2411",
-"url": "https://archive.org/details/gov.dod.dimoc.24396",
-"section": "0:04:15.60-0:04:25.90"
+"name": "s2429",
+"url": "https://archive.org/details/GreatNew1952",
+"section": "0:00:16.60-0:00:22.60"
 },
 {
-"name": "s2412",
-"url": "https://archive.org/details/NewsMaga_4",
-"section": "0:11:29.90-0:11:35.30"
+"name": "s2430",
+"url": "https://archive.org/details/StoryofT1956",
+"section": "0:11:06.70-0:11:37.80"
 },
 {
-"name": "s2413",
-"url": "https://archive.org/details/NewsMaga00_7",
-"section": "0:18:22.80-0:18:31.80"
+"name": "s2431",
+"url": "https://archive.org/details/111-adc-7853",
+"section": "0:03:26.20-0:03:31.10"
 },
 {
-"name": "s2414",
-"url": "https://archive.org/details/NewsMaga00_7",
-"section": "0:20:51.50-0:21:02.80"
-},
-{
-"name": "s2415",
-"url": "https://archive.org/details/SpiderEngine",
-"section": "0:08:39.70-0:08:46.70"
-},
-{
-"name": "s2416",
-"url": "https://archive.org/details/428-npc-18872",
-"section": "0:01:56.70-0:02:16.80"
-},
-{
-"name": "s2417",
-"url": "https://archive.org/details/gov.archives.arc.1151850",
-"section": "0:21:52.20-0:21:57.10"
-},
-{
-"name": "s2418",
-"url": "https://archive.org/details/gov.dod.dimoc.25349",
-"section": "0:05:38.20-0:05:49.70"
-},
-{
-"name": "s2419",
-"url": "https://archive.org/details/CivilWar1954",
-"section": "0:09:15.50-0:09:31.60"
-},
-{
-"name": "s2420",
-"url": "https://archive.org/details/CrimeofK1950",
-"section": "0:09:11.10-0:09:25.70"
-},
-{
-"name": "s2421",
-"url": "https://archive.org/details/age_13_1",
-"section": "0:01:03.00-0:01:18.60"
-},
-{
-"name": "s2422",
-"url": "https://archive.org/details/CivilWar1954",
-"section": "0:01:33.70-0:01:45.50"
-},
-{
-"name": "s2423",
-"url": "https://archive.org/details/gov.archives.arc.35957.r1.usa",
-"section": "0:07:33.70-0:07:39.50"
+"name": "s2432",
+"url": "https://archive.org/details/111-adc-7853",
+"section": "0:03:33.90-0:03:43.30"
 }
 ]
 }
