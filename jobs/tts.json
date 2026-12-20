@@ -1,12 +1,12 @@
 {
- "id": "zz2_vofix3",
+ "id": "zz2_vofix4",
  "speaker": "Ryan",
  "language": "German",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak clearly in a calm, confident German history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
  "lines": [
-  "Um elf Uhr vormittags öffneten alle übrigen Bahnhöfe der Linien sechs und acht. Die Kontrollen wurden aufgegeben. Die beiden Bürgermeister der Stadt, Walter Momper aus dem Westen und Tino Schwierzina aus dem Osten, feierten die Wiedereröffnung gemeinsam.",
-  "Um elf Uhr vormittags öffneten alle übrigen Bahnhöfe der Linien sechs und acht. Die Kontrollen wurden aufgegeben. Die beiden Bürgermeister der Stadt, Walter Momper aus dem Westen und Tino Schwierzina aus dem Osten, feierten die Wiedereröffnung gemeinsam.",
-  "Um elf Uhr vormittags öffneten alle übrigen Bahnhöfe der Linien sechs und acht. Die Kontrollen wurden aufgegeben. Die beiden Bürgermeister der Stadt, Walter Momper aus dem Westen und Tino Schwierzina aus dem Osten, feierten die Wiedereröffnung gemeinsam."
+  "Im Jahr neunzehnhundertachtundsiebzig, nach Umbauten an den Signalen, wurde die Grenze auf fünfundzwanzig angehoben. Langsame Züge, so hieß es, machten es leichter, auf sie aufzuspringen. Einmal hatte genau das ein Ost-Berliner Polizist versucht.",
+  "Im Jahr neunzehnhundertachtundsiebzig, nach Umbauten an den Signalen, wurde die Grenze auf fünfundzwanzig angehoben. Langsame Züge, so hieß es, machten es leichter, auf sie aufzuspringen. Einmal hatte genau das ein Ost-Berliner Polizist versucht.",
+  "Im Jahr neunzehnhundertachtundsiebzig, nach Umbauten an den Signalen, wurde die Grenze auf fünfundzwanzig angehoben. Langsame Züge, so hieß es, machten es leichter, auf sie aufzuspringen. Einmal hatte genau das ein Ost-Berliner Polizist versucht."
  ]
 }
