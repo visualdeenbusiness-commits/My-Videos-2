@@ -1,0 +1,172 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM h01_07 https://archive.org/details/yt_Dnfz8e0ij7U
+DOWNLOAD  exit 0
+%  L0:53.1% L1:43.9% BI: 3.1%
+[libx264 @ 0x5638cc070000] 8x8 transform intra:65.5% inter:94.9%
+[libx264 @ 0x5638cc070000] coded y,uvDC,uvAC intra: 23.0% 0.0% 0.0% inter: 8.8% 0.0% 0.0%
+[libx264 @ 0x5638cc070000] i16 v,h,dc,p: 39% 27% 16% 17%
+[libx264 @ 0x5638cc070000] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 39% 24% 23%  2%  2%  3%  2%  2%  2%
+[libx264 @ 0x5638cc070000] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 45% 19% 14%  3%  5%  6%  3%  3%  2%
+[libx264 @ 0x5638cc070000] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5638cc070000] Weighted P-Frames: Y:28.4% UV:0.0%
+[libx264 @ 0x5638cc070000] ref P L0: 62.7% 14.1% 16.2%  6.0%  1.0%
+[libx264 @ 0x5638cc070000] ref B L0: 82.5% 14.6%  2.9%
+[libx264 @ 0x5638cc070000] ref B L1: 92.8%  7.2%
+[libx264 @ 0x5638cc070000] kb/s:2337.89
+[aac @ 0x5638cc04f0c0] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM h01_12 https://archive.org/details/yt_rA9kPfDM2gs
+DOWNLOAD  exit 0
+  L0:49.8% L1:46.3% BI: 4.0%
+[libx264 @ 0x557023fed700] 8x8 transform intra:71.7% inter:92.8%
+[libx264 @ 0x557023fed700] coded y,uvDC,uvAC intra: 33.2% 0.0% 0.0% inter: 12.9% 0.0% 0.0%
+[libx264 @ 0x557023fed700] i16 v,h,dc,p: 45% 22% 13% 19%
+[libx264 @ 0x557023fed700] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 23% 23%  4%  4%  4%  5%  4%  4%
+[libx264 @ 0x557023fed700] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 23%  9%  6%  9%  8%  8%  6%  5%
+[libx264 @ 0x557023fed700] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x557023fed700] Weighted P-Frames: Y:47.7% UV:0.0%
+[libx264 @ 0x557023fed700] ref P L0: 54.7% 18.2% 15.9%  7.1%  4.1%
+[libx264 @ 0x557023fed700] ref B L0: 78.0% 17.3%  4.8%
+[libx264 @ 0x557023fed700] ref B L1: 95.1%  4.9%
+[libx264 @ 0x557023fed700] kb/s:2900.79
+[aac @ 0x557024a2b800] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM h01_16 https://archive.org/details/loc-film-mp76000322-panama-canal-scenes-of-the-finished-canal
+DOWNLOAD  exit 0
+  L0:50.2% L1:43.9% BI: 5.9%
+[libx264 @ 0x55c858e06800] 8x8 transform intra:93.4% inter:86.8%
+[libx264 @ 0x55c858e06800] coded y,uvDC,uvAC intra: 76.4% 0.0% 0.0% inter: 23.9% 0.0% 0.0%
+[libx264 @ 0x55c858e06800] i16 v,h,dc,p: 34% 17% 15% 34%
+[libx264 @ 0x55c858e06800] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 18% 20%  6%  7%  7%  6%  7%  8%
+[libx264 @ 0x55c858e06800] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 20% 11%  7%  8%  8%  7%  7%  6%
+[libx264 @ 0x55c858e06800] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55c858e06800] Weighted P-Frames: Y:64.9% UV:0.0%
+[libx264 @ 0x55c858e06800] ref P L0: 49.2% 16.9% 18.4% 10.6%  4.9%
+[libx264 @ 0x55c858e06800] ref B L0: 81.6% 12.0%  6.3%
+[libx264 @ 0x55c858e06800] ref B L1: 98.7%  1.3%
+[libx264 @ 0x55c858e06800] kb/s:3977.34
+[aac @ 0x55c858e3da00] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM h01_22 https://archive.org/details/loc-film-mp76000322-panama-canal-scenes-of-the-finished-canal
+DOWNLOAD  exit 0
+  L0:50.4% L1:45.8% BI: 3.8%
+[libx264 @ 0x55eaaaff0800] 8x8 transform intra:87.2% inter:88.0%
+[libx264 @ 0x55eaaaff0800] coded y,uvDC,uvAC intra: 66.3% 0.0% 0.0% inter: 17.8% 0.0% 0.0%
+[libx264 @ 0x55eaaaff0800] i16 v,h,dc,p: 35% 20% 15% 30%
+[libx264 @ 0x55eaaaff0800] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 16% 19%  5%  7%  8%  9%  6%  6%
+[libx264 @ 0x55eaaaff0800] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 21% 11%  5%  8%  8%  9%  6%  4%
+[libx264 @ 0x55eaaaff0800] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55eaaaff0800] Weighted P-Frames: Y:70.9% UV:0.0%
+[libx264 @ 0x55eaaaff0800] ref P L0: 50.9% 15.9% 17.6%  8.8%  6.8%
+[libx264 @ 0x55eaaaff0800] ref B L0: 80.0% 13.9%  6.1%
+[libx264 @ 0x55eaaaff0800] ref B L1: 98.1%  1.9%
+[libx264 @ 0x55eaaaff0800] kb/s:2826.03
+[aac @ 0x55eaab027a00] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM h01_29 https://archive.org/details/SilentWa1945
+DOWNLOAD  exit 0
+9.6%  L0:49.5% L1:46.5% BI: 4.0%
+[libx264 @ 0x55bae08ba380] 8x8 transform intra:57.6% inter:68.2%
+[libx264 @ 0x55bae08ba380] coded y,uvDC,uvAC intra: 79.9% 7.9% 0.1% inter: 19.1% 0.8% 0.0%
+[libx264 @ 0x55bae08ba380] i16 v,h,dc,p: 48% 12% 13% 27%
+[libx264 @ 0x55bae08ba380] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 14% 14%  5%  9% 10%  9%  8% 10%
+[libx264 @ 0x55bae08ba380] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 14%  9%  6% 10% 10% 10%  8%  8%
+[libx264 @ 0x55bae08ba380] i8c dc,h,v,p: 90%  5%  4%  0%
+[libx264 @ 0x55bae08ba380] Weighted P-Frames: Y:17.9% UV:0.0%
+[libx264 @ 0x55bae08ba380] ref P L0: 60.3% 23.8% 13.4%  2.3%  0.2%
+[libx264 @ 0x55bae08ba380] ref B L0: 97.9%  1.9%  0.2%
+[libx264 @ 0x55bae08ba380] ref B L1: 99.3%  0.7%
+[libx264 @ 0x55bae08ba380] kb/s:824.23
+[aac @ 0x55bae0b20dc0] Qavg: 423.527
+
+FILES ['video.mp4']
+=== ITEM h01_32 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+6.0%  L0:54.2% L1:40.4% BI: 5.4%
+[libx264 @ 0x561774603a00] 8x8 transform intra:70.6% inter:70.0%
+[libx264 @ 0x561774603a00] coded y,uvDC,uvAC intra: 44.1% 9.2% 0.0% inter: 17.9% 1.7% 0.0%
+[libx264 @ 0x561774603a00] i16 v,h,dc,p: 40% 19% 22% 19%
+[libx264 @ 0x561774603a00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 35% 19% 26%  3%  4%  4%  3%  3%  3%
+[libx264 @ 0x561774603a00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 15% 15%  6%  9%  9%  7%  7%  6%
+[libx264 @ 0x561774603a00] i8c dc,h,v,p: 86%  9%  5%  0%
+[libx264 @ 0x561774603a00] Weighted P-Frames: Y:41.2% UV:1.0%
+[libx264 @ 0x561774603a00] ref P L0: 60.1% 18.4% 14.8%  5.2%  1.4%
+[libx264 @ 0x561774603a00] ref B L0: 94.1%  4.9%  1.0%
+[libx264 @ 0x561774603a00] ref B L1: 98.2%  1.8%
+[libx264 @ 0x561774603a00] kb/s:765.09
+[aac @ 0x561774f25000] Qavg: 171.161
+
+FILES ['video.mp4']
+=== ITEM h01_33 https://archive.org/details/fc-fc-2476
+DOWNLOAD  exit 0
+2.4%  L0:44.6% L1:52.6% BI: 2.8%
+[libx264 @ 0x55eecb066f80] 8x8 transform intra:60.8% inter:66.4%
+[libx264 @ 0x55eecb066f80] coded y,uvDC,uvAC intra: 24.7% 0.0% 0.0% inter: 7.9% 0.0% 0.0%
+[libx264 @ 0x55eecb066f80] i16 v,h,dc,p: 37% 41% 13%  9%
+[libx264 @ 0x55eecb066f80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 23% 42%  2%  2%  1%  3%  1%  3%
+[libx264 @ 0x55eecb066f80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 35% 14%  3%  5%  4%  6%  3%  4%
+[libx264 @ 0x55eecb066f80] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55eecb066f80] Weighted P-Frames: Y:27.4% UV:0.0%
+[libx264 @ 0x55eecb066f80] ref P L0: 66.5% 14.7% 13.0%  4.1%  1.6%
+[libx264 @ 0x55eecb066f80] ref B L0: 86.2% 12.1%  1.7%
+[libx264 @ 0x55eecb066f80] ref B L1: 97.9%  2.1%
+[libx264 @ 0x55eecb066f80] kb/s:812.60
+[aac @ 0x55eecaef6380] Qavg: 457.791
+
+FILES ['video.mp4']
+=== ITEM h01_34 https://archive.org/details/SilentWa1945
+DOWNLOAD  exit 0
+.7%  L0:48.5% L1:47.8% BI: 3.7%
+[libx264 @ 0x55f2ed0d6380] 8x8 transform intra:78.3% inter:64.9%
+[libx264 @ 0x55f2ed0d6380] coded y,uvDC,uvAC intra: 91.6% 10.8% 0.0% inter: 17.2% 0.6% 0.0%
+[libx264 @ 0x55f2ed0d6380] i16 v,h,dc,p: 59%  7%  6% 28%
+[libx264 @ 0x55f2ed0d6380] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 15%  7%  6% 11% 12% 13%  9% 11%
+[libx264 @ 0x55f2ed0d6380] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 14%  9%  6% 12% 12% 12%  8%  7%
+[libx264 @ 0x55f2ed0d6380] i8c dc,h,v,p: 84%  8%  7%  0%
+[libx264 @ 0x55f2ed0d6380] Weighted P-Frames: Y:53.1% UV:0.0%
+[libx264 @ 0x55f2ed0d6380] ref P L0: 51.3% 22.3% 18.8%  5.9%  1.6%
+[libx264 @ 0x55f2ed0d6380] ref B L0: 95.5%  4.2%  0.3%
+[libx264 @ 0x55f2ed0d6380] ref B L1: 97.5%  2.5%
+[libx264 @ 0x55f2ed0d6380] kb/s:678.84
+[aac @ 0x55f2ed33cdc0] Qavg: 389.081
+
+FILES ['video.mp4']
+=== ITEM h01_36 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+.2%  L0:59.3% L1:39.7% BI: 1.1%
+[libx264 @ 0x55b36eb3ca00] 8x8 transform intra:62.2% inter:87.0%
+[libx264 @ 0x55b36eb3ca00] coded y,uvDC,uvAC intra: 43.7% 14.1% 0.0% inter: 14.7% 4.3% 0.0%
+[libx264 @ 0x55b36eb3ca00] i16 v,h,dc,p: 20% 13%  5% 61%
+[libx264 @ 0x55b36eb3ca00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 13% 22%  4% 14%  8% 17%  4%  5%
+[libx264 @ 0x55b36eb3ca00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 13% 28%  3% 10%  7%  7%  4%  3%
+[libx264 @ 0x55b36eb3ca00] i8c dc,h,v,p: 81% 10%  9%  0%
+[libx264 @ 0x55b36eb3ca00] Weighted P-Frames: Y:26.6% UV:1.6%
+[libx264 @ 0x55b36eb3ca00] ref P L0: 54.4%  9.8% 21.0% 11.5%  3.3%
+[libx264 @ 0x55b36eb3ca00] ref B L0: 82.7% 13.4%  3.9%
+[libx264 @ 0x55b36eb3ca00] ref B L1: 95.7%  4.3%
+[libx264 @ 0x55b36eb3ca00] kb/s:551.54
+[aac @ 0x55b36f45e000] Qavg: 154.242
+
+FILES ['video.mp4']
+=== ITEM h01_44 https://archive.org/details/loc-film-mp76000322-panama-canal-scenes-of-the-finished-canal
+DOWNLOAD  exit 0
+  L0:50.2% L1:42.5% BI: 7.3%
+[libx264 @ 0x55768ea47800] 8x8 transform intra:95.7% inter:84.8%
+[libx264 @ 0x55768ea47800] coded y,uvDC,uvAC intra: 88.8% 0.0% 0.0% inter: 31.3% 0.0% 0.0%
+[libx264 @ 0x55768ea47800] i16 v,h,dc,p: 29% 27%  4% 41%
+[libx264 @ 0x55768ea47800] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 16% 15%  6%  8%  9%  8%  9%  9%
+[libx264 @ 0x55768ea47800] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 17% 11%  7%  9%  9%  7%  8%  6%
+[libx264 @ 0x55768ea47800] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55768ea47800] Weighted P-Frames: Y:68.7% UV:0.0%
+[libx264 @ 0x55768ea47800] ref P L0: 44.6% 19.9% 18.7% 11.3%  5.5%
+[libx264 @ 0x55768ea47800] ref B L0: 83.4% 10.5%  6.0%
+[libx264 @ 0x55768ea47800] ref B L1: 98.8%  1.2%
+[libx264 @ 0x55768ea47800] kb/s:5502.87
+[aac @ 0x55768ea7ea00] Qavg: 65536.000
+
+FILES ['video.mp4']
