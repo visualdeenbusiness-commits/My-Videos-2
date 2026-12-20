@@ -1,0 +1,206 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM thru1913 https://archive.org/details/loc-jukebox-186677-through-the-panama-canal
+DOWNLOAD  exit 0
+: output/pan_aud1/thru1913/video.mp3
+
+[download]   0.0% of    3.98MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    3.98MiB at  Unknown B/s ETA Unknown
+[download]   0.2% of    3.98MiB at  Unknown B/s ETA Unknown
+[download]   0.4% of    3.98MiB at   12.01MiB/s ETA 00:00  
+[download]   0.8% of    3.98MiB at   19.55MiB/s ETA 00:00
+[download]   1.5% of    3.98MiB at    1.08MiB/s ETA 00:03
+[download]   3.1% of    3.98MiB at    1.08MiB/s ETA 00:03
+[download]   6.3% of    3.98MiB at    1.45MiB/s ETA 00:02
+[download]  12.5% of    3.98MiB at    2.18MiB/s ETA 00:01
+[download]  25.1% of    3.98MiB at    3.47MiB/s ETA 00:00
+[download]  50.3% of    3.98MiB at    5.71MiB/s ETA 00:00
+[download] 100.0% of    3.98MiB at    8.57MiB/s ETA 00:00
+[download] 100% of    3.98MiB in 00:00:01 at 2.97MiB/s   
+
+CONVERT video.mp3 -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM thru1914 https://archive.org/details/loc-jukebox-649567-through-the-panama-canal
+DOWNLOAD  exit 0
+    6.64MiB at  Unknown B/s ETA Unknown
+[download]   0.0% of    6.64MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    6.64MiB at  Unknown B/s ETA Unknown
+[download]   0.2% of    6.64MiB at   12.28MiB/s ETA 00:00  
+[download]   0.5% of    6.64MiB at   20.01MiB/s ETA 00:00
+[download]   0.9% of    6.64MiB at 1000.48KiB/s ETA 00:06
+[download]   1.9% of    6.64MiB at 1003.84KiB/s ETA 00:06
+[download]   3.8% of    6.64MiB at    1.31MiB/s ETA 00:04
+[download]   7.5% of    6.64MiB at    1.97MiB/s ETA 00:03
+[download]  15.1% of    6.64MiB at    3.15MiB/s ETA 00:01
+[download]  30.1% of    6.64MiB at    5.25MiB/s ETA 00:00
+[download]  60.3% of    6.64MiB at    8.99MiB/s ETA 00:00
+[download] 100.0% of    6.64MiB at   12.75MiB/s ETA 00:00
+[download] 100% of    6.64MiB in 00:00:01 at 4.66MiB/s   
+
+CONVERT video.mp3 -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM oceans1914 https://archive.org/details/loc-jukebox-11055-where-the-oceans-meet-in-panama-that-s-where-i-ll-me
+DOWNLOAD  exit 1
+[archive.org] Extracting URL: https://archive.org/details/loc-jukebox-11055-where-the-oceans-meet-in-panama-that-s-where-i-ll-me
+[archive.org] loc-jukebox-11055-where-the-oceans-meet-in-panama-that-s-where-i-ll-me: Downloading webpage
+ERROR: [archive.org] loc-jukebox-11055-where-the-oceans-meet-in-panama-that-s-where-i-ll-me: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+
+FILES none
+=== ITEM sanjuan1912 https://archive.org/details/loc-jukebox-647974-battle-of-san-juan-hill
+DOWNLOAD  exit 0
+    4.66MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    4.66MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    4.66MiB at  Unknown B/s ETA Unknown
+[download]   0.3% of    4.66MiB at   11.76MiB/s ETA 00:00  
+[download]   0.6% of    4.66MiB at   19.64MiB/s ETA 00:00
+[download]   1.3% of    4.66MiB at  898.50KiB/s ETA 00:05
+[download]   2.7% of    4.66MiB at  903.14KiB/s ETA 00:05
+[download]   5.3% of    4.66MiB at    1.17MiB/s ETA 00:03
+[download]  10.7% of    4.66MiB at    1.76MiB/s ETA 00:02
+[download]  21.4% of    4.66MiB at    2.82MiB/s ETA 00:01
+[download]  42.9% of    4.66MiB at    4.70MiB/s ETA 00:00
+[download]  85.8% of    4.66MiB at    8.04MiB/s ETA 00:00
+[download] 100.0% of    4.66MiB at    8.25MiB/s ETA 00:00
+[download] 100% of    4.66MiB in 00:00:01 at 3.19MiB/s   
+
+CONVERT video.mp3 -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM tr1912 https://archive.org/details/theoroos1912
+DOWNLOAD  exit 0
+.94MiB at   19.43MiB/s ETA 00:00
+[download]   2.1% of    2.94MiB at  964.74KiB/s ETA 00:03
+[download]   4.2% of    2.94MiB at  985.37KiB/s ETA 00:02
+[download]   8.5% of    2.94MiB at    1.29MiB/s ETA 00:02
+[download]  17.0% of    2.94MiB at    1.94MiB/s ETA 00:01
+[download]  34.0% of    2.94MiB at    3.11MiB/s ETA 00:00
+[download]  68.0% of    2.94MiB at    5.18MiB/s ETA 00:00
+[download] 100.0% of    2.94MiB at    6.57MiB/s ETA 00:00
+[download] 100% of    2.94MiB in 00:00:01 at 1.56MiB/s   
+[download] Downloading item 2 of 2
+[info] theoroos1912/socindjus1912.flac: Downloading 1 format(s): 2
+[download] output/pan_aud1/tr1912/video.flac has already been downloaded
+
+[download] 100% of    2.94MiB
+[download] Finished downloading playlist: Theodore Roosevelt  Edison Recordings Campaign -  1912
+
+CONVERT video.flac -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM taft1908 https://archive.org/details/willtaft1908
+DOWNLOAD  exit 0
+    2.88MiB at   20.22MiB/s ETA 00:00
+[download]   2.1% of    2.88MiB at 1005.81KiB/s ETA 00:02
+[download]   4.3% of    2.88MiB at    1.01MiB/s ETA 00:02
+[download]   8.6% of    2.88MiB at    1.36MiB/s ETA 00:01
+[download]  17.3% of    2.88MiB at    2.04MiB/s ETA 00:01
+[download]  34.7% of    2.88MiB at    3.26MiB/s ETA 00:00
+[download]  69.4% of    2.88MiB at    5.43MiB/s ETA 00:00
+[download] 100.0% of    2.88MiB at    7.76MiB/s ETA 00:00
+[download] 100% of    2.88MiB in 00:00:01 at 2.62MiB/s   
+[download] Downloading item 2 of 2
+[info] willtaft1908/ourarmyandnavy.flac: Downloading 1 format(s): 4
+[download] output/pan_aud1/taft1908/video.flac has already been downloaded
+
+[download] 100% of    2.88MiB
+[download] Finished downloading playlist: William Taft Edison Campaign Recordings - 1908
+
+CONVERT video.flac -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM taft1912 https://archive.org/details/willtaft1912
+DOWNLOAD  exit 0
+f    1.73MiB at   10.51MiB/s ETA 00:00
+[download]   1.7% of    1.73MiB at   17.34MiB/s ETA 00:00
+[download]   3.5% of    1.73MiB at  952.38KiB/s ETA 00:01
+[download]   7.1% of    1.73MiB at  977.16KiB/s ETA 00:01
+[download]  14.4% of    1.73MiB at    1.29MiB/s ETA 00:01
+[download]  28.8% of    1.73MiB at    1.94MiB/s ETA 00:00
+[download]  57.6% of    1.73MiB at    3.11MiB/s ETA 00:00
+[download] 100.0% of    1.73MiB at    4.51MiB/s ETA 00:00
+[download] 100% of    1.73MiB in 00:00:01 at 1.47MiB/s   
+[download] Downloading item 2 of 2
+[info] willtaft1912/tafttarif1912.flac: Downloading 1 format(s): 4
+[download] output/pan_aud1/taft1912/video.flac has already been downloaded
+
+[download] 100% of    1.73MiB
+[download] Finished downloading playlist: William Taft Edison Recordings Campaign - 1912
+
+CONVERT video.flac -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM wilson1912 https://archive.org/details/woodwils1912
+DOWNLOAD  exit 0
+  3.59MiB at   18.68MiB/s ETA 00:00
+[download]   1.7% of    3.59MiB at  959.47KiB/s ETA 00:03
+[download]   3.5% of    3.59MiB at  983.13KiB/s ETA 00:03
+[download]   6.9% of    3.59MiB at    1.29MiB/s ETA 00:02
+[download]  13.9% of    3.59MiB at    1.96MiB/s ETA 00:01
+[download]  27.8% of    3.59MiB at    3.13MiB/s ETA 00:00
+[download]  55.7% of    3.59MiB at    5.21MiB/s ETA 00:00
+[download] 100.0% of    3.59MiB at    8.01MiB/s ETA 00:00
+[download] 100% of    3.59MiB in 00:00:01 at 2.94MiB/s   
+[download] Downloading item 2 of 2
+[info] woodwils1912/demoprin1912.flac: Downloading 1 format(s): 4
+[download] output/pan_aud1/wilson1912/video.flac has already been downloaded
+
+[download] 100% of    3.59MiB
+[download] Finished downloading playlist: Woodrow Wilson Edison Campaign Recordings - 1912
+
+CONVERT video.flac -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM tr_farmer https://archive.org/details/loc-jukebox-132152-the-farmer-and-the-business-man
+DOWNLOAD  exit 0
+ output/pan_aud1/tr_farmer/video.mp3
+
+[download]   0.0% of    3.77MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    3.77MiB at  Unknown B/s ETA Unknown
+[download]   0.2% of    3.77MiB at  Unknown B/s ETA Unknown
+[download]   0.4% of    3.77MiB at   12.21MiB/s ETA 00:00  
+[download]   0.8% of    3.77MiB at   19.91MiB/s ETA 00:00
+[download]   1.6% of    3.77MiB at  966.00KiB/s ETA 00:03
+[download]   3.3% of    3.77MiB at  982.59KiB/s ETA 00:03
+[download]   6.6% of    3.77MiB at    1.29MiB/s ETA 00:02
+[download]  13.2% of    3.77MiB at    1.95MiB/s ETA 00:01
+[download]  26.5% of    3.77MiB at    3.13MiB/s ETA 00:00
+[download]  53.0% of    3.77MiB at    5.21MiB/s ETA 00:00
+[download] 100.0% of    3.77MiB at    8.40MiB/s ETA 00:00
+[download] 100% of    3.77MiB in 00:00:01 at 3.09MiB/s   
+
+CONVERT video.mp3 -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM tr_rep1908 https://archive.org/details/loc-jukebox-126592-the-republican-party-stands-by-mr-roosevelt
+DOWNLOAD  exit 0
+output/pan_aud1/tr_rep1908/video.mp3
+
+[download]   0.0% of    2.72MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    2.72MiB at  Unknown B/s ETA Unknown
+[download]   0.3% of    2.72MiB at  Unknown B/s ETA Unknown
+[download]   0.5% of    2.72MiB at   11.84MiB/s ETA 00:00  
+[download]   1.1% of    2.72MiB at   19.41MiB/s ETA 00:00
+[download]   2.3% of    2.72MiB at  954.09KiB/s ETA 00:02
+[download]   4.6% of    2.72MiB at  975.06KiB/s ETA 00:02
+[download]   9.1% of    2.72MiB at    1.29MiB/s ETA 00:01
+[download]  18.3% of    2.72MiB at    1.94MiB/s ETA 00:01
+[download]  36.7% of    2.72MiB at    3.10MiB/s ETA 00:00
+[download]  73.4% of    2.72MiB at    5.17MiB/s ETA 00:00
+[download] 100.0% of    2.72MiB at    6.99MiB/s ETA 00:00
+[download] 100% of    2.72MiB in 00:00:01 at 2.47MiB/s   
+
+CONVERT video.mp3 -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM taft1909 https://archive.org/details/taft1909
+DOWNLOAD  exit 0
+of    5.81MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    5.81MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    5.81MiB at    6.55MiB/s ETA 00:00  
+[download]   0.3% of    5.81MiB at   10.73MiB/s ETA 00:00
+[download]   0.5% of    5.81MiB at   17.76MiB/s ETA 00:00
+[download]   1.1% of    5.81MiB at    1.09MiB/s ETA 00:05
+[download]   2.1% of    5.81MiB at    1.09MiB/s ETA 00:05
+[download]   4.3% of    5.81MiB at    1.46MiB/s ETA 00:03
+[download]   8.6% of    5.81MiB at    2.19MiB/s ETA 00:02
+[download]  17.2% of    5.81MiB at    3.50MiB/s ETA 00:01
+[download]  34.4% of    5.81MiB at    5.83MiB/s ETA 00:00
+[download]  68.9% of    5.81MiB at    9.96MiB/s ETA 00:00
+[download] 100.0% of    5.81MiB at   14.26MiB/s ETA 00:00
+[download] 100% of    5.81MiB in 00:00:01 at 5.51MiB/s   
+
+CONVERT video.flac -> video.mp4 exit 0 
+FILES ['video.mp4']
