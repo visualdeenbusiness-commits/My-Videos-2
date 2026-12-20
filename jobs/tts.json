@@ -1,12 +1,12 @@
 {
- "id": "zz2_vofix2",
+ "id": "zz2_vofix3",
  "speaker": "Ryan",
  "language": "German",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak clearly in a calm, confident German history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
  "lines": [
-  "Eine Stange Marlboro kostete hier zeitweise fünfundzwanzig D-Mark statt achtunddreißig in West-Berlin. Manche nannten die Station deshalb Bahnhof Intershop.",
-  "Eine Stange Marlboro kostete hier zeitweise fünfundzwanzig D-Mark statt achtunddreißig in West-Berlin. Manche nannten die Station deshalb Bahnhof Intershop.",
-  "Eine Stange Marlboro kostete hier zeitweise fünfundzwanzig D-Mark statt achtunddreißig in West-Berlin. Manche nannten die Station deshalb Bahnhof Intershop."
+  "Um elf Uhr vormittags öffneten alle übrigen Bahnhöfe der Linien sechs und acht. Die Kontrollen wurden aufgegeben. Die beiden Bürgermeister der Stadt, Walter Momper aus dem Westen und Tino Schwierzina aus dem Osten, feierten die Wiedereröffnung gemeinsam.",
+  "Um elf Uhr vormittags öffneten alle übrigen Bahnhöfe der Linien sechs und acht. Die Kontrollen wurden aufgegeben. Die beiden Bürgermeister der Stadt, Walter Momper aus dem Westen und Tino Schwierzina aus dem Osten, feierten die Wiedereröffnung gemeinsam.",
+  "Um elf Uhr vormittags öffneten alle übrigen Bahnhöfe der Linien sechs und acht. Die Kontrollen wurden aufgegeben. Die beiden Bürgermeister der Stadt, Walter Momper aus dem Westen und Tino Schwierzina aus dem Osten, feierten die Wiedereröffnung gemeinsam."
  ]
 }
