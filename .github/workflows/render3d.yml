@@ -39,10 +39,13 @@ jobs:
           ID=${{ needs.plan.outputs.id }}; W=${{ matrix.w }}; F0=${{ matrix.f0 }}; F1=${{ matrix.f1 }}
           mkdir -p out
           node tools/r3d/render.js tools/r3d/gb tools/r3d/cfg/$ID/$W.json video $F0 $F1 /tmp/raw.mp4
-          ffmpeg -v error -y -i /tmp/raw.mp4 -filter_complex "[0:v]split[a][b];[b]scale=480:-2,curves=all='0/0 0.62/0 1/1',gblur=sigma=6,scale=1920:1080[g];[a]scale=1920:1080:flags=lanczos[a2];[a2][g]blend=all_mode=screen:all_opacity=0.55,curves=all='0/0.03 0.5/0.52 1/0.97',colorbalance=rs=-0.015:bs=0.02:rh=0.02:bh=-0.02,vignette=angle=0.55,noise=alls=5:allf=t,format=yuv420p" -c:v libx264 -preset veryfast -crf 17 -r 30 out/${W}__$(printf %06d $F0).mp4
+          ffmpeg -v error -y -i /tmp/raw.mp4 -filter_complex "[0:v]split[a][b];[b]scale=480:-2,curves=all='0/0 0.62/0 1/1',gblur=sigma=6,scale=1920:1080[g];[a]scale=1920:1080:flags=lanczos[a2];[a2][g]blend=all_mode=screen:all_opacity=0.55,curves=all='0/0.03 0.5/0.52 1/0.97',colorbalance=rs=-0.015:bs=0.02:rh=0.02:bh=-0.02,vignette=angle=0.55,format=yuv420p" -c:v libx264 -preset veryfast -crf 17 -maxrate 30M -bufsize 60M -r 30 out/${W}__$(printf %06d $F0).mp4
       - name: save
         run: |
-          ID=${{ needs.plan.outputs.id }}; mkdir -p output/$ID; mv out/*.mp4 output/$ID/
+          ID=${{ needs.plan.outputs.id }}; mkdir -p /tmp/keep; mv out/*.mp4 /tmp/keep/
           git config user.name "r3d-bot"; git config user.email "bot@users.noreply.github.com"
-          git add output/$ID; git commit -q -m "r3d $ID ${{ matrix.w }} ${{ matrix.f0 }}"
-          for i in $(seq 1 20); do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 15 + 3)); done
+          for i in $(seq 1 30); do
+            git fetch -q origin main && git reset -q --hard origin/main && mkdir -p output/$ID && cp /tmp/keep/*.mp4 output/$ID/ && git add output/$ID && git commit -q -m "r3d $ID ${{ matrix.w }} ${{ matrix.f0 }}" && git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 20 + 3))
+          done
+          exit 1
