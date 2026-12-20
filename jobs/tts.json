@@ -1,20 +1,20 @@
 {
- "id": "weird_vikings",
+ "id": "weird_egypt",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak clearly in a calm, confident history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
  "lines": [
-  "Ten weird things you didn't know about the Vikings.",
-  "Ten. Vikings never wore horned helmets. That idea came from costumes in an opera in eighteen seventy six.",
-  "Nine. Vikings were surprisingly clean. They combed their hair, and one English chronicle complained that this made them popular with local women.",
-  "Eight. The blood eagle, a gruesome execution, may be a mistake in old poems. Many historians doubt it ever happened.",
-  "Seven. Berserkers reportedly fought in a wild trance, howling like wolves and biting their shields.",
-  "Six. A famous Viking warrior grave was thought to hold a man for over a hundred years, until DNA showed the warrior was a woman.",
-  "Five. Vikings reached North America around the year one thousand, almost five hundred years before Columbus.",
-  "Four. Some Viking swords, called Ulfberht swords, used steel so pure that it looks centuries ahead of its time.",
-  "Three. Bluetooth is named after Harald Bluetooth, a Viking king, and its logo is made from his runes.",
-  "Two. Some historians think Vikings navigated cloudy skies with a special crystal that finds the sun.",
-  "One. Drinking from skulls is a myth, caused by a mistranslation of a poem that meant curved animal horns."
+  "Ten weird things you didn't know about ancient Egypt.",
+  "Ten. Cleopatra lived closer in time to the moon landing than to the building of the Great Pyramid.",
+  "Nine. Pyramid builders were not slaves. They were paid workers, and they got beer rations every day.",
+  "Eight. According to a Greek historian, killing a cat in Egypt could get you executed, and families shaved their eyebrows when their cat died.",
+  "Seven. Embalmers pulled the brain out through the nose with a long hook, and then threw it away.",
+  "Six. Queen Hatshepsut ruled as a pharaoh and wore a fake beard, just like the kings.",
+  "Five. One pharaoh, Pepi the Second, reportedly had servants covered in honey so flies would leave him alone.",
+  "Four. For centuries, Europeans ground up mummies and swallowed the powder as medicine.",
+  "Three. Egyptians mummified millions of animals, including cats, crocodiles, and birds called ibises.",
+  "Two. The pyramids were once smooth and shiny white, covered in polished limestone.",
+  "One. In nineteen seventy six, the mummy of Ramesses the Second got an Egyptian passport and flew to France for treatment."
  ]
 }
