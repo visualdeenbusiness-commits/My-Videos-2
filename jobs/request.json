@@ -1,49 +1,33 @@
 {
-"id": "pan_aud1",
+"id": "pan_aud2",
 "items": [
 {
-"name": "thru1913",
-"url": "https://archive.org/details/loc-jukebox-186677-through-the-panama-canal"
+"name": "tr_liberty",
+"url": "https://archive.org/download/theoroos1912/libertyp1912.mp3"
 },
 {
-"name": "thru1914",
-"url": "https://archive.org/details/loc-jukebox-649567-through-the-panama-canal"
+"name": "tr_socjus",
+"url": "https://archive.org/download/theoroos1912/socindjus1912.mp3"
 },
 {
-"name": "oceans1914",
-"url": "https://archive.org/details/loc-jukebox-11055-where-the-oceans-meet-in-panama-that-s-where-i-ll-me"
+"name": "taft_navy",
+"url": "https://archive.org/download/willtaft1908/ourarmyandnavy.mp3"
 },
 {
-"name": "sanjuan1912",
-"url": "https://archive.org/details/loc-jukebox-647974-battle-of-san-juan-hill"
+"name": "taft_missions",
+"url": "https://archive.org/download/willtaft1908/foreignmissions.mp3"
 },
 {
-"name": "tr1912",
-"url": "https://archive.org/details/theoroos1912"
+"name": "taft_pros",
+"url": "https://archive.org/download/willtaft1912/taftpros1912.mp3"
 },
 {
-"name": "taft1908",
-"url": "https://archive.org/details/willtaft1908"
+"name": "wilson_dem",
+"url": "https://archive.org/download/woodwils1912/demoprin1912.mp3"
 },
 {
-"name": "taft1912",
-"url": "https://archive.org/details/willtaft1912"
-},
-{
-"name": "wilson1912",
-"url": "https://archive.org/details/woodwils1912"
-},
-{
-"name": "tr_farmer",
-"url": "https://archive.org/details/loc-jukebox-132152-the-farmer-and-the-business-man"
-},
-{
-"name": "tr_rep1908",
-"url": "https://archive.org/details/loc-jukebox-126592-the-republican-party-stands-by-mr-roosevelt"
-},
-{
-"name": "taft1909",
-"url": "https://archive.org/details/taft1909"
+"name": "wilson_farm",
+"url": "https://archive.org/download/woodwils1912/addfarm1912.mp3"
 }
 ]
 }
