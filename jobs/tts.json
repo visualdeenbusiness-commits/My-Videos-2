@@ -1,20 +1,20 @@
 {
- "id": "weird_victorian",
+ "id": "weird_vikings",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak clearly in a calm, confident history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
  "lines": [
-  "Ten weird things you didn't know about the Victorian era.",
-  "Ten. After her husband died, Queen Victoria wore black for about forty years, and the whole country copied her.",
-  "Nine. Victorians posed for photos with their dead relatives, propped up like they were still alive.",
-  "Eight. Bright green wallpaper and dresses were colored with arsenic, which is poisonous.",
-  "Seven. A teenager named William Perkin accidentally invented the first artificial dye, a purple called mauve, and the whole country went crazy for it.",
-  "Six. Women dropped poisonous belladonna into their eyes to make their pupils look big and beautiful.",
-  "Five. Parents could buy cocaine toothache drops for their kids at the local shop.",
-  "Four. People feared being buried alive so much that inventors patented coffins with bells and air tubes.",
-  "Three. Some doctors warned that cycling would give women bicycle face, a permanent look of strain.",
-  "Two. People made jewelry and wreaths out of the hair of their dead relatives.",
-  "One. A famous taxidermist, Walter Potter, staged a whole wedding with stuffed kittens in tiny clothes."
+  "Ten weird things you didn't know about the Vikings.",
+  "Ten. Vikings never wore horned helmets. That idea came from costumes in an opera in eighteen seventy six.",
+  "Nine. Vikings were surprisingly clean. They combed their hair, and one English chronicle complained that this made them popular with local women.",
+  "Eight. The blood eagle, a gruesome execution, may be a mistake in old poems. Many historians doubt it ever happened.",
+  "Seven. Berserkers reportedly fought in a wild trance, howling like wolves and biting their shields.",
+  "Six. A famous Viking warrior grave was thought to hold a man for over a hundred years, until DNA showed the warrior was a woman.",
+  "Five. Vikings reached North America around the year one thousand, almost five hundred years before Columbus.",
+  "Four. Some Viking swords, called Ulfberht swords, used steel so pure that it looks centuries ahead of its time.",
+  "Three. Bluetooth is named after Harald Bluetooth, a Viking king, and its logo is made from his runes.",
+  "Two. Some historians think Vikings navigated cloudy skies with a special crystal that finds the sun.",
+  "One. Drinking from skulls is a myth, caused by a mistranslation of a poem that meant curved animal horns."
  ]
 }
