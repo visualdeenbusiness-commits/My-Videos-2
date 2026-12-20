@@ -1,0 +1,47 @@
+name: render-3d
+on:
+  push:
+    paths: ["jobs/r3d.json"]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+      id: ${{ steps.p.outputs.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          echo "matrix=$(python3 tools/r3d/plan.py)" >> $GITHUB_OUTPUT
+          echo "id=$(python3 -c "import json;print(json.load(open('jobs/r3d.json'))['id'])")" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: install
+        run: |
+          cd /tmp && npm init -y >/dev/null && npm i playwright-core@1.47.2 >/dev/null
+          sudo apt-get install -y -qq ffmpeg >/dev/null || true
+      - name: render
+        env:
+          PLAYWRIGHT: /tmp/node_modules/playwright-core
+          THREE_JS: ${{ github.workspace }}/tools/r3d/three.min.js
+          CHROME: /usr/bin/google-chrome
+        run: |
+          ID=${{ needs.plan.outputs.id }}; W=${{ matrix.w }}; F0=${{ matrix.f0 }}; F1=${{ matrix.f1 }}
+          mkdir -p out
+          node tools/r3d/render.js tools/r3d/gb tools/r3d/cfg/$ID/$W.json video $F0 $F1 /tmp/raw.mp4
+          ffmpeg -v error -y -i /tmp/raw.mp4 -filter_complex "[0:v]split[a][b];[b]scale=480:-2,curves=all='0/0 0.62/0 1/1',gblur=sigma=6,scale=1920:1080[g];[a]scale=1920:1080:flags=lanczos[a2];[a2][g]blend=all_mode=screen:all_opacity=0.55,curves=all='0/0.03 0.5/0.52 1/0.97',colorbalance=rs=-0.015:bs=0.02:rh=0.02:bh=-0.02,vignette=angle=0.55,noise=alls=5:allf=t,format=yuv420p" -c:v libx264 -preset veryfast -crf 17 -r 30 out/${W}__$(printf %06d $F0).mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r3d-${{ needs.plan.outputs.id }}-${{ matrix.w }}-${{ matrix.f0 }}
+          path: out/
+          retention-days: 3
