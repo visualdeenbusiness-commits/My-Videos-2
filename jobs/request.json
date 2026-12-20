@@ -1,51 +1,19 @@
 {
-"id": "cb_ft2424",
-"exact": true,
-"items": [
-{
-"name": "s2424",
-"url": "https://archive.org/details/428-npc-3125",
-"section": "0:07:01.90-0:07:11.60"
-},
-{
-"name": "s2425",
-"url": "https://archive.org/details/ThisIsYo1951",
-"section": "0:05:32.50-0:05:38.50"
-},
-{
-"name": "s2426",
-"url": "https://archive.org/details/CoolHotRodA",
-"section": "0:08:08.70-0:08:19.20"
-},
-{
-"name": "s2427",
-"url": "https://archive.org/details/gov.dod.dimoc.25889",
-"section": "0:30:16.50-0:30:25.40"
-},
-{
-"name": "s2428",
-"url": "https://archive.org/details/gov.dod.dimoc.25889",
-"section": "0:29:04.50-0:29:16.40"
-},
-{
-"name": "s2429",
-"url": "https://archive.org/details/GreatNew1952",
-"section": "0:00:16.60-0:00:22.60"
-},
-{
-"name": "s2430",
-"url": "https://archive.org/details/StoryofT1956",
-"section": "0:11:06.70-0:11:37.80"
-},
-{
-"name": "s2431",
-"url": "https://archive.org/details/111-adc-7853",
-"section": "0:03:26.20-0:03:31.10"
-},
-{
-"name": "s2432",
-"url": "https://archive.org/details/111-adc-7853",
-"section": "0:03:33.90-0:03:43.30"
-}
-]
+ "id": "zz2_orig",
+ "exact": true,
+ "items": [
+  {
+   "name": "reagan",
+   "url": "https://archive.org/download/306-9636/306-9636.mp4",
+   "section": "0:33:28.00-0:34:45.00"
+  },
+  {
+   "name": "jfk",
+   "url": "https://static.jfklibrary.org/gy22fn37wjd4mnl18585vy1n4r1oswwk.mp3?filename=JFKWHA-200-001-AU_WR.mp3&odc=20260305215117-0500"
+  },
+  {
+   "name": "newsreel61",
+   "url": "https://archive.org/download/1961-08-31_Berlin/1961-08-31_Berlin.mpeg"
+  }
+ ]
 }
