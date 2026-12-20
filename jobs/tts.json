@@ -1,12 +1,12 @@
 {
- "id": "zz2_vofix1",
+ "id": "zz2_vofix2",
  "speaker": "Ryan",
  "language": "German",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak clearly in a calm, confident German history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
  "lines": [
-  "Am Abend des achten März neunzehnhundertachtzig, einem Samstag, hält ein Zug der Ost-Berliner U-Bahn im Bahnhof Klosterstraße.",
-  "Am Abend des achten März neunzehnhundertachtzig, einem Samstag, hält ein Zug der Ost-Berliner U-Bahn im Bahnhof Klosterstraße.",
-  "Am Abend des achten März neunzehnhundertachtzig, einem Samstag, hält ein Zug der Ost-Berliner U-Bahn im Bahnhof Klosterstraße."
+  "Eine Stange Marlboro kostete hier zeitweise fünfundzwanzig D-Mark statt achtunddreißig in West-Berlin. Manche nannten die Station deshalb Bahnhof Intershop.",
+  "Eine Stange Marlboro kostete hier zeitweise fünfundzwanzig D-Mark statt achtunddreißig in West-Berlin. Manche nannten die Station deshalb Bahnhof Intershop.",
+  "Eine Stange Marlboro kostete hier zeitweise fünfundzwanzig D-Mark statt achtunddreißig in West-Berlin. Manche nannten die Station deshalb Bahnhof Intershop."
  ]
 }
