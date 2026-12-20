@@ -1,0 +1,19 @@
+OK u61berlin 113 s 56 frames 27 cuts
+OK u62wall 103 s 51 frames 15 cuts
+OK lc44724 533 s 266 frames 31 cuts
+OK lc44552 438 s 219 frames 88 cuts
+OK lc44804 483 s 241 frames 50 cuts
+OK lc45288 640 s 320 frames 61 cuts
+OK lc45965 585 s 293 frames 62 cuts
+OK arc28466 663 s 331 frames 132 cuts
+OK arc28427 195 s 98 frames 48 cuts
+OK journey 1199 s 599 frames 260 cuts
+OK berldoc 1572 s 786 frames 224 cuts
+OK army30139 1649 s 825 frames 441 cuts
+OK army30140 1694 s 847 frames 270 cuts
+OK roadwall 1991 s 995 frames 200 cuts
+OK wall62 559 s 280 frames 186 cuts
+OK un63rally 367 s 184 frames 12 cuts
+OK lc46974 364 s 182 frames 4 cuts
+OK symph27 3732 s 1866 frames 685 cuts
+DONE
