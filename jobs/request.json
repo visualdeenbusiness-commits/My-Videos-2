@@ -1,26 +1,256 @@
 {
-"id": "cb_ft2180",
+"id": "pan_ft0",
 "exact": true,
 "items": [
 {
-"name": "s2180",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:16:58.69-0:17:04.03"
+"name": "sp0000",
+"url": "https://archive.org/details/0384_Panama_Canal_15_10_55_19",
+"section": "0:00:37.96-0:00:49.53"
 },
 {
-"name": "s2181",
-"url": "https://archive.org/details/un-un-v29-r11-s1-3ac-4-5",
-"section": "0:02:11.22-0:02:18.78"
+"name": "sp0001",
+"url": "https://archive.org/details/0384_Panama_Canal_15_10_55_19",
+"section": "0:00:54.87-0:01:14.05"
 },
 {
-"name": "s2182",
-"url": "https://archive.org/details/gov.dod.dimoc.24505",
-"section": "0:08:08.07-0:08:13.94"
+"name": "sp0002",
+"url": "https://archive.org/details/0384_Panama_Canal_15_10_55_19",
+"section": "0:01:18.11-0:01:29.38"
 },
 {
-"name": "s2183",
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:02:39.58-0:02:46.41"
+"name": "sp0003",
+"url": "https://archive.org/details/0384_Panama_Canal_15_10_55_19",
+"section": "0:01:40.88-0:01:50.63"
+},
+{
+"name": "sp0004",
+"url": "https://archive.org/details/0384_Panama_Canal_15_10_55_19",
+"section": "0:01:57.28-0:03:06.31"
+},
+{
+"name": "sp0005",
+"url": "https://archive.org/details/0384_Panama_Canal_15_10_55_19",
+"section": "0:03:10.81-0:04:14.08"
+},
+{
+"name": "sp0006",
+"url": "https://archive.org/details/0384_Panama_Canal_15_10_55_19",
+"section": "0:04:19.42-0:04:39.92"
+},
+{
+"name": "sp0007",
+"url": "https://archive.org/details/0384_Panama_Canal_15_10_55_19",
+"section": "0:04:49.96-0:05:08.20"
+},
+{
+"name": "sp0008",
+"url": "https://archive.org/details/0384_Panama_Canal_15_10_55_19",
+"section": "0:05:11.21-0:05:38.45"
+},
+{
+"name": "sp0009",
+"url": "https://archive.org/details/0384_Panama_Canal_15_10_55_19",
+"section": "0:05:45.26-0:06:07.03"
+},
+{
+"name": "sp0010",
+"url": "https://archive.org/details/0384_Panama_Canal_15_10_55_19",
+"section": "0:06:12.93-0:07:10.55"
+},
+{
+"name": "sp0011",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:00:31.77-0:00:50.25"
+},
+{
+"name": "sp0012",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:00:58.57-0:01:56.57"
+},
+{
+"name": "sp0013",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:02:02.72-0:02:12.79"
+},
+{
+"name": "sp0014",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:03:38.69-0:04:21.27"
+},
+{
+"name": "sp0015",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:04:24.52-0:05:25.37"
+},
+{
+"name": "sp0016",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:05:36.67-0:06:08.03"
+},
+{
+"name": "sp0017",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:06:11.98-0:06:19.53"
+},
+{
+"name": "sp0018",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:06:26.13-0:06:37.38"
+},
+{
+"name": "sp0019",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:07:02.30-0:07:13.20"
+},
+{
+"name": "sp0020",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:07:55.90-0:08:07.60"
+},
+{
+"name": "sp0021",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:09:17.51-0:09:38.54"
+},
+{
+"name": "sp0022",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:09:53.52-0:10:05.98"
+},
+{
+"name": "sp0023",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:10:30.75-0:10:36.74"
+},
+{
+"name": "sp0024",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:10:43.38-0:10:52.13"
+},
+{
+"name": "sp0025",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:11:02.06-0:11:13.44"
+},
+{
+"name": "sp0026",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:11:51.88-0:12:03.63"
+},
+{
+"name": "sp0027",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:12:12.46-0:12:19.04"
+},
+{
+"name": "sp0028",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:12:22.57-0:13:13.09"
+},
+{
+"name": "sp0029",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:13:19.34-0:14:04.20"
+},
+{
+"name": "sp0030",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:14:11.32-0:14:20.19"
+},
+{
+"name": "sp0031",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:14:25.64-0:14:33.85"
+},
+{
+"name": "sp0032",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:14:47.73-0:15:22.97"
+},
+{
+"name": "sp0033",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:16:21.18-0:16:30.33"
+},
+{
+"name": "sp0034",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:16:38.95-0:17:16.16"
+},
+{
+"name": "sp0035",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:17:38.77-0:18:05.02"
+},
+{
+"name": "sp0036",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:18:14.69-0:18:35.51"
+},
+{
+"name": "sp0037",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:18:42.41-0:18:53.08"
+},
+{
+"name": "sp0038",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:18:56.49-0:19:07.01"
+},
+{
+"name": "sp0039",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:19:13.63-0:19:34.66"
+},
+{
+"name": "sp0040",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:20:30.09-0:20:37.41"
+},
+{
+"name": "sp0041",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:20:49.26-0:21:02.24"
+},
+{
+"name": "sp0042",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:22:01.01-0:22:10.49"
+},
+{
+"name": "sp0043",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:22:36.42-0:22:54.73"
+},
+{
+"name": "sp0044",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:23:02.52-0:23:22.08"
+},
+{
+"name": "sp0045",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:24:28.51-0:24:56.22"
+},
+{
+"name": "sp0046",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:25:21.37-0:25:43.09"
+},
+{
+"name": "sp0047",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:26:16.17-0:26:27.33"
+},
+{
+"name": "sp0048",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:26:38.57-0:27:12.04"
+},
+{
+"name": "sp0049",
+"url": "https://archive.org/details/yt_Dnfz8e0ij7U",
+"section": "0:27:15.31-0:27:54.26"
 }
 ]
 }
