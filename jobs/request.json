@@ -1,33 +1,22 @@
 {
-"id": "pan_aud2",
+"id": "pan_aud3",
 "items": [
 {
-"name": "tr_liberty",
-"url": "https://archive.org/download/theoroos1912/libertyp1912.mp3"
+"name": "sapphire",
+"url": "https://archive.org/download/0799_Over_Sapphire_Seas_08_13_29_00/0799_Over_Sapphire_Seas_08_13_29_00_3mb.mp3"
 },
 {
-"name": "tr_socjus",
-"url": "https://archive.org/download/theoroos1912/socindjus1912.mp3"
+"name": "plowshare",
+"url": "https://archive.org/download/Plowshar1961/Plowshar1961.mp3"
 },
 {
-"name": "taft_navy",
-"url": "https://archive.org/download/willtaft1908/ourarmyandnavy.mp3"
+"name": "silentwar",
+"url": "https://archive.org/download/SilentWa1945/SilentWa1945.mp3"
 },
 {
-"name": "taft_missions",
-"url": "https://archive.org/download/willtaft1908/foreignmissions.mp3"
-},
-{
-"name": "taft_pros",
-"url": "https://archive.org/download/willtaft1912/taftpros1912.mp3"
-},
-{
-"name": "wilson_dem",
-"url": "https://archive.org/download/woodwils1912/demoprin1912.mp3"
-},
-{
-"name": "wilson_farm",
-"url": "https://archive.org/download/woodwils1912/addfarm1912.mp3"
+"name": "adc9988",
+"url": "https://archive.org/details/111-adc-9988",
+"height": 240
 }
 ]
 }
