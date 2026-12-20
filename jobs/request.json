@@ -1,151 +1,41 @@
 {
-"id": "cb_ft2144",
+"id": "cb_ft2173",
 "exact": true,
 "items": [
 {
-"name": "s2144",
-"url": "https://archive.org/details/gov.dod.dimoc.25371",
-"section": "0:03:02.33-0:03:09.19"
+"name": "s2173",
+"url": "https://archive.org/details/un-un-v30-r27",
+"section": "0:05:31.49-0:05:38.51"
 },
 {
-"name": "s2145",
-"url": "https://archive.org/details/gov.dod.dimoc.25371",
-"section": "0:12:25.42-0:12:32.57"
+"name": "s2174",
+"url": "https://archive.org/details/NewsMaga00_7",
+"section": "0:15:19.09-0:15:25.90"
 },
 {
-"name": "s2146",
-"url": "https://archive.org/details/428-npc-3568",
-"section": "0:03:07.78-0:03:14.22"
-},
-{
-"name": "s2147",
-"url": "https://archive.org/details/gov.dod.dimoc.23574",
-"section": "0:11:37.59-0:11:44.41"
-},
-{
-"name": "s2148",
-"url": "https://archive.org/details/gov.dod.dimoc.23574",
-"section": "0:14:21.37-0:14:28.63"
-},
-{
-"name": "s2149",
+"name": "s2175",
 "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:05:13.95-0:05:20.05"
+"section": "0:22:15.53-0:22:22.47"
 },
 {
-"name": "s2150",
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/US_Army-The_Big_Picture-Phantom_Fighters-circa_1959.ogv",
-"section": "0:09:15.12-0:09:21.94"
-},
-{
-"name": "s2151",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:10:36.67-0:10:43.68"
-},
-{
-"name": "s2152",
-"url": "https://archive.org/details/WelcomeG1957",
-"section": "0:13:36.78-0:13:43.54"
-},
-{
-"name": "s2153",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:01:09.00-0:01:15.84"
-},
-{
-"name": "s2154",
-"url": "https://archive.org/details/gov.archives.arc.2049945",
-"section": "0:02:57.98-0:03:04.52"
-},
-{
-"name": "s2155",
-"url": "https://archive.org/details/NewsMaga_5",
-"section": "0:08:27.17-0:08:34.08"
-},
-{
-"name": "s2156",
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
-"section": "0:00:50.68-0:00:55.02"
-},
-{
-"name": "s2157",
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Objective_Berlin_-_The_83rd_Infantry_Division_in_Europe_%281951%29.ogv",
-"section": "0:10:41.58-0:10:48.41"
-},
-{
-"name": "s2158",
-"url": "https://archive.org/details/111-adc-10246",
-"section": "0:04:48.50-0:04:53.50"
-},
-{
-"name": "s2159",
-"url": "https://archive.org/details/gov.dod.dimoc.26164",
-"section": "0:11:14.51-0:11:18.75"
-},
-{
-"name": "s2160",
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Face_to_Face_with_Communism_%281951%29.webm",
-"section": "0:15:37.64-0:15:44.35"
-},
-{
-"name": "s2161",
-"url": "https://archive.org/details/1956-10-24_Freedom_Road",
-"section": "0:02:31.57-0:02:38.42"
-},
-{
-"name": "s2162",
-"url": "https://archive.org/details/Pennsylv1953",
-"section": "0:07:50.10-0:07:56.90"
-},
-{
-"name": "s2163",
-"url": "https://archive.org/details/gov.dod.dimoc.24505",
-"section": "0:06:31.81-0:06:38.18"
-},
-{
-"name": "s2164",
-"url": "https://archive.org/details/612Magic1958",
-"section": "0:09:33.86-0:09:40.13"
-},
-{
-"name": "s2165",
-"url": "https://archive.org/details/428-npc-3767",
-"section": "0:07:47.49-0:07:54.51"
-},
-{
-"name": "s2166",
-"url": "https://archive.org/details/Sciencei1956_9",
-"section": "0:09:07.60-0:09:14.40"
-},
-{
-"name": "s2167",
-"url": "https://archive.org/details/428-npc-1111",
-"section": "0:00:35.74-0:00:42.26"
-},
-{
-"name": "s2168",
-"url": "https://archive.org/details/gov.dod.dimoc.20341",
-"section": "0:13:46.09-0:13:50.99"
-},
-{
-"name": "s2169",
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Suez_Crisis_aftermath.ogv",
-"section": "0:03:23.54-0:03:30.45"
-},
-{
-"name": "s2170",
-"url": "https://archive.org/details/gov.dod.dimoc.24396",
-"section": "0:06:47.79-0:06:54.22"
-},
-{
-"name": "s2171",
+"name": "s2176",
 "url": "https://archive.org/details/gov.archives.arc.565967",
-"section": "0:25:11.58-0:25:18.42"
+"section": "0:29:53.69-0:30:00.31"
 },
 {
-"name": "s2172",
+"name": "s2177",
 "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Suez_Crisis.ogv",
-"section": "0:07:53.11-0:07:59.57"
+"section": "0:10:47.60-0:10:54.40"
+},
+{
+"name": "s2178",
+"url": "https://archive.org/details/gov.dod.dimoc.24380",
+"section": "0:24:00.78-0:24:07.68"
+},
+{
+"name": "s2179",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/US_Army_Special_Forces_Dive_Team-1956.ogv",
+"section": "0:03:25.53-0:03:32.47"
 }
 ]
 }
