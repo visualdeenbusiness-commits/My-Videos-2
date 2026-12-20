@@ -1,0 +1,649 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM x0846 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  276 fps=184 q=31.0 size=     256KiB time=00:00:09.20 bitrate= 227.7kbits/s dup=1 drop=0 speed=6.14x elapsed=0:00:01.50    
+[out#0/m4v @ 0x55cb2d3b0f80] video:586KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  340 fps=218 q=31.0 Lsize=     586KiB time=00:00:11.34 bitrate= 423.5kbits/s dup=1 drop=0 speed=7.28x elapsed=0:00:01.55    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0847 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=   67 fps= 45 q=31.0 size=     222KiB time=00:00:02.23 bitrate= 813.8kbits/s dup=1 drop=0 speed=1.49x elapsed=0:00:01.50    
+[out#0/m4v @ 0x55afb898bf80] video:543KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  285 fps=167 q=31.0 Lsize=     543KiB time=00:00:09.50 bitrate= 468.0kbits/s dup=1 drop=0 speed=5.59x elapsed=0:00:01.70    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0848 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+    major_brand     : mp42
+    minor_version   : 1
+    compatible_brands: mp42mp41
+    encoder         : Lavf62.3.100
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[out#0/m4v @ 0x5652759cef80] video:551KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  260 fps=203 q=31.0 Lsize=     551KiB time=00:00:08.67 bitrate= 520.7kbits/s speed=6.78x elapsed=0:00:01.27    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0849 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=   42 fps= 42 q=31.0 size=     233KiB time=00:00:01.40 bitrate=1362.9kbits/s dup=1 drop=0 speed= 1.4x elapsed=0:00:01.00    
+[out#0/m4v @ 0x55a81fc73f80] video:808KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  300 fps=238 q=31.0 Lsize=     808KiB time=00:00:10.01 bitrate= 661.3kbits/s dup=1 drop=0 speed=7.96x elapsed=0:00:01.25    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0850 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  146 fps=146 q=31.0 size=     256KiB time=00:00:04.87 bitrate= 430.5kbits/s dup=1 drop=0 speed=4.87x elapsed=0:00:01.00    
+[out#0/m4v @ 0x55b04719bf80] video:853KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  364 fps=300 q=24.8 Lsize=     853KiB time=00:00:12.14 bitrate= 575.2kbits/s dup=1 drop=0 speed=  10x elapsed=0:00:01.21    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0851 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=   74 fps= 74 q=31.0 size=     229KiB time=00:00:02.46 bitrate= 758.3kbits/s dup=1 drop=0 speed=2.47x elapsed=0:00:01.00    
+[out#0/m4v @ 0x5560e1668f80] video:604KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  308 fps=254 q=31.0 Lsize=     604KiB time=00:00:10.27 bitrate= 481.2kbits/s dup=1 drop=0 speed=8.46x elapsed=0:00:01.21    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0852 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=   69 fps= 23 q=31.0 size=     241KiB time=00:00:02.30 bitrate= 858.5kbits/s dup=1 drop=0 speed=0.767x elapsed=0:00:03.00    
+frame=  208 fps= 59 q=31.0 size=     256KiB time=00:00:06.94 bitrate= 302.2kbits/s dup=1 drop=0 speed=1.98x elapsed=0:00:03.50    
+[out#0/m4v @ 0x558b15403f80] video:523KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  264 fps= 73 q=31.0 Lsize=     523KiB time=00:00:08.80 bitrate= 486.5kbits/s dup=1 drop=0 speed=2.43x elapsed=0:00:03.62    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0853 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+4T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=   59 fps= 39 q=31.0 size=     212KiB time=00:00:01.96 bitrate= 884.2kbits/s speed=1.31x elapsed=0:00:01.50    
+frame=  196 fps= 98 q=31.0 size=     256KiB time=00:00:06.53 bitrate= 320.7kbits/s speed=3.27x elapsed=0:00:02.00    
+frame=  301 fps=120 q=24.8 size=     512KiB time=00:00:10.04 bitrate= 417.6kbits/s speed=4.02x elapsed=0:00:02.50    
+[out#0/m4v @ 0x56236fd23f80] video:644KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  329 fps=130 q=31.0 Lsize=     644KiB time=00:00:10.97 bitrate= 480.9kbits/s speed=4.32x elapsed=0:00:02.53    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0854 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=   35 fps= 35 q=31.0 size=     256KiB time=00:00:01.16 bitrate=1795.8kbits/s speed=1.17x elapsed=0:00:01.00    
+[out#0/m4v @ 0x5654b1ce0f80] video:611KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  250 fps=208 q=31.0 Lsize=     611KiB time=00:00:08.34 bitrate= 599.9kbits/s speed=6.94x elapsed=0:00:01.20    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0855 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  136 fps=136 q=31.0 size=     256KiB time=00:00:04.53 bitrate= 462.1kbits/s dup=1 drop=0 speed=4.54x elapsed=0:00:01.00    
+[out#0/m4v @ 0x559390bb6f80] video:676KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  361 fps=297 q=31.0 Lsize=     676KiB time=00:00:12.04 bitrate= 459.9kbits/s dup=1 drop=0 speed=9.92x elapsed=0:00:01.21    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0856 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  263 fps=263 q=31.0 size=     512KiB time=00:00:08.77 bitrate= 478.0kbits/s dup=1 drop=0 speed=8.77x elapsed=0:00:01.00    
+[out#0/m4v @ 0x55d28123af80] video:518KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  265 fps=265 q=31.0 Lsize=     518KiB time=00:00:08.84 bitrate= 479.5kbits/s dup=1 drop=0 speed=8.83x elapsed=0:00:01.00    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0857 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=   48 fps= 48 q=31.0 size=     168KiB time=00:00:01.60 bitrate= 858.0kbits/s dup=1 drop=0 speed= 1.6x elapsed=0:00:01.00    
+[out#0/m4v @ 0x5633ff9d7f80] video:639KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  324 fps=258 q=31.0 Lsize=     639KiB time=00:00:10.81 bitrate= 484.4kbits/s dup=1 drop=0 speed= 8.6x elapsed=0:00:01.25    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0858 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  184 fps=184 q=31.0 size=     256KiB time=00:00:06.13 bitrate= 341.6kbits/s dup=1 drop=0 speed=6.14x elapsed=0:00:01.00    
+[out#0/m4v @ 0x555d444fef80] video:536KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  276 fps=255 q=31.0 Lsize=     536KiB time=00:00:09.20 bitrate= 476.7kbits/s dup=1 drop=0 speed= 8.5x elapsed=0:00:01.08    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0859 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=   24 fps= 24 q=24.8 size=     133KiB time=00:00:00.80 bitrate=1365.5kbits/s dup=1 drop=0 speed=0.801x elapsed=0:00:01.00    
+[out#0/m4v @ 0x562678fd8f80] video:565KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  287 fps=229 q=31.0 Lsize=     565KiB time=00:00:09.57 bitrate= 483.6kbits/s dup=1 drop=0 speed=7.64x elapsed=0:00:01.25    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0860 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  182 fps=182 q=31.0 size=     256KiB time=00:00:06.07 bitrate= 345.3kbits/s speed=6.07x elapsed=0:00:01.00    
+[out#0/m4v @ 0x559c700bef80] video:738KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  355 fps=303 q=31.0 Lsize=     738KiB time=00:00:11.84 bitrate= 510.5kbits/s speed=10.1x elapsed=0:00:01.17    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0861 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  197 fps=197 q=31.0 size=     256KiB time=00:00:06.57 bitrate= 319.0kbits/s dup=1 drop=0 speed=6.57x elapsed=0:00:01.00    
+[out#0/m4v @ 0x563b5cb09f80] video:558KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  275 fps=257 q=31.0 Lsize=     558KiB time=00:00:09.17 bitrate= 498.2kbits/s dup=1 drop=0 speed=8.59x elapsed=0:00:01.06    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0862 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  163 fps=163 q=31.0 size=     256KiB time=00:00:05.43 bitrate= 385.6kbits/s speed=5.44x elapsed=0:00:01.00    
+[out#0/m4v @ 0x55ac11747f80] video:573KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  286 fps=255 q=31.0 Lsize=     573KiB time=00:00:09.54 bitrate= 491.7kbits/s speed=8.51x elapsed=0:00:01.12    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0863 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  199 fps=199 q=31.0 size=     256KiB time=00:00:06.63 bitrate= 315.8kbits/s speed=6.64x elapsed=0:00:01.00    
+[out#0/m4v @ 0x56311f0a2f80] video:589KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  290 fps=265 q=31.0 Lsize=     589KiB time=00:00:09.67 bitrate= 498.5kbits/s speed=8.85x elapsed=0:00:01.09    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0864 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  149 fps=149 q=31.0 size=     256KiB time=00:00:04.97 bitrate= 421.8kbits/s speed=4.97x elapsed=0:00:01.00    
+[out#0/m4v @ 0x55a724fb6f80] video:651KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  290 fps=150 q=31.0 Lsize=     651KiB time=00:00:09.67 bitrate= 551.2kbits/s speed=   5x elapsed=0:00:01.93    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0865 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+    major_brand     : mp42
+    minor_version   : 1
+    compatible_brands: mp42mp41
+    encoder         : Lavf62.3.100
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[out#0/m4v @ 0x560dbb645f80] video:588KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  265 fps= 78 q=24.8 Lsize=     588KiB time=00:00:08.84 bitrate= 544.6kbits/s speed=2.61x elapsed=0:00:03.38    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0866 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  142 fps=142 q=31.0 size=     256KiB time=00:00:04.73 bitrate= 442.6kbits/s speed=4.74x elapsed=0:00:01.00    
+[out#0/m4v @ 0x55ee5b1d3f80] video:592KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  259 fps=221 q=31.0 Lsize=     592KiB time=00:00:08.64 bitrate= 560.9kbits/s speed=7.36x elapsed=0:00:01.17    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0867 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+nd     : mp42
+    minor_version   : 1
+    compatible_brands: mp42mp41
+    encoder         : Lavf62.3.100
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[out#0/m4v @ 0x5593c73c3f80] video:495KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  233 fps=173 q=31.0 Lsize=     495KiB time=00:00:07.77 bitrate= 521.4kbits/s dup=1 drop=0 speed=5.76x elapsed=0:00:01.35    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0868 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  150 fps=150 q=31.0 size=     256KiB time=00:00:05.00 bitrate= 419.0kbits/s speed=   5x elapsed=0:00:01.00    
+[out#0/m4v @ 0x5650332c1f80] video:540KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  258 fps=232 q=31.0 Lsize=     540KiB time=00:00:08.60 bitrate= 513.4kbits/s speed=7.75x elapsed=0:00:01.11    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0869 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  134 fps=134 q=31.0 size=     256KiB time=00:00:04.47 bitrate= 469.0kbits/s dup=1 drop=0 speed=4.47x elapsed=0:00:01.00    
+[out#0/m4v @ 0x558af7933f80] video:597KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  292 fps=252 q=31.0 Lsize=     597KiB time=00:00:09.74 bitrate= 502.1kbits/s dup=1 drop=0 speed=8.41x elapsed=0:00:01.15    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0870 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+nd     : mp42
+    minor_version   : 1
+    compatible_brands: mp42mp41
+    encoder         : Lavf62.3.100
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[out#0/m4v @ 0x55f7381b0f80] video:567KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  281 fps=209 q=31.0 Lsize=     567KiB time=00:00:09.37 bitrate= 495.7kbits/s dup=1 drop=0 speed=6.98x elapsed=0:00:01.34    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0871 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+ mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  155 fps=155 q=31.0 size=     256KiB time=00:00:05.17 bitrate= 405.5kbits/s dup=1 drop=0 speed=5.17x elapsed=0:00:01.00    
+[out#0/m4v @ 0x55cc05f4df80] video:575KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  386 fps=320 q=31.0 Lsize=     575KiB time=00:00:12.87 bitrate= 365.5kbits/s dup=1 drop=0 speed=10.7x elapsed=0:00:01.20    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0872 https://archive.org/details/0385_Panama_Canal_16_37_51_00
+DOWNLOAD  exit 0
+  Stream #0:0(eng): Video: mpeg4, yuv420p(tv, smpte170m/smpte170m/bt709, progressive), 640x480, q=2-31, 200 kb/s, 29.97 fps, 29.97 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg4
+      creation_time   : 2012-07-04T02:20:45.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  127 fps=127 q=31.0 size=     247KiB time=00:00:04.23 bitrate= 477.9kbits/s speed=4.24x elapsed=0:00:01.00    
+[out#0/m4v @ 0x55c491856f80] video:474KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  306 fps=262 q=31.0 Lsize=     474KiB time=00:00:10.21 bitrate= 380.0kbits/s speed=8.76x elapsed=0:00:01.16    
+
+CONVERT video.m4v -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM x0875 https://archive.org/details/Throught1912
+DOWNLOAD  exit 0
+9.3%  L0:59.8% L1:37.7% BI: 2.5%
+[libx264 @ 0x55d9ee438bc0] 8x8 transform intra:70.2% inter:85.7%
+[libx264 @ 0x55d9ee438bc0] coded y,uvDC,uvAC intra: 52.1% 6.0% 0.0% inter: 18.1% 1.5% 0.0%
+[libx264 @ 0x55d9ee438bc0] i16 v,h,dc,p: 15% 29% 16% 40%
+[libx264 @ 0x55d9ee438bc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 21% 22%  6%  7%  6%  8%  6%  9%
+[libx264 @ 0x55d9ee438bc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 27% 15%  6% 10%  7%  8%  5%  6%
+[libx264 @ 0x55d9ee438bc0] i8c dc,h,v,p: 93%  4%  3%  0%
+[libx264 @ 0x55d9ee438bc0] Weighted P-Frames: Y:17.2% UV:0.0%
+[libx264 @ 0x55d9ee438bc0] ref P L0: 67.2% 16.8% 10.7%  4.0%  1.3%
+[libx264 @ 0x55d9ee438bc0] ref B L0: 90.7%  7.1%  2.2%
+[libx264 @ 0x55d9ee438bc0] ref B L1: 97.7%  2.3%
+[libx264 @ 0x55d9ee438bc0] kb/s:698.38
+[aac @ 0x55d9ee549a00] Qavg: 549.913
+
+FILES ['video.mp4']
+=== ITEM x0907 https://archive.org/details/fc-fc-2445
+DOWNLOAD  exit 0
+2.1%  L0:52.0% L1:41.2% BI: 6.8%
+[libx264 @ 0x564b54625580] 8x8 transform intra:69.2% inter:63.3%
+[libx264 @ 0x564b54625580] coded y,uvDC,uvAC intra: 48.6% 0.0% 0.0% inter: 6.9% 0.0% 0.0%
+[libx264 @ 0x564b54625580] i16 v,h,dc,p: 54% 19% 11% 16%
+[libx264 @ 0x564b54625580] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 14% 27%  3%  5%  5%  5%  4%  5%
+[libx264 @ 0x564b54625580] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 16% 15%  5%  8%  8%  8%  6%  6%
+[libx264 @ 0x564b54625580] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x564b54625580] Weighted P-Frames: Y:16.7% UV:0.0%
+[libx264 @ 0x564b54625580] ref P L0: 59.1% 16.4% 15.5%  7.7%  1.2%
+[libx264 @ 0x564b54625580] ref B L0: 88.8%  8.6%  2.6%
+[libx264 @ 0x564b54625580] ref B L1: 98.4%  1.6%
+[libx264 @ 0x564b54625580] kb/s:840.81
+[aac @ 0x564b5481e380] Qavg: 379.608
+
+FILES ['video.mp4']
+=== ITEM x0923 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+.5%  L0:55.7% L1:43.0% BI: 1.3%
+[libx264 @ 0x5602c81e4fc0] 8x8 transform intra:50.2% inter:82.8%
+[libx264 @ 0x5602c81e4fc0] coded y,uvDC,uvAC intra: 37.6% 12.0% 0.0% inter: 15.2% 3.2% 0.0%
+[libx264 @ 0x5602c81e4fc0] i16 v,h,dc,p: 25% 10%  6% 59%
+[libx264 @ 0x5602c81e4fc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 14% 27%  5%  8%  8%  6%  6%  5%
+[libx264 @ 0x5602c81e4fc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27%  9% 24%  4% 13%  9%  6%  5%  3%
+[libx264 @ 0x5602c81e4fc0] i8c dc,h,v,p: 83%  9%  8%  0%
+[libx264 @ 0x5602c81e4fc0] Weighted P-Frames: Y:57.7% UV:0.0%
+[libx264 @ 0x5602c81e4fc0] ref P L0: 49.8% 10.7% 21.9% 11.5%  6.1%
+[libx264 @ 0x5602c81e4fc0] ref B L0: 81.8% 13.2%  5.1%
+[libx264 @ 0x5602c81e4fc0] ref B L1: 95.7%  4.3%
+[libx264 @ 0x5602c81e4fc0] kb/s:602.05
+[aac @ 0x5602c87e3340] Qavg: 166.095
+
+FILES ['video.mp4']
+=== ITEM x0924 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+.8%  L0:55.9% L1:42.8% BI: 1.3%
+[libx264 @ 0x5622732c8fc0] 8x8 transform intra:56.4% inter:82.9%
+[libx264 @ 0x5622732c8fc0] coded y,uvDC,uvAC intra: 44.0% 13.4% 0.0% inter: 13.8% 3.3% 0.0%
+[libx264 @ 0x5622732c8fc0] i16 v,h,dc,p: 27% 10%  7% 57%
+[libx264 @ 0x5622732c8fc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 14% 24%  6%  9%  9%  6%  6%  6%
+[libx264 @ 0x5622732c8fc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 11% 23%  4% 12%  9%  6%  5%  3%
+[libx264 @ 0x5622732c8fc0] i8c dc,h,v,p: 81% 10%  9%  0%
+[libx264 @ 0x5622732c8fc0] Weighted P-Frames: Y:47.3% UV:0.0%
+[libx264 @ 0x5622732c8fc0] ref P L0: 53.6% 11.6% 20.8% 10.1%  3.9%
+[libx264 @ 0x5622732c8fc0] ref B L0: 84.9% 11.7%  3.4%
+[libx264 @ 0x5622732c8fc0] ref B L1: 94.4%  5.6%
+[libx264 @ 0x5622732c8fc0] kb/s:560.96
+[aac @ 0x5622738c7340] Qavg: 169.981
+
+FILES ['video.mp4']
+=== ITEM x0929 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+.9%  L0:54.4% L1:43.6% BI: 2.0%
+[libx264 @ 0x558886d75fc0] 8x8 transform intra:65.1% inter:81.4%
+[libx264 @ 0x558886d75fc0] coded y,uvDC,uvAC intra: 54.8% 15.6% 0.0% inter: 15.0% 3.8% 0.0%
+[libx264 @ 0x558886d75fc0] i16 v,h,dc,p: 42% 12% 14% 31%
+[libx264 @ 0x558886d75fc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 13% 20%  6%  9%  8%  8%  7%  7%
+[libx264 @ 0x558886d75fc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 14% 18%  6% 11% 10%  9%  6%  5%
+[libx264 @ 0x558886d75fc0] i8c dc,h,v,p: 80% 10% 10%  0%
+[libx264 @ 0x558886d75fc0] Weighted P-Frames: Y:43.8% UV:0.0%
+[libx264 @ 0x558886d75fc0] ref P L0: 53.3% 15.0% 19.0%  9.4%  3.3%
+[libx264 @ 0x558886d75fc0] ref B L0: 86.9% 10.0%  3.1%
+[libx264 @ 0x558886d75fc0] ref B L1: 94.5%  5.5%
+[libx264 @ 0x558886d75fc0] kb/s:632.08
+[aac @ 0x558887374340] Qavg: 348.616
+
+FILES ['video.mp4']
+=== ITEM x0932 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+.4%  L0:51.3% L1:47.0% BI: 1.6%
+[libx264 @ 0x5641ee956fc0] 8x8 transform intra:61.9% inter:76.1%
+[libx264 @ 0x5641ee956fc0] coded y,uvDC,uvAC intra: 70.6% 10.1% 0.0% inter: 12.2% 2.6% 0.0%
+[libx264 @ 0x5641ee956fc0] i16 v,h,dc,p: 34% 14% 14% 39%
+[libx264 @ 0x5641ee956fc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 16% 14%  8%  8%  7%  8%  7% 12%
+[libx264 @ 0x5641ee956fc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 15% 10%  7% 11%  9% 10%  8%  8%
+[libx264 @ 0x5641ee956fc0] i8c dc,h,v,p: 88%  7%  5%  0%
+[libx264 @ 0x5641ee956fc0] Weighted P-Frames: Y:26.5% UV:1.5%
+[libx264 @ 0x5641ee956fc0] ref P L0: 55.6% 17.4% 19.8%  6.0%  1.2%
+[libx264 @ 0x5641ee956fc0] ref B L0: 90.5%  8.3%  1.2%
+[libx264 @ 0x5641ee956fc0] ref B L1: 95.2%  4.8%
+[libx264 @ 0x5641ee956fc0] kb/s:559.84
+[aac @ 0x5641eef55340] Qavg: 344.349
+
+FILES ['video.mp4']
+=== ITEM x0937 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+.3%  L0:56.1% L1:41.2% BI: 2.7%
+[libx264 @ 0x55b4405e1fc0] 8x8 transform intra:61.5% inter:84.1%
+[libx264 @ 0x55b4405e1fc0] coded y,uvDC,uvAC intra: 52.7% 11.5% 0.0% inter: 13.4% 4.6% 0.0%
+[libx264 @ 0x55b4405e1fc0] i16 v,h,dc,p: 20% 20% 11% 48%
+[libx264 @ 0x55b4405e1fc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 17% 19%  6%  8%  8%  7%  8%  7%
+[libx264 @ 0x55b4405e1fc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 16% 14%  5% 10% 10%  8%  7%  3%
+[libx264 @ 0x55b4405e1fc0] i8c dc,h,v,p: 84%  8%  7%  0%
+[libx264 @ 0x55b4405e1fc0] Weighted P-Frames: Y:22.8% UV:0.0%
+[libx264 @ 0x55b4405e1fc0] ref P L0: 59.8% 10.8% 19.6%  8.6%  1.2%
+[libx264 @ 0x55b4405e1fc0] ref B L0: 87.5% 10.3%  2.2%
+[libx264 @ 0x55b4405e1fc0] ref B L1: 97.0%  3.0%
+[libx264 @ 0x55b4405e1fc0] kb/s:676.11
+[aac @ 0x55b440be0340] Qavg: 174.413
+
+FILES ['video.mp4']
+=== ITEM x0938 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+.1%  L0:58.3% L1:39.3% BI: 2.5%
+[libx264 @ 0x55b762fe9500] 8x8 transform intra:59.8% inter:87.0%
+[libx264 @ 0x55b762fe9500] coded y,uvDC,uvAC intra: 45.5% 12.7% 0.0% inter: 12.2% 5.6% 0.0%
+[libx264 @ 0x55b762fe9500] i16 v,h,dc,p: 23% 26% 11% 41%
+[libx264 @ 0x55b762fe9500] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 18% 23%  5%  7%  7%  6%  6%  6%
+[libx264 @ 0x55b762fe9500] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 17% 17%  5% 10%  9%  7%  6%  3%
+[libx264 @ 0x55b762fe9500] i8c dc,h,v,p: 82% 10%  8%  0%
+[libx264 @ 0x55b762fe9500] Weighted P-Frames: Y:22.2% UV:0.0%
+[libx264 @ 0x55b762fe9500] ref P L0: 58.2%  9.3% 20.4% 10.5%  1.5%
+[libx264 @ 0x55b762fe9500] ref B L0: 85.8% 11.3%  2.9%
+[libx264 @ 0x55b762fe9500] ref B L1: 96.3%  3.7%
+[libx264 @ 0x55b762fe9500] kb/s:611.32
+[aac @ 0x55b7633ab100] Qavg: 165.520
+
+FILES ['video.mp4']
+=== ITEM x0942 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+.7%  L0:53.8% L1:43.9% BI: 2.3%
+[libx264 @ 0x55da6f4bc500] 8x8 transform intra:68.1% inter:77.4%
+[libx264 @ 0x55da6f4bc500] coded y,uvDC,uvAC intra: 60.3% 14.1% 0.0% inter: 15.0% 3.4% 0.0%
+[libx264 @ 0x55da6f4bc500] i16 v,h,dc,p: 29% 10%  9% 52%
+[libx264 @ 0x55da6f4bc500] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 14% 20%  6% 10%  9%  8%  7%  7%
+[libx264 @ 0x55da6f4bc500] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 14% 19%  6% 10%  8%  7%  7%  5%
+[libx264 @ 0x55da6f4bc500] i8c dc,h,v,p: 81% 10%  9%  0%
+[libx264 @ 0x55da6f4bc500] Weighted P-Frames: Y:30.8% UV:1.3%
+[libx264 @ 0x55da6f4bc500] ref P L0: 56.9% 15.1% 18.9%  6.9%  2.3%
+[libx264 @ 0x55da6f4bc500] ref B L0: 89.3%  8.9%  1.8%
+[libx264 @ 0x55da6f4bc500] ref B L1: 96.6%  3.4%
+[libx264 @ 0x55da6f4bc500] kb/s:626.46
+[aac @ 0x55da6f87e100] Qavg: 174.948
+
+FILES ['video.mp4']
+=== ITEM x0943 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+.4%  L0:55.7% L1:42.7% BI: 1.6%
+[libx264 @ 0x557688a30fc0] 8x8 transform intra:56.3% inter:89.7%
+[libx264 @ 0x557688a30fc0] coded y,uvDC,uvAC intra: 44.0% 12.8% 0.0% inter: 11.4% 5.1% 0.0%
+[libx264 @ 0x557688a30fc0] i16 v,h,dc,p: 18% 18%  7% 56%
+[libx264 @ 0x557688a30fc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 23% 20%  6%  8%  6%  8%  6%  7%
+[libx264 @ 0x557688a30fc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 25% 17%  5%  9%  6%  8%  4%  4%
+[libx264 @ 0x557688a30fc0] i8c dc,h,v,p: 83% 10%  7%  0%
+[libx264 @ 0x557688a30fc0] Weighted P-Frames: Y:17.8% UV:0.0%
+[libx264 @ 0x557688a30fc0] ref P L0: 62.6%  7.4% 18.8%  9.7%  1.5%
+[libx264 @ 0x557688a30fc0] ref B L0: 83.3% 13.0%  3.7%
+[libx264 @ 0x557688a30fc0] ref B L1: 95.3%  4.7%
+[libx264 @ 0x557688a30fc0] kb/s:552.35
+[aac @ 0x55768902f340] Qavg: 160.665
+
+FILES ['video.mp4']
+=== ITEM x0946 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+.4%  L0:62.2% L1:36.6% BI: 1.2%
+[libx264 @ 0x55b6a12c9fc0] 8x8 transform intra:49.3% inter:89.2%
+[libx264 @ 0x55b6a12c9fc0] coded y,uvDC,uvAC intra: 26.2% 13.0% 0.0% inter: 14.1% 7.6% 0.0%
+[libx264 @ 0x55b6a12c9fc0] i16 v,h,dc,p: 26% 21% 13% 40%
+[libx264 @ 0x55b6a12c9fc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 20% 34%  4%  3%  3%  3%  4%  3%
+[libx264 @ 0x55b6a12c9fc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 20% 31%  4%  4%  4%  4%  5%  2%
+[libx264 @ 0x55b6a12c9fc0] i8c dc,h,v,p: 78% 12% 10%  0%
+[libx264 @ 0x55b6a12c9fc0] Weighted P-Frames: Y:51.5% UV:1.0%
+[libx264 @ 0x55b6a12c9fc0] ref P L0: 51.8%  7.2% 21.0% 13.1%  6.8%
+[libx264 @ 0x55b6a12c9fc0] ref B L0: 79.3% 15.0%  5.7%
+[libx264 @ 0x55b6a12c9fc0] ref B L1: 95.8%  4.2%
+[libx264 @ 0x55b6a12c9fc0] kb/s:581.73
+[aac @ 0x55b6a18c8340] Qavg: 166.056
+
+FILES ['video.mp4']
+=== ITEM x0948 https://archive.org/details/life_cycle_of_the_mosquito
+DOWNLOAD  exit 0
+.2%  L0:61.2% L1:37.4% BI: 1.4%
+[libx264 @ 0x55fde5f5afc0] 8x8 transform intra:50.4% inter:88.4%
+[libx264 @ 0x55fde5f5afc0] coded y,uvDC,uvAC intra: 27.0% 12.1% 0.0% inter: 15.1% 6.9% 0.0%
+[libx264 @ 0x55fde5f5afc0] i16 v,h,dc,p: 29% 19% 12% 40%
+[libx264 @ 0x55fde5f5afc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 18% 33%  4%  4%  4%  3%  4%  3%
+[libx264 @ 0x55fde5f5afc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 17% 34%  5%  5%  6%  4%  4%  2%
+[libx264 @ 0x55fde5f5afc0] i8c dc,h,v,p: 80% 11%  9%  0%
+[libx264 @ 0x55fde5f5afc0] Weighted P-Frames: Y:65.9% UV:0.0%
+[libx264 @ 0x55fde5f5afc0] ref P L0: 49.2%  8.3% 21.0% 12.7%  8.8%
+[libx264 @ 0x55fde5f5afc0] ref B L0: 78.3% 16.1%  5.5%
+[libx264 @ 0x55fde5f5afc0] ref B L1: 93.7%  6.3%
+[libx264 @ 0x55fde5f5afc0] kb/s:603.75
+[aac @ 0x55fde6559340] Qavg: 162.305
+
+FILES ['video.mp4']
