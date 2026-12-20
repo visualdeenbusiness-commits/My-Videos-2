@@ -1,6 +1,206 @@
 {
- "id": "zz2_rtx",
- "transcribe_only": true,
- "url": "https://archive.org/download/306-9636/306-9636.mp4",
- "model": "base.en"
+"id": "cb_ft2224",
+"exact": true,
+"items": [
+{
+"name": "s2224",
+"url": "https://archive.org/details/111-adc-10246",
+"section": "0:05:16.20-0:05:28.80"
+},
+{
+"name": "s2225",
+"url": "https://archive.org/details/WorldAtYourC",
+"section": "0:06:51.00-0:06:56.60"
+},
+{
+"name": "s2226",
+"url": "https://archive.org/details/ADTWhenE1958",
+"section": "0:06:37.20-0:06:56.30"
+},
+{
+"name": "s2227",
+"url": "https://archive.org/details/111-adc-10516",
+"section": "0:03:21.90-0:03:28.80"
+},
+{
+"name": "s2228",
+"url": "https://archive.org/details/FirePat1951",
+"section": "0:02:51.60-0:02:57.00"
+},
+{
+"name": "s2229",
+"url": "https://archive.org/details/gov.archives.arc.37025.r2",
+"section": "0:04:46.60-0:05:25.80"
+},
+{
+"name": "s2230",
+"url": "https://archive.org/details/fc-fc-4955",
+"section": "0:33:50.20-0:35:59.30"
+},
+{
+"name": "s2231",
+"url": "https://archive.org/details/fc-fc-4955",
+"section": "0:06:35.50-0:07:08.10"
+},
+{
+"name": "s2232",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:07:20.10-0:07:43.80"
+},
+{
+"name": "s2233",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:12:29.20-0:12:37.60"
+},
+{
+"name": "s2234",
+"url": "https://archive.org/details/un-un-v29-r11-s1-3ac-4-5",
+"section": "0:04:15.70-0:04:22.10"
+},
+{
+"name": "s2235",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:11:59.70-0:12:06.00"
+},
+{
+"name": "s2236",
+"url": "https://archive.org/details/un-un-v29-r11-s1-3ac-4-5",
+"section": "0:04:21.50-0:04:30.60"
+},
+{
+"name": "s2237",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:17:30.60-0:17:40.80"
+},
+{
+"name": "s2238",
+"url": "https://archive.org/details/111-lc-41530",
+"section": "0:07:15.90-0:07:20.70"
+},
+{
+"name": "s2239",
+"url": "https://archive.org/details/111-adc-10526",
+"section": "0:07:55.60-0:08:09.00"
+},
+{
+"name": "s2240",
+"url": "https://archive.org/details/111-adc-10526",
+"section": "0:07:50.70-0:07:56.20"
+},
+{
+"name": "s2241",
+"url": "https://archive.org/details/AtThisMo1954",
+"section": "0:05:09.20-0:05:24.70"
+},
+{
+"name": "s2242",
+"url": "https://archive.org/details/ulcer_at_work",
+"section": "0:14:40.50-0:14:46.50"
+},
+{
+"name": "s2243",
+"url": "https://archive.org/details/LetsGoBo1955",
+"section": "0:02:56.20-0:03:02.60"
+},
+{
+"name": "s2244",
+"url": "https://archive.org/details/gov.archives.arc.35957.r6.ger",
+"section": "0:06:56.50-0:07:19.10"
+},
+{
+"name": "s2245",
+"url": "https://archive.org/details/gov.archives.arc.35957.r6.ger",
+"section": "0:06:31.00-0:06:35.80"
+},
+{
+"name": "s2246",
+"url": "https://archive.org/details/gov.archives.arc.52753",
+"section": "0:44:24.00-0:44:37.70"
+},
+{
+"name": "s2247",
+"url": "https://archive.org/details/gov.archives.arc.52753",
+"section": "0:45:21.90-0:45:27.90"
+},
+{
+"name": "s2248",
+"url": "https://archive.org/details/111-adc-10244",
+"section": "0:05:16.80-0:05:24.60"
+},
+{
+"name": "s2249",
+"url": "https://archive.org/details/111-adc-10244",
+"section": "0:08:54.70-0:09:00.60"
+},
+{
+"name": "s2250",
+"url": "https://archive.org/details/111-adc-10246",
+"section": "0:01:35.60-0:01:42.10"
+},
+{
+"name": "s2251",
+"url": "https://archive.org/details/gov.dod.dimoc.30117",
+"section": "0:00:27.10-0:00:32.50"
+},
+{
+"name": "s2252",
+"url": "https://archive.org/details/111-adc-10246",
+"section": "0:02:09.50-0:02:14.40"
+},
+{
+"name": "s2253",
+"url": "https://archive.org/details/ARC_11716",
+"section": "0:01:33.10-0:01:51.10"
+},
+{
+"name": "s2254",
+"url": "https://archive.org/details/gov.ntis.ava18890vnb1",
+"section": "0:14:37.40-0:14:43.60"
+},
+{
+"name": "s2255",
+"url": "https://archive.org/details/gov.ntis.ava18890vnb1",
+"section": "0:14:47.50-0:14:56.60"
+},
+{
+"name": "s2256",
+"url": "https://archive.org/details/gov.dod.dimoc.26438",
+"section": "0:01:26.80-0:01:31.60"
+},
+{
+"name": "s2257",
+"url": "https://archive.org/details/gov.archives.arc.13407",
+"section": "0:04:09.90-0:04:16.40"
+},
+{
+"name": "s2258",
+"url": "https://archive.org/details/428-npc-3905",
+"section": "0:02:18.50-0:02:26.60"
+},
+{
+"name": "s2259",
+"url": "https://archive.org/details/428-npc-1257",
+"section": "0:06:49.50-0:07:02.10"
+},
+{
+"name": "s2260",
+"url": "https://archive.org/details/428-npc-30911",
+"section": "0:10:38.60-0:10:44.40"
+},
+{
+"name": "s2261",
+"url": "https://archive.org/details/Fishfrom1945",
+"section": "0:04:37.70-0:04:47.10"
+},
+{
+"name": "s2262",
+"url": "https://archive.org/details/gov.ntis.ava20351vnb1",
+"section": "0:00:57.50-0:01:06.80"
+},
+{
+"name": "s2263",
+"url": "https://archive.org/details/community_health_in_action",
+"section": "0:08:17.90-0:08:22.80"
+}
+]
 }
