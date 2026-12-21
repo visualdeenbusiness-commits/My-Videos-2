@@ -1,20 +1,20 @@
 {
- "id": "weird_aztecs",
+ "id": "weird_mongols",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak clearly in a calm, confident history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
  "lines": [
-  "Ten weird things you didn't know about the Aztecs.",
-  "Ten. The Aztec capital, Tenochtitlan, was built on an island in a lake, with floating gardens, canals and causeways.",
-  "Nine. Tenochtitlan had maybe two hundred thousand people, making it one of the biggest cities in the world at the time.",
-  "Eight. Cacao beans were used as money, and counterfeiters reportedly made fake beans out of clay, so merchants had to check every single one.",
-  "Seven. The Aztec chocolate drink was bitter, frothy and spicy, and nobles flavored it with chili and vanilla.",
-  "Six. Almost every Aztec child went to school, which was very unusual for that time.",
-  "Five. They played a ball game with a heavy rubber ball, and players mostly had to hit it with their hips, because using hands was not allowed.",
-  "Four. For food, Aztecs ate cakes made from lake algae, plus ant eggs, grasshoppers and even tiny fly eggs from the lake.",
-  "Three. Emperor Montezuma kept a huge zoo in his palace, with jaguars, eagles, snakes and many other animals.",
-  "Two. Montezuma reportedly bathed every day, which amazed the Spanish, who rarely washed.",
-  "One. Aztecs bred hairless dogs called xolos, and believed these dogs guided their dead owners through the underworld."
+  "Ten weird things you didn't know about the Mongols.",
+  "Ten. Legend says Genghis Khan was born clutching a blood clot in his fist, which people took as a sign of greatness.",
+  "Nine. On long rides, Mongol warriors reportedly drank mare's milk, and sometimes a little of their horse's blood, instead of stopping to cook.",
+  "Eight. Every warrior rode with several spare horses, so the army could switch mounts and keep moving day and night.",
+  "Seven. The Mongol postal system had riders who could travel up to two hundred miles in a single day.",
+  "Six. Genghis Khan allowed freedom of religion, and priests and monks were reportedly exempt from taxes.",
+  "Five. Mongol armies often faked a retreat to drag enemies into a trap, then turned around and attacked.",
+  "Four. Mongol women ran the camps and herds while the men were away, and some queens even ruled as regents.",
+  "Three. The Mongol Empire became the largest connected land empire in history, covering about nine million square miles.",
+  "Two. A famous study suggested that about sixteen million men alive today may share the Y chromosome of Genghis Khan's family line.",
+  "One. Nobody knows where Genghis Khan is buried, and one legend says a river was redirected to hide his tomb."
  ]
 }
