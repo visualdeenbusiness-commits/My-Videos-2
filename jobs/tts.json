@@ -1,20 +1,18 @@
 {
- "id": "weird_mongols",
+ "id": "story_khan",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak clearly in a calm, confident history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
  "lines": [
-  "Ten weird things you didn't know about the Mongols.",
-  "Ten. Legend says Genghis Khan was born clutching a blood clot in his fist, which people took as a sign of greatness.",
-  "Nine. On long rides, Mongol warriors reportedly drank mare's milk, and sometimes a little of their horse's blood, instead of stopping to cook.",
-  "Eight. Every warrior rode with several spare horses, so the army could switch mounts and keep moving day and night.",
-  "Seven. The Mongol postal system had riders who could travel up to two hundred miles in a single day.",
-  "Six. Genghis Khan allowed freedom of religion, and priests and monks were reportedly exempt from taxes.",
-  "Five. Mongol armies often faked a retreat to drag enemies into a trap, then turned around and attacked.",
-  "Four. Mongol women ran the camps and herds while the men were away, and some queens even ruled as regents.",
-  "Three. The Mongol Empire became the largest connected land empire in history, covering about nine million square miles.",
-  "Two. A famous study suggested that about sixteen million men alive today may share the Y chromosome of Genghis Khan's family line.",
-  "One. Nobody knows where Genghis Khan is buried, and one legend says a river was redirected to hide his tomb."
+  "Nobody ever taught you just how terrifying Genghis Khan really was.",
+  "First off, when he was just nine, his father was poisoned by a rival tribe, and his own clan abandoned the family on the frozen steppe, leaving them to survive on wild roots and fish.",
+  "But it gets worse, because when his half-brother stole a fish from him, he grabbed a bow and shot him dead.",
+  "Soon after, enemies captured him, locking his neck and hands in a heavy wooden collar, until one night he smashed his guard over the head with it and hid in a freezing river.",
+  "Years later, he came back for the tribe that poisoned his father, lining up every man and measuring them against a cart wheel, where legend has it anyone taller lost his head.",
+  "Even crazier, when a governor murdered his merchants, he reportedly had molten silver poured into the man's eyes and ears.",
+  "And when an arrow killed his son-in-law, his army wiped out the entire city, with chroniclers claiming they stacked the skulls into three giant pyramids, even killing the cats and dogs.",
+  "But strangest of all, when he died, legend says the soldiers carrying his body killed every single person they passed, just so nobody could ever reveal where he was buried.",
+  "And to this day, nobody has found his grave."
  ]
 }
