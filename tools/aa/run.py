@@ -59,6 +59,16 @@ if J['kind']=='tex2':
     except Exception as e:log.write(repr(e))
 if J['kind']=='raw':
     sh(f"curl -sL --retry 4 -o {O}/a.mpeg https://archive.org/download/Operatio1955/Operatio1955.mpeg; curl -sL --retry 4 -o {O}/c.mpg https://archive.org/download/CEP_00_071/CEP_00_071.mpg; ls -l {O}")
-    sh(f"cd {O} && split -b 90m a.mpeg a.part. && rm a.mpeg; ls -l")
+    sh(f"cd {O} && split -b 90m a.mpeg a.part. ; rm -f a.mpeg; ls -l")
     M=json.load(open('jobs/aa/extra.json'))
     for n,u in M.items():sh(f"curl -sL --retry 4 -m 900 -o {O}/{n} '{u}'; ls -l {O}/{n}")
+
+if J['kind']=='batch':
+    P=[sys.executable,'-m','pip','install','-q'];subprocess.run(P+['torch','--index-url','https://download.pytorch.org/whl/cpu']);subprocess.run(P+['numpy','opencv-python-headless','openvino'])
+    import time
+    X=json.load(open('jobs/aa/list.json'));F={}
+    for n in J['ids']:
+        j=X[n];u=j['url']
+        if u not in F:F[u]=f'/tmp/src{len(F)}';subprocess.run(['curl','-sL','--retry','5','-o',F[u],u])
+        j=dict(j,url=F[u]);o=f'output/aa/{n}';os.makedirs(o,exist_ok=True);t=time.time()
+        p=subprocess.run([sys.executable,'tools/aa/enh.py',json.dumps(j),o],capture_output=True,text=True);open(o+'/log.txt','w').write((p.stdout+p.stderr)[-3000:]+f'\n{time.time()-t:.0f}s')

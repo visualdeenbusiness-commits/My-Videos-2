@@ -20,7 +20,21 @@ def load(dn=.5,d='.'):
         if not os.path.exists(f):subprocess.run(['curl','-sL','--retry','5','-o',f,U+n],check=True)
         P.append(torch.load(f,map_location='cpu',weights_only=True)['params'])
     n=Net();n.load_state_dict({k:P[0][k]*dn+P[1][k]*(1-dn) for k in P[0]});return n.eval().to(memory_format=torch.channels_last)
+_ov={}
+def ovnet(net,h,w):
+    import openvino as ov;from openvino import opset13 as op
+    x=op.parameter([1,3,h,w],np.float32);o=x
+    for l in net.body:
+        if isinstance(l,nn.Conv2d):o=op.add(op.convolution(o,op.constant(l.weight.numpy().copy()),[1,1],[1,1],[1,1],[1,1]),op.constant(l.bias.numpy().reshape(1,-1,1,1).copy()))
+        else:o=op.prelu(o,op.constant(l.weight.numpy().copy()))
+    r=op.interpolate(x,op.constant(np.array([h*4,w*4])),'nearest','sizes',coordinate_transformation_mode='asymmetric',nearest_mode='floor',axes=op.constant(np.array([2,3])))
+    return ov.Core().compile_model(ov.Model([op.add(op.depth_to_space(o,'depth_first',4),r)],[x]),'CPU',{'PERFORMANCE_HINT':'LATENCY'})
 def up(net,f):
+    try:
+        k=f.shape[:2]
+        if k not in _ov:_ov[k]=ovnet(net,*k)
+        y=_ov[k]([f[:,:,::-1].transpose(2,0,1)[None].astype(np.float32)/255])[0][0];return (np.clip(y,0,1).transpose(1,2,0)[:,:,::-1]*255+.5).astype(np.uint8)
+    except ImportError:pass
     x=torch.from_numpy(f[:,:,::-1].copy()).permute(2,0,1)[None].float()/255
     y=net(x.to(memory_format=torch.channels_last))[0].clamp(0,1).permute(1,2,0).numpy()[:,:,::-1];return (y*255+.5).astype(np.uint8)
 def colour(frames,amt):
