@@ -1,20 +1,11 @@
 {
- "id": "story_tarrare",
+ "id": "hook_monalisa",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "Speak clearly in a calm, confident history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
+ "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
  "lines": [
-  "This man was so hungry that an army turned his stomach into a secret mailbox.",
-  "His name was Tarrare, and as a teenager he could eat a quarter of a cow in one day, so his own parents threw him out of the house.",
-  "To survive, he became a street performer, swallowing corks, stones, and a whole basket of apples.",
-  "Then he joined the French army, but even four times the normal food left him starving, so he ate out of the garbage.",
-  "The doctors got curious, so they served him dinner for fifteen men, and he finished it alone. Then they handed him a live cat, and yes, he ate that too.",
-  "But it gets crazier, because a general made him swallow a wooden box with a secret letter inside, and sent him across enemy lines as a spy.",
-  "The problem was, he didn't speak a word of German. So he was caught, whipped, and held until the box came out the other end.",
-  "And the secret letter? It was just a test. The enemy was so furious, they dragged him to the gallows, and only let him go at the last second.",
-  "Terrified, he begged the doctors to cure him, but they caught him drinking patients' blood and sneaking into the morgue.",
-  "Then a toddler vanished from the hospital. Nobody ever proved it was him, but they chased him out for good.",
-  "Years later he died, convinced that a golden fork was stuck inside him. So the doctors opened him up, and his stomach was gigantic. But the fork? They never found it."
+  "In nineteen eleven, a handyman walked out of the Louvre with the Mona Lisa.",
+  "Nobody noticed for a whole day."
  ]
 }
