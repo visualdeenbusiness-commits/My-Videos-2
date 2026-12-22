@@ -1,0 +1,16 @@
+$ curl -sL --retry 5 -o /tmp/v 'https://archive.org/download/202270_Operation_Doorstep/202270_Operation_Doorstep_master.intros.mov'
+
+$ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v
+stream|codec_name=hevc|width=2048|height=1536|sample_aspect_ratio=1:1|r_frame_rate=24/1
+format|duration=712.625000
+
+$ ffmpeg -v error -y -i /tmp/v -vf "fps=1/2,scale=240:-2,drawtext=text='%{pts\:flt}':fontsize=20:fontcolor=yellow:box=1:boxcolor=black:x=3:y=3,tile=12x12" -q:v 4 output/aa/door2k/s%02d.jpg
+
+$ ffmpeg -v error -y -i /tmp/v -ac 1 -ar 16000 -f f32le /tmp/a.raw; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k output/aa/door2k/a.mp3
+[out#0/f32le @ 0x555d52ef3880] Output file does not contain any stream
+Error opening output file /tmp/a.raw.
+Error opening output files: Invalid argument
+[out#0/mp3 @ 0x55aa6b038880] Output file does not contain any stream
+Error opening output file output/aa/door2k/a.mp3.
+Error opening output files: Invalid argument
+
