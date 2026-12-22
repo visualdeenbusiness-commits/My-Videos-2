@@ -1,14 +1,125 @@
 {
- "id": "aa_probe",
- "transcribe": true,
+ "id": "aa_ft",
+ "exact": true,
  "items": [
   {
-   "name": "film",
-   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023_512kb.mp4"
+   "name": "s0004",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:00:04.00-0:00:38.00"
   },
   {
-   "name": "audio",
-   "url": "https://archive.org/download/Apollo13Highlights/Apollo13Highlights.mp3"
+   "name": "s0039",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:00:39.00-0:01:29.00"
+  },
+  {
+   "name": "s0103",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:01:43.00-0:02:14.00"
+  },
+  {
+   "name": "s0157",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:02:37.00-0:03:26.00"
+  },
+  {
+   "name": "s0234",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:03:54.00-0:04:42.00"
+  },
+  {
+   "name": "s0284",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:04:44.00-0:05:12.00"
+  },
+  {
+   "name": "s0360",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:06:00.00-0:06:24.00"
+  },
+  {
+   "name": "s0413",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:06:53.00-0:07:50.00"
+  },
+  {
+   "name": "s0476",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:07:56.00-0:08:32.00"
+  },
+  {
+   "name": "s0544",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:09:04.00-0:09:34.00"
+  },
+  {
+   "name": "s0600",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:10:00.00-0:10:30.00"
+  },
+  {
+   "name": "s0640",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:10:40.00-0:11:08.00"
+  },
+  {
+   "name": "s0704",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:11:44.00-0:12:25.00"
+  },
+  {
+   "name": "s0764",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:12:44.00-0:13:22.00"
+  },
+  {
+   "name": "s0888",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:14:48.00-0:15:08.00"
+  },
+  {
+   "name": "s0924",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:15:24.00-0:15:38.00"
+  },
+  {
+   "name": "s0955",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:15:55.00-0:17:16.00"
+  },
+  {
+   "name": "s1163",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:19:23.00-0:20:11.00"
+  },
+  {
+   "name": "s1223",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:20:23.00-0:20:50.00"
+  },
+  {
+   "name": "s1256",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:20:56.00-0:21:26.00"
+  },
+  {
+   "name": "s1326",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:22:06.00-0:23:16.00"
+  },
+  {
+   "name": "s1436",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:23:56.00-0:24:50.00"
+  },
+  {
+   "name": "s1528",
+   "url": "https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg",
+   "section": "0:25:28.00-0:26:04.00"
+  },
+  {
+   "name": "mus",
+   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/e4ba4cc4-6228-4dc1-8989-fa0ea8c05436.mp3"
   }
  ]
 }
