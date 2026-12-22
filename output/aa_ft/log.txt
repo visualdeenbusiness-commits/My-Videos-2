@@ -1,0 +1,316 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s0004 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+ s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+frame=   76 fps=0.0 q=31.0 size=     256KiB time=00:00:02.38 bitrate= 877.7kbits/s speed=4.78x elapsed=0:00:00.50    
+frame=  515 fps=515 q=31.0 size=    2048KiB time=00:00:17.05 bitrate= 983.8kbits/s speed=17.1x elapsed=0:00:01.00    
+frame=  851 fps=567 q=31.0 size=    3584KiB time=00:00:28.21 bitrate=1040.6kbits/s speed=18.8x elapsed=0:00:01.50    
+frame= 1008 fps=504 q=31.0 size=    4352KiB time=00:00:33.42 bitrate=1066.7kbits/s speed=16.7x elapsed=0:00:02.00    
+[out#0/mpeg @ 0x558e1d01ca40] video:2951KiB audio:1594KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.852495%
+frame= 1019 fps=482 q=31.0 Lsize=    4584KiB time=00:00:33.96 bitrate=1105.5kbits/s speed=16.1x elapsed=0:00:02.11    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0039 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+:00:48.73 bitrate= 989.8kbits/s speed=0.681x elapsed=0:01:11.51    
+frame= 1475 fps= 20 q=31.0 size=    5888KiB time=00:00:48.99 bitrate= 984.4kbits/s speed=0.68x elapsed=0:01:12.01    
+frame= 1482 fps= 20 q=24.8 size=    5888KiB time=00:00:49.28 bitrate= 978.7kbits/s speed=0.68x elapsed=0:01:12.51    
+frame= 1489 fps= 20 q=31.0 size=    5888KiB time=00:00:49.54 bitrate= 973.5kbits/s speed=0.679x elapsed=0:01:13.01    
+frame= 1497 fps= 20 q=31.0 size=    6144KiB time=00:00:49.78 bitrate=1010.9kbits/s speed=0.677x elapsed=0:01:13.51    
+[out#0/mpeg @ 0x564b1aa38d40] video:3809KiB audio:2344KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.883786%
+frame= 1499 fps= 20 q=24.8 Lsize=    6208KiB time=00:00:49.98 bitrate=1017.5kbits/s speed=0.676x elapsed=0:01:13.95    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0103 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+e=00:00:01.81 bitrate= 930.6kbits/s speed=3.63x elapsed=0:00:00.50    
+frame=  354 fps=354 q=31.0 size=    1024KiB time=00:00:11.60 bitrate= 722.9kbits/s speed=11.6x elapsed=0:00:01.00    
+frame=  568 fps=379 q=31.0 size=    1792KiB time=00:00:18.73 bitrate= 783.6kbits/s speed=12.5x elapsed=0:00:01.50    
+frame=  748 fps=374 q=31.0 size=    2560KiB time=00:00:24.78 bitrate= 846.3kbits/s speed=12.4x elapsed=0:00:02.00    
+frame=  886 fps=354 q=31.0 size=    3072KiB time=00:00:29.46 bitrate= 854.2kbits/s speed=11.8x elapsed=0:00:02.50    
+[out#0/mpeg @ 0x5560cfa7fd40] video:1892KiB audio:1454KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.963497%
+frame=  930 fps=350 q=31.0 Lsize=    3378KiB time=00:00:30.99 bitrate= 892.9kbits/s speed=11.7x elapsed=0:00:02.65    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0157 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+
+frame= 1431 fps= 28 q=31.0 size=    4608KiB time=00:00:47.55 bitrate= 793.7kbits/s dup=1 drop=0 speed=0.914x elapsed=0:00:52.01    
+frame= 1444 fps= 27 q=31.0 size=    4608KiB time=00:00:47.96 bitrate= 787.0kbits/s dup=1 drop=0 speed=0.913x elapsed=0:00:52.51    
+frame= 1457 fps= 27 q=31.0 size=    4864KiB time=00:00:48.39 bitrate= 823.3kbits/s dup=1 drop=0 speed=0.913x elapsed=0:00:53.01    
+frame= 1467 fps= 27 q=31.0 size=    4864KiB time=00:00:48.78 bitrate= 816.8kbits/s dup=1 drop=0 speed=0.912x elapsed=0:00:53.51    
+[out#0/mpeg @ 0x56064652e9c0] video:2723KiB audio:2297KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.942901%
+frame= 1470 fps= 27 q=24.8 Lsize=    5068KiB time=00:00:48.99 bitrate= 847.4kbits/s dup=1 drop=0 speed=0.912x elapsed=0:00:53.74    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0234 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+e=00:00:46.76 bitrate= 717.5kbits/s speed=3.46x elapsed=0:00:13.50    
+frame= 1415 fps=101 q=31.0 size=    4096KiB time=00:00:47.00 bitrate= 713.8kbits/s speed=3.36x elapsed=0:00:14.00    
+frame= 1421 fps= 98 q=31.0 size=    4096KiB time=00:00:47.22 bitrate= 710.6kbits/s speed=3.26x elapsed=0:00:14.50    
+frame= 1428 fps= 95 q=31.0 size=    4352KiB time=00:00:47.48 bitrate= 750.8kbits/s speed=3.17x elapsed=0:00:15.00    
+frame= 1438 fps= 93 q=31.0 size=    4352KiB time=00:00:47.79 bitrate= 745.9kbits/s speed=3.08x elapsed=0:00:15.50    
+[out#0/mpeg @ 0x5560256c39c0] video:2221KiB audio:2250KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.966407%
+frame= 1439 fps= 91 q=31.0 Lsize=    4514KiB time=00:00:47.98 bitrate= 770.7kbits/s speed=3.02x elapsed=0:00:15.89    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0284 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+0 mp2
+frame=   56 fps=0.0 q=31.0 size=     256KiB time=00:00:01.83 bitrate=1142.8kbits/s dup=1 drop=0 speed=3.67x elapsed=0:00:00.50    
+frame=  398 fps=398 q=31.0 size=    2048KiB time=00:00:13.09 bitrate=1281.3kbits/s dup=1 drop=0 speed=13.1x elapsed=0:00:01.00    
+frame=  583 fps=389 q=31.0 size=    3328KiB time=00:00:19.28 bitrate=1413.6kbits/s dup=1 drop=0 speed=12.9x elapsed=0:00:01.50    
+frame=  839 fps=419 q=31.0 size=    4608KiB time=00:00:27.80 bitrate=1357.5kbits/s dup=1 drop=0 speed=13.9x elapsed=0:00:02.00    
+[out#0/mpeg @ 0x5569960af9c0] video:3369KiB audio:1313KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.818285%
+frame=  841 fps=414 q=31.0 Lsize=    4720KiB time=00:00:27.99 bitrate=1381.4kbits/s dup=1 drop=0 speed=13.8x elapsed=0:00:02.02    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0360 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+0    
+frame=  655 fps= 82 q=31.0 size=    2816KiB time=00:00:21.66 bitrate=1065.0kbits/s dup=1 drop=0 speed=2.71x elapsed=0:00:08.00    
+frame=  675 fps= 79 q=31.0 size=    2816KiB time=00:00:22.35 bitrate=1031.8kbits/s dup=1 drop=0 speed=2.63x elapsed=0:00:08.50    
+frame=  693 fps= 77 q=31.0 size=    3072KiB time=00:00:22.93 bitrate=1097.4kbits/s dup=1 drop=0 speed=2.55x elapsed=0:00:09.00    
+frame=  714 fps= 75 q=31.0 size=    3072KiB time=00:00:23.60 bitrate=1066.1kbits/s dup=1 drop=0 speed=2.48x elapsed=0:00:09.50    
+[out#0/mpeg @ 0x55a80345ba40] video:2149KiB audio:1126KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.884383%
+frame=  721 fps= 73 q=31.0 Lsize=    3304KiB time=00:00:23.98 bitrate=1128.3kbits/s dup=1 drop=0 speed=2.44x elapsed=0:00:09.84    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0413 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+0:55.93 bitrate=1049.8kbits/s speed=0.841x elapsed=0:01:06.51    
+frame= 1690 fps= 25 q=31.0 size=    7168KiB time=00:00:56.22 bitrate=1044.4kbits/s speed=0.839x elapsed=0:01:07.01    
+frame= 1698 fps= 25 q=31.0 size=    7168KiB time=00:00:56.46 bitrate=1040.0kbits/s speed=0.836x elapsed=0:01:07.51    
+frame= 1705 fps= 25 q=31.0 size=    7168KiB time=00:00:56.70 bitrate=1035.6kbits/s speed=0.834x elapsed=0:01:08.01    
+frame= 1708 fps= 25 q=24.8 size=    7168KiB time=00:00:56.96 bitrate=1030.8kbits/s speed=0.831x elapsed=0:01:08.51    
+[out#0/mpeg @ 0x563f80c5ff40] video:4657KiB audio:2673KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.877788%
+frame= 1709 fps= 25 q=31.0 Lsize=    7394KiB time=00:00:56.98 bitrate=1062.8kbits/s speed=0.831x elapsed=0:01:08.57    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0476 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+e=00:00:01.93 bitrate=1083.6kbits/s speed=3.87x elapsed=0:00:00.50    
+frame=  450 fps=450 q=24.8 size=    1792KiB time=00:00:14.98 bitrate= 979.9kbits/s speed=  15x elapsed=0:00:01.00    
+frame=  658 fps=438 q=31.0 size=    3072KiB time=00:00:21.75 bitrate=1156.7kbits/s speed=14.5x elapsed=0:00:01.50    
+frame=  673 fps=336 q=31.0 size=    3072KiB time=00:00:22.42 bitrate=1122.4kbits/s speed=11.2x elapsed=0:00:02.00    
+frame=  968 fps=387 q=31.0 size=    4352KiB time=00:00:32.14 bitrate=1108.9kbits/s speed=12.9x elapsed=0:00:02.50    
+[out#0/mpeg @ 0x55a0705fe9c0] video:3365KiB audio:1689KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.882176%
+frame= 1079 fps=406 q=31.0 Lsize=    5098KiB time=00:00:35.96 bitrate=1161.1kbits/s speed=13.5x elapsed=0:00:02.65    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0544 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+e=00:00:01.66 bitrate=1256.7kbits/s speed=3.34x elapsed=0:00:00.50    
+frame=  353 fps=353 q=31.0 size=    1280KiB time=00:00:11.60 bitrate= 903.5kbits/s speed=11.6x elapsed=0:00:01.00    
+frame=  534 fps=356 q=31.0 size=    1536KiB time=00:00:17.62 bitrate= 713.7kbits/s speed=11.8x elapsed=0:00:01.50    
+frame=  708 fps=354 q=31.0 size=    2048KiB time=00:00:23.43 bitrate= 715.8kbits/s speed=11.7x elapsed=0:00:02.00    
+frame=  826 fps=330 q=31.0 size=    2304KiB time=00:00:27.37 bitrate= 689.5kbits/s speed=10.9x elapsed=0:00:02.50    
+[out#0/mpeg @ 0x5639d74f99c0] video:1405KiB audio:1406KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.937333%
+frame=  900 fps=314 q=31.0 Lsize=    2838KiB time=00:00:29.98 bitrate= 775.2kbits/s speed=10.5x elapsed=0:00:02.86    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0600 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+ize: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 48000 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+frame=   48 fps=0.0 q=24.6 size=     256KiB time=00:00:01.56 bitrate=1337.3kbits/s dup=1 drop=0 speed=3.13x elapsed=0:00:00.50    
+frame=  540 fps=540 q=31.0 size=    1792KiB time=00:00:17.77 bitrate= 825.9kbits/s dup=1 drop=0 speed=17.8x elapsed=0:00:01.00    
+frame=  814 fps=542 q=31.0 size=    2816KiB time=00:00:27.12 bitrate= 850.4kbits/s dup=1 drop=0 speed=18.1x elapsed=0:00:01.50    
+[out#0/mpeg @ 0x56287d4089c0] video:1930KiB audio:1406KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.946762%
+frame=  901 fps=516 q=31.0 Lsize=    3368KiB time=00:00:29.98 bitrate= 920.0kbits/s dup=1 drop=0 speed=17.2x elapsed=0:00:01.74    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0640 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+3], q=2-31, 200 kb/s, 29.97 fps, 90k tbn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 48000 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+frame=   44 fps=0.0 q=31.0 size=     256KiB time=00:00:01.43 bitrate=1461.7kbits/s speed=2.87x elapsed=0:00:00.50    
+frame=  464 fps=464 q=31.0 size=    1792KiB time=00:00:15.34 bitrate= 956.4kbits/s speed=15.3x elapsed=0:00:01.00    
+[out#0/mpeg @ 0x55d5da8eb9c0] video:1789KiB audio:1313KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.908616%
+frame=  840 fps=566 q=31.0 Lsize=    3130KiB time=00:00:27.99 bitrate= 916.0kbits/s speed=18.8x elapsed=0:00:01.48    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0704 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 48000 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+frame=   49 fps=0.0 q=24.8 size=     256KiB time=00:00:01.45 bitrate=1442.3kbits/s speed=2.91x elapsed=0:00:00.50    
+frame=  454 fps=454 q=31.0 size=    1536KiB time=00:00:14.99 bitrate= 839.4kbits/s speed=  15x elapsed=0:00:01.00    
+frame=  905 fps=603 q=24.8 size=    3328KiB time=00:00:30.03 bitrate= 907.6kbits/s speed=  20x elapsed=0:00:01.50    
+[out#0/mpeg @ 0x559086192bc0] video:3100KiB audio:1923KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.895114%
+frame= 1229 fps=663 q=31.0 Lsize=    5068KiB time=00:00:40.97 bitrate=1013.2kbits/s speed=22.1x elapsed=0:00:01.85    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0764 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+0    
+frame=  633 fps= 35 q=31.0 size=    2304KiB time=00:00:20.94 bitrate= 901.3kbits/s dup=1 drop=0 speed=1.16x elapsed=0:00:18.00    
+frame=  636 fps= 34 q=31.0 size=    2304KiB time=00:00:21.03 bitrate= 897.2kbits/s dup=1 drop=0 speed=1.14x elapsed=0:00:18.50    
+frame=  713 fps= 38 q=31.0 size=    2560KiB time=00:00:23.65 bitrate= 886.6kbits/s dup=1 drop=0 speed=1.24x elapsed=0:00:19.00    
+frame=  999 fps= 51 q=31.0 size=    3584KiB time=00:00:33.18 bitrate= 884.8kbits/s dup=1 drop=0 speed= 1.7x elapsed=0:00:19.50    
+[out#0/mpeg @ 0x556b68d35a40] video:2427KiB audio:1782KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.877618%
+frame= 1140 fps= 57 q=31.0 Lsize=    4246KiB time=00:00:37.99 bitrate= 915.6kbits/s dup=1 drop=0 speed= 1.9x elapsed=0:00:19.98    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0888 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+   
+frame=  577 fps= 26 q=31.0 size=    1536KiB time=00:00:19.06 bitrate= 659.8kbits/s dup=1 drop=0 speed=0.867x elapsed=0:00:22.00    
+frame=  583 fps= 26 q=31.0 size=    1536KiB time=00:00:19.28 bitrate= 652.4kbits/s dup=1 drop=0 speed=0.857x elapsed=0:00:22.50    
+frame=  592 fps= 26 q=31.0 size=    1536KiB time=00:00:19.55 bitrate= 643.6kbits/s dup=1 drop=0 speed=0.85x elapsed=0:00:23.00    
+frame=  598 fps= 25 q=24.8 size=    1536KiB time=00:00:19.78 bitrate= 635.8kbits/s dup=1 drop=0 speed=0.842x elapsed=0:00:23.50    
+[out#0/mpeg @ 0x56027b224d40] video:847KiB audio:938KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.064813%
+frame=  601 fps= 25 q=31.0 Lsize=    1804KiB time=00:00:19.99 bitrate= 739.3kbits/s dup=1 drop=0 speed=0.839x elapsed=0:00:23.83    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0924 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+bn
+    Metadata:
+      encoder         : Lavc62.11.100 mpeg1video
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 48000 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+frame=   43 fps=0.0 q=31.0 size=     512KiB time=00:00:01.40 bitrate=2992.9kbits/s dup=1 drop=0 speed= 2.8x elapsed=0:00:00.50    
+frame=  308 fps=308 q=31.0 size=    1536KiB time=00:00:10.06 bitrate=1249.7kbits/s dup=1 drop=0 speed=10.1x elapsed=0:00:01.00    
+[out#0/mpeg @ 0x55d05156ea40] video:1429KiB audio:657KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.862423%
+frame=  421 fps=355 q=31.0 Lsize=    2104KiB time=00:00:13.99 bitrate=1232.0kbits/s dup=1 drop=0 speed=11.8x elapsed=0:00:01.18    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s0955 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+
+frame= 2411 fps= 21 q=31.0 size=    9984KiB time=00:01:20.22 bitrate=1019.5kbits/s dup=1 drop=0 speed=0.697x elapsed=0:01:55.02    
+frame= 2419 fps= 21 q=31.0 size=    9984KiB time=00:01:20.48 bitrate=1016.2kbits/s dup=1 drop=0 speed=0.697x elapsed=0:01:55.52    
+frame= 2426 fps= 21 q=31.0 size=   10240KiB time=00:01:20.74 bitrate=1038.8kbits/s dup=1 drop=0 speed=0.696x elapsed=0:01:56.02    
+frame= 2428 fps= 21 q=31.0 size=   10240KiB time=00:01:20.96 bitrate=1036.1kbits/s dup=1 drop=0 speed=0.695x elapsed=0:01:56.52    
+[out#0/mpeg @ 0x564a710ff9c0] video:6467KiB audio:3797KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.843771%
+frame= 2429 fps= 21 q=31.0 Lsize=   10350KiB time=00:01:20.98 bitrate=1046.9kbits/s dup=1 drop=0 speed=0.695x elapsed=0:01:56.58    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1163 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+0    
+frame= 1249 fps= 41 q=24.8 size=    6144KiB time=00:00:41.48 bitrate=1213.2kbits/s dup=1 drop=0 speed=1.36x elapsed=0:00:30.50    
+frame= 1259 fps= 41 q=31.0 size=    6144KiB time=00:00:41.79 bitrate=1204.1kbits/s dup=1 drop=0 speed=1.35x elapsed=0:00:31.00    
+frame= 1259 fps= 40 q=31.0 size=    6144KiB time=00:00:41.79 bitrate=1204.1kbits/s dup=1 drop=0 speed=1.33x elapsed=0:00:31.50    
+frame= 1306 fps= 41 q=31.0 size=    6400KiB time=00:00:43.35 bitrate=1209.2kbits/s dup=1 drop=0 speed=1.35x elapsed=0:00:32.00    
+[out#0/mpeg @ 0x55a2ff5a9d00] video:5177KiB audio:2250KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.815972%
+frame= 1440 fps= 45 q=31.0 Lsize=    7488KiB time=00:00:47.99 bitrate=1278.2kbits/s dup=1 drop=0 speed=1.49x elapsed=0:00:32.19    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1223 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+ize: 0 vbv_delay: N/A
+  Stream #0:1: Audio: mp2, 48000 Hz, stereo, s16, 384 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 mp2
+frame=   37 fps=0.0 q=24.8 size=     256KiB time=00:00:01.02 bitrate=2053.4kbits/s dup=1 drop=0 speed=2.04x elapsed=0:00:00.50    
+frame=  407 fps=407 q=31.0 size=    2048KiB time=00:00:13.40 bitrate=1251.5kbits/s dup=1 drop=0 speed=13.4x elapsed=0:00:01.00    
+frame=  739 fps=493 q=31.0 size=    3072KiB time=00:00:24.49 bitrate=1027.5kbits/s dup=1 drop=0 speed=16.3x elapsed=0:00:01.50    
+[out#0/mpeg @ 0x555e1cfa2a40] video:2340KiB audio:1266KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.854234%
+frame=  811 fps=510 q=31.0 Lsize=    3636KiB time=00:00:26.98 bitrate=1103.6kbits/s dup=1 drop=0 speed=  17x elapsed=0:00:01.59    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1256 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+0 mp2
+frame=   98 fps=0.0 q=31.0 size=     512KiB time=00:00:03.23 bitrate=1295.9kbits/s dup=1 drop=0 speed=6.47x elapsed=0:00:00.50    
+frame=  263 fps=263 q=31.0 size=    1792KiB time=00:00:08.55 bitrate=1715.6kbits/s dup=1 drop=0 speed=8.56x elapsed=0:00:01.00    
+frame=  354 fps=236 q=31.0 size=    2304KiB time=00:00:11.62 bitrate=1623.0kbits/s dup=1 drop=0 speed=7.75x elapsed=0:00:01.50    
+frame=  737 fps=368 q=31.0 size=    3840KiB time=00:00:24.55 bitrate=1280.9kbits/s dup=1 drop=0 speed=12.3x elapsed=0:00:02.00    
+[out#0/mpeg @ 0x558e53396f00] video:3264KiB audio:1406KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.810458%
+frame=  901 fps=408 q=31.0 Lsize=    4708KiB time=00:00:29.98 bitrate=1286.0kbits/s dup=1 drop=0 speed=13.6x elapsed=0:00:02.20    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1326 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+ 
+frame= 2065 fps= 21 q=31.0 size=    8192KiB time=00:01:08.70 bitrate= 976.8kbits/s dup=1 drop=0 speed=0.701x elapsed=0:01:38.02    
+frame= 2074 fps= 21 q=24.8 size=    8448KiB time=00:01:09.01 bitrate=1002.8kbits/s dup=1 drop=0 speed= 0.7x elapsed=0:01:38.52    
+frame= 2085 fps= 21 q=31.0 size=    8448KiB time=00:01:09.37 bitrate= 997.6kbits/s dup=1 drop=0 speed=0.701x elapsed=0:01:39.02    
+frame= 2098 fps= 21 q=24.8 size=    8448KiB time=00:01:09.80 bitrate= 991.4kbits/s dup=1 drop=0 speed=0.701x elapsed=0:01:39.52    
+[out#0/mpeg @ 0x557d339d2a40] video:5337KiB audio:3282KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.878469%
+frame= 2099 fps= 21 q=31.0 Lsize=    8694KiB time=00:01:09.98 bitrate=1017.6kbits/s dup=1 drop=0 speed=0.701x elapsed=0:01:39.78    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1436 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+e=00:00:38.38 bitrate=1311.1kbits/s speed=2.84x elapsed=0:00:13.50    
+frame= 1165 fps= 83 q=31.0 size=    6144KiB time=00:00:38.67 bitrate=1301.3kbits/s speed=2.76x elapsed=0:00:14.00    
+frame= 1170 fps= 81 q=31.0 size=    6144KiB time=00:00:38.89 bitrate=1294.1kbits/s speed=2.68x elapsed=0:00:14.50    
+frame= 1171 fps= 78 q=31.0 size=    6144KiB time=00:00:38.91 bitrate=1293.3kbits/s speed=2.59x elapsed=0:00:15.00    
+frame= 1271 fps= 82 q=31.0 size=    6912KiB time=00:00:42.25 bitrate=1340.1kbits/s speed=2.73x elapsed=0:00:15.50    
+[out#0/mpeg @ 0x5594a07e89c0] video:5950KiB audio:2532KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.798205%
+frame= 1619 fps=101 q=31.0 Lsize=    8550KiB time=00:00:53.98 bitrate=1297.4kbits/s speed=3.38x elapsed=0:00:15.98    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM s1528 https://archive.org/download/gov.archives.arc.1155023/gov.archives.arc.1155023.mpeg
+DOWNLOAD  exit 0
+0    
+frame= 1062 fps=142 q=31.0 size=    6400KiB time=00:00:35.26 bitrate=1486.5kbits/s dup=1 drop=0 speed= 4.7x elapsed=0:00:07.50    
+frame= 1069 fps=134 q=31.0 size=    6400KiB time=00:00:35.46 bitrate=1478.4kbits/s dup=1 drop=0 speed=4.43x elapsed=0:00:08.00    
+frame= 1076 fps=127 q=31.0 size=    6400KiB time=00:00:35.72 bitrate=1467.5kbits/s dup=1 drop=0 speed= 4.2x elapsed=0:00:08.50    
+frame= 1079 fps=120 q=31.0 size=    6400KiB time=00:00:35.94 bitrate=1458.7kbits/s dup=1 drop=0 speed=3.99x elapsed=0:00:09.00    
+[out#0/mpeg @ 0x5630bb5c2d40] video:4940KiB audio:1689KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.774409%
+frame= 1080 fps=117 q=31.0 Lsize=    6680KiB time=00:00:35.98 bitrate=1520.5kbits/s dup=1 drop=0 speed= 3.9x elapsed=0:00:09.22    
+
+CONVERT video.mpeg -> video.mp4 exit 0 
+FILES ['video.mp4']
+=== ITEM mus https://ai-music-tracks.s3.us-east-1.amazonaws.com/17d11341-8461-4109-b196-858bb42a010a/e4ba4cc4-6228-4dc1-8989-fa0ea8c05436.mp3
+DOWNLOAD  exit 0
+  4.01MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    4.01MiB at  Unknown B/s ETA Unknown
+[download]   0.2% of    4.01MiB at  Unknown B/s ETA Unknown
+[download]   0.4% of    4.01MiB at  Unknown B/s ETA Unknown
+[download]   0.8% of    4.01MiB at    6.22MiB/s ETA 00:00  
+[download]   1.5% of    4.01MiB at   11.83MiB/s ETA 00:00
+[download]   3.1% of    4.01MiB at    7.95MiB/s ETA 00:00
+[download]   6.2% of    4.01MiB at   11.58MiB/s ETA 00:00
+[download]  12.4% of    4.01MiB at   18.43MiB/s ETA 00:00
+[download]  24.9% of    4.01MiB at   29.57MiB/s ETA 00:00
+[download]  49.8% of    4.01MiB at   49.45MiB/s ETA 00:00
+[download]  99.7% of    4.01MiB at   79.60MiB/s ETA 00:00
+[download] 100.0% of    4.01MiB at   79.05MiB/s ETA 00:00
+[download] 100% of    4.01MiB in 00:00:00 at 25.46MiB/s  
+
+CONVERT video.mp3 -> video.mp4 exit 0 
+FILES ['video.mp4']
