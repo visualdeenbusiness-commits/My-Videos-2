@@ -45,3 +45,15 @@ if J['kind']=='peek':
     sh(f"curl -sL --retry 5 -o /tmp/v '{J['url']}'");sh("ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration,bit_rate -of compact /tmp/v")
     for t in J['t']:sh(f"ffmpeg -v error -y -ss {t} -i /tmp/v -frames:v 1 -q:v 2 {O}/p{t}.jpg")
     sh(f"ffmpeg -v error -y -i /tmp/v -vf \"fps=1/4,scale=200:150,drawtext=text='%{{pts\\:flt}}':fontsize=18:fontcolor=yellow:box=1:boxcolor=black,tile=16x14\" -frames:v 1 -q:v 4 {O}/s.jpg")
+if J['kind']=='get':
+    for n,u in J['urls'].items():sh(f"curl -sL --retry 4 -m 900 -o {O}/{n} '{u}'; ls -l {O}/{n}")
+if J['kind']=='tex2':
+    subprocess.run([sys.executable,'-m','pip','install','-q','pillow'])
+    B='https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73776/world.topo.bathy.200408.3x'
+    sh(f"curl -L --retry 3 -m 600 -o /tmp/g.jpg {B}21600x10800.jpg 2>&1 | tail -c 300; ls -l /tmp/g.jpg; curl -L --retry 3 -m 1200 -o /tmp/a1.png {B}21600x21600.A1.png 2>&1 | tail -c 300; ls -l /tmp/a1.png")
+    from PIL import Image
+    Image.MAX_IMAGE_PIXELS=None
+    try:g=Image.open('/tmp/g.jpg').convert('RGB');g.resize((8192,4096),Image.LANCZOS).save(O+'/globe.jpg',quality=92);P=60;g.crop((50*P,30*P,120*P,75*P)).save(O+'/us.jpg',quality=93)
+    except Exception as e:log.write(repr(e))
+    try:im=Image.open('/tmp/a1.png').convert('RGB');P=240;im.crop((55*P,45*P,75*P,60*P)).save(O+'/west.jpg',quality=93)
+    except Exception as e:log.write(repr(e))
