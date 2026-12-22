@@ -1,242 +1,32 @@
 {
- "id": "keeper_v2",
+ "id": "cold_tts1",
+ "speaker": "Ryan",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
- "whisper": "small.en",
- "variants": [
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A sixty-five year old sea-worn lighthouse keeper, a very deep, rough, gravelly bass voice, weathered northern accent, speaking close to the microphone in a film drama. Quiet, cold, controlled, almost calm, menacing.",
-   "lines": [
-    "I know. I have been counting her lights.",
-    "I know. I have been counting her lights."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A forty-five year old woman, warm mature alto voice, natural film drama acting, close to the microphone. Out of breath, frightened and confused, urgent.",
-   "lines": [
-    "Elias? Why is the light out? There's a ship coming in!",
-    "Elias? Why is the light out? There's a ship coming in!"
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A sixty-five year old sea-worn lighthouse keeper, a very deep, rough, gravelly bass voice, weathered northern accent, speaking close to the microphone in a film drama. Low and slow, holding back grief, voice heavy with old pain.",
-   "lines": [
-    "Eleven years ago, somebody put out this light. And our boy was on the water.",
-    "Eleven years ago, somebody put out this light. And our boy was on the water."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A forty-five year old woman, warm mature alto voice, natural film drama acting, close to the microphone. Shouting, desperate, panicking.",
-   "lines": [
-    "Then turn it on! They'll hit the rocks!",
-    "Then turn it on! They'll hit the rocks!"
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A sixty-five year old sea-worn lighthouse keeper, a very deep, rough, gravelly bass voice, weathered northern accent, speaking close to the microphone in a film drama. Sudden burst of deep fury, growling through his teeth, then dropping to a bitter low growl.",
-   "lines": [
-    "No, Mara! An accident... doesn't get paid.",
-    "No, Mara! An accident... doesn't get paid."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A forty-five year old woman, warm mature alto voice, natural film drama acting, close to the microphone. A shaken whisper, afraid of the truth.",
-   "lines": [
-    "That was an accident.",
-    "That was an accident."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A sixty-five year old sea-worn lighthouse keeper, a very deep, rough, gravelly bass voice, weathered northern accent, speaking close to the microphone in a film drama. Barely above a whisper, deep, slow, full of hatred.",
-   "lines": [
-    "The man who paid.",
-    "The man who paid."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A forty-five year old woman, warm mature alto voice, natural film drama acting, close to the microphone. Trembling with dread, very quiet.",
-   "lines": [
-    "Elias... who is on that ship?",
-    "Elias... who is on that ship?"
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A sixty-five year old sea-worn lighthouse keeper, a very deep, rough, gravelly bass voice, weathered northern accent, speaking close to the microphone in a film drama. Dark, slow, quiet and dangerous, with grim satisfaction.",
-   "lines": [
-    "Good. Then let him see... who is waiting.",
-    "Good. Then let him see... who is waiting."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A forty-five year old woman, warm mature alto voice, natural film drama acting, close to the microphone. Pleading, on the edge of tears, voice breaking.",
-   "lines": [
-    "And forty others. Forty sons, Elias.",
-    "And forty others. Forty sons, Elias."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A sixty-five year old sea-worn lighthouse keeper, a very deep, rough, gravelly bass voice, weathered northern accent, speaking close to the microphone in a film drama. Starts cold and controlled, grows into grief and then deep growling anger, ends in a dangerous whisper. Long pauses between sentences.",
-   "lines": [
-    "I know. I have been counting her lights.\n\nEleven years ago, somebody put out this light. And our boy was on the water.\n\nNo, Mara! An accident... doesn't get paid.\n\nThe man who paid.\n\nGood. Then let him see... who is waiting.",
-    "I know. I have been counting her lights.\n\nEleven years ago, somebody put out this light. And our boy was on the water.\n\nNo, Mara! An accident... doesn't get paid.\n\nThe man who paid.\n\nGood. Then let him see... who is waiting.",
-    "I know. I have been counting her lights.\n\nEleven years ago, somebody put out this light. And our boy was on the water.\n\nNo, Mara! An accident... doesn't get paid.\n\nThe man who paid.\n\nGood. Then let him see... who is waiting."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A forty-five year old woman, warm mature alto voice, natural film drama acting, close to the microphone. Starts breathless and frightened, becomes desperate, ends pleading and near tears. Long pauses between sentences.",
-   "lines": [
-    "Elias? Why is the light out? There's a ship coming in!\n\nThen turn it on! They'll hit the rocks!\n\nThat was an accident.\n\nElias... who is on that ship?\n\nAnd forty others. Forty sons, Elias.",
-    "Elias? Why is the light out? There's a ship coming in!\n\nThen turn it on! They'll hit the rocks!\n\nThat was an accident.\n\nElias... who is on that ship?\n\nAnd forty others. Forty sons, Elias.",
-    "Elias? Why is the light out? There's a ship coming in!\n\nThen turn it on! They'll hit the rocks!\n\nThat was an accident.\n\nElias... who is on that ship?\n\nAnd forty others. Forty sons, Elias."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Uncle_Fu",
-   "instruct": "Very deep, rough, gravelly old man. Quiet, cold, controlled, almost calm, menacing.",
-   "lines": [
-    "I know. I have been counting her lights.",
-    "I know. I have been counting her lights."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Ryan",
-   "instruct": "Very deep, rough, gravelly voice of an old sailor. Quiet, cold, controlled, almost calm, menacing.",
-   "lines": [
-    "I know. I have been counting her lights.",
-    "I know. I have been counting her lights."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Serena",
-   "instruct": "Out of breath, frightened and confused, urgent.",
-   "lines": [
-    "Elias? Why is the light out? There's a ship coming in!",
-    "Elias? Why is the light out? There's a ship coming in!"
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Uncle_Fu",
-   "instruct": "Very deep, rough, gravelly old man. Low and slow, holding back grief, voice heavy with old pain.",
-   "lines": [
-    "Eleven years ago, somebody put out this light. And our boy was on the water.",
-    "Eleven years ago, somebody put out this light. And our boy was on the water."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Ryan",
-   "instruct": "Very deep, rough, gravelly voice of an old sailor. Low and slow, holding back grief, voice heavy with old pain.",
-   "lines": [
-    "Eleven years ago, somebody put out this light. And our boy was on the water.",
-    "Eleven years ago, somebody put out this light. And our boy was on the water."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Serena",
-   "instruct": "Shouting, desperate, panicking.",
-   "lines": [
-    "Then turn it on! They'll hit the rocks!",
-    "Then turn it on! They'll hit the rocks!"
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Uncle_Fu",
-   "instruct": "Very deep, rough, gravelly old man. Sudden burst of deep fury, growling through his teeth, then dropping to a bitter low growl.",
-   "lines": [
-    "No, Mara! An accident... doesn't get paid.",
-    "No, Mara! An accident... doesn't get paid."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Ryan",
-   "instruct": "Very deep, rough, gravelly voice of an old sailor. Sudden burst of deep fury, growling through his teeth, then dropping to a bitter low growl.",
-   "lines": [
-    "No, Mara! An accident... doesn't get paid.",
-    "No, Mara! An accident... doesn't get paid."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Serena",
-   "instruct": "A shaken whisper, afraid of the truth.",
-   "lines": [
-    "That was an accident.",
-    "That was an accident."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Uncle_Fu",
-   "instruct": "Very deep, rough, gravelly old man. Barely above a whisper, deep, slow, full of hatred.",
-   "lines": [
-    "The man who paid.",
-    "The man who paid."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Ryan",
-   "instruct": "Very deep, rough, gravelly voice of an old sailor. Barely above a whisper, deep, slow, full of hatred.",
-   "lines": [
-    "The man who paid.",
-    "The man who paid."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Serena",
-   "instruct": "Trembling with dread, very quiet.",
-   "lines": [
-    "Elias... who is on that ship?",
-    "Elias... who is on that ship?"
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Uncle_Fu",
-   "instruct": "Very deep, rough, gravelly old man. Dark, slow, quiet and dangerous, with grim satisfaction.",
-   "lines": [
-    "Good. Then let him see... who is waiting.",
-    "Good. Then let him see... who is waiting."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Ryan",
-   "instruct": "Very deep, rough, gravelly voice of an old sailor. Dark, slow, quiet and dangerous, with grim satisfaction.",
-   "lines": [
-    "Good. Then let him see... who is waiting.",
-    "Good. Then let him see... who is waiting."
-   ]
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Serena",
-   "instruct": "Pleading, on the edge of tears, voice breaking.",
-   "lines": [
-    "And forty others. Forty sons, Elias.",
-    "And forty others. Forty sons, Elias."
-   ]
-  }
- ],
- "lines": []
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "instruct": "Speak as a serious documentary narrator telling a tense true story: low, measured, slightly slower pace, quiet intensity, small dramatic pauses at commas and full stops, no excitement, no smiling.",
+ "lines": [
+  "October tenth, nineteen thirteen. Two o'clock in the afternoon.",
+  "In a quiet study at the White House, a man reaches for a small brass telegraph key.",
+  "Far to the south, in Panama, crowds gather on the banks and stare at one wall of earth.",
+  "Behind that wall waits a lake. In front of it, a trench cut straight through a mountain.",
+  "For more than thirty years, this ground had been swallowing men.",
+  "The French tried first. They left behind rusting machines, and graveyards. By one estimate, twenty-two thousand people died.",
+  "Then the Americans came. Yellow fever. Malaria. Hillsides that slid back into the cut as fast as it was dug.",
+  "More than five thousand six hundred of their workers would never go home.",
+  "And even now, no one could be sure it would work.",
+  "If the water broke through too hard, the walls could give way.",
+  "If the cut was too shallow, the first ship would run aground.",
+  "Ten years of work. Hundreds of millions of dollars. All of it waiting on one signal.",
+  "In Washington, President Woodrow Wilson presses the key.",
+  "The spark races four thousand miles, over land and under the sea.",
+  "In Panama, silence.",
+  "Then the ground jumps.",
+  "Rock and mud burst into the sky, and the lake begins to pour into the mountain.",
+  "This is the story of how they got there. Of the people who died for a ditch fifty miles long, and of the machine that cut a continent in two.",
+  "October tenth, nineteen thirteen. Two o'clock in the afternoon.",
+  "For more than thirty years, this ground had been swallowing men.",
+  "In Panama, silence.",
+  "Then the ground jumps.",
+  "This is the story of how they got there. Of the people who died for a ditch fifty miles long, and of the machine that cut a continent in two."
+ ]
 }
