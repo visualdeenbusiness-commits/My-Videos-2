@@ -28,10 +28,15 @@ def person(M, clip='walk', loc=(0, 0, 0), h=1.0, heading=0., cap=None, coat=Fals
         for u, w in zip(R_, R_[1:]):
             for k in range(20): bm.faces.new((u[k], u[(k+1) % 20], w[(k+1) % 20], w[k]))
         bm.faces.new(R_[0]); bm.faces.new(R_[-1]); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(m.data); bm.free()
+    if not fem:   # flat male chest
+        s0, n0_ = hp('Spine'), hp('Neck')
+        for v in m.data.vertices:
+            p = X @ v.co; k = (p - s0).dot(up)/((n0_ - s0).dot(up)); f_ = (p - s0).dot(fr) - k*(n0_ - s0).dot(fr)
+            if 0 < k < .98 and f_ > .095*H: v.co = Xi @ (p - fr*(f_ - .095*H))
     hd, hips, sp, nk = hp('Head'), hp('Hips'), hp('Spine'), hp('Neck'); ctr = hd + (top - hd)*.55
     w_ = .92 if fem else 1.
-    add('Spine', [(sp - up*.06*H, .165*w_, .125), (sp + up*.06*H, .16*w_, .13)]); add('Spine1', [(hp('Spine1') - up*.05*H, .165*w_, .13), (hp('Spine1') + up*.09*H, .19*w_, .14)]); add('Spine2', [(hp('Spine2') - up*.03*H, .19*w_, .14), (hp('Spine2') + up*.13*H, .205*w_, .13), (nk + up*.01*H, .08, .085)])
-    add('Hips', [(hips + up*.09*H, .158*w_, .13), (hips - up*.1*H, .165*w_, .145)] + ([(hips - up*.42*H, .2, .185)] if coat else [(hips - up*.17*H, .18*w_, .15)]))
+    sw = w_ if fem else 1.12; add('Spine', [(sp - up*.06*H, .165*sw, .125), (sp + up*.06*H, .163*sw, .13)]); add('Spine1', [(hp('Spine1') - up*.05*H, .166*sw, .13), (hp('Spine1') + up*.09*H, .19*w_, .14)]); add('Spine2', [(hp('Spine2') - up*.03*H, .19*w_, .14), (hp('Spine2') + up*.13*H, .205*w_*(1 if fem else 1.07), .13), (nk + up*.01*H, .08, .085)])
+    add('Hips', [(hips + up*.09*H, (.158 if fem else .176)*w_, .13), (hips - up*.1*H, (.165 if fem else .172)*w_, .14)] + ([(hips - up*.42*H, .172, .165)] if coat else [(hips - up*.17*H, .18*w_, .15)]))
     for s_ in ('Left', 'Right'):
         for bn, r0, r1 in ((s_ + 'UpLeg', .095, .078), (s_ + 'Leg', .078, .072), (s_ + 'Arm', .066, .058), (s_ + 'ForeArm', .058, .05)):
             b_ = B[bn]; p0, p1 = b_.head_local.copy(), hp({'UpLeg': s_ + 'Leg', 'Leg': s_ + 'Foot', 'Arm': s_ + 'ForeArm', 'ForeArm': s_ + 'Hand'}[bn[len(s_):]]); ax = (p1 - p0).normalized(); u_ = ax.orthogonal().normalized(); v_ = ax.cross(u_); bm = bmesh.new(); bm.from_mesh(m.data); dl = bm.verts.layers.deform.verify(); g = m.vertex_groups.get(b_.name) or m.vertex_groups.new(name=b_.name); rr = []
@@ -43,7 +48,13 @@ def person(M, clip='walk', loc=(0, 0, 0), h=1.0, heading=0., cap=None, coat=Fals
             bm.faces.new(rr[0]); bm.faces.new(rr[-1]); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(m.data); bm.free()
     if fem: add('Head', [(ctr + up*.125*H, .05, .06), (ctr + up*.1*H, .1, .11), (ctr, .125, .125), (ctr - up*.12*H, .12, .1), (ctr - up*.15*H, .09, .07)])
     else: add('Head', [(ctr + up*.12*H, .045, .055), (ctr + up*.09*H, .085, .1), (ctr + up*.01*H, .096, .115)])
+    add('Head', [(ctr + up*.004*H + fr*.105*H, .014, .02), (ctr - up*.04*H + fr*.118*H, .021, .03), (ctr - up*.052*H + fr*.108*H, .02, .02)]); add('Neck', [(nk + up*.0*H, .068, .068), (hd + up*.03*H, .062, .066)])
     if cap: add('Head', [(ctr + up*.03*H, .1, .118), (ctr + up*.06*H, .108, .125), (ctr + up*.085*H, .142, .155), (ctr + up*.1*H, .12, .13)]); add('Head', [(ctr + up*.02*H + fr*.1*H, .085, .085), (ctr + up*.045*H + fr*.09*H, .085, .08)])
+    ag = {g.index for g in m.vertex_groups if any(q in g.name for q in ('Arm', 'Hand'))}   # hanging arms stand clear of the coat
+    if clip in ('idle', 'agree', 'headShake', 'walk'):
+        for v in m.data.vertices:
+            w = sum(g.weight for g in v.groups if g.group in ag)
+            if w > 0: v.co = Xi @ (X @ v.co + up*(.052 if coat else .03)*H*min(1, w))
     for md in list(m.modifiers):
         if md.type != 'ARMATURE': m.modifiers.remove(md)
     bpy.context.view_layer.update(); ws = m.matrix_world.to_scale()[0]; print('WS', ws, 'dimZ', max((m.matrix_world @ v.co).z for v in m.data.vertices)); rm = m.modifiers.new('rm', 'REMESH'); rm.voxel_size = vox/ws; rm.mode = 'VOXEL'; sm = m.modifiers.new('sm', 'SMOOTH'); sm.factor = .6; sm.iterations = 7
