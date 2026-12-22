@@ -1,20 +1,22 @@
 {
- "id": "story_bear",
+ "id": "aa_voice",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
+ "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "In World War Two, one soldier drank beer, wrestled his friends, and carried bombs into battle. He was also a bear.",
-  "In nineteen forty two, Polish soldiers in Iran bought a hungry little cub, and fed him milk from an old vodka bottle.",
-  "They named him Voytek, and he grew up thinking he was one of the guys.",
-  "He drank their beer. They gave him cigarettes, and he ate them. He wrestled the men, and he usually won.",
-  "Then he learned to turn on the showers, and used up so much water that they had to lock him out.",
-  "One day the door was open, so he walked in for a wash, and found a thief hiding inside. The thief screamed so loud, the whole camp woke up. Voytek got a beer.",
-  "Then the army had to sail to Italy, and the rules said no animals on the ship.",
-  "So they made him a soldier. He got a rank, a number, and his own pay book.",
-  "At Monte Cassino, with shells exploding everywhere, he saw his friends carrying heavy crates. So he stood up, held out his arms, and started carrying them too.",
-  "They promoted him to corporal, and put a bear carrying a shell on their badge.",
-  "After the war he retired to a zoo in Scotland. His old army friends still came to visit, and some jumped the fence, just to wrestle him one more time."
+  "On the night of April thirteenth, nineteen seventy, three Americans were two hundred thousand miles from Earth when they heard a loud bang.",
+  "This was Apollo Thirteen.",
+  "It had left Florida two days earlier, for what should have been the third landing on the Moon.",
+  "In command was Jim Lovell, who had already flown around the Moon on Apollo Eight.",
+  "With him were Fred Haise, and Jack Swigert, who had joined the crew only days before launch.",
+  "An oxygen tank had exploded, and the main ship was losing its air, its water, and its power.",
+  "Then Lovell looked out of the window.",
+  "That gas was the oxygen they needed to breathe.",
+  "In Houston, flight director Gene Kranz and his team now had to find a way to bring them home.",
+  "Their answer was the lunar lander. It was built to keep two men alive for about two days. Now it had to carry three men for almost four.",
+  "To save power, they switched off nearly everything, and the cabin fell to about thirty eight degrees Fahrenheit.",
+  "On April seventeenth, after nearly six days in space, three parachutes opened over the Pacific.",
+  "All three men came home alive."
  ]
 }
