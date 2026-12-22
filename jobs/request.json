@@ -1,17 +1,48 @@
 {
- "id": "pan_h01b",
+ "id": "musicid",
  "exact": true,
  "items": [
   {
-   "name": "h01_33b",
-   "url": "https://archive.org/details/yt_Dnfz8e0ij7U",
-   "section": "0:42:09.00-0:42:18.00"
+   "name": "sneaky",
+   "url": "ytsearch1:Kevin MacLeod Sneaky Snitch",
+   "section": "0:00:00.00-0:01:30.00",
+   "height": 144
   },
   {
-   "name": "oa2v",
-   "url": "https://archive.org/details/SilentWa1945",
-   "section": "0:02:23.00-0:02:34.00",
-   "height": 480
+   "name": "weasel",
+   "url": "ytsearch1:Kevin MacLeod Scheming Weasel faster version",
+   "section": "0:00:00.00-0:01:30.00",
+   "height": 144
+  },
+  {
+   "name": "monkeys",
+   "url": "ytsearch1:Kevin MacLeod Monkeys Spinning Monkeys",
+   "section": "0:00:00.00-0:01:30.00",
+   "height": 144
+  },
+  {
+   "name": "invest",
+   "url": "ytsearch1:Kevin MacLeod Investigations",
+   "section": "0:00:00.00-0:01:30.00",
+   "height": 144
+  },
+  {
+   "name": "duck",
+   "url": "ytsearch1:Kevin MacLeod Fluffing a Duck",
+   "section": "0:00:00.00-0:01:30.00",
+   "height": 144
+  },
+  {
+   "name": "hidden",
+   "url": "ytsearch1:Kevin MacLeod Hidden Agenda",
+   "section": "0:00:00.00-0:01:30.00",
+   "height": 144
+  },
+  {
+   "name": "sneakadv",
+   "url": "ytsearch1:Kevin MacLeod Sneaky Adventure",
+   "section": "0:00:00.00-0:01:30.00",
+   "height": 144
   }
  ]
 }
