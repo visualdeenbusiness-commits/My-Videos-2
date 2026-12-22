@@ -24,7 +24,7 @@ jobs:
     needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 170
-    strategy: { fail-fast: false, max-parallel: 20, matrix: { j: "${{ fromJSON(needs.plan.outputs.m) }}" } }
+    strategy: { fail-fast: false, max-parallel: 17, matrix: { j: "${{ fromJSON(needs.plan.outputs.m) }}" } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,8 +32,8 @@ jobs:
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
           pip install -q bpy==5.1.2; nproc; mkdir -p f
-          python tools/b3d/scenes.py ${{ matrix.j.s }} ${{ matrix.j.d }} 1440 810 12 ${{ matrix.j.a }}:${{ matrix.j.b }} f | grep -E "^RT|Error"
-          ffmpeg -v error -framerate 24 -start_number ${{ matrix.j.a }} -i f/${{ matrix.j.s }}_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p out.mp4
+          python tools/b3d/run.py ${{ matrix.j.s }} ${{ matrix.j.d }} 1280 720 8 ${{ matrix.j.a }}:${{ matrix.j.b }} f | grep -E "^RT|Error"
+          ffmpeg -v error -framerate 24 -start_number ${{ matrix.j.a }} -i f/${{ matrix.j.s }}_%04d.jpg -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p out.mp4
       - run: |
           ID=${{ needs.plan.outputs.id }}; N=${{ matrix.j.s }}__$(printf %04d ${{ matrix.j.a }}).mp4
           git config user.name r3d-bot; git config user.email bot@users.noreply.github.com
