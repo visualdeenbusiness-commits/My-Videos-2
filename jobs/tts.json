@@ -1,18 +1,20 @@
 {
- "id": "story_khan",
+ "id": "story_tarrare",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak clearly in a calm, confident history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
  "lines": [
-  "Nobody ever taught you just how terrifying Genghis Khan really was.",
-  "First off, when he was just nine, his father was poisoned by a rival tribe, and his own clan abandoned the family on the frozen steppe, leaving them to survive on wild roots and fish.",
-  "But it gets worse, because when his half-brother stole a fish from him, he grabbed a bow and shot him dead.",
-  "Soon after, enemies captured him, locking his neck and hands in a heavy wooden collar, until one night he smashed his guard over the head with it and hid in a freezing river.",
-  "Years later, he came back for the tribe that poisoned his father, lining up every man and measuring them against a cart wheel, where legend has it anyone taller lost his head.",
-  "Even crazier, when a governor murdered his merchants, he reportedly had molten silver poured into the man's eyes and ears.",
-  "And when an arrow killed his son-in-law, his army wiped out the entire city, with chroniclers claiming they stacked the skulls into three giant pyramids, even killing the cats and dogs.",
-  "But strangest of all, when he died, legend says the soldiers carrying his body killed every single person they passed, just so nobody could ever reveal where he was buried.",
-  "And to this day, nobody has found his grave."
+  "This man was so hungry that an army turned his stomach into a secret mailbox.",
+  "His name was Tarrare, and as a teenager he could eat a quarter of a cow in one day, so his own parents threw him out of the house.",
+  "To survive, he became a street performer, swallowing corks, stones, and a whole basket of apples.",
+  "Then he joined the French army, but even four times the normal food left him starving, so he ate out of the garbage.",
+  "The doctors got curious, so they served him dinner for fifteen men, and he finished it alone. Then they handed him a live cat, and yes, he ate that too.",
+  "But it gets crazier, because a general made him swallow a wooden box with a secret letter inside, and sent him across enemy lines as a spy.",
+  "The problem was, he didn't speak a word of German. So he was caught, whipped, and held until the box came out the other end.",
+  "And the secret letter? It was just a test. The enemy was so furious, they dragged him to the gallows, and only let him go at the last second.",
+  "Terrified, he begged the doctors to cure him, but they caught him drinking patients' blood and sneaking into the morgue.",
+  "Then a toddler vanished from the hospital. Nobody ever proved it was him, but they chased him out for good.",
+  "Years later he died, convinced that a golden fork was stuck inside him. So the doctors opened him up, and his stomach was gigantic. But the fork? They never found it."
  ]
 }
