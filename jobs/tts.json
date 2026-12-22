@@ -1,20 +1,20 @@
 {
- "id": "story_dexter",
+ "id": "story_tycho",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
  "lines": [
-  "This might be the dumbest man who ever got rich.",
-  "Timothy Dexter could barely spell, and his rich neighbors hated him, so they gave him terrible advice to ruin him.",
-  "First, legend says, they told him to sell bed warmers in the Caribbean, where it's boiling hot.",
-  "He sent thousands. The locals used them as giant spoons for molasses, and he sold every single one.",
-  "Then they told him to ship coal to Newcastle, a city full of coal mines.",
-  "His ship arrived right in the middle of a miners' strike. He made a fortune.",
-  "He even shipped stray cats to the islands, and people paid for them, because the warehouses were full of rats.",
-  "Now he was so rich, he called himself Lord Dexter, and told guests his living wife was a ghost.",
-  "Then he wrote a book with no punctuation at all. People complained, so he added a page of commas and dots, and told them to put them in themselves.",
-  "Finally, he faked his own death, just to see who would cry. Three thousand people came.",
-  "But his wife didn't shed a tear. And he got so angry, he gave himself away at his own funeral."
+  "This genius lost his nose in a sword fight, over math.",
+  "His name was Tycho Brahe, and at twenty he argued with another nobleman, so they fought in the dark. He lost.",
+  "So he got himself a metal nose, and glued it on with paste.",
+  "Then the king of Denmark gave him his own island, where he built a castle to study the stars.",
+  "But his parties were insane. A jester named Jepp sat under the table, and Tycho believed he could see the future.",
+  "And his favorite guest was his pet elk, who loved beer.",
+  "One night the elk drank too much, fell down the stairs, and died.",
+  "Still, without even a telescope, he mapped the stars better than anyone alive.",
+  "Then came one last banquet. He badly needed to pee, but leaving the table was rude, so he held it.",
+  "He held it so long, that he couldn't go at all. Eleven days later, he was dead.",
+  "Four hundred years later, scientists dug him up to see if he was poisoned. He wasn't. And the famous silver nose? It was brass."
  ]
 }
