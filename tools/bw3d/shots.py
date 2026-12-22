@@ -20,66 +20,17 @@ def face():
     def up(u,t,f):
         dv.swim(t,.8,'trail',-74,.5); y=lerp(1.5,.12,1-(1-u)**1.7); dv.apply((lerp(.15,0,u),y,-.02+.03*math.sin(t*1.7)),(78,4*math.sin(t*1.1),0)); h=dv.world('head',True); fc=h.lerp(dv.world('head'),.62); a=lv((.42,-1.70,-.06),(.20,fc.y-.62,fc.z-.03),sm(u)); aim(c,a,fc+V((-.09,0,.0))); c.data.dof.focus_distance=(fc-V(a)).length-.075
     return up
-@shot('prop',9)      # the thing he came for
+@shot('prop',8)
 def prop():
-    lib.MURK.update(k=.115,top=(.10,.30,.30),mid=(.010,.055,.062),low=(.001,.006,.009))
-    append('ship.blend',skip=('l','c')); dv=Diver(); refog(); murk_world(.5); light('SUN',(0,0,50),.9,(.6,1,.95),.2,(10,16,0)); light('AREA',(-97,-13,-1.5),1500,(.55,1,.92),3,(-91,-4.6,-4.6)); light('AREA',(-95.5,-9,-3.2),420,(.75,1,.9),1.5,(-91,-4.6,-5)); light('AREA',(-86,-10,-9.5),300,(.4,.8,1),3,(-91,-4.6,-4.6)); w=surface(400,bright=4); motes(700,(-95.5,-7.5,-5),(4,4,3),a=.003,b=.009); c=cam((0,0,0),(1,0,0),30)
+    lib.MURK.update(k=.062,top=(.030,.110,.112),mid=(.005,.030,.036),low=(.0006,.004,.0065))
+    append('ship.blend',skip=('l','c')); dv=Diver(); refog(); murk_world(.45)
+    light('AREA',(-93.6,-10.5,-1.6),1500,(.60,1,.93),2.2,(-91,-4.6,-4.6)); light('AREA',(-88,-6.5,-8.8),700,(.45,.85,1),1.6,(-91,-4.6,-4.4)); light('AREA',(-97.5,-7.2,-9.5),260,(1,.78,.5),1.2,(-91,-4.6,-5)); light('AREA',(-90,-4.6,-.4),500,(.6,1,.95),2.5,(-91,-4.6,-5))
+    for o in bpy.data.objects:
+        if o.name.startswith('port'): o.hide_render=True
+    motes(800,(-95.5,-8.5,-5),(4,4,3),a=.002,b=.006); c=cam((0,0,0),(1,0,0),26)
     def up(u,t,f):
-        dv.swim(t,lerp(1,.25,u),'reach' if u>.0 else 'trail',-48,.42); p=lv((-99.2,-8.0,-5.9),(-94.2,-5.9,-5.2),1-(1-u)**1.8); dv.apply(p,(78,0,68)); w.default_value=t*.3
-        aim(c,lv((-102.2,-9.6,-6.6),(-99.6,-8.2,-6.4),sm(u)),lv((-93,-5,-4.5),(-91.8,-4.9,-4.2),sm(u)))
+        dv.swim(t,lerp(.9,.25,u),'reach',-48,.42); p=lv((-95.4,-9.35,-5.9),(-93.1,-7.35,-5.0),1-(1-u)**1.8); dv.apply(p,(74,0,146)); aim(c,lv((-99.6,-9.6,-7.3),(-96.9,-8.6,-6.7),sm(u)),lv((-92.6,-5.6,-4.4),(-91.4,-5.0,-4.3),sm(u)))
     return up
-
-DAWN=dict(k=.012,top=(.115,.145,.175),mid=(.105,.128,.150),low=(.060,.078,.095),z0=-.25,z1=.55,gain=1)
-def ripple(m):
-    "rings spreading from the spot where he goes under"
-    nt=m.node_tree; b=nt.nodes['Principled BSDF']; g=nt.nodes.new('ShaderNodeNewGeometry'); vl=nt.nodes.new('ShaderNodeVectorMath'); vl.operation='LENGTH'; nt.links.new(g.outputs['Position'],vl.inputs[0]); d=vl.outputs['Value']; ph=nt.nodes.new('ShaderNodeValue'); am=nt.nodes.new('ShaderNodeValue'); w=math_(nt,'SINE',math_(nt,'SUBTRACT',math_(nt,'MULTIPLY',d,24.0),ph.outputs[0])); h=math_(nt,'MULTIPLY',math_(nt,'MULTIPLY',w,math_(nt,'EXPONENT',math_(nt,'MULTIPLY',d,-1.3))),am.outputs[0]); bp=nt.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value=1; bp.inputs['Distance'].default_value=.02; nt.links.new(h,bp.inputs['Height']); nt.links.new(b.inputs['Normal'].links[0].from_socket,bp.inputs['Normal']); nt.links.new(bp.outputs[0],b.inputs['Normal'])
-    def u(t,t0): ph.outputs[0].default_value=t*9; am.outputs[0].default_value=.22+1.0*sm((t-t0+1.2)/1.0)*math.exp(-max(0,t-t0)*.35)
-    return u
-def txt(s_,loc,size,m,font='LiberationMono-Bold.ttf',rot=(0,0,0),align='LEFT'):
-    cu=bpy.data.curves.new('t','FONT'); cu.body=s_; cu.size=size; cu.font=bpy.data.fonts.load(f'{R}/tex/{font}',check_existing=True); cu.align_x=align; cu.align_y='CENTER'; cu.materials.append(m); o=link(bpy.data.objects.new('t',cu)); o.location=loc; o.rotation_euler=rot; return o
-def box(c,s_,m,rot=0,bev=.004):
-    x,y,z=[a/2 for a in s_]; o=mesh('box',[(i*x,j*y,k*z) for i in(-1,1) for j in(-1,1) for k in(-1,1)],[(0,1,3,2),(4,6,7,5),(0,4,5,1),(2,3,7,6),(0,2,6,4),(1,5,7,3)],m,False); o.location=c; o.rotation_euler=(0,0,rot)
-    if bev: b=o.modifiers.new('b','BEVEL'); b.width=bev; b.segments=3
-    return o
-def loft(name,secs,m,cap=True):
-    n=len(secs[0]); vs=[v for q in secs for v in q]; fs=[(i*n+j,i*n+(j+1)%n,(i+1)*n+(j+1)%n,(i+1)*n+j) for i in range(len(secs)-1) for j in range(n)]
-    if cap: fs+=[tuple(range(n))[::-1],tuple(range((len(secs)-1)*n,len(secs)*n))]
-    return mesh(name,vs,fs,m)
-def man(seat=False,torch=False):
-    "sailor in a duffel coat and cap, seen mostly in silhouette"
-    e=bpy.data.objects.new('man',None); link(e); obs=append('body.blend',('rig','face','hands','eye_l','eye_r','suit')); suit=[o for o in obs if o.name.startswith('suit')][0]; rig=[o for o in obs if o.type=='ARMATURE'][0]; P=[]
-    for b,d in (('upperarm01.L',(.25,-.1,-.95)),('upperarm01.R',(-.25,-.15,-.95)),('lowerarm01.L',(-.05,-.45,-.85)),('lowerarm01.R',(.0,-.9 if torch else -.45,-.15 if torch else -.85))):
-        pb=rig.pose.bones[b]; pb.rotation_mode='QUATERNION'; bn=rig.data.bones[b]; d0=(bn.tail_local-bn.head_local).normalized(); pr=rig.pose.bones[b.replace('lower','upper')]; Q=Quaternion(); 
-        if 'lower' in b: B=rig.data.bones[pr.name].matrix_local.to_quaternion(); Q=B@pr.rotation_quaternion@B.inverted()
-        t=Q.inverted()@V(d).normalized(); B=bn.matrix_local.to_quaternion(); pb.rotation_quaternion=B.inverted()@d0.rotation_difference(t)@B
-    coat=mat('coat',(.020,.021,.024),.9,bump=[(60,.3)]); suit.data.materials.clear(); suit.data.materials.append(coat)
-    def el(z,a,b,y=0,amp=.0): return [(a*(1+amp*math.sin(7*t+z*9))*math.cos(t),y+b*(1+amp*math.sin(7*t+z*9))*math.sin(t),z) for t in [2*math.pi*k/36 for k in range(36)]]
-    c=loft('coat',[el(.62,.27,.21,.0,.06),el(.80,.255,.20,0,.05),el(1.0,.235,.18,0,.03),el(1.15,.225,.17),el(1.30,.235,.165),el(1.40,.215,.14),el(1.46,.13,.11,-.01),el(1.52,.095,.095,-.02),el(1.55,.085,.09,-.02)],coat); 
-    cap=loft('cap',[el(1.665,.092,.108,-.045),el(1.70,.098,.115,-.045),el(1.715,.135,.150,-.05),el(1.735,.125,.14,-.05),el(1.745,.03,.03,-.05)],mat('cap',(.55,.55,.55) if torch else (.02,.02,.025),.7))
-    pk=loft('peak',[[(.09*math.cos(t),-.10-.075*math.sin(t),z-.02*math.sin(t)) for t in [math.pi*k/16 for k in range(17)]] for z in (1.672,1.678)],mat('peak',(.01,.01,.012),.25))
-    for sd in ('L','R'):
-        a=rig.matrix_world@rig.pose.bones['upperarm01.'+sd].head; bpy.context.view_layer.update(); a=rig.pose.bones['upperarm01.'+sd].head; b=rig.pose.bones['lowerarm01.'+sd].head; w=rig.pose.bones['wrist.'+sd].head; tube('slv',[a,a.lerp(b,.5),b,b.lerp(w,.5),b.lerp(w,.95)],.062,coat).parent=e
-    for o in [c,cap,pk]+list(obs):
-        if o.parent is None: o.parent=e
-    return e,rig
-def boat():
-    "navy launch, 9 m, bow toward +x"
-    e=link(bpy.data.objects.new('boat',None)); hu=mat('bhull',(.03,.038,.045),.35,bump=[(3,.15)],coat=.3); wd=mat('deck',(.10,.075,.05),.6,bump=[(40,.3)]); wh=mat('cab',(.16,.17,.17),.4,bump=[(12,.1)]); gl=mat('cwin',(.01,.012,.015),.05); L=[]
-    S=[]
-    for i in range(19):
-        u=i/18; x=-4.5+9*u; b=1.25*(1-max(0,(u-.55)/.45)**2.2)*(.86+.14*min(1,u/.2)); sh=.85+.45*max(0,u-.3)**1.6; b=max(b,.03); S.append([(x+.35*max(0,u-.8)*z*2,y*b,z) for y,z in ((0,-.45),(.75,-.25),(.97,.1),(1,sh),(1.03,sh+.05),(.90,sh+.05),(.90,sh-.15),(-.90,sh-.15),(-.90,sh+.05),(-1.03,sh+.05),(-1,sh),(-.97,.1),(-.75,-.25))])
-    L.append(loft('hull',S,hu)); L.append(box((-.3,0,.72),(7,2.0,.05),wd))
-    L.append(box((.9,0,1.42),(1.9,1.55,1.35),wh,bev=.06)); L.append(box((.9,0,2.13),(2.2,1.75,.07),wh,bev=.03))
-    for y in (-.79,.79):
-        for x in (.45,1.25): L.append(box((x,y,1.72),(.55,.02,.42),gl))
-    for y in (-.4,.4): L.append(box((1.86,y,1.72),(.02,.6,.42),gl)); L.append(box((-.06,y,1.72),(.02,.5,.42),gl))
-    L.append(tube('mast',[(.3,0,2.1),(.3,0,3.6)],.03,wh)); L.append(tube('stay',[(.3,0,3.5),(4.2,0,1.4)],.008,wh)); L.append(tube('stay',[(.3,0,3.5),(-4.2,0,1.0)],.008,wh))
-    lm=mat('lamp',(1,.6,.25),.4); b=lm.node_tree.nodes['Principled BSDF']; b.inputs['Emission Color'].default_value=(1,.55,.2,1); b.inputs['Emission Strength'].default_value=30; bpy.ops.mesh.primitive_uv_sphere_add(radius=.05,location=(.3,0,3.62)); l=bpy.context.object; l.data.materials.append(lm); L.append(l); q=light('POINT',(.3,0,3.75),60,(1,.6,.28),.1); L.append(q); q=light('POINT',(.9,0,1.75),18,(1,.62,.3),.1); L.append(q)
-    for x in (-3,-1,2.4): L.append(tube('fend',[(x,-1.32,.75),(x,-1.36,.2)],.09,mat('rub',(.01,.01,.01),.8)))
-    for o in L: o.parent=e
-    return e
-def sea(col=(.006,.012,.016),rough=.07,size=900,scale=1.0):
-    m,u=seamat(col,rough,scale); o=mesh('sea',[(-size,-size,0),(size,-size,0),(size,size,0),(-size,size,0)],[(0,1,2,3)],m,False); return o,u
 @shot('dawn',8.5)
 def dawn():
     lib.MURK.update(DAWN); append('ship.blend'); bt=boat(); bt.location=(56,-92,0); bt.rotation_euler=(0,0,math.radians(24)); m1,_=man(); m2,_=man(torch=True)
