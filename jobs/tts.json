@@ -1,14 +1,1 @@
-{
- "id": "zz3_vo4",
- "speaker": "Ryan",
- "language": "German",
- "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "Ruhiger, spannender Dokumentarfilm-Sprecher.",
- "lines": [
-  "An einem Abend im März steht dort unten ein Mann mit einer roten Lampe.",
-  "An einem Abend im März steht dort unten ein Mann mit einer roten Lampe.",
-  "An einem Abend im März steht dort unten ein Mann mit einer roten Lampe.",
-  "Und im Tunnel steht ein Mann mit einer roten Lampe.",
-  "Und im Tunnel steht ein Mann mit einer roten Lampe."
- ]
-}
+{"id": "cb_v90", "speaker": "Ryan", "language": "English", "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", "instruct": "Speak in a low, quiet, tense voice, like the narrator of a dark spy thriller documentary. Slow pace, restrained, close to the microphone, with natural pauses between sentences.", "whisper": "small.en", "lines": ["Thursday, the nineteenth of April, nineteen fifty-six. Twenty past seven in the morning.", "Thursday, the nineteenth of April, nineteen fifty-six. Twenty past seven in the morning.", "This is the largest warship the Soviet Union has ever sent to Britain.", "This is the largest warship the Soviet Union has ever sent to Britain.", "And underneath it, there is a man who is not supposed to be here.", "And underneath it, there is a man who is not supposed to be here.", "His name is Buster Crabb. He is forty-seven years old. And he is working for MI6.", "His name is Buster Crabb. He is forty-seven years old. And he is working for MI6.", "He has already been down once this morning. He came back cold, out of breath, and said he could not see.", "He has already been down once this morning. He came back cold, out of breath, and said he could not see.", "Then he went down again.", "Then he went down again.", "He is breathing pure oxygen. Near the surface, it keeps him alive.", "He is breathing pure oxygen. Near the surface, it keeps him alive.", "A few metres too deep, and it can kill him without warning.", "A few metres too deep, and it can kill him without warning.", "No radio. No line. If something goes wrong down here, nobody will know.", "No radio. No line. If something goes wrong down here, nobody will know.", "He has come to look at one thing. The part of this ship that no camera has ever seen.", "He has come to look at one thing. The part of this ship that no camera has ever seen.", "The launch waited. Then it searched. It found nothing.", "The launch waited. Then it searched. It found nothing.", "Fourteen months later, two fishermen felt something heavy in their net.", "Fourteen months later, two fishermen felt something heavy in their net.", "By then, the Navy had already told the world what happened to him.", "By then, the Navy had already told the world what happened to him.", "It was not true.", "It was not true."]}
