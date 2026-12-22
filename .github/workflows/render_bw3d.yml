@@ -15,9 +15,8 @@ jobs:
           python3 - <<'P' >> $GITHUB_OUTPUT
           import json
           d=json.load(open('jobs/bw3d.json')); m=[]
-          for s,D in d['shots']:
-              n=max(2,round(D*24)); k=max(1,round(n/d['chunk'])); e=[round(i*n/k) for i in range(k+1)]
-              m+=[{'s':s,'d':D,'a':e[i],'b':e[i+1]} for i in range(k)]
+          for s,D,A,B,w,q,c in d['shots']:
+              m+=[{'s':s,'d':D,'a':i,'b':min(i+c,B),'w':w,'q':q} for i in range(A,B,c)]
           print('m='+json.dumps(m)); print('id='+d['id'])
           P
   render:
@@ -32,7 +31,7 @@ jobs:
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
           pip install -q bpy==5.3.1; nproc; mkdir -p f
-          python tools/bw3d/shots.py ${{ matrix.j.s }} ${{ matrix.j.d }} ${{ matrix.j.a }} ${{ matrix.j.b }} f 32 | grep -E "^RT|Error"
+          python tools/bw3d/shots.py ${{ matrix.j.s }} ${{ matrix.j.d }} ${{ matrix.j.a }} ${{ matrix.j.b }} f ${{ matrix.j.q }} ${{ matrix.j.w }} | grep -E "^RT|Error"
           ffmpeg -v error -framerate 24 -start_number ${{ matrix.j.a }} -i f/${{ matrix.j.s }}_%04d.png -c:v libx264 -preset slow -crf 9 -pix_fmt yuv420p out.mp4
       - run: |
           ID=${{ needs.plan.outputs.id }}; N=${{ matrix.j.s }}__$(printf %04d ${{ matrix.j.a }}).mp4

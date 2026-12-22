@@ -263,4 +263,4 @@ if __name__=='__main__':
         us=[float(x) for x in (sys.argv[3] if len(sys.argv)>3 else '.1,.5,.9').split(',')]
         for n in sys.argv[2].split(','): run(n,lambda T:[int(x*(T-1)) for x in us],R+'/st',960,402,16)
     else: # name sec a b out
-        n,sec,a,b,o=sys.argv[1:6]; os.makedirs(o,exist_ok=True); run(n,lambda T:range(int(a),min(int(b),T)),o,1600,670,int(sys.argv[6]) if len(sys.argv)>6 else 40,sec=float(sec))
+        n,sec,a,b,o=sys.argv[1:6]; os.makedirs(o,exist_ok=True); run(n,lambda T:range(int(a),min(int(b),T)),o,int(sys.argv[7]),{1600:670,1280:536}[int(sys.argv[7])],int(sys.argv[6]),sec=float(sec))
