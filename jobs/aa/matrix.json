@@ -1,98 +1,32 @@
 [
  {
-  "id": "o0362",
-  "kind": "mxf",
-  "url": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf",
-  "size": 15331707152,
-  "dur": 2321.49,
-  "span": [
-   362,
-   372
-  ],
-  "vf": "fps=30000/1001,crop=944:708:168:6"
+  "id": "tex",
+  "kind": "tex"
  },
  {
-  "id": "o0492",
-  "kind": "mxf",
-  "url": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf",
-  "size": 15331707152,
-  "dur": 2321.49,
-  "span": [
-   492,
-   499
-  ],
-  "vf": "fps=30000/1001,crop=944:708:168:6"
+  "id": "door2k",
+  "kind": "survey",
+  "step": 2,
+  "tr": 1,
+  "url": "https://archive.org/download/202270_Operation_Doorstep/202270_Operation_Doorstep_master.intros.mov"
  },
  {
-  "id": "o0552",
-  "kind": "mxf",
-  "url": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf",
-  "size": 15331707152,
-  "dur": 2321.49,
-  "span": [
-   552,
-   561
-  ],
-  "vf": "fps=30000/1001,crop=944:708:168:6"
+  "id": "door137",
+  "kind": "survey",
+  "step": 5,
+  "url": "https://archive.org/download/el-mp16-137_2Mbps/el-mp16-137_2Mbps.mp4"
  },
  {
-  "id": "o0660",
-  "kind": "mxf",
-  "url": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf",
-  "size": 15331707152,
-  "dur": 2321.49,
-  "span": [
-   660,
-   674
-  ],
-  "vf": "fps=30000/1001,crop=944:708:168:6"
+  "id": "cue55",
+  "kind": "survey",
+  "step": 3,
+  "tr": 1,
+  "url": "https://archive.org/download/Operatio1955/Operatio1955.mpeg"
  },
  {
-  "id": "o0864",
-  "kind": "mxf",
-  "url": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf",
-  "size": 15331707152,
-  "dur": 2321.49,
-  "span": [
-   864,
-   871
-  ],
-  "vf": "fps=30000/1001,crop=944:708:168:6"
- },
- {
-  "id": "o0918",
-  "kind": "mxf",
-  "url": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf",
-  "size": 15331707152,
-  "dur": 2321.49,
-  "span": [
-   918,
-   926
-  ],
-  "vf": "fps=30000/1001,crop=944:708:168:6"
- },
- {
-  "id": "o1016",
-  "kind": "mxf",
-  "url": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf",
-  "size": 15331707152,
-  "dur": 2321.49,
-  "span": [
-   1016,
-   1028
-  ],
-  "vf": "fps=30000/1001,crop=944:708:168:6"
- },
- {
-  "id": "o1098",
-  "kind": "mxf",
-  "url": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf",
-  "size": 15331707152,
-  "dur": 2321.49,
-  "span": [
-   1098,
-   1107
-  ],
-  "vf": "fps=30000/1001,crop=944:708:168:6"
+  "id": "middle",
+  "kind": "survey",
+  "step": 3,
+  "url": "https://archive.org/download/the-house-in-the-middle-1954/the-house-in-the-middle-1954-10mbps.mp4"
  }
 ]

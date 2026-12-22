@@ -26,3 +26,18 @@ if J['kind']=='mxf':  # fast span from a huge constant-bitrate MXF: header + byt
     sh(f"ffmpeg -v error -y -fflags +genpts -err_detect ignore_err -i /tmp/v.mxf -map 0:v:0 -vf \"{J['vf']}\" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p {O}/g{int(a):04d}.mp4; ls -l {O}; ffprobe -v error -show_entries format=duration -of csv=p=0 {O}/g{int(a):04d}.mp4")
     if not os.path.exists(f'{O}/g{int(a):04d}.mp4') or os.path.getsize(f'{O}/g{int(a):04d}.mp4')<200000:  # fallback: raw mpeg2 elementary stream
         sh(f"ffmpeg -v error -y -f mpegvideo -framerate 60000/1001 -i /tmp/c -vf \"{J['vf']}\" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p {O}/g{int(a):04d}.mp4; ls -l {O}")
+if J.get('tr'):
+    subprocess.run([sys.executable,'-m','pip','install','-q','faster-whisper','numpy'])
+    sh("ffmpeg -v error -y -i /tmp/v -ac 1 -ar 16000 -f f32le /tmp/a.raw; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k "+O+"/a.mp3")
+    import numpy as np
+    from faster_whisper import WhisperModel
+    res=[[round(w.start,2),round(w.end,2),w.word.strip()] for s in WhisperModel('small.en',device='cpu',compute_type='int8').transcribe(np.fromfile('/tmp/a.raw',np.float32),word_timestamps=True,condition_on_previous_text=False)[0] for w in s.words]
+    json.dump(res,open(O+'/words.json','w'))
+if J['kind']=='tex':
+    subprocess.run([sys.executable,'-m','pip','install','-q','pillow'])
+    B='https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73776/world.topo.bathy.200408.3x'
+    sh(f"curl -sL --retry 4 -o /tmp/g.jpg {B}5400x2700.jpg; curl -sL --retry 4 -o /tmp/a1.png {B}21600x21600.A1.png; ls -l /tmp/g.jpg /tmp/a1.png; cp /tmp/g.jpg {O}/globe.jpg")
+    from PIL import Image
+    Image.MAX_IMAGE_PIXELS=None
+    im=Image.open('/tmp/a1.png').convert('RGB');P=240;im.crop(((180-125)*P,(90-45)*P,(180-105)*P,(90-30)*P)).save(O+'/west.jpg',quality=93)
+    im.resize((5400,5400),Image.LANCZOS).crop((40*60,20*60,90*60,75*60)).save(O+'/us.jpg',quality=92)
