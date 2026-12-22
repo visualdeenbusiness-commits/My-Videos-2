@@ -72,3 +72,5 @@ if J['kind']=='batch':
         if u not in F:F[u]=f'/tmp/src{len(F)}';subprocess.run(['curl','-sL','--retry','5','-o',F[u],u])
         j=dict(j,url=F[u]);o=f'output/aa/{n}';os.makedirs(o,exist_ok=True);t=time.time()
         p=subprocess.run([sys.executable,'tools/aa/enh.py',json.dumps(j),o],capture_output=True,text=True);open(o+'/log.txt','w').write((p.stdout+p.stderr)[-3000:]+f'\n{time.time()-t:.0f}s')
+if J['kind']=='usgs':
+    subprocess.run([sys.executable,'-m','pip','install','-q','numpy','opencv-python-headless']);sh(f"{sys.executable} tools/aa/usgs.py {O}; ls -l {O}")
