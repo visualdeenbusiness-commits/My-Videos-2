@@ -1,20 +1,20 @@
 {
- "id": "story_lustig",
+ "id": "story_emu",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
  "lines": [
-  "This man sold the Eiffel Tower. Then he came back, and sold it again.",
-  "His name was Victor Lustig, and in nineteen twenty five he read that the tower was rusting, and expensive to fix.",
-  "So he printed fake government papers, booked a fancy hotel, and invited the biggest scrap dealers in Paris.",
-  "He told them the tower was coming down, and whoever paid the most could have the metal.",
-  "One dealer paid a fortune, plus a bribe. Lustig grabbed the cash, and jumped on a train.",
-  "But the dealer was too embarrassed to call the police. So Lustig went back and did it again. This time the police did come, so he ran to America.",
-  "There, he sold a magic box that printed hundred dollar bills. It didn't. He had hidden real ones inside.",
-  "He even sold one to a Texas sheriff, who hunted him all the way to Chicago. Lustig told him he was using it wrong.",
-  "Then he picked the scariest man in America, Al Capone, and took fifty thousand dollars from him.",
-  "He locked it away for two months, then gave it all back, and said the deal had failed. Capone was so impressed by his honesty, he gave him a reward. That was the whole plan.",
-  "In the end they locked him in Alcatraz, the one place he couldn't talk his way out of."
+  "In nineteen thirty two, Australia went to war against a bird. And the bird won.",
+  "Twenty thousand hungry emus marched into the farms, and ate all the wheat.",
+  "The farmers begged for help, so the army sent a major, two soldiers, two machine guns, and ten thousand bullets.",
+  "They saw the first group, took aim, and the emus just ran in every direction.",
+  "So they hid, and waited. A thousand emus walked right up to them. They fired, and the gun jammed.",
+  "Then the major had a genius idea. He put the machine gun on a truck, and chased them.",
+  "But the emus were faster, and the ride was so bumpy, the gunner couldn't fire a single shot.",
+  "After six days, they had used two and a half thousand bullets, and nearly all the emus were still eating.",
+  "So the army went home. The major said the birds took bullets like tanks.",
+  "They tried again later, and by their own count, it took about ten bullets to kill one bird.",
+  "In parliament, somebody asked if the soldiers should get a medal. And a politician said, no, give it to the emus."
  ]
 }
