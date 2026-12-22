@@ -10,3 +10,8 @@ if J['kind']=='survey':
 elif J['kind']=='enh':
     subprocess.run([sys.executable,'-m','pip','install','-q','torch','--index-url','https://download.pytorch.org/whl/cpu']);subprocess.run([sys.executable,'-m','pip','install','-q','numpy','opencv-python-headless'])
     p=subprocess.run([sys.executable,'tools/aa/enh.py',json.dumps(J),O],capture_output=True,text=True);log.write((p.stdout+p.stderr)[-4000:])
+if J['kind']=='grab':
+    src=J['url']
+    if J.get('whole'):sh(f"curl -sL --retry 5 -o /tmp/v '{src}'");src='/tmp/v'
+    for a,b in J['spans']:
+        pre=max(0,a-3);sh(f"ffmpeg -v error -y -ss {pre} -i '{src}' -ss {a-pre} -t {b-a} -an -vf \"{J['vf']}\" -c:v libx264 -preset fast -crf {J.get('crf',16)} -pix_fmt yuv420p {O}/g{int(a):04d}.mp4")
