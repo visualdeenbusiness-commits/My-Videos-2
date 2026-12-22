@@ -1,0 +1,50 @@
+[
+ {
+  "id": "sv_onb",
+  "kind": "survey",
+  "step": 3,
+  "url": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4"
+ },
+ {
+  "id": "sv_reel06",
+  "kind": "survey",
+  "step": 4,
+  "url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_06of12.mp4"
+ },
+ {
+  "id": "sv_reel07",
+  "kind": "survey",
+  "step": 4,
+  "url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_07of12.mp4"
+ },
+ {
+  "id": "sv_reel08",
+  "kind": "survey",
+  "step": 4,
+  "url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_08of12.mp4"
+ },
+ {
+  "id": "sv_reel09",
+  "kind": "survey",
+  "step": 4,
+  "url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_09of12.mp4"
+ },
+ {
+  "id": "sv_reel10",
+  "kind": "survey",
+  "step": 4,
+  "url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_10of12.mp4"
+ },
+ {
+  "id": "sv_reel11",
+  "kind": "survey",
+  "step": 4,
+  "url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_11of12.mp4"
+ },
+ {
+  "id": "sv_reel12",
+  "kind": "survey",
+  "step": 4,
+  "url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_12of12.mp4"
+ }
+]
