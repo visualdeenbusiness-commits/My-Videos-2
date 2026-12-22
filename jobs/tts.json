@@ -1,11 +1,20 @@
 {
- "id": "hook_monalisa",
+ "id": "story_malloy",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
  "lines": [
-  "In nineteen eleven, a handyman walked out of the Louvre with the Mona Lisa.",
-  "Nobody noticed for a whole day."
+  "In nineteen thirty three, five men kept trying to murder this guy, and he just kept coming back for another drink.",
+  "His name was Michael Malloy, a homeless Irishman who spent every night in a secret bar in New York.",
+  "The owner needed money, so he and his friends secretly took out life insurance on him, and gave him free drinks until he dropped dead. But he didn't.",
+  "So they poured antifreeze in his whiskey. He asked for a refill. Then turpentine, then horse medicine, then rat poison, and he drank it all with a smile.",
+  "So they made him a sandwich, with rotten sardines and metal tacks inside, and he ate the whole thing.",
+  "Now they were getting desperate. On a freezing winter night, they carried him to a park, opened his shirt, and poured cold water all over him.",
+  "The next day he was back at the bar, complaining about a little chill.",
+  "So one of them got in his taxi, and hit him at forty five miles an hour. He vanished for three weeks, and they thought it was finally over.",
+  "Then the door opened, and in walked Mike, ready for a drink.",
+  "In the end, they used gas while he was passed out, and buried him fast. But soon every bar in the Bronx was whispering about Mike the Durable.",
+  "So the police dug him up, and four of the killers got the electric chair. Turns out, they were a lot easier to kill than he was."
  ]
 }
