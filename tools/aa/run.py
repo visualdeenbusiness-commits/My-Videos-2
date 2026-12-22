@@ -1,4 +1,4 @@
-import json,os,subprocess,sys
+import re,json,os,subprocess,sys
 J=json.loads(os.environ['JOB']);O='output/aa/'+J['id'];os.makedirs(O,exist_ok=True);log=open(O+'/log.txt','w')
 def sh(c):
     p=subprocess.run(c,shell=True,capture_output=True,text=True);log.write(f'$ {c[:300]}\n{(p.stdout+p.stderr)[-1500:]}\n');log.flush();return p.stdout
@@ -74,3 +74,19 @@ if J['kind']=='batch':
         p=subprocess.run([sys.executable,'tools/aa/enh.py',json.dumps(j),o],capture_output=True,text=True);open(o+'/log.txt','w').write((p.stdout+p.stderr)[-3000:]+f'\n{time.time()-t:.0f}s')
 if J['kind']=='usgs':
     subprocess.run([sys.executable,'-m','pip','install','-q','numpy','opencv-python-headless']);sh(f"{sys.executable} tools/aa/usgs.py {O}; ls -l {O}")
+if J['kind']=='wiki':
+    import urllib.request,urllib.parse
+    H={'User-Agent':'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)'}
+    def api(**q):return json.load(urllib.request.urlopen(urllib.request.Request('https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(dict(q,format='json',action='query')),headers=H),timeout=60))
+    out=[]
+    for k,q in J['q'].items():
+        try:
+            r=api(generator='search',gsrsearch=q,gsrnamespace=6,gsrlimit=8,prop='imageinfo',iiprop='url|size|extmetadata',iiurlwidth=500)['query']['pages'].values()
+            for i,p in enumerate(sorted(r,key=lambda p:p['index'])):
+                n=p['imageinfo'][0];e=n['extmetadata'];g=lambda x:re.sub('<[^>]+>','',str(e.get(x,{}).get('value','')))[:500]
+                out.append(dict(k=k,i=i,t=p['title'],w=n['width'],h=n['height'],url=n['url'],lic=g('LicenseShortName'),artist=g('Artist'),date=g('DateTimeOriginal'),credit=g('Credit'),desc=g('ImageDescription')))
+                sh(f"curl -sL --retry 3 -A '{H['User-Agent']}' -o {O}/{k}{i}.jpg '{n.get('thumburl')}'")
+        except Exception as x:log.write(k+repr(x)+'\n')
+    json.dump(out,open(O+'/i.json','w'),indent=1)
+if J['kind']=='photos':
+    for n,u in J['urls'].items():sh(f"curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/{n} '{u}'; ls -l /tmp/{n}; ffmpeg -v error -y -i /tmp/{n} -vf \"scale='min(3600,iw)':-2\" -q:v 2 {O}/{n}.jpg; ls -l {O}")
