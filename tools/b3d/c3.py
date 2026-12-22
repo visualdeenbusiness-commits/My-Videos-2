@@ -96,7 +96,7 @@ def L096(D):
     for i, (x, y) in enumerate(((.0, 9), (-.4, 10.8), (.45, 11.9), (0, 13.4), (-.3, 15))): person(M, 'walk', (x, y, Z), (1, .94, 1.02, .5, .97)[i], PI, coat=i in (0, 2, 4), fem=i == 1, child=i == 3, phase=i*.23, dur=D, vox=.026, path=[(0, (x, y + 1, Z)), (D, (x, y + 1 - .75*D, Z))])
     for x, y in ((-1.4, 8.6), (1.35, 11)): gun(M, person(M, 'walk', (x, y, Z), 1.03, PI, cap='cap', coat=True, dur=D, phase=.4, path=[(0, (x, y + 1, Z)), (D, (x, y + 1 - .75*D, Z))]))
     camrun([(0, (-.5, 2.2, .8), (0, 12, 1.2)), (D, (-.4, 1.2, .8), (0, 12, 1.2))], 28)
-def L097(D): M = am2(); street(M, True, wet=.06); usign(M, (2.5, 6.4, 0)); haze(.012, -10, 40); back(36, 7000, 3.2, 1.2, (-4, 4), (1, .7, .42), 5); person(M, 'idle', (-2.6, 5.2, 0), 1., -1.0, coat=True, dur=D); person(M, 'idle', (-3.3, 5.0, 0), .94, -1.0, fem=True, dur=D, phase=.4); camrun([(0, (-2.2, .6, 1.3), (-.8, 7, 1.9)), (D, (-1.5, 1.2, 1.4), (-.6, 7, 1.9))], 28)
+def L097(D): M = am2(); street(M, False, wet=.06); usign(M, (2.5, 6.4, 0)); haze(.012, -10, 40); back(36, 11000, 3.2, 1.2, (-4, 4), (1, .7, .42), 5); person(M, 'idle', (-2.4, 5.4, 0), 1., -1.0, coat=True, dur=D, vox=.016); person(M, 'idle', (-3.3, 5.0, 0), .94, -1.0, coat=True, dur=D, phase=.4, vox=.016); camrun([(0, (-2.2, .6, 1.3), (-.8, 7, 1.9)), (D, (-1.5, 1.2, 1.4), (-.6, 7, 1.9))], 28)
 def L098(D):
     M = am2(); stn(M, 0, 60, tint=ORG, le=26, sp=10); back(44, 6000, 2.8, 1.8, (-5.4, -2.4), (1, .84, .6), 6); r = random.Random(3)
     for i in range(14): person(M, ('idle', 'headShake', 'agree')[i % 3], (r.uniform(-5.6, -1.8), 8 + i*.75, PZ), r.uniform(.92, 1.04), r.choice((-PI/2, PI, PI + .5, PI/2, 0)), coat=i % 2 == 0, fem=i % 4 == 1, phase=i*.17, dur=D, vox=.034)
