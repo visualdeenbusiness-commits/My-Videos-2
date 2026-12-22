@@ -57,3 +57,8 @@ if J['kind']=='tex2':
     except Exception as e:log.write(repr(e))
     try:im=Image.open('/tmp/a1.png').convert('RGB');P=240;im.crop((55*P,45*P,75*P,60*P)).save(O+'/west.jpg',quality=93)
     except Exception as e:log.write(repr(e))
+if J['kind']=='raw':
+    sh(f"curl -sL --retry 4 -o {O}/a.mpeg https://archive.org/download/Operatio1955/Operatio1955.mpeg; curl -sL --retry 4 -o {O}/c.mpg https://archive.org/download/CEP_00_071/CEP_00_071.mpg; ls -l {O}")
+    sh(f"cd {O} && split -b 90m a.mpeg a.part. && rm a.mpeg; ls -l")
+    M=json.load(open('jobs/aa/extra.json'))
+    for n,u in M.items():sh(f"curl -sL --retry 4 -m 900 -o {O}/{n} '{u}'; ls -l {O}/{n}")

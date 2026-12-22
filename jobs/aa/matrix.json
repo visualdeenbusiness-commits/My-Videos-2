@@ -1,13 +1,6 @@
 [
  {
-  "id": "sfx",
-  "kind": "get",
-  "urls": {
-   "thunder.wav": "https://mcp.vidiq.com/mcp/downloads/sounds/pFDSmWFPDhvOQ-fKHROLjZqTsiW6fRnxyBlI5gf3yos",
-   "wind.wav": "https://mcp.vidiq.com/mcp/downloads/sounds/jOVT_mQ2jOoti1YzXnkrDGoantLjhgEyFbcuakCJeYo",
-   "boom.wav": "https://mcp.vidiq.com/mcp/downloads/sounds/lh9ZGoQq1Y_tle-ZvbqOdFZkfHFeJkCQRq8GcQra3yc",
-   "gust.wav": "https://mcp.vidiq.com/mcp/downloads/sounds/LRpzSvWw4aes12aNUrLFOeOmu0z9uLC165FP1H6IRvg",
-   "shutter.wav": "https://mcp.vidiq.com/mcp/downloads/sounds/mLW0voLJK4WPhqnOL3dc6p2MY0QNuieNFUyNWxdvBYA"
-  }
+  "id": "raw",
+  "kind": "raw"
  }
 ]
