@@ -62,7 +62,7 @@ def outside(M, D, v, guards=(), sta=None, dark=False, y0=-40, y1=120):   # the w
     r = R.random; T = []; wall = boxes('ow', [(5.6, 40, 1.5, .1, 260, 5)], M['conc'] if 'conc' in M else M['plat']); T.append(wall); T.append(boxes('op', [(2.6, y0 + i*3.2, 1.5, .24, .24, 5) for i in range(int((y1 - y0)/3.2))], M['plat']))
     if sta:
         a, b = sta; T += [boxes('pf', [(4.0, (a + b)/2, -.1, 3.2, b - a, .9)], M['plat']), boxes('tw', [(5.5, (a + b)/2, 1.8, .06, b - a, 3.6)], M['tile'])]
-        for k in range(int((b - a)/9)): l = light('AREA', (4, a + 4 + k*9, 3.3), 50, (1, .82, .55), .7, (4, a + 4 + k*9, 0)); T.append(l)
+        for k in range(int((b - a)/5)): l = light('AREA', (4, a + 3 + k*5, 3.3), 95, (1, .82, .55), .7, (4, a + 4 + k*9, 0)); T.append(l)
         for x, y, h in guards: g = person(M, 'idle', (x, y, .35), 1.02, h, cap='cap', coat=True, dur=D, path=[(0, (x, y, .35)), (D, (x, y - v*D, .35))])
     for o in T: p = tuple(o.location); move(o, [(0, p), (D, (p[0], p[1] - v*D, p[2]))], True)
 def rider(M, D, y, x=.86, fem=False, paper=False, h=1.): 
@@ -82,7 +82,7 @@ def L090(D):   # speedometer falls to 25
     n = boxes('nd', [(0, 0, .12, .014, .008, .3)], M['red'], .003); n.location = (0, -.1, 0); cyl('nh', (0, -.1, 0), .03, .03, M['steel'], 'Y')
     for t, v in ((0, 52), (D*.2, 50), (D*.6, 25), (D*.7, 24), (D*.8, 25), (D, 25)): n.rotation_euler = (0, A(v), 0); n.keyframe_insert('rotation_euler', frame=1 + t*FPS)
     l = light('AREA', (-1.2, -1.6, .9), 16, (1, .8, .5), .5, (0, 0, 0)); l2 = light('AREA', (1.6, -.8, .3), 5, (.5, .7, 1), .3, (0, 0, 0)); move(l2, [(i*.45, (1.6, -1.6 + (i % 2)*1.3, .3)) for i in range(int(D/.45) + 1)]); camrun([(0, (-.28, -1.35, -.12), (0, 0, 0)), (D, (.02, -1.0, -.03), (0, 0, .01))], 34, 3.2, 1.0, shake=.12)
-def L091(D): M = am2(); M['tile'] = brickmat('tile2', PAL, tuple(c*.87 for c in PAL), (.06, .055, .045), 1., .3, .15, .22, .006, .4); coach(M, 0, 9); outside(M, D, 4.4, ((3.4, 11, PI/2), (3.9, 19, PI/2)), (6, 6 + 4.4*D*.75)); rider(M, D, 6.6, .95); camrun([(0, (-.75, 3.2, 1.45), (2.6, 6.4, 1.35)), (D, (-.55, 3.5, 1.45), (2.6, 6.6, 1.35))], 26, shake=.25)
+def L091(D): M = am2(); M['tile'] = brickmat('tile2', PAL, tuple(c*.87 for c in PAL), (.06, .055, .045), 1., .3, .15, .22, .006, .4); coach(M, 0, 9); outside(M, D, 4.4, ((3.1, 17.5, PI/2), (3.3, 26, PI/2)), (4, 6 + 4.4*D*.8)); rider(M, D, 6.6, .95); camrun([(0, (-.75, 3.2, 1.45), (2.6, 6.4, 1.35)), (D, (-.55, 3.5, 1.45), (2.6, 6.6, 1.35))], 26, shake=.25)
 def L092(D): M = am2(); M['tile'] = brickmat('tile2', ORG, tuple(c*.87 for c in ORG), (.06, .055, .045), 1., .3, .15, .22, .006, .4); coach(M, 0, 9); outside(M, D, 5.0, ((3.6, 14, PI/2),), (5, 5 + 5*D + 8)); camrun([(0, (-.35, 4.2, 1.42), (2.6, 5.6, 1.4)), (D, (-.1, 4.3, 1.42), (2.6, 5.7, 1.4))], 28, shake=.25)
 def L093(D): M = am2(); coach(M, -2, 13); outside(M, D, 5.0); [rider(M, D, y, .95, f, p) for y, f, p in ((5.0, False, True), (6.7, True, False), (8.1, False, True), (9.8, False, True))]; person(M, 'idle', (-.3, 9.5, .0), 1., PI, coat=True, dur=D); camrun([(0, (-.8, 1.4, 1.35), (.5, 8, 1.1)), (D, (-.7, 2.4, 1.35), (.5, 8, 1.1))], 28, shake=.2)
 def L094(D):   # the lamps in the carriage flicker, outside nothing but black

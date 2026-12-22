@@ -17,12 +17,15 @@ def L014(D):
     camrun([(0, (-.3, 6.6, .8), (0, 17, 1.5)), (D, (-.4, 6.3, 1.15), (-.05, 17, 1.75))], 26)
 def L016(D): M = am2(); tun(M, 8, 26, hz=.016); gate(M, 17); l = torch(M, (.6, 13.6, 1.2), (0, 17, 1.4), 1500, cone=45); ktorch(l, [(0, (.6, 13.6, 1.2), (-1.2, 17, 1.9)), (D*.7, (.6, 13.8, 1.2), (.7, 17, 1.2)), (D, (.6, 13.8, 1.2), (.9, 17, 1.))]); en(l, [(0, 1500), (D*.7, 1500), (D, 60)]); person(M, 'idle', (-.35, 14.2, Z), 1., 0, coat=True, dur=D); camrun([(0, (1.15, 12.2, 1.35), (-.4, 17, 1.5)), (D, (.85, 12.9, 1.4), (-.35, 17, 1.5))], 34)
 def L017(D): berlin(D, [(0, (.9, -3.0, 2.0), (.5, -.2, 0)), (D*.5, (1.2, -7.4, 6.2), (-.2, -.2, 0)), (D, (1.6, -9.5, 8.2), (-.5, -.5, 0))], show=('U8',), lens=36)
-def L020(D):   # last night: lit train slides by with people behind the windows
-    M = am2(); M['lampwin'] = mat('lw', (1, .9, .7), emit=(1, .8, .48), strength=3.2); stn(M, 0, 60, tint=GRN, le=40); T = train(M, 0, 0, cars=4)
-    for c in range(4):
-        for i in range(6):
-            if R.random() < .7: bpy.ops.mesh.primitive_uv_sphere_add(radius=.13, location=(-1.2, c*16.2 + 2.1 + i*2.35 + R.uniform(-.5, .5), 1.95), segments=16, ring_count=10); h = bpy.context.object; h.scale = (.12, .85, 1.2); h.data.materials.append(M['sil']); b = boxes('b', [(-1.2, h.location.y, 1.66, .02, .44, .3)], M['sil']); h.parent = T; b.parent = T
-    move(T, [(0, (0, 9, 0)), (D, (0, 9 - 4.4*D, 0))], True); camrun([(0, (-3.7, 10.2, 1.8), (0, 11.2, 1.9)), (D, (-3.4, 10.7, 1.8), (0, 11.4, 1.9))], 34)
+def L020(D):   # last night: a lit carriage slides by, real figures behind open windows
+    M = am2(); stn(M, 0, 60, tint=GRN, le=150); T = link(bpy.data.objects.new('T', None)); n = 16; O = []; Y = lambda k: 2.35*k + (.9*(k//6)); L_ = Y(n)
+    O.append(boxes('low', [(-1.15, L_/2, 1.1, .1, L_, 1.02), (-1.15, L_/2, 2.84, .1, L_, .74)], M['yellow'], .02)); O.append(boxes('post', [(-1.15, Y(k), 2.05, .1, .6, .9) for k in range(n)], M['yellow'], .02)); O.append(boxes('fr', [(-1.21, Y(k) + 1.175, z, .03, 1.8, .045) for k in range(n - 1) for z in (1.62, 2.47)], M['steel'])); O.append(boxes('jt', [(-1.19, Y(6*q) - .45, 1.9, .12, .5, 2.7) for q in (1, 2)], M['black'])); O.append(boxes('sk', [(-1.0, L_/2, .45, .3, L_, .35)], M['black']))
+    g = mat('inb', (.5, .42, .28), .6, emit=(1, .7, .36), strength=.62); O.append(boxes('in', [(1.0, L_/2, 1.9, .05, L_, 2.4)], g)); O.append(boxes('inw', [(.96, Y(k) + 1.175, 2.05, .03, 1.7, .8) for k in range(n)], mat('nw', (.02, .025, .04), .1))); O.append(boxes('ic', [(0, L_/2, 3.0, 2.2, L_, .05)], M['paint'])); O.append(boxes('br', [(-.5, L_/2, 2.62, .03, L_, .03)] + [(-.5, Y(k) + .3, 1.9, .03, .03, 2.2) for k in range(0, n, 2)], M['steel']))
+    for k in range(0, n, 2): l = light('AREA', (0, Y(k) + 1.2, 2.9), 26, (1, .84, .58), .8, (0, Y(k) + 1.2, 0)); O.append(l)
+    for i in range(21):
+        P = person(M, ('idle', 'headShake', 'agree')[i % 3], (0, 0, 0), R.uniform(.95, 1.03), (PI/2, 0, -PI/2, PI)[i % 4] + R.uniform(-.3, .3), coat=i % 2 == 0, fem=i % 4 == 1, cap='cap' if i == 5 else None, phase=i*.17, dur=D, vox=.024); P[0].parent = T; P[0].location = (-.55 - .25*(i % 2), 1.6 + i*1.38 + R.uniform(-.25, .25), .62 if i % 3 else .16)
+    for o in O: o.parent = T
+    move(T, [(0, (0, 7.5, 0)), (D, (0, 7.5 - 4.0*D, 0))], True); camrun([(0, (-3.9, 10.2, 1.85), (0, 11.0, 1.95)), (D, (-3.6, 10.7, 1.85), (0, 11.2, 1.95))], 30)
 def L021(D):   # everybody out
     M = am2(); M['lampwin'] = mat('lw', (1, 1, 1), emit=(1, .82, .52), strength=6); strn(M['lampwin'], [(0, 6), (D*.72, 6), (D*.74, 1), (D*.77, 5), (D*.8, 0)]); stn(M, 0, 40, tint=GRN, le=18); train(M, 3, 0); clock(M, (-2.8, 15.5, 2.75), 2, 30)
     for i in range(7): y = 7 + i*1.35; t = D*(.1 + .07*(i*3 % 7)); person(M, 'walk', (-1.9, y, PZ), R.uniform(.92, 1.04), PI/2 - .5, coat=i % 2 == 0, fem=i % 3 == 1, phase=i*.23, dur=D, path=[(0, (-1.45, y, PZ)), (t, (-1.6, y, PZ)), (D, (-1.7 - (D - t)*.62, y + (D - t)*.32, PZ))], vox=.026)
