@@ -1,32 +1,42 @@
 [
  {
-  "id": "tex",
-  "kind": "tex"
+  "id": "pk77",
+  "kind": "peek",
+  "url": "https://archive.org/download/youtube-77hjijJtDAA/77hjijJtDAA.mkv",
+  "t": [
+   300,
+   420,
+   560
+  ]
  },
  {
-  "id": "door2k",
-  "kind": "survey",
-  "step": 2,
-  "tr": 1,
-  "url": "https://archive.org/download/202270_Operation_Doorstep/202270_Operation_Doorstep_master.intros.mov"
+  "id": "pkzt",
+  "kind": "peek",
+  "url": "https://archive.org/download/youtube-ztJXZjIp8OA/ztJXZjIp8OA.webm",
+  "t": [
+   30,
+   90,
+   150
+  ]
  },
  {
-  "id": "door137",
-  "kind": "survey",
-  "step": 5,
-  "url": "https://archive.org/download/el-mp16-137_2Mbps/el-mp16-137_2Mbps.mp4"
+  "id": "pkcep",
+  "kind": "peek",
+  "url": "https://archive.org/download/CEP_00_071/CEP_00_071.mpg",
+  "t": [
+   8,
+   20,
+   35
+  ]
  },
  {
-  "id": "cue55",
-  "kind": "survey",
-  "step": 3,
-  "tr": 1,
-  "url": "https://archive.org/download/Operatio1955/Operatio1955.mpeg"
- },
- {
-  "id": "middle",
-  "kind": "survey",
-  "step": 3,
-  "url": "https://archive.org/download/the-house-in-the-middle-1954/the-house-in-the-middle-1954-10mbps.mp4"
+  "id": "pk64",
+  "kind": "peek",
+  "url": "https://archive.org/download/Operatio1964/Operatio1964.mpeg",
+  "t": [
+   300,
+   420,
+   560
+  ]
  }
 ]

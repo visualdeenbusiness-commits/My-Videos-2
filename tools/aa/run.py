@@ -41,3 +41,7 @@ if J['kind']=='tex':
     Image.MAX_IMAGE_PIXELS=None
     im=Image.open('/tmp/a1.png').convert('RGB');P=240;im.crop(((180-125)*P,(90-45)*P,(180-105)*P,(90-30)*P)).save(O+'/west.jpg',quality=93)
     im.resize((5400,5400),Image.LANCZOS).crop((40*60,20*60,90*60,75*60)).save(O+'/us.jpg',quality=92)
+if J['kind']=='peek':
+    sh(f"curl -sL --retry 5 -o /tmp/v '{J['url']}'");sh("ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration,bit_rate -of compact /tmp/v")
+    for t in J['t']:sh(f"ffmpeg -v error -y -ss {t} -i /tmp/v -frames:v 1 -q:v 2 {O}/p{t}.jpg")
+    sh(f"ffmpeg -v error -y -i /tmp/v -vf \"fps=1/4,scale=200:150,drawtext=text='%{{pts\\:flt}}':fontsize=18:fontcolor=yellow:box=1:boxcolor=black,tile=16x14\" -frames:v 1 -q:v 4 {O}/s.jpg")
