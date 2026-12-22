@@ -1,12 +1,14 @@
 {
- "id": "zz3_vo3",
+ "id": "zz3_vo4",
  "speaker": "Ryan",
  "language": "German",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Ruhiger, spannender Dokumentarfilm-Sprecher.",
  "lines": [
-  "Erst kommt der Stacheldraht, dann die Mauer. Sie trennt Nachbarn, Familien, eine ganze Stadt.",
-  "Erst kommt der Stacheldraht, dann die Mauer. Sie trennt Nachbarn, Familien, eine ganze Stadt.",
-  "Erst kommt der Stacheldraht, dann die Mauer. Sie trennt Nachbarn, Familien, eine ganze Stadt."
+  "An einem Abend im März steht dort unten ein Mann mit einer roten Lampe.",
+  "An einem Abend im März steht dort unten ein Mann mit einer roten Lampe.",
+  "An einem Abend im März steht dort unten ein Mann mit einer roten Lampe.",
+  "Und im Tunnel steht ein Mann mit einer roten Lampe.",
+  "Und im Tunnel steht ein Mann mit einer roten Lampe."
  ]
 }
