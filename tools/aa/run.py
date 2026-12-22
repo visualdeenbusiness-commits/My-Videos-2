@@ -15,3 +15,14 @@ if J['kind']=='grab':
     if J.get('whole'):sh(f"curl -sL --retry 5 -o /tmp/v '{src}'");src='/tmp/v'
     for a,b in J['spans']:
         pre=max(0,a-3);sh(f"ffmpeg -v error -y -ss {pre} -i '{src}' -ss {a-pre} -t {b-a} -an -vf \"{J['vf']}\" -c:v libx264 -preset fast -crf {J.get('crf',16)} -pix_fmt yuv420p {O}/g{int(a):04d}.mp4")
+if J['kind']=='mxf':  # fast span from a huge constant-bitrate MXF: header + byte range
+    src=J['url'];sz=J['size'];du=J['dur'];a,b=J['span'];o=int(sz*a/du)-2000000;e=int(sz*b/du)+2000000
+    sh(f"curl -sL --retry 5 -r 0-3000000 -o /tmp/h '{src}'; curl -sL --retry 5 -r {o}-{e} -o /tmp/c '{src}'; ls -l /tmp/h /tmp/c")
+    d=open('/tmp/c','rb').read();k=bytes.fromhex('060e2b34020501010d0103010401')  # generic container system item: start of an edit unit
+    i=d.find(k);j=d.find(bytes.fromhex('060e2b34010201010d01030115'));log.write(f'sys {i} pic {j}\n')
+    h=open('/tmp/h','rb').read();hi=h.find(k);hj=h.find(bytes.fromhex('060e2b34010201010d01030115'));log.write(f'h {hi} {hj}\n')
+    s=i if i>=0 else j;hs=hi if hi>=0 else hj;open('/tmp/v.mxf','wb').write(h[:hs]+d[s:])
+    sh("ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -of compact /tmp/v.mxf")
+    sh(f"ffmpeg -v error -y -fflags +genpts -err_detect ignore_err -i /tmp/v.mxf -map 0:v:0 -vf \"{J['vf']}\" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p {O}/g{int(a):04d}.mp4; ls -l {O}; ffprobe -v error -show_entries format=duration -of csv=p=0 {O}/g{int(a):04d}.mp4")
+    if not os.path.exists(f'{O}/g{int(a):04d}.mp4') or os.path.getsize(f'{O}/g{int(a):04d}.mp4')<200000:  # fallback: raw mpeg2 elementary stream
+        sh(f"ffmpeg -v error -y -f mpegvideo -framerate 60000/1001 -i /tmp/c -vf \"{J['vf']}\" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p {O}/g{int(a):04d}.mp4; ls -l {O}")
