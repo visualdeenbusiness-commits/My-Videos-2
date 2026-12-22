@@ -14,4 +14,4 @@ def tex(n,z,l0,t0,l1,t1,p):
         for (zz,y,x),i in e.map(get,[(z,y,x) for y in range(y0,y1+1) for x in range(x0,x1+1)]):m[(y-y0)*256:(y-y0+1)*256,(x-x0)*256:(x-x0+1)*256]=i
     w,h=int((l1-l0)*p),int((t0-t1)*p);mx=np.tile((X(l0+(np.arange(w)+.5)/p)-x0*256).astype(np.float32),(h,1));my=np.repeat((Y(t0-(np.arange(h)+.5)/p)-y0*256).astype(np.float32)[:,None],w,1)
     cv2.imwrite(f'{O}/{n}.jpg',cv2.remap(m,mx,my,cv2.INTER_LINEAR if n!='us' else cv2.INTER_AREA),[1,93]);print(n,m.shape,w,h)
-tex('us',7,-130,60,-60,15,60);tex('west',8,-125,45,-105,30,180);tex('near',10,-120,39,-111,34.5,480)
+U=U.replace('USGSImageryOnly','USGSShadedReliefOnly');tex('rel8',8,-125,45,-105,30,180);tex('rel10',10,-120,39,-111,34.5,480)
