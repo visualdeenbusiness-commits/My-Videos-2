@@ -47,12 +47,12 @@ def loft(name,secs,m,cap=True):
     return mesh(name,vs,fs,m)
 def man(seat=False,torch=False):
     "sailor in a duffel coat and cap, seen mostly in silhouette"
-    e=bpy.data.objects.new('man',None); link(e); obs=append('body.blend',('rig','face','hands','eye_l','eye_r','suit')); rig=[o for o in obs if o.type=='ARMATURE'][0]; P=[]
+    e=bpy.data.objects.new('man',None); link(e); obs=append('body.blend',('rig','face','hands','eye_l','eye_r','suit')); suit=[o for o in obs if o.name.startswith('suit')][0]; rig=[o for o in obs if o.type=='ARMATURE'][0]; P=[]
     for b,d in (('upperarm01.L',(.25,-.1,-.95)),('upperarm01.R',(-.25,-.15,-.95)),('lowerarm01.L',(-.05,-.45,-.85)),('lowerarm01.R',(.0,-.9 if torch else -.45,-.15 if torch else -.85))):
         pb=rig.pose.bones[b]; pb.rotation_mode='QUATERNION'; bn=rig.data.bones[b]; d0=(bn.tail_local-bn.head_local).normalized(); pr=rig.pose.bones[b.replace('lower','upper')]; Q=Quaternion(); 
         if 'lower' in b: B=rig.data.bones[pr.name].matrix_local.to_quaternion(); Q=B@pr.rotation_quaternion@B.inverted()
         t=Q.inverted()@V(d).normalized(); B=bn.matrix_local.to_quaternion(); pb.rotation_quaternion=B.inverted()@d0.rotation_difference(t)@B
-    coat=mat('coat',(.020,.021,.024),.9,bump=[(60,.3)]); 
+    coat=mat('coat',(.020,.021,.024),.9,bump=[(60,.3)]); suit.data.materials.clear(); suit.data.materials.append(coat)
     def el(z,a,b,y=0,amp=.0): return [(a*(1+amp*math.sin(7*t+z*9))*math.cos(t),y+b*(1+amp*math.sin(7*t+z*9))*math.sin(t),z) for t in [2*math.pi*k/36 for k in range(36)]]
     c=loft('coat',[el(.62,.27,.21,.0,.06),el(.80,.255,.20,0,.05),el(1.0,.235,.18,0,.03),el(1.15,.225,.17),el(1.30,.235,.165),el(1.40,.215,.14),el(1.46,.13,.11,-.01),el(1.52,.095,.095,-.02),el(1.55,.085,.09,-.02)],coat); 
     cap=loft('cap',[el(1.665,.092,.108,-.045),el(1.70,.098,.115,-.045),el(1.715,.135,.150,-.05),el(1.735,.125,.14,-.05),el(1.745,.03,.03,-.05)],mat('cap',(.55,.55,.55) if torch else (.02,.02,.025),.7))
@@ -93,14 +93,14 @@ def bow():
     lib.MURK.update(DAWN,k=.0135); append('ship.blend'); s,us=sea(); refog(); murk_world(1.0); light('AREA',(150,-90,90),110000,(.78,.9,1),50,(90,0,5)); c=cam((0,0,1),(0,1,0),24)
     def up(u,t,f): us(t); aim(c,lv((128,-15,.9),(118.5,-11.5,1.2),sm(u)),lv((99,-1,8.0),(98,-1,9.5),sm(u)))
     return up
-@shot('sink',10)
+@shot('sink',14)
 def sink():
     lib.MURK.update(DAWN,k=.03,top=(.15,.18,.21),mid=(.12,.145,.165)); dv=Diver(); bt=boat(); s,us=sea(col=(.004,.010,.012),scale=1.6); rp=ripple(s.data.materials[0]); refog(); murk_world(1.1); bt.location=(-2.4,3.6,0); bt.rotation_euler=(0,0,math.radians(12)); light('AREA',(-2.5,-1,3.2),160,(.75,.88,1),1.4,(0,-.1,.2)); light('AREA',(2.0,1.4,1.2),60,(1,.72,.45),.5,(0,0,.2)); light('AREA',(.75,-1.9,.75),9,(.8,.9,1),.3,(0,-.1,.1)); c=cam((0,-1,0),(0,0,0),55,1.3,2.2)
     def up(u,t,f):
-        us(t); rp(t,7.9); dv.reset(); 
+        us(t); rp(t,10.9); dv.reset(); 
         for sd,sx in (('L',1),('R',-1)): dv.point('upperarm01.'+sd,(sx*.7,-.5,-.35)); dv.point('lowerarm01.'+sd,(sx*.15,-.95,.05+.1*math.sin(t*2+sx)))
-        d=max(0,t-6.2); br=math.sin(t*2*math.pi/2.1)*(1 if t<6 else 0); z=-1.47+.035*math.sin(t*1.7)+.012*br-.17*d**1.7
-        dv.x('head',-6+5*math.sin(t*.8)); dv.x('neck01',-4); dv.apply((0,0,z),(4+3*math.sin(t*.7),2.5*math.sin(t*1.2),-14+8*math.sin(t*.35)),(0,0,0)); bt.location.z=.05*math.sin(t*1.1); a=lv((.42,-1.62,.20),(.30,-1.36,.16),sm(u)); aim(c,a,lv((-.05,0,.98-.90),(-.03,0,.06),sm(u)))
+        d=max(0,t-9.3); br=math.sin(t*2*math.pi/2.1)*(1 if t<9 else 0); z=-1.503+.018*math.sin(t*1.3)+.008*br-.17*d**1.7
+        dv.x('head',-6+5*math.sin(t*.8)); dv.x('neck01',-4); dv.apply((0,0,z),(4+3*math.sin(t*.7),2.5*math.sin(t*1.2),-14+8*math.sin(t*.35)),(0,0,0)); bt.location.z=.05*math.sin(t*1.1); a=lv((.42,-1.66,.20),(.32,-1.46,.17),sm(u)); aim(c,a,lv((-.05,0,.085),(-.03,0,.075),sm(u)))
         c.data.dof.focus_distance=1.35
     return up
 def dial():
@@ -211,6 +211,14 @@ def net():
     loft('fboat',L,hb).location=(.8,1.2,7.0); refog(); murk_world(.55); w=surface(300,bright=1.7,col=(.62,.82,.62)); bpy.data.objects['surface'].location.z=7.1; light('AREA',(0,1,9),1400,(.75,1,.8),3,(0,0,0)); light('AREA',(-3,-4,1),60,(.6,1,.9),1.5,(0,0,1.5)); motes(500,(0,-1,1.5),(3,3,2.5),a=.0015,b=.006); sh=shafts(9,((-4,4),(-1,5)),6.9,9,col=(.55,.8,.5),power=.07,w=(.15,.6)); c=cam((0,0,0),(0,1,0),32)
     def up(u,t,f): w.default_value=t*.4; z=lerp(-2.0,1.3,u)+.10*math.sin(t*2.2); G.location=(.05*math.sin(t*.9),0,z); G.rotation_euler=(math.radians(4*math.sin(t*.8)),math.radians(4*math.sin(t*1.1)),t*.05-.45); a=lv((-1.5,-4.3,-1.6),(-1.0,-3.3,-1.2),sm(u)); aim(c,a,(0,0,z+lerp(1.6,1.0,sm(u)))); sh(t,a)
     return up
+@shot('men',4.5)
+def men():
+    lib.MURK.update(DAWN,k=.030,top=(.115,.14,.165),mid=(.10,.12,.14)); bt=boat(); dv=Diver(); m1,_=man(); m2,_=man()
+    for m,p,ro in ((m1,(-1.5,-.62,.75),6),(m2,(-2.75,-.55,.75),32)): m.parent=bt; m.location=p; m.rotation_euler=(math.radians(9),0,math.radians(ro))
+    s,us=sea(scale=1.3); refog(); murk_world(1.0); light('AREA',(-8,-14,9),900,(.75,.88,1),5,(-1,-2,1)).visible_glossy=False; light('AREA',(-4.4,-2.2,1.9),45,(1,.75,.5),.6,(-3.2,-3.4,0)); c=cam((0,0,1),(0,1,0),38,4.2,2.8)
+    def up(u,t,f):
+        us(t); bt.location.z=.04*math.sin(t*1.1); bt.rotation_euler=(math.radians(1.6*math.sin(t*.9)),0,0); dv.reset(); dv.x('head',-26); dv.x('neck01',-10); dv.apply((-3.25,-3.6,-1.44+.03*math.sin(t*1.7)),(0,2*math.sin(t),182),(0,0,0)); a=lv((-3.55,1.35,3.15),(-3.15,.95,3.05),sm(u)); aim(c,a,(-2.55,-2.6,.75)); c.data.dof.focus_distance=lerp(2.6,(dv.world('head')-V(a)).length,sm((t-.8)/1.6))
+    return up
 def desk():
     lib.MURK.update(k=.0001); wd=mat('wood',(.055,.026,.012),.32,bump=[(30,.10)],coat=.4); nt=wd.node_tree; b=nt.nodes['Principled BSDF']; tc=nt.nodes.new('ShaderNodeTexCoord'); mp=nt.nodes.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value=(2.2,34,1); nt.links.new(tc.outputs['Object'],mp.inputs[0]); n=N(nt,'ShaderNodeTexNoise'); n.inputs['Scale'].default_value=2.4; n.inputs['Detail'].default_value=9; n.inputs['Distortion'].default_value=.6; nt.links.new(mp.outputs[0],n.inputs[0]); r=nt.nodes.new('ShaderNodeValToRGB'); r.color_ramp.elements[0].color=(.018,.008,.004,1); r.color_ramp.elements[1].color=(.10,.046,.02,1); r.color_ramp.elements[0].position=.35; r.color_ramp.elements[1].position=.68; nt.links.new(n.outputs[0],r.inputs[0]); nt.links.new(r.outputs[0],b.inputs['Base Color']); mesh('desk',[(-2,-2,0),(2,-2,0),(2,2,0),(-2,2,0)],[(0,1,2,3)],wd,False); world(None,(.010,.014,.020),1)
 def sheet(w,h,loc,rot,m,curl=.0004,seed=0):
@@ -229,20 +237,22 @@ def file():
     pen=tube('pen',[(.20,-.10,.006),(.33,-.02,.006)],.0052,mat('pen',(.01,.01,.012),.12,coat=1)); light('SPOT',(-.30,.42,.62),7.5,(1,.74,.46),.02,(-.03,0,0),spot_size=math.radians(33),spot_blend=.7); light('AREA',(.9,-.4,.5),1.2,(.4,.6,1),.3,(0,0,0)); sh=mesh('shadow',[(-.09,-.2,0),(.09,-.2,0),(.09,.2,0),(-.09,.2,0)],[(0,1,2,3)],ink,False); sh.visible_camera=False; c=cam((0,-.3,.3),(0,0,0),50,.3,2.8)
     def up(u,t,f): a=lv((.10,-.24,.165),(-.085,-.175,.185),sm(u)); aim(c,a,lv((.045,.050,0),(-.078,.018,.01),sm(u*1.15))); c.data.dof.focus_distance=(V(a)-lv((.03,.05,.01),(-.075,.03,.013),sm(u*1.15))).length; sh.location=(-.55+1.1*u,.22,.32); 
     return up
-@shot('paper',8)
+@shot('paper',11.6)
 def paper():
     desk(); sheet(.21,.297,(0,0,.002),0,pap('pg',(.66,.60,.48)),seed=5); ink=mat('ink',(.014,.014,.018),.7); rp=mat('redp',(.50,.018,.012),.75,bump=[(900,.6)]); z=.0030
     txt('ADMIRALTY',(0,.112,z),.0085,ink,align='CENTER'); txt('29 April 1956',(.028,.092,z),.0050,ink)
     L=["Commander L. K. P. CRABB, R.N.V.R., has not","returned from a test dive.  The dive took place","in connection with trials of certain underwater","apparatus.   The location was","","Commander Crabb is presumed to have drowned."]
     for i,l in enumerate(L):
         if l: txt(l,(-.080,.066-.0125*i,z),.0050,ink).visible_shadow=False
-    txt('STOKES BAY.',(.0115,.066-.0125*3,z),.0050,ink).visible_shadow=False; y=.066-.0125*3; line=[(.0095+.0375*i/20,y+.00025*math.sin(i*1.1)-.0008+.0016*i/20,z+.0002) for i in range(21)]
+    txt('STOKES BAY.',(.0115,.066-.0125*3,z),.0050,ink).visible_shadow=False; y=.066-.0125*3; line=[(.0095+.0315*i/20,y+.00025*math.sin(i*1.1)-.0008+.0016*i/20,z+.0002) for i in range(21)]
     pc=link(bpy.data.objects.new('P',None)); pm=mat('pbody',(.32,.012,.01),.3,coat=.6); wm=mat('pw',(.55,.36,.18),.7); d=V((.45,-.30,.84)).normalized(); o=tube('p',[d*.022,d*.17],.0037,pm); o.parent=pc; q=d.to_track_quat('Z','Y'); k=loft('tip',[[q@V((r*math.cos(t),r*math.sin(t),h)) for t in [2*math.pi*j/24 for j in range(24)]] for r,h in ((.0005,0),(.0012,.005))],rp); k.parent=pc; k=loft('tipw',[[q@V((r*math.cos(t),r*math.sin(t),h)) for t in [2*math.pi*j/24 for j in range(24)]] for r,h in ((.0012,.005),(.0037,.023))],wm); k.parent=pc
-    segs=[tube('rl',[line[i],line[i+1]],.00036,rp,2) for i in range(20)]; light('SPOT',(-.32,.34,.50),5.5,(1,.76,.48),.03,(0,.02,0),spot_size=math.radians(34),spot_blend=.75); light('AREA',(.8,-.5,.5),.9,(.4,.6,1),.3,(0,0,0)); c=cam((0,-.3,.3),(0,0,0),60,.3,3.2)
+    segs=[tube('rl',[line[i],line[i+1]],.00036,rp,2) for i in range(20)]
+    for o in segs: o.visible_shadow=False
+    light('SPOT',(-.32,.34,.50),5.5,(1,.76,.48),.03,(0,.02,0),spot_size=math.radians(34),spot_blend=.75); light('AREA',(.8,-.5,.5),.9,(.4,.6,1),.3,(0,0,0)); c=cam((0,-.3,.3),(0,0,0),60,.3,3.2)
     def up(u,t,f):
-        s=max(0,min(1,(t-5.2)/.75)); i=s*20
+        s=max(0,min(1,(t-7.75)/.8)); i=s*20
         for j,o in enumerate(segs): o.hide_render=not(j<i)
-        k=min(19,int(i)); p=V(line[k]).lerp(V(line[k+1]),i-k if i<20 else 1); ap=sm((t-4.2)/1.0); aw=sm((t-6.3)/1.2); pc.location=p+V((.16,-.06,.10))*(1-ap)+V((.10,-.08,.05))*aw; a=lv((-.085,-.115,.130),(.018,-.040,.095),sm(u*1.1)); aim(c,a,lv((-.050,.060,0),(.022,y+.004,0),sm(u*1.25)),roll=math.radians(lerp(5,-2,u))); c.data.dof.focus_distance=(V(a)-lv((-.045,.062,z),(.026,y,z),sm(u*1.25))).length
+        k=min(19,int(i)); p=V(line[k]).lerp(V(line[k+1]),i-k if i<20 else 1); ap=sm((t-6.6)/1.1); aw=sm((t-9.0)/1.2); pc.location=p+V((.16,-.06,.10))*(1-ap)+V((.10,-.08,.05))*aw; a=lv((-.085,-.115,.130),(.018,-.040,.095),sm(u*1.1)); aim(c,a,lv((-.050,.060,0),(.022,y+.004,0),sm(u*1.75)),roll=math.radians(lerp(5,-2,u))); c.data.dof.focus_distance=(V(a)-lv((-.045,.062,z),(.026,y,z),sm(u*1.75))).length
     return up
 def run(name,frames,out,w,h,spp,prefix='',sec=None):
     clear(); sc,f=S[name]; sc=sec or sc; tot=int(round(sc*24)); up=f(); setup(w,h,spp); s=bpy.context.scene; import time
