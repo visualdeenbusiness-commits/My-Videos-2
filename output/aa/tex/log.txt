@@ -1,5 +1,0 @@
-$ curl -sL --retry 4 -o /tmp/g.jpg https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73776/world.topo.bathy.200408.3x5400x2700.jpg; curl -sL --retry 4 -o /tmp/a1.png https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73776/world.topo.bathy.200408.3x21600x21600.A1.png; ls -l /tmp/g.jpg /tm
-ls: cannot access '/tmp/g.jpg': No such file or directory
-ls: cannot access '/tmp/a1.png': No such file or directory
-cp: cannot stat '/tmp/g.jpg': No such file or directory
-

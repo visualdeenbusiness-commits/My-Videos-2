@@ -1,8 +1,0 @@
-$ /opt/hostedtoolcache/Python/3.11.18/x64/bin/python3 tools/aa/usgs.py output/aa/usgs2; ls -l output/aa/usgs2
-rel8 (3584, 3840, 3) 3600 2700
-rel10 (4352, 6912, 3) 4320 2160
-total 4608
--rw-r--r-- 1 runner runner       0 Dec 22 12:03 log.txt
--rw-r--r-- 1 runner runner 2655332 Dec 22 12:03 rel10.jpg
--rw-r--r-- 1 runner runner 2059807 Dec 22 12:03 rel8.jpg
-
