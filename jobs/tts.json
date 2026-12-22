@@ -1,20 +1,12 @@
 {
- "id": "zz3_vo2",
+ "id": "zz3_vo3",
  "speaker": "Ryan",
  "language": "German",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Ruhiger, spannender Dokumentarfilm-Sprecher.",
  "lines": [
-  "März neunzehnhundertachtzig. Ein U-Bahn-Zug aus West-Berlin rollt unter Ost-Berlin hindurch.",
-  "März neunzehnhundertachtzig. Ein U-Bahn-Zug aus West-Berlin rollt unter Ost-Berlin hindurch.",
-  "Es ist rot. Ein rotes Licht.",
-  "Es ist rot!",
-  "Wer dort im Dunkeln steht, und warum es diese Tunnel überhaupt gab, beginnt fast neunzehn Jahre früher.",
-  "Wer dort im Dunkeln steht, und warum es diese Tunnel überhaupt gab, beginnt fast neunzehn Jahre früher.",
-  "Achtundzwanzig Jahre lang hält dort kein Zug aus dem Westen.",
-  "Achtundzwanzig Jahre lang hält dort kein Zug aus dem Westen.",
-  "Und an einem Abend im März steht im Tunnel ein Mann mit einer roten Lampe.",
-  "Und an einem Abend im März steht im Tunnel ein Mann mit einer roten Lampe.",
-  "Und an einem Abend im März steht im Tunnel ein Mann mit einer roten Lampe."
+  "Erst kommt der Stacheldraht, dann die Mauer. Sie trennt Nachbarn, Familien, eine ganze Stadt.",
+  "Erst kommt der Stacheldraht, dann die Mauer. Sie trennt Nachbarn, Familien, eine ganze Stadt.",
+  "Erst kommt der Stacheldraht, dann die Mauer. Sie trennt Nachbarn, Familien, eine ganze Stadt."
  ]
 }

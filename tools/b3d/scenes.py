@@ -197,13 +197,13 @@ def s15(D):  # station lights die one after the other
 def s16(D):  # low behind the beam: the lamp hangs into the top of the frame, headlights fill the tunnel
     M = allmats(); tunnel(M, -6, 100, lamps=0); haze(.02, -6, 100); lampobj(M, (-.62, 2.6, 1.78), dur=D, amp=.22, energy=34); o = boxes('ob', [(0, 0, 0, 2.7, .27, .21)], M['wood'], .02); o.location = (.05, 5.2, .137); o.rotation_euler = (0, 0, .1); T = train(M, 0, 0); move(T, [(0, (0, 50, 0)), (D, (0, 50 - 7.2*D, 0))], True); camrun([(0, (-.95, .75, 1.), (.1, 14, 1.2)), (D, (-.85, 1.1, 1.02), (.1, 14, 1.2))], 32)
 def s10(D):  # only the lamp in the dark, slowly dying
-    M = allmats(); tunnel(M, -6, 60, lamps=0); haze(.022, -6, 60); E = lampobj(M, (.02, 2.7, 1.86), dur=D, amp=.14, energy=60, per=2.3)
+    M = allmats(); tunnel(M, -6, 130, lamps=0); haze(.012, -6, 130); E = lampobj(M, (.02, 2.7, 1.93), dur=D, amp=.14, energy=20, per=2.3)
     for l in [o for o in E.children if o.type == 'LIGHT']:
         e = l.data.energy
         for t, v in ((0, 1), (D*.5, .8), (D*.86, .03), (D, 0)): l.data.energy = e*v; l.data.keyframe_insert('energy', frame=1 + t*FPS)
     q = M['red'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength']
     for t, v in ((0, 9), (D*.5, 6), (D*.9, .15), (D, 0)): q.default_value = v; q.keyframe_insert('default_value', frame=1 + t*FPS)
-    camrun([(0, (.0, .2, 1.05), (.0, 12, 1.42)), (D, (.0, .75, 1.08), (.0, 12, 1.42))], 32)
+    camrun([(0, (-.12, 1.0, 1.25), (.05, 12, 1.5)), (D, (-.06, 1.45, 1.3), (.02, 12, 1.6))], 34)
 if __name__ == '__main__':
     a = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else sys.argv[1:]
     nm, D = a[0], float(a[1]); w, h, spp = int(a[2]), int(a[3]), int(a[4]); fr = a[5]; out = a[6]
