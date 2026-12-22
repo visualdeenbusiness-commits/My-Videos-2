@@ -141,7 +141,7 @@ def s9b(D):  # speedometer falling in red light
     l = light('SPOT', (.5, -1.2, .5), 60, (1, .05, .02), .05, (0, .25, 0), 40, .8); light('AREA', (-.4, -.3, .35), 1.1, (1, .85, .6), .2, (0, .25, 0))
     for i in range(n + 1): t = i/12; l.location = (.5 + .5*math.sin(t*3.7), -1.2, .5); l.keyframe_insert('location', frame=1 + t*FPS)
     camrun([(0, (-.1, -.2, .05), (0, .22, 0)), (D, (-.05, -.09, .03), (0, .22, 0))], 45, 4, .36)
-def s13(D, die=False):  # Berlin as a lit 3D map: three lines run under the wall; then sixteen stations go dark
+def s13(D, die=False, wal=False):  # Berlin as a lit 3D map: three lines run under the wall; then sixteen stations go dark
     import json
     C = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'city_data.json'))); K = .01; P = lambda p: (p[0]*K, -p[1]*K)
     M = allmats(); land = mat('land', (.09, .02, .016), .55, bump=.12, scale=12, col2=(.05, .012, .01)); west = mat('west', (.015, .07, .13), .55, bump=.12, scale=12, col2=(.01, .04, .08)); wt = mat('wt', (.005, .03, .06), .06); bE = mat('bE', (.2, .055, .045), .6); bW = mat('bW', (.05, .14, .22), .6); wall = mat('wl', (1, 1, 1), emit=(1, .86, .62), strength=1.1)
@@ -154,7 +154,10 @@ def s13(D, die=False):  # Berlin as a lit 3D map: three lines run under the wall
         for q, p in zip(sp.points, pts): q.co = (*P(p), 0, 1)
         if not cyc: sp.order_u = 3; sp.use_endpoint_u = True
         c.materials.append(m); o = link(bpy.data.objects.new(nm, c)); o.location.z = z; return o
-    boxes('bg', [(0, 0, -.55, 90, 90, .1)], mat('bg', (.02, .022, .026), .5)); poly('city', C['city'], -.12, .1, land); poly('west', C['west'], -.1, .1, west); line('wall', C['west'], .05, .028, wall, True); line('spree', C['spree'], -.02, .11, wt)
+    boxes('bg', [(0, 0, -.55, 90, 90, .1)], mat('bg', (.02, .022, .026), .5)); poly('city', C['city'], -.12, .1, land); poly('west', C['west'], -.1, .1, west); wl_ = line('wall', C['west'] + C['west'][:1], .05, .03, wall, True); wl_.data.splines[0].use_cyclic_u = False; wl_.data.bevel_factor_mapping_end = 'SPLINE'
+    if wal:
+        for t, v in ((0, 0), (D*.3, 0), (D*.92, 1)): wl_.data.bevel_factor_end = v; wl_.data.keyframe_insert('bevel_factor_end', frame=1 + t*FPS)
+    line('spree', C['spree'], -.02, .11, wt)
     W = C['west']
     def inw(p):
         x, y = p; c = False; j = len(W) - 1
@@ -172,6 +175,7 @@ def s13(D, die=False):  # Berlin as a lit 3D map: three lines run under the wall
     boxes('be', BE, bE); boxes('bw', BW, bW)
     cols = dict(U6=(.55, .08, 1.), U8=(1., .42, .02), S=(.04, 1., .16)); gi = 0; gh = []
     C['lines']['X'] = [{'n': 'Bornholmer Straße', 'p': C['pois']['Bornholmer Straße']}, {'n': 'Gesundbrunnen X', 'p': C['lines']['S'][0]['p']}]; cols['X'] = cols['S']
+    if wal: cols = {}
     for k in cols:
         m = mat('ln' + k, cols[k], emit=cols[k], strength=.8); o = line(k, [q['p'] for q in C['lines'][k]], .17, .035, m); o.data.bevel_factor_mapping_end = 'SPLINE'
         if not die:
@@ -187,8 +191,10 @@ def s13(D, die=False):  # Berlin as a lit 3D map: three lines run under the wall
             for tt, v in ((0, 2.4), (t, 2.4), (t + .06, 14), (t + .16, 0)): e.default_value = v; e.keyframe_insert('default_value', frame=1 + tt*FPS)
     light('AREA', (-6, 5, 9), 900, (.75, .85, 1.), 5, (0, 0, 0)); light('AREA', (7, -3, 5), 380, (1, .7, .45), 3, (0, 0, 0))
     if die: camrun([(0, (1.7, -5.2, 3.5), (-.1, .35, 0)), (D, (.6, -3.3, 2.9), (-.1, .3, 0))], 38)
+    elif wal: camrun([(0, (-.6, -3., 24.), (-.8, -.6, 0)), (D*.35, (.2, -7., 18.), (-.9, -.6, 0)), (D, (2.6, -12., 11.5), (-1., -.8, 0))], 38)
     else: camrun([(0, (3.4, -13.5, 11.), (-1., -.8, 0)), (D*.45, (2.6, -7.2, 5.4), (-.4, .2, 0)), (D, (1.7, -5.2, 3.5), (-.1, .35, 0))], 38)
 def s14(D): s13(D, True)
+def s11(D): s13(D, False, True)
 def s15(D):  # station lights die one after the other
     M = allmats(); A = station(M, 0, 90, le=150, sp=10); haze(.012, 0, 90)
     for i, l in enumerate(A): t = D*(.12 + .085*(len(A) - 1 - i)); flick(l, 150, [(0, 1), (t, 1), (t + .05, .2), (t + .1, .9), (t + .17, 0)])
