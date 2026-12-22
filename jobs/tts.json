@@ -1,5 +1,5 @@
 {
- "id": "cold_tts1",
+ "id": "cold_tts2",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
@@ -28,5 +28,6 @@
   "In Panama, silence.",
   "Then the ground jumps.",
   "This is the story of how they got there. Of the people who died for a ditch fifty miles long, and of the machine that cut a continent in two."
- ]
+ ],
+ "whisper": "none"
 }
