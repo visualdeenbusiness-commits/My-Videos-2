@@ -1,20 +1,12 @@
 {
- "id": "story_roy",
+ "id": "story_roy1",
  "speaker": "Ryan",
  "language": "German",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
  "lines": [
   "This man got struck by lightning seven times, and he believed a cloud was hunting him.",
-  "His name was Roy Sullivan, a park ranger in Virginia. In nineteen forty two, a storm kept hitting his lookout tower, so he ran outside, and the next bolt hit him.",
-  "Twenty seven years later, lightning flew in through his truck window, burned off his eyebrows, and knocked him out. The truck kept rolling, and stopped right at the edge of a cliff.",
-  "A year later, he was just standing in his yard. Hit again.",
-  "So he stayed inside, and his hair caught fire indoors.",
-  "After that, he carried a can of water everywhere, just for his hair.",
-  "Then he saw a dark cloud, and he swore it was following him. He drove until it was gone, and stepped out. Boom. Number five.",
-  "Now people were scared to walk next to him. Even his wife got hit, just hanging up the laundry.",
-  "Then the cloud came back. He ran. It got him anyway.",
-  "So Roy retired, and went fishing. The seventh bolt hit him right on the head. And while his hair was still burning, a bear walked up, and tried to steal his fish.",
-  "So Roy grabbed a branch, and hit the bear. He said it was the twenty second time he'd hit a bear with a stick."
+  "This man got struck by lightning seven times. And he believed a cloud was hunting him.",
+  "This man got struck by lightning seven times, and he believed a cloud was hunting him."
  ]
 }
