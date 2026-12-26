@@ -1,0 +1,73 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT tags 95 23.0
+RT tags 96 22.8
+RT tags 97 22.7
+RT tags 98 22.7
+RT tags 99 22.7
+RT tags 100 22.7
+RT tags 101 22.7
+RT tags 102 22.7
+RT tags 103 22.8
+RT tags 104 22.8
+RT tags 105 22.7
+RT tags 106 22.8
+RT tags 107 22.8
+RT tags 108 22.7
+RT tags 109 22.7
+RT tags 110 22.8
+RT tags 111 22.7
+RT tags 112 22.8
+RT tags 113 22.6
+RT tags 114 22.7
+RT tags 115 22.7
+RT tags 116 22.7
+RT tags 117 22.8
+RT tags 118 22.8
+RT tags 119 22.7
+RT tags 120 22.7
+RT tags 121 22.8
+RT tags 122 22.8
+RT tags 123 22.8
+RT tags 124 22.8
+RT tags 125 23.0
+RT tags 126 22.9
+RT tags 127 22.9
+RT tags 128 23.0
+RT tags 129 22.9
+RT tags 130 23.0
+RT tags 131 22.9
+RT tags 132 22.9
+RT tags 133 23.0
+RT tags 134 23.0
+RT tags 135 22.9
+RT tags 136 23.1
+RT tags 137 23.2
+RT tags 138 23.2
+RT tags 139 23.1
+RT tags 140 23.1/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 95 -i /tmp/f/tags_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/k_h_tags_2/tags_0095.mp4; ls -l output/aa/k_h_tags_2
+total 1376
+-rw-r--r-- 1 runner runner     743 Dec 26 12:15 log.txt
+-rw-r--r-- 1 runner runner 1403672 Dec 26 12:33 tags_0095.mp4
+
