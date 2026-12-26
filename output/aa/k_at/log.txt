@@ -1,0 +1,11 @@
+$ curl -sL --retry 5 -o /tmp/v 'https://archive.org/download/AtomicAl1951/AtomicAl1951.mpeg'
+
+$ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v
+stream|codec_name=mpeg2video|width=368|height=480|sample_aspect_ratio=40:23|r_frame_rate=30000/1001|
+stream|codec_name=mp2|r_frame_rate=0/0
+format|duration=634.034033
+
+$ ffmpeg -v error -y -i /tmp/v -vf "fps=1/2,scale=240:-2,drawtext=text='%{pts\:flt}':fontsize=20:fontcolor=yellow:box=1:boxcolor=black:x=3:y=3,tile=12x12" -q:v 4 output/aa/k_at/s%02d.jpg
+
+$ ffmpeg -v error -y -i /tmp/v -ac 1 -ar 16000 -f f32le /tmp/a.raw; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k output/aa/k_at/a.mp3
+
