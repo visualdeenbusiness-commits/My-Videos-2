@@ -1,0 +1,12 @@
+$ curl -sL --retry 4 -m 900 -o output/aa/k_map/r.jpg 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=45,37,100,65&bboxSR=4326&imageSR=4326&size=4096,2085&format=jpg&f=image'; ls -l output/aa/k_map/r.jpg
+-rw-r--r-- 1 runner runner 2632758 Dec 26 09:00 output/aa/k_map/r.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/k_map/ea.jpg 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=0,15,140,80&bboxSR=4326&imageSR=4326&size=4096,1902&format=jpg&f=image'; ls -l output/aa/k_map/ea.jpg
+-rw-r--r-- 1 runner runner 1980699 Dec 26 09:00 output/aa/k_map/ea.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/k_map/c.jpg 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=57,53,66,57.5&bboxSR=4326&imageSR=4326&size=4096,2048&format=jpg&f=image'; ls -l output/aa/k_map/c.jpg
+-rw-r--r-- 1 runner runner 1512677 Dec 26 09:00 output/aa/k_map/c.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/k_map/s.jpg 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=74,48,82,52&bboxSR=4326&imageSR=4326&size=4096,2048&format=jpg&f=image'; ls -l output/aa/k_map/s.jpg
+-rw-r--r-- 1 runner runner 1000521 Dec 26 09:00 output/aa/k_map/s.jpg
+
