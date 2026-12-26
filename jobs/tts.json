@@ -1,24 +1,24 @@
 {
- "id": "mgvoices1",
+ "id": "mgvoices2",
  "speaker": "Ryan",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
  "lines": [
   "Your brain is only two percent of your body. But it burns twenty percent of your energy, every single day. Even when you're doing absolutely nothing! So, where does all that power go? Well, here's the strange part. Almost none of it is spent on thinking."
  ],
  "whisper": "small.en",
  "variants": [
   {
-   "speaker": "Ryan",
-   "instruct": "Speak like a top short-form video narrator: lively, natural and conversational, quick smooth flow with no long pauses, curious tone, clear emphasis on the key words."
+   "design": "American man, about 30, warm natural mid-low voice, talks like a popular YouTube explainer telling a friend something fascinating. Quick, smooth, connected flow, no long pauses, realistic breaths, very human, not an announcer."
   },
   {
-   "speaker": "Aiden",
-   "instruct": "Speak like a top short-form video narrator: lively, natural and conversational, quick smooth flow with no long pauses, curious tone, clear emphasis on the key words."
+   "design": "American man, about 40, deep, rich, slightly gravelly voice, modern documentary narrator for short videos. Confident and intriguing, brisk pace, smooth flow, close to the microphone, very realistic."
   },
   {
-   "speaker": "Ryan",
-   "instruct": "Fast, energetic, natural storyteller for short videos. Talk quickly and smoothly, sentences flowing into each other, no long pauses, very human."
+   "design": "British man, about 35, crisp, smart, smooth baritone, curious science-explainer tone with a hint of a smile. Fast but clear, flowing sentences, natural human intonation."
+  },
+  {
+   "design": "American woman, about 28, bright but grounded natural voice, confident storyteller for viral short videos. Quick, smooth, conversational flow, realistic, not salesy."
   }
  ]
 }
