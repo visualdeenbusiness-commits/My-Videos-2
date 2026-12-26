@@ -1,25 +1,19 @@
 {
- "id": "knots1",
+ "id": "story_box",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "Speak clearly in a confident, energetic storyteller voice at a fast, brisk pace, smooth continuous flow with no long pauses.",
+ "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
  "lines": [
-  "Last night, while you were asleep, someone tied three knots at the back of your head.",
-  "The Prophet, peace be upon him, told us who. It was Shaytan.",
-  "And on every knot, he whispers the same line. The night is long, so stay asleep.",
-  "So when your alarm rings, and your bed feels like a magnet, remember, there are three knots to break.",
-  "You wake up, and you remember Allah. The first knot opens.",
-  "You make wudu. The second knot opens.",
-  "You stand up, and you pray. And the last knot breaks.",
-  "Now you start your morning full of energy, with a good heart.",
-  "But if you don't, you wake up lazy, and in a bad mood.",
-  "Tonight, he will tie them again. Tomorrow morning, will you break them?",
-  "Last night, while you were asleep, someone tied three knots at the back of your head.",
-  "The Prophet, peace be upon him, told us who. It was Shaytaan.",
-  "And on every knot, he whispers the same line. The night is long, so stay asleep.",
-  "You make wudoo. The second knot opens.",
-  "You stand up, and you pray. And the last knot breaks.",
-  "Tonight, he will tie them again. Tomorrow morning, will you break them?"
+  "This man was too broke to fly home, so he mailed himself across the world in a box.",
+  "It's nineteen sixty four. Reg Spiers is stuck in London, his wallet gets stolen, and his daughter's birthday is coming up in Australia.",
+  "So his friend grabs a hammer and builds a wooden crate. Reg climbs in with a pillow, a torch, and two cans of spaghetti. And on the side, they write: paint.",
+  "Then fog rolls in, and the plane doesn't move for a whole day.",
+  "Finally it takes off. Reg pops out, stretches, and pees in a can. Then the plane starts landing, so he dives back in, and leaves the can on top of the box.",
+  "In Paris, the workers find it, sniff it, and think it's a nasty joke from London.",
+  "In India, they flip him upside down, and leave him in the burning sun for four hours. So he takes off all his clothes.",
+  "After sixty three hours, he hears men swearing in Australian. He's home!",
+  "He climbs out, drinks a beer, cuts a hole in the wall, puts on a suit, and hitches a ride.",
+  "He makes it for the birthday. But he forgot one thing. To tell his friend he was alive. So his friend called the newspapers, and Reg got famous. And the airline never made him pay."
  ]
 }
