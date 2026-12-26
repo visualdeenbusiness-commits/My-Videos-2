@@ -1,23 +1,22 @@
 {
- "id": "kd_v2",
+ "id": "kd_v3",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "But children do not have a shell. So the film gave them the next best thing.",
-  "The children you see are real students, from a public school in Queens, New York.",
-  "Twenty million booklets were printed. And when the government asked nearly fifteen hundred schools, almost ninety percent were already teaching civil defense.",
-  "Then it became darker. New York City paid for two and a half million identification tags for its schoolchildren. Metal tags, like the ones soldiers wear.",
-  "If the worst happened, the tags would tell rescuers who the children were.",
-  "And there was one lesson that frightened children the most.",
-  "So they practiced everywhere. On the way to school. On a bicycle. On the school bus. Even at a family picnic.",
-  "Imagine being seven years old, and hearing this.",
-  "But while children were learning to hide from one bomb, America was building another.",
-  "On November first, nineteen fifty-two, on a small island in the Pacific, the United States exploded the first hydrogen bomb.",
-  "It was about seven hundred times more powerful than the bomb that destroyed Hiroshima. The island simply disappeared.",
-  "Against that, a wooden desk meant nothing. Over the years, duck and cover became a joke.",
-  "Then came October, nineteen sixty-two. And nobody was laughing.",
-  "For thirteen days, the world waited for the flash. It never came."
+  "So, was it all useless? Here is the part most people never hear.",
+  "An atomic bomb does not hit you all at once. First comes the light. Then, seconds later, comes the blast.",
+  "If you were far enough away to survive the light, a second danger was already on its way. The windows.",
+  "Because when people see a bright flash, they do the most natural thing in the world. They go to the window to look.",
+  "And sixty-two years after this film was made, that is exactly what happened.",
+  "February fifteenth, two thousand thirteen. The city of Chelyabinsk, in Russia.",
+  "A meteor exploded in the sky, brighter than the sun.",
+  "In one classroom, forty-four children ran to the windows.",
+  "But their teacher, Yulia Karbysheva, remembered the drills from her own childhood. She did not know what the light was. She just gave the order. Under the desks.",
+  "Then the blast arrived.",
+  "The glass cut the teacher badly. But of the forty-four children under the desks, not one was hurt.",
+  "It was the same simple idea, from the other side of the Cold War.",
+  "Duck and cover could never save a child standing under the bomb. But it could save a child standing at a window."
  ]
 }
