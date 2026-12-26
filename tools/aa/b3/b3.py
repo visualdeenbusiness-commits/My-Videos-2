@@ -348,7 +348,7 @@ def S_desks(D,K):
     for i in range(900):o=link(bpy.data.objects.new('g',me));s_=R.uniform(.012,.05);o.scale=(s_,)*3;o.location=(R.uniform(-7,7),R.uniform(-4.5,4.5),.006);o.rotation_euler=(R.uniform(-.15,.15),R.uniform(-.15,.15),R.uniform(0,6))
     km=mat('kid',(.035,.033,.045),.85,spec=.25);w_=grid('bw',18,5,2,2,None,pbr('painted_plaster_wall',(5,1.4),(.30,.30,.30)));w_.location=(0,3.6,2.5);w_.rotation_euler=(PI/2,0,0)
     for j,(x,y) in enumerate(P):
-        o=link(bpy.data.objects.new('cr',crouch(km)));o.location=(x+R.uniform(-.03,.03),y+.02,0);o.scale=(R.uniform(.92,1.04),)*3;o.rotation_euler=(0,0,R.uniform(-.2,.2));to=K['at']+(j%11)*.055+(j//11)*.13;L=light('POINT',(x,y+.10,.47),0,(1,.66,.28),.06);val(L.data,D,lambda t,to=to:8.5*sm((t-to)/.25),'energy')
+        to=K['at']+(j%11)*.055+(j//11)*.13;L=light('POINT',(x,y,.40),0,(1,.62,.26),.10);val(L.data,D,lambda t,to=to:8.5*sm((t-to)/.25),'energy')
     dust(D,(-4,-4,.6,4,3,3),60,.007,1.4,v=.05);camera(D,[(0,look((-2.6,-3.6,1.3),(-1.0,.0,.35))),(K['at']-.1,look((-1.2,-5.2,2.8),(-.2,.0,.2)),'sm'),(D,look((0,-8.3,6.2),(0,-.35,0)),'sm')],30,f=4,focus=lambda t,p:p.length)
 def S_size(D,K):
     """true scale: 700 to 1 by volume of energy shown as area"""
