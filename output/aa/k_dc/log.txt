@@ -1,0 +1,11 @@
+$ curl -sL --retry 5 -o /tmp/v 'https://commons.wikimedia.org/wiki/Special:FilePath/Duck%20and%20Cover%201440%20x%201080%2001836081.webm'
+
+$ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v
+stream|codec_name=vp8|width=1440|height=1080|sample_aspect_ratio=1:1|r_frame_rate=24/1
+stream|codec_name=vorbis|r_frame_rate=0/0
+format|duration=568.003000
+
+$ ffmpeg -v error -y -i /tmp/v -vf "fps=1/2,scale=240:-2,drawtext=text='%{pts\:flt}':fontsize=20:fontcolor=yellow:box=1:boxcolor=black:x=3:y=3,tile=12x12" -q:v 4 output/aa/k_dc/s%02d.jpg
+
+$ ffmpeg -v error -y -i /tmp/v -ac 1 -ar 16000 -f f32le /tmp/a.raw; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k output/aa/k_dc/a.mp3
+
