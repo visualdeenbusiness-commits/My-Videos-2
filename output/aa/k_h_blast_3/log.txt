@@ -1,0 +1,76 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT blast 149 11.1
+RT blast 150 11.0
+RT blast 151 11.1
+RT blast 152 11.1
+RT blast 153 11.1
+RT blast 154 11.2
+RT blast 155 11.2
+RT blast 156 11.9
+RT blast 157 12.0
+RT blast 158 12.1
+RT blast 159 12.1
+RT blast 160 12.2
+RT blast 161 12.2
+RT blast 162 12.2
+RT blast 163 12.3
+RT blast 164 12.4
+RT blast 165 12.4
+RT blast 166 12.3
+RT blast 167 12.3
+RT blast 168 12.4
+RT blast 169 12.4
+RT blast 170 12.5
+RT blast 171 12.6
+RT blast 172 12.7
+RT blast 173 12.6
+RT blast 174 12.7
+RT blast 175 12.7
+RT blast 176 12.8
+RT blast 177 12.8
+RT blast 178 12.9
+RT blast 179 12.9
+RT blast 180 12.9
+RT blast 181 13.0
+RT blast 182 13.0
+RT blast 183 13.0
+RT blast 184 13.0
+RT blast 185 13.1
+RT blast 186 13.1
+RT blast 187 13.2
+RT blast 188 13.0
+RT blast 189 13.0
+RT blast 190 13.1
+RT blast 191 13.2
+RT blast 192 13.1
+RT blast 193 13.1
+RT blast 194 13.1
+RT blast 195 13.1
+RT blast 196 13.0
+RT blast 197 13.1/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 149 -i /tmp/f/blast_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/k_h_blast_3/blast_0149.mp4; ls -l output/aa/k_h_blast_3
+total 1368
+-rw-r--r-- 1 runner runner 1394850 Dec 26 12:26 blast_0149.mp4
+-rw-r--r-- 1 runner runner     743 Dec 26 12:15 log.txt
+
