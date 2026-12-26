@@ -1,0 +1,215 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT truman 1 11.6
+RT truman 2 11.4
+RT truman 3 12.1
+RT truman 4 12.0
+RT truman 5 12.5
+RT truman 6 12.4
+RT truman 7 12.3
+RT truman 8 12.5
+RT truman 9 12.6
+RT truman 10 12.8
+RT truman 11 12.9
+RT truman 12 12.8
+RT truman 13 12.2
+RT truman 14 12.1
+RT truman 15 12.1
+RT truman 16 12.1
+RT truman 17 12.1
+RT truman 18 12.0
+RT truman 19 12.1
+RT truman 20 12.1
+RT truman 21 12.1
+RT truman 22 12.0
+RT truman 23 12.0
+RT truman 24 12.1
+RT truman 25 12.0
+RT truman 26 12.0
+RT truman 27 12.0
+RT truman 28 12.1
+RT truman 29 12.1
+RT truman 30 12.1
+RT truman 31 12.2
+RT truman 32 12.0
+RT truman 33 12.0
+RT truman 34 12.0
+RT truman 35 12.0
+RT truman 36 12.2
+RT truman 37 12.2
+RT truman 38 12.2
+RT truman 39 12.1
+RT truman 40 12.1
+RT truman 41 12.1
+RT truman 42 12.0
+RT truman 43 12.0
+RT truman 44 12.1
+RT truman 45 12.2
+RT truman 46 12.2
+RT truman 47 12.2
+RT truman 48 12.2
+RT truman 49 12.2
+RT truman 50 12.3
+RT truman 51 12.2
+RT truman 52 12.2
+RT truman 53 12.4
+RT truman 54 12.2
+RT truman 55 12.3
+RT truman 56 12.4
+RT truman 57 12.6
+RT truman 58 12.7
+RT truman 59 12.8
+RT truman 60 12.8
+RT truman 61 12.8
+RT truman 62 12.7
+RT truman 63 12.9
+RT truman 64 12.8
+RT truman 65 12.8
+RT truman 66 12.7
+RT truman 67 12.7
+RT truman 68 12.7
+RT truman 69 12.8
+RT truman 70 12.8
+RT truman 71 13.1
+RT truman 72 12.6
+RT truman 73 12.7
+RT truman 74 12.6
+RT truman 75 13.1
+RT truman 76 12.8
+RT truman 77 12.9
+RT truman 78 13.4
+RT truman 79 13.5
+RT truman 80 13.5
+RT truman 81 13.3
+RT truman 82 13.0
+RT truman 83 13.2
+RT truman 84 13.1
+RT truman 85 12.9
+RT truman 86 12.9
+RT truman 87 13.0
+RT truman 88 13.0
+RT truman 89 13.1
+RT truman 90 13.0
+RT truman 91 12.9
+RT truman 92 13.0
+RT truman 93 13.0
+RT truman 94 13.1
+RT truman 95 13.0
+RT truman 96 13.4
+RT truman 97 13.6
+RT truman 98 13.6
+RT truman 99 13.7
+RT truman 100 16.7
+RT truman 101 13.7
+RT truman 102 14.0
+RT truman 103 16.8
+RT truman 104 16.8
+RT truman 105 16.8
+RT truman 106 16.9
+RT truman 107 16.9
+RT truman 108 16.8
+RT truman 109 16.9
+RT truman 110 16.8
+RT truman 111 16.8
+RT truman 112 16.9
+RT truman 113 16.8
+RT truman 114 17.0
+RT truman 115 16.8
+RT truman 116 16.9
+RT truman 117 17.1
+RT truman 118 15.8
+RT truman 119 16.7
+RT truman 120 16.5
+RT truman 121 14.7
+RT truman 122 13.0
+RT truman 123 11.9
+RT truman 124 10.9
+RT truman 125 10.1
+RT truman 126 9.9
+RT truman 127 10.0
+RT truman 128 10.3
+RT truman 129 10.4
+RT truman 130 10.6
+RT truman 131 10.7
+RT truman 132 10.7
+RT truman 133 10.7
+RT truman 134 10.7
+RT truman 135 10.6
+RT truman 136 10.6
+RT truman 137 10.6
+RT truman 138 10.6
+RT truman 139 10.6
+RT truman 140 10.6
+RT truman 141 10.5
+RT truman 142 10.6
+RT truman 143 10.6
+RT truman 144 10.6
+RT truman 145 10.6
+RT truman 146 10.7
+RT truman 147 10.6
+RT truman 148 10.6
+RT truman 149 10.7
+RT truman 150 10.6
+RT truman 151 10.6
+RT truman 152 10.7
+RT truman 153 10.7
+RT truman 154 10.7
+RT truman 155 10.6
+RT truman 156 10.6
+RT truman 157 10.6
+RT truman 158 10.7
+RT truman 159 10.6
+RT truman 160 10.5
+RT truman 161 10.5
+RT truman 162 10.5
+RT truman 163 10.5
+RT truman 164 10.5
+RT truman 165 10.5
+RT truman 166 10.4
+RT truman 167 10.5
+RT truman 168 10.5
+RT truman 169 10.5
+RT truman 170 10.5
+RT truman 171 10.4
+RT truman 172 10.5
+RT truman 173 10.5
+RT truman 174 10.5
+RT truman 175 10.5
+RT truman 176 10.4
+RT truman 177 10.5
+RT truman 178 10.5
+RT truman 179 10.6
+RT truman 180 10.6
+RT truman 181 10.7
+RT truman 182 10.6
+RT truman 183 10.6
+RT truman 184 10.6
+RT truman 185 10.6
+RT truman 186 10.6
+RT truman 187 10.5
+RT truman 188 10.6/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 1 -i /tmp/f/truman_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/k_r_truman_0/truman_0001.mp4; ls -l output/aa/k_r_truman_0
+total 6136
+-rw-r--r-- 1 runner runner     743 Dec 26 10:44 log.txt
+-rw-r--r-- 1 runner runner 6278488 Dec 26 11:23 truman_0001.mp4
+
