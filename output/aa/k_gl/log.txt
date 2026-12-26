@@ -1,6 +1,0 @@
-$ curl -sL --retry 4 -m 900 -o output/aa/k_gl/globe.jpg 'https://commons.wikimedia.org/wiki/Special:FilePath/Whole_world_-_land_and_oceans.jpg?width=8192'; ls -l output/aa/k_gl/globe.jpg
--rw-r--r-- 1 runner runner 1126273 Dec 26 08:36 output/aa/k_gl/globe.jpg
-
-$ curl -sL --retry 4 -m 900 -o output/aa/k_gl/n1.jpg 'https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73776/world.topo.bathy.200408.3x5400x2700.jpg'; ls -l output/aa/k_gl/n1.jpg
-ls: cannot access 'output/aa/k_gl/n1.jpg': No such file or directory
-
