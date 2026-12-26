@@ -1,0 +1,164 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT schools 139 15.8
+RT schools 140 15.9
+RT schools 141 15.9
+RT schools 142 15.9
+RT schools 143 16.1
+RT schools 144 16.1
+RT schools 145 16.1
+RT schools 146 16.2
+RT schools 147 16.4
+RT schools 148 16.4
+RT schools 149 16.4
+RT schools 150 16.5
+RT schools 151 16.7
+RT schools 152 17.2
+RT schools 153 17.3
+RT schools 154 17.3
+RT schools 155 17.2
+RT schools 156 17.4
+RT schools 157 17.5
+RT schools 158 17.4
+RT schools 159 17.4
+RT schools 160 17.6
+RT schools 161 17.5
+RT schools 162 17.5
+RT schools 163 17.5
+RT schools 164 17.6
+RT schools 165 17.6
+RT schools 166 17.6
+RT schools 167 17.7
+RT schools 168 17.6
+RT schools 169 17.6
+RT schools 170 17.6
+RT schools 171 17.7
+RT schools 172 17.6
+RT schools 173 17.6
+RT schools 174 17.7
+RT schools 175 17.6
+RT schools 176 17.5
+RT schools 177 17.6
+RT schools 178 17.5
+RT schools 179 17.6
+RT schools 180 17.5
+RT schools 181 17.6
+RT schools 182 17.5
+RT schools 183 17.5
+RT schools 184 17.5
+RT schools 185 17.5
+RT schools 186 17.4
+RT schools 187 17.4
+RT schools 188 17.5
+RT schools 189 17.4
+RT schools 190 17.4
+RT schools 191 17.4
+RT schools 192 17.3
+RT schools 193 17.3
+RT schools 194 17.3
+RT schools 195 17.4
+RT schools 196 17.3
+RT schools 197 17.2
+RT schools 198 17.3
+RT schools 199 17.2
+RT schools 200 17.2
+RT schools 201 17.2
+RT schools 202 17.3
+RT schools 203 17.2
+RT schools 204 17.2
+RT schools 205 17.1
+RT schools 206 17.2
+RT schools 207 17.1
+RT schools 208 17.1
+RT schools 209 17.2
+RT schools 210 17.1
+RT schools 211 17.0
+RT schools 212 17.1
+RT schools 213 17.1
+RT schools 214 17.0
+RT schools 215 17.0
+RT schools 216 17.1
+RT schools 217 16.9
+RT schools 218 17.0
+RT schools 219 17.0
+RT schools 220 17.0
+RT schools 221 17.0
+RT schools 222 16.9
+RT schools 223 16.9
+RT schools 224 16.9
+RT schools 225 16.8
+RT schools 226 16.9
+RT schools 227 16.8
+RT schools 228 16.8
+RT schools 229 16.8
+RT schools 230 16.8
+RT schools 231 16.8
+RT schools 232 16.8
+RT schools 233 16.7
+RT schools 234 16.7
+RT schools 235 16.7
+RT schools 236 16.7
+RT schools 237 16.8
+RT schools 238 16.7
+RT schools 239 16.7
+RT schools 240 16.7
+RT schools 241 16.6
+RT schools 242 16.6
+RT schools 243 16.6
+RT schools 244 16.6
+RT schools 245 16.6
+RT schools 246 16.5
+RT schools 247 16.6
+RT schools 248 16.6
+RT schools 249 16.5
+RT schools 250 16.5
+RT schools 251 16.5
+RT schools 252 16.5
+RT schools 253 16.5
+RT schools 254 16.5
+RT schools 255 16.5
+RT schools 256 16.5
+RT schools 257 16.5
+RT schools 258 16.4
+RT schools 259 16.5
+RT schools 260 16.4
+RT schools 261 16.4
+RT schools 262 16.4
+RT schools 263 16.5
+RT schools 264 16.4
+RT schools 265 16.5
+RT schools 266 16.5
+RT schools 267 16.4
+RT schools 268 16.4
+RT schools 269 16.5
+RT schools 270 16.5
+RT schools 271 16.4
+RT schools 272 16.4
+RT schools 273 16.4
+RT schools 274 16.5
+RT schools 275 16.4/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 139 -i /tmp/f/schools_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/k_r_schools_1/schools_0139.mp4; ls -l output/aa/k_r_schools_1
+total 5252
+-rw-r--r-- 1 runner runner     743 Dec 26 10:44 log.txt
+-rw-r--r-- 1 runner runner 5370050 Dec 26 11:22 schools_0139.mp4
+
