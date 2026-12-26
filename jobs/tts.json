@@ -1,19 +1,11 @@
 {
- "id": "story_jack",
+ "id": "story_jack8",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
  "lines": [
-  "This man fought World War Two with a sword and bagpipes. And it worked.",
-  "His name was Jack Churchill, and he said a soldier without a sword isn't properly dressed.",
-  "In Norway, the boat door drops, bullets fly, and everybody ducks. Jack stands up, plays a song on his bagpipes, throws a grenade, and charges.",
-  "In Italy, he sneaks up on the Germans at night with only one man. He jumps out of the dark, and puts his sword to a guard. Then he uses that guard to fool the next one. And the next one.",
-  "By morning, he has forty two prisoners, and he makes them carry their own guns.",
-  "Then he walks all the way back. Because he dropped his sword.",
-  "They finally catch him, still playing his bagpipes, and lock him up. He digs a tunnel. They catch him again. Then one night, the lights go out. And so does Jack.",
-  "He walks for eight days, over the mountains, eating whatever he finds, until he bumps into the Americans.",
-  "After the war, he builds a surfboard, and surfs up a river. And every day, he throws his bag out of a moving train. People thought he was mad.",
-  "But that was his own garden. He just didn't want to carry it home."
+  "He walks for eight days, cooking stolen vegetables in a rusty can, until he bumps into American tanks.",
+  "He walks for eight days, cooking stolen vegetables in a rusty can, until he bumps into American tanks."
  ]
 }
