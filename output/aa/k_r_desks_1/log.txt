@@ -1,0 +1,128 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT desks 103 30.0
+RT desks 104 29.8
+RT desks 105 29.7
+RT desks 106 29.8
+RT desks 107 29.6
+RT desks 108 29.5
+RT desks 109 29.5
+RT desks 110 29.4
+RT desks 111 29.3
+RT desks 112 29.5
+RT desks 113 29.3
+RT desks 114 29.2
+RT desks 115 29.4
+RT desks 116 29.2
+RT desks 117 29.1
+RT desks 118 29.1
+RT desks 119 29.0
+RT desks 120 29.0
+RT desks 121 28.9
+RT desks 122 28.8
+RT desks 123 28.8
+RT desks 124 28.9
+RT desks 125 28.9
+RT desks 126 28.9
+RT desks 127 28.9
+RT desks 128 28.8
+RT desks 129 28.7
+RT desks 130 28.8
+RT desks 131 28.9
+RT desks 132 28.8
+RT desks 133 28.8
+RT desks 134 28.7
+RT desks 135 28.7
+RT desks 136 29.2
+RT desks 137 28.8
+RT desks 138 28.7
+RT desks 139 28.7
+RT desks 140 28.4
+RT desks 141 28.3
+RT desks 142 28.3
+RT desks 143 28.1
+RT desks 144 28.1
+RT desks 145 28.0
+RT desks 146 28.0
+RT desks 147 27.9
+RT desks 148 28.2
+RT desks 149 28.0
+RT desks 150 28.0
+RT desks 151 27.7
+RT desks 152 27.8
+RT desks 153 27.6
+RT desks 154 27.7
+RT desks 155 27.5
+RT desks 156 27.5
+RT desks 157 27.6
+RT desks 158 27.6
+RT desks 159 27.5
+RT desks 160 27.5
+RT desks 161 27.6
+RT desks 162 27.7
+RT desks 163 27.6
+RT desks 164 27.5
+RT desks 165 27.5
+RT desks 166 27.3
+RT desks 167 27.2
+RT desks 168 27.3
+RT desks 169 27.3
+RT desks 170 27.3
+RT desks 171 27.2
+RT desks 172 27.1
+RT desks 173 27.1
+RT desks 174 27.1
+RT desks 175 27.1
+RT desks 176 27.0
+RT desks 177 26.8
+RT desks 178 26.8
+RT desks 179 26.9
+RT desks 180 26.7
+RT desks 181 26.8
+RT desks 182 26.9
+RT desks 183 26.9
+RT desks 184 26.7
+RT desks 185 26.8
+RT desks 186 26.8
+RT desks 187 26.7
+RT desks 188 26.7
+RT desks 189 26.6
+RT desks 190 26.6
+RT desks 191 26.6
+RT desks 192 26.7
+RT desks 193 26.7
+RT desks 194 26.8
+RT desks 195 26.5
+RT desks 196 26.6
+RT desks 197 26.7
+RT desks 198 26.7
+RT desks 199 26.6
+RT desks 200 26.6
+RT desks 201 26.5
+RT desks 202 26.5
+RT desks 203 26.4/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 103 -i /tmp/f/desks_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/k_r_desks_1/desks_0103.mp4; ls -l output/aa/k_r_desks_1
+total 5620
+-rw-r--r-- 1 runner runner 5748182 Dec 26 11:30 desks_0103.mp4
+-rw-r--r-- 1 runner runner     743 Dec 26 10:43 log.txt
+
