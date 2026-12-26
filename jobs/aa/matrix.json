@@ -1,1 +1,1 @@
-[{"id": "ph1", "kind": "ph", "list": 1, "models": ["SchoolDesk_01", "SchoolChair_01", "desk_lamp_arm_01", "GreenChair_01"], "tex": ["wood_table_001", "dark_wooden_planks", "old_wood_floor", "wood_floor_worn", "painted_plaster_wall"]}]
+[{"id": "ph2", "kind": "ph", "models": ["filmstrip_projector_8mm", "projector_screen", "standing_chalkboard_01", "magnifying_glass_01", "book_encyclopedia_set_01", "pocket_watch", "round_spectacles", "vintage_stapler"], "tex": []}]
