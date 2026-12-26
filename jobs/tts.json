@@ -1,19 +1,19 @@
 {
- "id": "story_box",
+ "id": "story_toilet",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
  "lines": [
-  "This man was too broke to fly home, so he mailed himself across the world in a box.",
-  "It's nineteen sixty four. Reg Spiers is stuck in London, his wallet gets stolen, and his daughter's birthday is coming up in Australia.",
-  "So his friend grabs a hammer and builds a wooden crate. Reg climbs in with a pillow, a torch, and two cans of spaghetti. And on the side, they write: paint.",
-  "Then fog rolls in, and the plane doesn't move for a whole day.",
-  "Finally it takes off. Reg pops out, stretches, and pees in a can. Then the plane starts landing, so he dives back in, and leaves the can on top of the box.",
-  "In Paris, the workers find it, sniff it, and think it's a nasty joke from London.",
-  "In India, they flip him upside down, and leave him in the burning sun for four hours. So he takes off all his clothes.",
-  "After sixty three hours, he hears men swearing in Australian. He's home!",
-  "He climbs out, drinks a beer, cuts a hole in the wall, puts on a suit, and hitches a ride.",
-  "He makes it for the birthday. But he forgot one thing. To tell his friend he was alive. So his friend called the newspapers, and Reg got famous. And the airline never made him pay."
+  "Legend says this captain went to the toilet, and sank his own submarine.",
+  "It's April, nineteen forty five. A German submarine is hiding two hundred feet under the sea, near Scotland.",
+  "And it has a brand new toilet. So complicated, it comes with a manual, and a trained toilet expert.",
+  "One day, the captain has to go. But he's the boss, so he doesn't ask for help. He pulls a lever, spins a wheel, kicks a pipe. Nothing.",
+  "So he calls the expert. The expert walks in, holds his nose, and turns the wrong valve.",
+  "And the ocean comes up through the toilet.",
+  "It blasts the captain off his seat, floods the floor, and drips down onto the batteries, right under the bathroom. And the batteries start leaking poison gas.",
+  "Everyone is coughing, so there's only one way. Up. The submarine shoots out of the water, the hatch flies open, the men gasp for air, and look up. A British plane.",
+  "Boom. So the captain sinks his own submarine, and they jump into little rubber boats.",
+  "The war ended twenty four days later. And the captain swore he never touched that toilet. He said he was busy fixing an engine."
  ]
 }
