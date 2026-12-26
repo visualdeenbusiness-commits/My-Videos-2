@@ -91,3 +91,22 @@ if J['kind']=='wiki':
     json.dump(out,open(O+'/i.json','w'),indent=1)
 if J['kind']=='photos':
     for n,u in J['urls'].items():sh(f"curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/{n} '{u}'; ls -l /tmp/{n}; ffmpeg -v error -y -i /tmp/{n} -vf \"scale='min(3600,iw)':-2\" -q:v 2 {O}/{n}.jpg; ls -l {O}")
+
+if J['kind']=='ph':  # CC0 models and textures from Poly Haven
+    import urllib.request
+    H={'User-Agent':'ArchiveAmerica/1.0'}
+    def api(p):return json.load(urllib.request.urlopen(urllib.request.Request('https://api.polyhaven.com/'+p,headers=H),timeout=60))
+    if J.get('list'):
+        m=api('assets?t=models');json.dump({k:[v['name'],v.get('tags',[])[:8]] for k,v in m.items()},open(O+'/models.json','w'))
+    for n in J.get('models',[]):
+        try:
+            g=api('files/'+n)['gltf'];r='1k' if '1k' in g else list(g)[0];g=g[r]['gltf'];d=f'{O}/{n}';os.makedirs(d,exist_ok=True)
+            for p,u in [(n+'.gltf',g['url'])]+[(p,x['url']) for p,x in g['include'].items()]:
+                os.makedirs(os.path.dirname(f'{d}/{p}') or d,exist_ok=True);sh(f"curl -sL --retry 3 -A ArchiveAmerica -o '{d}/{p}' '{u}'")
+        except Exception as e:log.write(n+repr(e)+'\n')
+    for n in J.get('tex',[]):
+        try:
+            f=api('files/'+n);d=f'{O}/{n}';os.makedirs(d,exist_ok=True)
+            for k,o in(('Diffuse','d'),('Rough','r'),('nor_gl','n')):
+                if k in f:u=f[k]['2k']['jpg']['url'];sh(f"curl -sL --retry 3 -A ArchiveAmerica -o {d}/{o}.jpg '{u}'")
+        except Exception as e:log.write(n+repr(e)+'\n')
