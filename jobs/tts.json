@@ -1,12 +1,24 @@
 {
- "id": "story_toilet1",
+ "id": "kd_v1",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
+ "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "Legend says this captain went to the toilet, and sank his own submarine.",
-  "Legend says this captain went to the toilet, and sank his own submarine.",
-  "This captain went to the toilet, and sank his own submarine."
+  "This film was not made for soldiers. It was made for children.",
+  "In the early nineteen fifties, all across America, a teacher would give the signal, and within seconds, the whole class was under the desks.",
+  "They were practicing for an atomic bomb.",
+  "Today, it looks almost like a joke. A wooden desk, against the most powerful weapon on Earth.",
+  "So why did the government tell millions of children to do it? And did it know something that we have forgotten?",
+  "This is the true story of duck and cover.",
+  "It begins a long way from America. On August twenty-ninth, nineteen forty-nine, on an empty plain in Kazakhstan, the Soviet Union exploded its first atomic bomb.",
+  "For four years, only America had this weapon. Now, that was over.",
+  "On September twenty-third, President Harry Truman told the country.",
+  "We have evidence, he said, that within recent weeks, an atomic explosion occurred in the U.S.S.R.",
+  "Suddenly, every American city could be a target.",
+  "In Washington, a brand new office was given the job of preparing the country. The Federal Civil Defense Administration.",
+  "And it faced a question that nobody had ever answered. What do you tell the children?",
+  "The answer came from a small advertising agency in New York. Their idea was a turtle.",
+  "His name was Bert. When danger came, he hid inside his shell."
  ]
 }
