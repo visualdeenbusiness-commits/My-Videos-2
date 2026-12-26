@@ -1,6 +1,6 @@
 {
- "id": "mgvoices3",
- "speaker": "Aiden",
+ "id": "mgvoices4",
+ "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
  "lines": [
