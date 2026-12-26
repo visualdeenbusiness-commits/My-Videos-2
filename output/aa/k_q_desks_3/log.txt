@@ -1,0 +1,67 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT desks 123 41.9
+RT desks 124 41.4
+RT desks 125 41.5
+RT desks 126 41.4
+RT desks 127 41.6
+RT desks 128 41.3
+RT desks 129 41.3
+RT desks 130 41.4
+RT desks 131 41.4
+RT desks 132 41.5
+RT desks 133 41.4
+RT desks 134 41.4
+RT desks 135 41.4
+RT desks 136 41.2
+RT desks 137 41.2
+RT desks 138 41.2
+RT desks 139 41.1
+RT desks 140 41.1
+RT desks 141 41.1
+RT desks 142 40.9
+RT desks 143 40.9
+RT desks 144 40.9
+RT desks 145 40.7
+RT desks 146 40.7
+RT desks 147 40.7
+RT desks 148 40.6
+RT desks 149 40.5
+RT desks 150 40.7
+RT desks 151 40.4
+RT desks 152 40.4
+RT desks 153 40.4
+RT desks 154 40.2
+RT desks 155 40.2
+RT desks 156 40.2
+RT desks 157 40.1
+RT desks 158 39.9
+RT desks 159 40.1
+RT desks 160 39.8
+RT desks 161 39.7
+RT desks 162 39.9/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 123 -i /tmp/f/desks_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/k_q_desks_3/desks_0123.mp4; ls -l output/aa/k_q_desks_3
+total 2424
+-rw-r--r-- 1 runner runner 2474676 Dec 26 12:14 desks_0123.mp4
+-rw-r--r-- 1 runner runner     743 Dec 26 11:47 log.txt
+
