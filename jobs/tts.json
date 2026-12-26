@@ -1,22 +1,16 @@
 {
- "id": "kd_v3",
+ "id": "kd_v4",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "So, was it all useless? Here is the part most people never hear.",
-  "An atomic bomb does not hit you all at once. First comes the light. Then, seconds later, comes the blast.",
-  "If you were far enough away to survive the light, a second danger was already on its way. The windows.",
-  "Because when people see a bright flash, they do the most natural thing in the world. They go to the window to look.",
-  "And sixty-two years after this film was made, that is exactly what happened.",
   "February fifteenth, two thousand thirteen. The city of Chelyabinsk, in Russia.",
-  "A meteor exploded in the sky, brighter than the sun.",
-  "In one classroom, forty-four children ran to the windows.",
-  "But their teacher, Yulia Karbysheva, remembered the drills from her own childhood. She did not know what the light was. She just gave the order. Under the desks.",
+  "February fifteenth, two thousand thirteen. The city of Chelya-binsk, in Russia.",
+  "February fifteenth, two thousand thirteen. The city of Chell-ya-binsk, in Russia.",
+  "February fifteenth, two thousand thirteen. The Russian city of Chelyabinsk, in Russia.",
+  "February fifteenth, two thousand thirteen. The city of Chel yah binsk, in Russia.",
   "Then the blast arrived.",
-  "The glass cut the teacher badly. But of the forty-four children under the desks, not one was hurt.",
-  "It was the same simple idea, from the other side of the Cold War.",
-  "Duck and cover could never save a child standing under the bomb. But it could save a child standing at a window."
+  "Then... the blast arrived."
  ]
 }
