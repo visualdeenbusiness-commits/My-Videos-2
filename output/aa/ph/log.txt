@@ -1,0 +1,6 @@
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/lib.tif 'https://upload.wikimedia.org/wikipedia/commons/d/d5/Statue_of_Liberty_%28and%29_New_York_Harbor_LCCN2002716179.tif'; ls -l /tmp/lib.tif; ffmpeg -v error -y -i /tmp/lib.tif -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/ph/lib.tif.jpg; ls
+-rw-r--r-- 1 runner runner 1788682 Dec 26 06:36 /tmp/lib.tif
+total 208
+-rw-r--r-- 1 runner runner 209063 Dec 26 06:36 lib.tif.jpg
+-rw-r--r-- 1 runner runner      0 Dec 26 06:36 log.txt
+
