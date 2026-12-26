@@ -81,6 +81,7 @@ if J['kind']=='wiki':
     out=[]
     for k,q in J['q'].items():
         try:
+            import time;time.sleep(3)#w
             r=api(generator='search',gsrsearch=q,gsrnamespace=6,gsrlimit=8,prop='imageinfo',iiprop='url|size|extmetadata',iiurlwidth=500)['query']['pages'].values()
             for i,p in enumerate(sorted(r,key=lambda p:p['index'])):
                 n=p['imageinfo'][0];e=n['extmetadata'];g=lambda x:re.sub('<[^>]+>','',str(e.get(x,{}).get('value','')))[:500]
