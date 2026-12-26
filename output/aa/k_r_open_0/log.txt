@@ -1,0 +1,109 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT open 1 18.1
+RT open 2 18.0
+RT open 3 17.9
+RT open 4 17.9
+RT open 5 17.8
+RT open 6 17.9
+RT open 7 17.8
+RT open 8 17.9
+RT open 9 17.8
+RT open 10 17.8
+RT open 11 17.7
+RT open 12 17.8
+RT open 13 17.9
+RT open 14 17.9
+RT open 15 17.9
+RT open 16 18.0
+RT open 17 18.0
+RT open 18 17.9
+RT open 19 17.8
+RT open 20 17.9
+RT open 21 17.8
+RT open 22 17.8
+RT open 23 17.8
+RT open 24 18.3
+RT open 25 18.1
+RT open 26 18.1
+RT open 27 18.1
+RT open 28 18.0
+RT open 29 18.0
+RT open 30 18.1
+RT open 31 18.0
+RT open 32 18.1
+RT open 33 18.1
+RT open 34 18.1
+RT open 35 18.2
+RT open 36 18.2
+RT open 37 18.2
+RT open 38 18.2
+RT open 39 18.2
+RT open 40 18.3
+RT open 41 18.4
+RT open 42 18.4
+RT open 43 18.4
+RT open 44 18.3
+RT open 45 18.2
+RT open 46 18.3
+RT open 47 18.3
+RT open 48 18.6
+RT open 49 19.1
+RT open 50 20.1
+RT open 51 21.7
+RT open 52 24.2
+RT open 53 27.3
+RT open 54 30.6
+RT open 55 35.9
+RT open 56 44.8
+RT open 57 52.3
+RT open 58 58.1
+RT open 59 61.2
+RT open 60 60.9
+RT open 61 55.7
+RT open 62 50.3
+RT open 63 46.2
+RT open 64 43.6
+RT open 65 41.4
+RT open 66 39.9
+RT open 67 39.1
+RT open 68 38.6
+RT open 69 38.6
+RT open 70 38.4
+RT open 71 38.5
+RT open 72 38.2
+RT open 73 38.3
+RT open 74 38.6
+RT open 75 38.7
+RT open 76 38.9
+RT open 77 38.7
+RT open 78 38.9
+RT open 79 39.1
+RT open 80 39.1/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:200: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new('beam');m.use_nodes=True;t=m.node_tree;t.nodes.clear();o=t.nodes.new('ShaderNodeOutputMaterial');tr=t.nodes.new('ShaderNodeBsdfTransparent');em=t.nodes.new('ShaderNodeEmission');ad=t.nodes.new('ShaderNodeAddShader');t.links.new(tr.outputs[0],ad.inputs[0]);t.links.new(em.outputs[0],ad.inputs[1]);t.links.new(ad.outputs[0],o.inputs[0]);em.inputs[0].default_value=(1,.95,.84,1)
+$ ffmpeg -v error -y -framerate 30 -start_number 1 -i /tmp/f/open_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/k_r_open_0/open_0001.mp4; ls -l output/aa/k_r_open_0
+total 1652
+-rw-r--r-- 1 runner runner     743 Dec 26 11:19 log.txt
+-rw-r--r-- 1 runner runner 1687345 Dec 26 11:55 open_0001.mp4
+
