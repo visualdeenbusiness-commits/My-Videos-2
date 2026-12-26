@@ -1,19 +1,19 @@
 {
- "id": "story_toilet",
+ "id": "story_jack",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
  "lines": [
-  "Legend says this captain went to the toilet, and sank his own submarine.",
-  "It's April, nineteen forty five. A German submarine is hiding two hundred feet under the sea, near Scotland.",
-  "And it has a brand new toilet. So complicated, it comes with a manual, and a trained toilet expert.",
-  "One day, the captain has to go. But he's the boss, so he doesn't ask for help. He pulls a lever, spins a wheel, kicks a pipe. Nothing.",
-  "So he calls the expert. The expert walks in, holds his nose, and turns the wrong valve.",
-  "And the ocean comes up through the toilet.",
-  "It blasts the captain off his seat, floods the floor, and drips down onto the batteries, right under the bathroom. And the batteries start leaking poison gas.",
-  "Everyone is coughing, so there's only one way. Up. The submarine shoots out of the water, the hatch flies open, the men gasp for air, and look up. A British plane.",
-  "Boom. So the captain sinks his own submarine, and they jump into little rubber boats.",
-  "The war ended twenty four days later. And the captain swore he never touched that toilet. He said he was busy fixing an engine."
+  "This man fought World War Two with a sword and bagpipes. And it worked.",
+  "His name was Jack Churchill, and he said a soldier without a sword isn't properly dressed.",
+  "In Norway, the boat door drops, bullets fly, and everybody ducks. Jack stands up, plays a song on his bagpipes, throws a grenade, and charges.",
+  "In Italy, he sneaks up on the Germans at night with only one man. He jumps out of the dark, and puts his sword to a guard. Then he uses that guard to fool the next one. And the next one.",
+  "By morning, he has forty two prisoners, and he makes them carry their own guns.",
+  "Then he walks all the way back. Because he dropped his sword.",
+  "They finally catch him, still playing his bagpipes, and lock him up. He digs a tunnel. They catch him again. Then one night, the lights go out. And so does Jack.",
+  "He walks for eight days, over the mountains, eating whatever he finds, until he bumps into the Americans.",
+  "After the war, he builds a surfboard, and surfs up a river. And every day, he throws his bag out of a moving train. People thought he was mad.",
+  "But that was his own garden. He just didn't want to carry it home."
  ]
 }
