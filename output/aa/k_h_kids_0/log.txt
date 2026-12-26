@@ -1,0 +1,66 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT kids 1 14.6
+RT kids 2 14.2
+RT kids 3 14.1
+RT kids 4 14.2
+RT kids 5 13.8
+RT kids 6 13.7
+RT kids 7 14.3
+RT kids 8 14.8
+RT kids 9 14.9
+RT kids 10 14.1
+RT kids 11 14.2
+RT kids 12 14.3
+RT kids 13 14.4
+RT kids 14 14.4
+RT kids 15 14.4
+RT kids 16 14.3
+RT kids 17 14.4
+RT kids 18 14.2
+RT kids 19 14.3
+RT kids 20 14.4
+RT kids 21 14.3
+RT kids 22 14.4
+RT kids 23 14.6
+RT kids 24 14.3
+RT kids 25 14.4
+RT kids 26 14.7
+RT kids 27 14.6
+RT kids 28 14.6
+RT kids 29 14.7
+RT kids 30 14.7
+RT kids 31 15.0
+RT kids 32 14.5
+RT kids 33 14.4
+RT kids 34 14.3
+RT kids 35 14.3
+RT kids 36 14.2
+RT kids 37 14.3
+RT kids 38 14.2
+RT kids 39 14.0/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 1 -i /tmp/f/kids_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/k_h_kids_0/kids_0001.mp4; ls -l output/aa/k_h_kids_0
+total 1636
+-rw-r--r-- 1 runner runner 1669954 Dec 26 12:24 kids_0001.mp4
+-rw-r--r-- 1 runner runner     743 Dec 26 12:15 log.txt
+
