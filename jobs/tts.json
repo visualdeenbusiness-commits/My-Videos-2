@@ -1,11 +1,25 @@
 {
- "id": "mgvoices4",
+ "id": "knots1",
  "speaker": "Ryan",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "instruct": "Speak clearly in a confident, energetic storyteller voice at a fast, brisk pace, smooth continuous flow with no long pauses.",
  "lines": [
-  "Your brain is only two percent of your body. But it burns twenty percent of your energy, every single day. Even when you're doing absolutely nothing! So, where does all that power go? Well, here's the strange part. Almost none of it is spent on thinking."
- ],
- "whisper": "small.en",
- "instruct": "Speak like a top short-form video narrator: lively, natural and conversational, quick smooth flow with no long pauses, curious tone, clear emphasis on the key words."
+  "Last night, while you were asleep, someone tied three knots at the back of your head.",
+  "The Prophet, peace be upon him, told us who. It was Shaytan.",
+  "And on every knot, he whispers the same line. The night is long, so stay asleep.",
+  "So when your alarm rings, and your bed feels like a magnet, remember, there are three knots to break.",
+  "You wake up, and you remember Allah. The first knot opens.",
+  "You make wudu. The second knot opens.",
+  "You stand up, and you pray. And the last knot breaks.",
+  "Now you start your morning full of energy, with a good heart.",
+  "But if you don't, you wake up lazy, and in a bad mood.",
+  "Tonight, he will tie them again. Tomorrow morning, will you break them?",
+  "Last night, while you were asleep, someone tied three knots at the back of your head.",
+  "The Prophet, peace be upon him, told us who. It was Shaytaan.",
+  "And on every knot, he whispers the same line. The night is long, so stay asleep.",
+  "You make wudoo. The second knot opens.",
+  "You stand up, and you pray. And the last knot breaks.",
+  "Tonight, he will tie them again. Tomorrow morning, will you break them?"
+ ]
 }
