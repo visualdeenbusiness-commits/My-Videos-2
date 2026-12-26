@@ -1,11 +1,12 @@
 {
- "id": "story_jack8",
+ "id": "story_toilet1",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
  "lines": [
-  "He walks for eight days, cooking stolen vegetables in a rusty can, until he bumps into American tanks.",
-  "He walks for eight days, cooking stolen vegetables in a rusty can, until he bumps into American tanks."
+  "Legend says this captain went to the toilet, and sank his own submarine.",
+  "Legend says this captain went to the toilet, and sank his own submarine.",
+  "This captain went to the toilet, and sank his own submarine."
  ]
 }
