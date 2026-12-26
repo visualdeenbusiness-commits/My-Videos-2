@@ -1,0 +1,197 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT four 1 19.5
+RT four 2 19.9
+RT four 3 20.1
+RT four 4 23.5
+RT four 5 21.5
+RT four 6 21.6
+RT four 7 21.7
+RT four 8 21.7
+RT four 9 21.4
+RT four 10 20.4
+RT four 11 20.2
+RT four 12 20.3
+RT four 13 20.5
+RT four 14 20.2
+RT four 15 20.3
+RT four 16 20.6
+RT four 17 20.9
+RT four 18 21.0
+RT four 19 20.5
+RT four 20 20.4
+RT four 21 20.5
+RT four 22 20.7
+RT four 23 20.5
+RT four 24 20.6
+RT four 25 20.5
+RT four 26 20.6
+RT four 27 20.5
+RT four 28 20.5
+RT four 29 20.5
+RT four 30 20.5
+RT four 31 20.5
+RT four 32 20.5
+RT four 33 20.5
+RT four 34 20.5
+RT four 35 20.5
+RT four 36 20.5
+RT four 37 20.5
+RT four 38 20.5
+RT four 39 20.5
+RT four 40 20.5
+RT four 41 20.5
+RT four 42 20.5
+RT four 43 20.5
+RT four 44 20.6
+RT four 45 20.4
+RT four 46 20.5
+RT four 47 20.5
+RT four 48 20.4
+RT four 49 20.5
+RT four 50 20.8
+RT four 51 20.6
+RT four 52 20.5
+RT four 53 20.9
+RT four 54 20.9
+RT four 55 20.9
+RT four 56 21.1
+RT four 57 21.1
+RT four 58 21.2
+RT four 59 21.5
+RT four 60 21.7
+RT four 61 22.6
+RT four 62 22.6
+RT four 63 22.7
+RT four 64 22.8
+RT four 65 22.9
+RT four 66 23.4
+RT four 67 23.4
+RT four 68 23.3
+RT four 69 22.5
+RT four 70 22.2
+RT four 71 22.1
+RT four 72 22.0
+RT four 73 21.6
+RT four 74 21.7
+RT four 75 22.2
+RT four 76 22.2
+RT four 77 22.2
+RT four 78 21.9
+RT four 79 21.6
+RT four 80 21.6
+RT four 81 21.6
+RT four 82 21.5
+RT four 83 21.5
+RT four 84 21.4
+RT four 85 21.3
+RT four 86 21.9
+RT four 87 22.0
+RT four 88 22.9
+RT four 89 22.8
+RT four 90 22.9
+RT four 91 22.9
+RT four 92 23.1
+RT four 93 23.7
+RT four 94 23.7
+RT four 95 23.1
+RT four 96 22.2
+RT four 97 21.8
+RT four 98 21.6
+RT four 99 21.4
+RT four 100 21.1
+RT four 101 21.0
+RT four 102 21.1
+RT four 103 20.9
+RT four 104 21.4
+RT four 105 21.3
+RT four 106 20.9
+RT four 107 21.2
+RT four 108 21.2
+RT four 109 21.2
+RT four 110 21.1
+RT four 111 21.0
+RT four 112 21.0
+RT four 113 21.1
+RT four 114 21.0
+RT four 115 20.9
+RT four 116 21.1
+RT four 117 21.4
+RT four 118 22.0
+RT four 119 22.5
+RT four 120 22.5
+RT four 121 23.2
+RT four 122 23.0
+RT four 123 22.9
+RT four 124 23.1
+RT four 125 23.0
+RT four 126 22.5
+RT four 127 21.9
+RT four 128 21.8
+RT four 129 21.7
+RT four 130 21.7
+RT four 131 21.7
+RT four 132 21.8
+RT four 133 21.8
+RT four 134 21.8
+RT four 135 22.0
+RT four 136 22.3
+RT four 137 22.1
+RT four 138 22.1
+RT four 139 22.2
+RT four 140 22.3
+RT four 141 22.1
+RT four 142 22.1
+RT four 143 22.1
+RT four 144 22.0
+RT four 145 21.9
+RT four 146 21.9
+RT four 147 21.8
+RT four 148 21.8
+RT four 149 21.5
+RT four 150 21.6
+RT four 151 21.7
+RT four 152 21.6
+RT four 153 21.9
+RT four 154 22.1
+RT four 155 22.4
+RT four 156 22.9
+RT four 157 22.3
+RT four 158 22.4
+RT four 159 23.2
+RT four 160 23.3
+RT four 161 23.2
+RT four 162 23.3
+RT four 163 23.3
+RT four 164 23.4
+RT four 165 23.1
+RT four 166 23.2
+RT four 167 23.2
+RT four 168 23.2
+RT four 169 23.3
+RT four 170 23.3/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 1 -i /tmp/f/four_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/k_r_four_0/four_0001.mp4; ls -l output/aa/k_r_four_0
+total 6692
+-rw-r--r-- 1 runner runner 6847319 Dec 26 11:45 four_0001.mp4
+-rw-r--r-- 1 runner runner     743 Dec 26 10:43 log.txt
+
