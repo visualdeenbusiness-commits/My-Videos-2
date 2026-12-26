@@ -1,0 +1,100 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT books 1 14.6
+RT books 2 14.1
+RT books 3 13.6
+RT books 4 14.1
+RT books 5 14.5
+RT books 6 14.1
+RT books 7 13.8
+RT books 8 14.3
+RT books 9 14.9
+RT books 10 14.8
+RT books 11 14.5
+RT books 12 14.7
+RT books 13 14.9
+RT books 14 15.5
+RT books 15 15.6
+RT books 16 15.1
+RT books 17 14.9
+RT books 18 15.0
+RT books 19 14.9
+RT books 20 16.3
+RT books 21 17.0
+RT books 22 16.5
+RT books 23 14.1
+RT books 24 11.7
+RT books 25 14.0
+RT books 26 15.8
+RT books 27 15.9
+RT books 28 16.1
+RT books 29 16.0
+RT books 30 16.0
+RT books 31 15.5
+RT books 32 15.4
+RT books 33 15.5
+RT books 34 15.4
+RT books 35 15.8
+RT books 36 15.4
+RT books 37 15.2
+RT books 38 15.4
+RT books 39 16.2
+RT books 40 16.3
+RT books 41 16.0
+RT books 42 16.1
+RT books 43 16.0
+RT books 44 16.0
+RT books 45 16.1
+RT books 46 16.0
+RT books 47 16.0
+RT books 48 15.6
+RT books 49 15.1
+RT books 50 15.1
+RT books 51 15.2
+RT books 52 14.8
+RT books 53 14.7
+RT books 54 14.6
+RT books 55 14.6
+RT books 56 14.6
+RT books 57 14.5
+RT books 58 14.4
+RT books 59 14.4
+RT books 60 14.6
+RT books 61 14.8
+RT books 62 14.5
+RT books 63 14.9
+RT books 64 15.0
+RT books 65 14.8
+RT books 66 15.0
+RT books 67 14.9
+RT books 68 14.5
+RT books 69 14.5
+RT books 70 14.4
+RT books 71 14.5
+RT books 72 14.6
+RT books 73 14.6/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 1 -i /tmp/f/books_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/k_r_books_0/books_0001.mp4; ls -l output/aa/k_r_books_0
+total 3968
+-rw-r--r-- 1 runner runner 4056259 Dec 26 11:02 books_0001.mp4
+-rw-r--r-- 1 runner runner     743 Dec 26 10:43 log.txt
+
