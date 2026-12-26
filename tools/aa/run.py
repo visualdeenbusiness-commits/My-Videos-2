@@ -110,3 +110,11 @@ if J['kind']=='ph':  # CC0 models and textures from Poly Haven
             for k,o in(('Diffuse','d'),('Rough','r'),('nor_gl','n')):
                 if k in f:u=f[k]['2k']['jpg']['url'];sh(f"curl -sL --retry 3 -A ArchiveAmerica -o {d}/{o}.jpg '{u}'")
         except Exception as e:log.write(n+repr(e)+'\n')
+if J['kind']=='b3d':  # cinematic 3D frames
+    import glob
+    py=sorted(glob.glob('/opt/hostedtoolcache/Python/3.13*/x64/bin/python3'))
+    if not py:sh("curl -LsSf https://astral.sh/uv/install.sh | sh; ~/.local/bin/uv python install 3.13");py=[subprocess.run("~/.local/bin/uv python find 3.13",shell=True,capture_output=True,text=True).stdout.strip()]
+    sh("sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null");sh(f"{py[-1]} -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex")
+    a,b=J['fr'];p=subprocess.run(['/tmp/v/bin/python','tools/aa/b3/b3.py',J['scene'],'tools/aa/b3/keys.json','/tmp/btex',str(J.get('w',1088)),str(J.get('h',612)),str(J.get('spp',24)),f'{a}:{b}','/tmp/f'],capture_output=True,text=True)
+    log.write('\n'.join(l for l in (p.stdout+p.stderr).split('\n') if l.startswith('RT') or 'rror' in l)[-6000:]+(p.stderr[-1500:]))
+    sh(f"ffmpeg -v error -y -framerate 30 -start_number {a} -i /tmp/f/{J['scene']}_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p {O}/{J['scene']}_{a:04d}.mp4; ls -l {O}")
