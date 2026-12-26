@@ -17,20 +17,8 @@
    "instruct": "Speak like a top short-form video narrator: lively, natural and conversational, quick smooth flow with no long pauses, curious tone, clear emphasis on the key words."
   },
   {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "American man, about 30, warm natural mid-low voice, talks like a popular YouTube explainer telling a friend something fascinating. Quick, smooth, connected flow, no long pauses, realistic breaths, very human, not an announcer."
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "American man, about 40, deep, rich, slightly gravelly voice, modern documentary narrator for short videos. Confident and intriguing, brisk pace, smooth flow, close to the microphone, very realistic."
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "British man, about 35, crisp, smart, smooth baritone, curious science-explainer tone with a hint of a smile. Fast but clear, flowing sentences, natural human intonation."
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "American woman, about 28, bright but grounded natural voice, confident storyteller for viral short videos. Quick, smooth, conversational flow, realistic, not salesy."
+   "speaker": "Ryan",
+   "instruct": "Fast, energetic, natural storyteller for short videos. Talk quickly and smoothly, sentences flowing into each other, no long pauses, very human."
   }
  ]
 }
