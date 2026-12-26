@@ -1,0 +1,102 @@
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/filmstrip_projector_8mm/filmstrip_projector_8mm.gltf' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/filmstrip_projector_8mm/filmstrip_projector_8mm_1k.gltf'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/filmstrip_projector_8mm/textures/filmstrip_projector_8mm_nor_gl_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/filmstrip_projector_8mm/filmstrip_projector_8mm_nor_gl_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/filmstrip_projector_8mm/textures/filmstrip_projector_8mm_diff_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/filmstrip_projector_8mm/filmstrip_projector_8mm_diff_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/filmstrip_projector_8mm/textures/filmstrip_projector_8mm_arm_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/filmstrip_projector_8mm/filmstrip_projector_8mm_arm_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/filmstrip_projector_8mm/filmstrip_projector_8mm.bin' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/filmstrip_projector_8mm/filmstrip_projector_8mm.bin'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/projector_screen/projector_screen.gltf' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/projector_screen/projector_screen_1k.gltf'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/projector_screen/textures/projector_screen_frame_nor_gl_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/projector_screen/projector_screen_frame_nor_gl_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/projector_screen/textures/projector_screen_frame_diff_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/projector_screen/projector_screen_frame_diff_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/projector_screen/textures/projector_screen_frame_arm_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/projector_screen/projector_screen_frame_arm_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/projector_screen/textures/projector_screen_nor_gl_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/projector_screen/projector_screen_nor_gl_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/projector_screen/textures/projector_screen_diff_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/projector_screen/projector_screen_diff_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/projector_screen/textures/projector_screen_arm_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/projector_screen/projector_screen_arm_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/projector_screen/projector_screen.bin' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/projector_screen/projector_screen.bin'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/standing_chalkboard_01/standing_chalkboard_01.gltf' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/standing_chalkboard_01/standing_chalkboard_01_1k.gltf'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/standing_chalkboard_01/standing_chalkboard_01.bin' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/standing_chalkboard_01/standing_chalkboard_01.bin'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/standing_chalkboard_01/textures/standing_chalkboard_01_frame_nor_gl_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_chalkboard_01/standing_chalkboard_01_frame_nor_gl_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/standing_chalkboard_01/textures/standing_chalkboard_01_board_arm_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_chalkboard_01/standing_chalkboard_01_board_arm_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/standing_chalkboard_01/textures/standing_chalkboard_01_board_diff_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_chalkboard_01/standing_chalkboard_01_board_diff_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/standing_chalkboard_01/textures/standing_chalkboard_01_frame_arm_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_chalkboard_01/standing_chalkboard_01_frame_arm_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/standing_chalkboard_01/textures/standing_chalkboard_01_board_nor_gl_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_chalkboard_01/standing_chalkboard_01_board_nor_gl_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/standing_chalkboard_01/textures/standing_chalkboard_01_frame_diff_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_chalkboard_01/standing_chalkboard_01_frame_diff_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/magnifying_glass_01/magnifying_glass_01.gltf' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/magnifying_glass_01/magnifying_glass_01_1k.gltf'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/magnifying_glass_01/textures/magnifying_glass_01_arm_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/magnifying_glass_01/magnifying_glass_01_arm_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/magnifying_glass_01/textures/magnifying_glass_01_nor_gl_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/magnifying_glass_01/magnifying_glass_01_nor_gl_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/magnifying_glass_01/textures/magnifying_glass_01_diff_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/magnifying_glass_01/magnifying_glass_01_diff_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/magnifying_glass_01/textures/magnifying_glass_01_rough_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/magnifying_glass_01/magnifying_glass_01_rough_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/magnifying_glass_01/magnifying_glass_01.bin' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/magnifying_glass_01/magnifying_glass_01.bin'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/book_encyclopedia_set_01/book_encyclopedia_set_01.gltf' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_1k.gltf'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_diff_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_diff_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/book_encyclopedia_set_01/book_encyclopedia_set_01.bin' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/book_encyclopedia_set_01/book_encyclopedia_set_01.bin'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_nor_gl_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_nor_gl_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_arm_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_arm_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_nor_gl_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_nor_gl_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_diff_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_diff_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_roughness_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_roughness_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/pocket_watch/pocket_watch.gltf' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/pocket_watch/pocket_watch_1k.gltf'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/pocket_watch/textures/pocket_watch_nor_gl_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pocket_watch/pocket_watch_nor_gl_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/pocket_watch/textures/pocket_watch_diff_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pocket_watch/pocket_watch_diff_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/pocket_watch/textures/pocket_watch_arm_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pocket_watch/pocket_watch_arm_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/pocket_watch/textures/pocket_watch_glass_rough_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pocket_watch/pocket_watch_glass_rough_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/pocket_watch/pocket_watch.bin' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/pocket_watch/pocket_watch.bin'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/round_spectacles/round_spectacles.gltf' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/round_spectacles/round_spectacles_1k.gltf'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/round_spectacles/textures/round_spectacles_nor_gl_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/round_spectacles/round_spectacles_nor_gl_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/round_spectacles/textures/round_spectacles_diff_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/round_spectacles/round_spectacles_diff_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/round_spectacles/textures/round_spectacles_arm_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/round_spectacles/round_spectacles_arm_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/round_spectacles/round_spectacles.bin' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/round_spectacles/round_spectacles.bin'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/vintage_stapler/vintage_stapler.gltf' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_stapler/vintage_stapler_1k.gltf'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/vintage_stapler/textures/vintage_stapler_nor_gl_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_stapler/vintage_stapler_nor_gl_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/vintage_stapler/textures/vintage_stapler_diff_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_stapler/vintage_stapler_diff_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/vintage_stapler/textures/vintage_stapler_arm_1k.jpg' 'https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_stapler/vintage_stapler_arm_1k.jpg'
+
+$ curl -sL --retry 3 -A ArchiveAmerica -o 'output/aa/ph2/vintage_stapler/vintage_stapler.bin' 'https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/vintage_stapler/vintage_stapler.bin'
+
