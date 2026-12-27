@@ -1,0 +1,14 @@
+$ curl -sL --retry 5 -C - -o /tmp/v 'https://archive.org/download/youtube-kYRQB697GFc/kYRQB697GFc.mp4'; ls -l /tmp/v
+-rw-r--r-- 1 runner runner 205891682 Dec 27 11:24 /tmp/v
+
+$ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v
+stream|codec_name=h264|width=640|height=480|sample_aspect_ratio=N/A|r_frame_rate=30000/1001
+stream|codec_name=aac|r_frame_rate=0/0
+format|duration=1734.228776
+
+$ ffmpeg -v error -y -i /tmp/v -vf scale=-2:270 -an -c:v libx264 -preset fast -crf 27 -pix_fmt yuv420p output/aa/px_ice2/p.mp4; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k output/aa/px_ice2/a.mp3; ls -l output/aa/px_ice2
+total 59028
+-rw-r--r-- 1 runner runner 27748874 Dec 27 11:26 a.mp3
+-rw-r--r-- 1 runner runner      467 Dec 27 11:24 log.txt
+-rw-r--r-- 1 runner runner 32687829 Dec 27 11:26 p.mp4
+
