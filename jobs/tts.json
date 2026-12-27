@@ -1,11 +1,17 @@
 {
- "id": "cb_vf33",
+ "id": "qk_x",
  "speaker": "Ryan",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
- "instruct": "Speak in a low, quiet, tense voice, like the narrator of a dark spy thriller documentary. Slow pace, restrained, close to the microphone, with natural pauses between sentences.",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "And if you had been standing there, you would have seen what everybody saw. Rings, on grey water, getting wider, and then nothing.",
-  "Lionel Crabb. Nineteen hundred and nine, to nineteen fifty-six. Or so it says on the stone."
+  "In a town of less than a thousand people, everybody knew somebody on that dock.",
+  "And in those first minutes, many people had the same terrible thought. This was the Cold War. And Alaska is right next to Russia.",
+  "Some of the scenes you are watching now were filmed again, a few months later. The government asked the people of Alaska to show what they did that night. And they played themselves.",
+  "On the first day alone, there were eleven more earthquakes, stronger than magnitude six.",
+  "In the other forty-nine states, thousands of people were waiting for one message. Are you alive?",
+  "For two weeks, planes landed day and night. They brought more than a million and a half pounds of supplies.",
+  "But the people of Alaska did not lose their sense of humor.",
+  "And on Monday evening, the governor, William Egan, spoke to his people on the radio."
  ]
 }
