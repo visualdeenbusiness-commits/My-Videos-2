@@ -166,3 +166,5 @@ if J['kind']=='restore':  # exact pieces of a film, cleaned and sharpened
             if os.path.exists(f'{o}/{n}.mp4') and os.path.getsize(f'{o}/{n}.mp4')>3000:break
             time.sleep(5)
         log.write(f'{n} {time.time()-t:.0f}s '+(p.stdout+p.stderr)[-250:].replace('\n',' ')+'\n');log.flush()
+if J['kind']=='get':  # his own music tracks
+    for n,u in J['urls'].items():sh(f"curl -sL --retry 4 -o {O}/{n} '{u}'; ls -l {O}/{n}")
