@@ -1,0 +1,86 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT train 61 54.0
+RT train 62 54.0
+RT train 63 54.1
+RT train 64 54.3
+RT train 65 54.1
+RT train 66 54.1
+RT train 67 53.4
+RT train 68 53.5
+RT train 69 53.7
+RT train 70 53.6
+RT train 71 53.7
+RT train 72 53.7
+RT train 73 53.7
+RT train 74 53.6
+RT train 75 53.5
+RT train 76 53.4
+RT train 77 53.2
+RT train 78 54.4
+RT train 79 54.2
+RT train 80 54.1
+RT train 81 53.7
+RT train 82 53.8
+RT train 83 53.4
+RT train 84 53.1
+RT train 85 52.8
+RT train 86 52.6
+RT train 87 52.3
+RT train 88 51.8
+RT train 89 51.6
+RT train 90 51.3
+RT train 91 50.6
+RT train 92 50.3
+RT train 93 49.9
+RT train 94 49.1
+RT train 95 48.5
+RT train 96 48.2
+RT train 97 48.1
+RT train 98 48.0
+RT train 99 47.8
+RT train 100 48.6
+RT train 101 48.6
+RT train 102 48.6
+RT train 103 45.5
+RT train 104 45.6
+RT train 105 46.0
+RT train 106 46.2
+RT train 107 46.3
+RT train 108 46.8
+RT train 109 49.6
+RT train 110 47.7
+RT train 111 50.6
+RT train 112 50.1
+RT train 113 49.9
+RT train 114 50.0
+RT train 115 50.3
+RT train 116 51.6
+RT train 117 51.9
+RT train 118 51.5
+RT train 119 51.6/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 61 -i /tmp/f/train_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_train_01/train_0061.mp4; ls -l output/aa/s3_train_01
+total 3112
+-rw-r--r-- 1 runner runner     743 Dec 27 13:59 log.txt
+-rw-r--r-- 1 runner runner 3181806 Dec 27 14:49 train_0061.mp4
+
