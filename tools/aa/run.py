@@ -152,3 +152,19 @@ if J['kind']=='tex3':  # regional crops of the NASA Blue Marble (public domain):
     Image.MAX_IMAGE_PIXELS=None;g=Image.open('/tmp/g.jpg').convert('RGB')
     for n,(a,b,c,d) in J['r'].items():g.crop((int((a+180)*60),int((90-d)*60),int((b+180)*60),int((90-c)*60))).save(f'{O}/{n}.jpg',quality=93)
     g.resize((6144,3072),Image.LANCZOS).save(O+'/globe.jpg',quality=92)
+if J['kind']=='restore':  # exact pieces of a film, cleaned and sharpened
+    P=[sys.executable,'-m','pip','install','-q'];subprocess.run(P+['torch','--index-url','https://download.pytorch.org/whl/cpu']);subprocess.run(P+['numpy','opencv-python-headless','openvino'])
+    import time
+    loc={}
+    for f,x in J['film'].items():
+        p=f'/tmp/{f}.src'
+        if '.mov' not in x['url']:
+            r=subprocess.run(['curl','-sL','--retry','5','-m','1500','-o',p,x['url']]);loc[f]=p if r.returncode==0 and os.path.getsize(p)>5e6 else x['url']
+        else:loc[f]=x['url']
+    for f,a,b in J['spans']:
+        x=J['film'][f];o=O+'/'+f;os.makedirs(o,exist_ok=True);n=f'g{round(a*100):07d}_{round(b*100):07d}';t=time.time()
+        for k in range(3):
+            p=subprocess.run([sys.executable,'tools/aa/enh.py',json.dumps(dict(url=loc[f],a=a,b=b,vf=x['vf'],ar=x['ar'],mix=x['mix'],h=720,raw=1,crf=17,name=n)),o],capture_output=True,text=True)
+            if os.path.exists(f'{o}/{n}.mp4') and os.path.getsize(f'{o}/{n}.mp4')>3000:break
+            time.sleep(5)
+        log.write(f'{n} {time.time()-t:.0f}s '+(p.stdout+p.stderr)[-250:].replace('\n',' ')+'\n');log.flush()

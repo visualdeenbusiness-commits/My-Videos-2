@@ -48,7 +48,7 @@ def colour(frames,amt):
         T.append(np.clip((x-a)/(max(25,b-a))*(th-tl)+tl,0,255))
     return np.stack(T,1).astype(np.uint8)
 if __name__=='__main__':
-    J=json.loads(sys.argv[1]);O=sys.argv[2];H=J.get('h',1080);W=int(round(H*4/3/2)*2)
+    J=json.loads(sys.argv[1]);O=sys.argv[2];H=J.get('h',1080);W=int(round(H*J.get('ar',4/3)/2)*2)
     d=J['b']-J['a'];pre=max(0,J['a']-6);raw='/tmp/raw.mkv'
     p=subprocess.run(['ffmpeg','-v','error','-y','-ss',str(pre),'-i',J['url'],'-ss',str(J['a']-pre),'-t',str(d),'-an','-vf',J['vf'],'-c:v','ffv1',raw],capture_output=True,text=True);print(p.stderr[-600:])
     q=subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=width,height,r_frame_rate','-of','csv=p=0',raw],capture_output=True,text=True).stdout.strip().split(',');print(q)
@@ -60,11 +60,11 @@ if __name__=='__main__':
     # cuts
     g=[cv2.resize(cv2.cvtColor(f,6),(48,36)).astype(np.float32) for f in fr];cut=[0]+[i for i in range(1,len(g)) if np.abs(g[i]-g[i-1]).mean()>24]+[len(fr)]
     net=load(J.get('dn',.5),'/tmp');t=time.time()
-    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',q[2],'-i','-','-c:v','libx264','-preset','medium','-crf','14','-pix_fmt','yuv420p',O+'/v.mp4'],stdin=subprocess.PIPE)
+    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',q[2],'-i','-','-c:v','libx264','-preset','medium','-crf',str(J.get('crf',14)),'-pix_fmt','yuv420p',O+'/'+J.get('name','v')+'.mp4'],stdin=subprocess.PIPE)
     last=None;prev=None
     for a,b in zip(cut,cut[1:]):
         if b<=a:continue
-        lut=colour(fr[a:b:max(1,(b-a)//12)],J.get('col',.8))[None]
+        lut=np.repeat(np.arange(256,dtype=np.uint8)[:,None],3,1)[None] if J.get('raw') else colour(fr[a:b:max(1,(b-a)//12)],J.get('col',.8))[None]
         for i in range(a,b):
             f=fr[i]
             if prev is not None and np.abs(f.astype(np.int16)-prev).mean()<.35:o=last   # repeated film frame
