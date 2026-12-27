@@ -1,17 +1,17 @@
 {
- "id": "qk_v1",
+ "id": "qk_v2",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "And 120 miles to the east, in the little town of Valdez, the steamship Chena was tied up at the dock.",
-  "The crew always threw oranges and candy down to the children. That afternoon, twenty-eight people were standing on the dock. Fathers, who had come to unload the ship. And their sons and daughters.",
-  "Up on the deck, the two sailors pointed their camera at the kids, and at the dogs.",
-  "It started here, under Prince William Sound. And from there, the crust of the Earth tore open, for six hundred miles.",
-  "Most earthquakes are over in a few seconds. This one went on for more than four minutes.",
-  "And in Valdez, the ground under the harbor let go. A huge piece of the shore slid down into the deep water. And the dock went with it.",
-  "These are the real pictures, from the deck of the Chena. This is a harbor, with the sea sucked out of it.",
-  "The ship was longer than a football field. The water threw it up thirty feet, and dropped it on the bottom of the bay. Then it rolled over on its side, and the water threw it up again."
+  "A man on the shore saw all of it.",
+  "The captain said that his ship was rolled from side to side, like a rag doll. And somehow, when it was over, the Chena was still floating.",
+  "But the dock was gone. And so was everyone who had been standing on it.",
+  "At the same moment, Anchorage was being pulled apart.",
+  "This is Fourth Avenue, the main street. One whole side of it fell more than ten feet. The shops went down with it, with their signs still hanging on.",
+  "At the airport, the control tower came down, and killed the man who was working at the top.",
+  "And at the new department store, the walls broke off, and fell into the street. One slab landed on the car of Blanche Clark. And she was inside.",
+  "But the strangest thing happened in the best neighborhood in town. It was called Turnagain by the Sea."
  ]
 }
