@@ -1,0 +1,14 @@
+$ curl -sL --retry 5 -C - -o /tmp/v 'https://archive.org/download/87354ThoughTheEarthBeMovedRexfer/87354%20Though%20The%20Earth%20Be%20Moved_rexfer.mp4'; ls -l /tmp/v
+-rw-r--r-- 1 runner runner 283422122 Dec 27 11:23 /tmp/v
+
+$ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v
+stream|codec_name=h264|width=640|height=360|sample_aspect_ratio=N/A|r_frame_rate=1199/50
+stream|codec_name=aac|r_frame_rate=0/0
+format|duration=2730.608841
+
+$ ffmpeg -v error -y -i /tmp/v -vf scale=-2:270 -an -c:v libx264 -preset fast -crf 27 -pix_fmt yuv420p output/aa/px_qk1/p.mp4; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k output/aa/px_qk1/a.mp3; ls -l output/aa/px_qk1
+total 101024
+-rw-r--r-- 1 runner runner 43691234 Dec 27 11:25 a.mp3
+-rw-r--r-- 1 runner runner      514 Dec 27 11:23 log.txt
+-rw-r--r-- 1 runner runner 59750021 Dec 27 11:25 p.mp4
+
