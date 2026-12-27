@@ -1,0 +1,16 @@
+$ curl -sL --retry 5 -C - -o /tmp/v 'https://archive.org/download/USAF-35392/USAF-35392.mp4'; ls -l /tmp/v
+-rw-r--r-- 1 runner runner 116299226 Dec 27 11:38 /tmp/v
+
+$ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v
+stream|codec_name=h264|width=640|height=360|sample_aspect_ratio=N/A|r_frame_rate=2997/100
+stream|codec_name=aac|r_frame_rate=0/0
+format|duration=1115.849183
+
+$ ffmpeg -v error -y -i /tmp/v -vf scale=-2:270 -an -c:v libx264 -preset fast -crf 27 -pix_fmt yuv420p output/aa/px_mm/p.mp4; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k output/aa/px_mm/a.mp3; ls -l output/aa/px_mm
+total 40076
+-rw-r--r-- 1 runner runner 17855115 Dec 27 11:39 a.mp3
+-rw-r--r-- 1 runner runner      455 Dec 27 11:38 log.txt
+-rw-r--r-- 1 runner runner 23171612 Dec 27 11:39 p.mp4
+
+$ ffmpeg -v error -y -i /tmp/v -ac 1 -ar 16000 -f f32le /tmp/a.raw
+
