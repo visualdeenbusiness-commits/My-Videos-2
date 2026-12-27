@@ -1,0 +1,5 @@
+OK duty 1716 s 858 frames 484 cuts
+OK soldier 1675 s 838 frames 201 cuts
+OK rfk62 531 s 265 frames 115 cuts
+OK reagan87 3279 s 1639 frames 5 cuts
+DONE
