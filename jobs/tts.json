@@ -1,17 +1,17 @@
 {
- "id": "ic_v4",
+ "id": "ic_v5",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "But after that, it worked. And the lights came on, in the strangest town in the world.",
-  "Up to two hundred men lived down here. In winter, they did not see the sun for months. But they had hot showers, a library, a theater, and fresh bread every day.",
-  "Even two Boy Scouts lived here for a whole winter. Kent, from Kansas, and Soren, from Denmark. Newspapers printed their letters home.",
-  "Reporters came. Television came. A city under the ice, with its own atomic power. It looked like the future.",
-  "But in Washington, a very different plan was already on paper. It was top secret. And it had a name. Project Iceworm.",
-  "The plan was to dig 2,500 miles of tunnels under Greenland. They would lie under an area three times bigger than Denmark.",
-  "And inside those tunnels, there would be trains. On the trains, up to six hundred nuclear missiles. Always moving. So Moscow could never know where to aim.",
-  "It sounds impossible. But the Army had already tried the first step. Listen to this film, from the 1950s."
+  "Eleven thousand soldiers would live under the ice, in secret, with sixty control centers. And the city you have just seen was the test.",
+  "If men could live here, then missiles could live here too.",
+  "There was only one problem. This was Danish ground. And Denmark did not allow nuclear weapons on its soil.",
+  "So the Danish government was told about a science camp. It was never told about the missiles.",
+  "But there was one enemy that no secret could stop. And it was all around them.",
+  "Ice looks solid. But it is not. A glacier is always moving, very slowly, like thick honey. And it closes every hole that you make in it.",
+  "The Army knew that. It thought that you could simply shave the walls.",
+  "But the ice was moving much faster than anyone had planned. The walls came in. The ceilings came down. Every month, the men had to cut away more than 120 tons of snow and ice, just to keep the tunnels open."
  ]
 }
