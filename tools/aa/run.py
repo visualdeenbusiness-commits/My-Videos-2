@@ -136,3 +136,12 @@ if J['kind']=='find':  # search archive.org for footage and list files, licence,
             x['files']=[(f['name'],round(float(f.get('size',0))/1e6),f.get('length'),f.get('height')) for f in m.get('files',[]) if f['name'].lower().endswith(('.mpeg','.mpg','.mp4','.mov','.avi','.mkv','.webm','.ogv'))][:6]
         R[name]=seen
     json.dump(R,open(O+'/found.json','w'),indent=0)
+if J['kind']=='proxy':  # small viewing copy with exact frame times, sound and transcript
+    sh(f"curl -sL --retry 5 -C - -o /tmp/v '{J['url']}'; ls -l /tmp/v")
+    sh("ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v")
+    sh(f"ffmpeg -v error -y -i /tmp/v -vf scale=-2:270 -an -c:v libx264 -preset fast -crf 27 -pix_fmt yuv420p {O}/p.mp4; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k {O}/a.mp3; ls -l {O}")
+    if J.get('words'):
+        subprocess.run([sys.executable,'-m','pip','install','-q','faster-whisper','numpy']);sh("ffmpeg -v error -y -i /tmp/v -ac 1 -ar 16000 -f f32le /tmp/a.raw")
+        import numpy as np
+        from faster_whisper import WhisperModel
+        json.dump([[round(w.start,2),round(w.end,2),w.word.strip()] for s in WhisperModel('small.en',device='cpu',compute_type='int8').transcribe(np.fromfile('/tmp/a.raw',np.float32),word_timestamps=True,condition_on_previous_text=False)[0] for w in s.words],open(O+'/words.json','w'))
