@@ -1,0 +1,197 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM w62 https://archive.org/download/the_wall_1962/the_wall_1962_512kb.mp4
+DOWNLOAD  exit 0
+95.5% of   38.85MiB at  161.00KiB/s ETA 00:11
+[download]  95.8% of   38.85MiB at  161.16KiB/s ETA 00:10
+[download]  96.4% of   38.85MiB at  161.40KiB/s ETA 00:08
+[download]  96.9% of   38.85MiB at  161.50KiB/s ETA 00:07
+[download]  97.4% of   38.85MiB at  161.32KiB/s ETA 00:06
+[download]  97.7% of   38.85MiB at  161.09KiB/s ETA 00:05
+[download]  98.0% of   38.85MiB at  161.12KiB/s ETA 00:04
+[download]  98.4% of   38.85MiB at  161.02KiB/s ETA 00:03
+[download]  98.8% of   38.85MiB at  160.78KiB/s ETA 00:03
+[download]  99.1% of   38.85MiB at  160.72KiB/s ETA 00:02
+[download]  99.4% of   38.85MiB at  160.80KiB/s ETA 00:01
+[download]  99.9% of   38.85MiB at  160.73KiB/s ETA 00:00
+[download] 100.0% of   38.85MiB at  160.77KiB/s ETA 00:00
+[download] 100% of   38.85MiB in 00:04:07 at 160.61KiB/s 
+
+FILES ['video.mp4']
+TRANSCRIBED 1 files
+=== ITEM road https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4
+DOWNLOAD  exit 0
+99.3% of  117.86MiB at   89.46KiB/s ETA 00:09
+[download]  99.3% of  117.86MiB at   89.49KiB/s ETA 00:08
+[download]  99.5% of  117.86MiB at   89.48KiB/s ETA 00:07
+[download]  99.5% of  117.86MiB at   89.48KiB/s ETA 00:06
+[download]  99.6% of  117.86MiB at   89.43KiB/s ETA 00:05
+[download]  99.7% of  117.86MiB at   89.40KiB/s ETA 00:04
+[download]  99.7% of  117.86MiB at   89.38KiB/s ETA 00:04
+[download]  99.7% of  117.86MiB at   89.38KiB/s ETA 00:03
+[download]  99.8% of  117.86MiB at   89.33KiB/s ETA 00:02
+[download]  99.9% of  117.86MiB at   89.33KiB/s ETA 00:01
+[download]  99.9% of  117.86MiB at   89.33KiB/s ETA 00:01
+[download] 100.0% of  117.86MiB at   89.34KiB/s ETA 00:00
+[download] 100.0% of  117.86MiB at   89.35KiB/s ETA 00:00
+[download] 100% of  117.86MiB in 00:22:30 at 89.33KiB/s  
+
+split into 1164s parts
+FILES ['part_000.mp4', 'part_001.mp4']
+TRANSCRIBED 2 files
+=== ITEM un62 https://archive.org/download/1962-08-16_The_Wall/1962-08-16_The_Wall_512kb.mp4
+DOWNLOAD  exit 0
+79.7% of    7.17MiB at  137.06KiB/s ETA 00:10
+[download]  82.9% of    7.17MiB at  137.87KiB/s ETA 00:09
+[download]  85.1% of    7.17MiB at  137.97KiB/s ETA 00:07
+[download]  87.0% of    7.17MiB at  134.76KiB/s ETA 00:07
+[download]  88.0% of    7.17MiB at  133.20KiB/s ETA 00:06
+[download]  88.9% of    7.17MiB at  133.29KiB/s ETA 00:06
+[download]  90.7% of    7.17MiB at  133.20KiB/s ETA 00:05
+[download]  92.4% of    7.17MiB at  133.31KiB/s ETA 00:04
+[download]  94.3% of    7.17MiB at  132.70KiB/s ETA 00:03
+[download]  95.8% of    7.17MiB at  132.69KiB/s ETA 00:02
+[download]  97.6% of    7.17MiB at  132.23KiB/s ETA 00:01
+[download]  99.1% of    7.17MiB at  132.09KiB/s ETA 00:00
+[download] 100.0% of    7.17MiB at  132.55KiB/s ETA 00:00
+[download] 100% of    7.17MiB in 00:00:55 at 131.78KiB/s 
+
+FILES ['video.mp4']
+TRANSCRIBED 1 files
+=== ITEM un48 https://archive.org/download/1948-07-22_Berlin_Siege/1948-07-22_Berlin_Siege_512kb.mp4
+DOWNLOAD  exit 0
+95.1% of   17.78MiB at   83.67KiB/s ETA 00:10
+[download]  95.4% of   17.78MiB at   83.67KiB/s ETA 00:09
+[download]  95.9% of   17.78MiB at   83.50KiB/s ETA 00:08
+[download]  96.2% of   17.78MiB at   83.12KiB/s ETA 00:08
+[download]  96.4% of   17.78MiB at   83.06KiB/s ETA 00:07
+[download]  96.7% of   17.78MiB at   83.05KiB/s ETA 00:07
+[download]  97.2% of   17.78MiB at   83.05KiB/s ETA 00:06
+[download]  97.6% of   17.78MiB at   83.06KiB/s ETA 00:05
+[download]  98.1% of   17.78MiB at   82.99KiB/s ETA 00:04
+[download]  98.5% of   17.78MiB at   83.11KiB/s ETA 00:03
+[download]  99.2% of   17.78MiB at   83.24KiB/s ETA 00:01
+[download]  99.8% of   17.78MiB at   83.41KiB/s ETA 00:00
+[download] 100.0% of   17.78MiB at   83.50KiB/s ETA 00:00
+[download] 100% of   17.78MiB in 00:03:38 at 83.42KiB/s  
+
+FILES ['video.mp4']
+TRANSCRIBED 1 files
+=== ITEM un53 https://archive.org/download/1953_anniversary_of_1953_East_Berlin_uprising/1953_anniversary_of_1953_East_Berlin_uprising_512kb.mp4
+DOWNLOAD  exit 0
+60.8% of    4.72MiB at  130.90KiB/s ETA 00:14
+[download]  63.3% of    4.72MiB at  130.86KiB/s ETA 00:13
+[download]  66.0% of    4.72MiB at  133.27KiB/s ETA 00:12
+[download]  70.9% of    4.72MiB at  137.28KiB/s ETA 00:10
+[download]  75.7% of    4.72MiB at  138.28KiB/s ETA 00:08
+[download]  78.9% of    4.72MiB at  138.32KiB/s ETA 00:07
+[download]  81.8% of    4.72MiB at  135.33KiB/s ETA 00:06
+[download]  83.5% of    4.72MiB at  134.96KiB/s ETA 00:05
+[download]  86.0% of    4.72MiB at  135.54KiB/s ETA 00:04
+[download]  89.3% of    4.72MiB at  137.09KiB/s ETA 00:03
+[download]  93.3% of    4.72MiB at  139.96KiB/s ETA 00:02
+[download]  98.7% of    4.72MiB at  140.23KiB/s ETA 00:00
+[download] 100.0% of    4.72MiB at  141.02KiB/s ETA 00:00
+[download] 100% of    4.72MiB in 00:00:34 at 139.67KiB/s 
+
+FILES ['video.mp4']
+TRANSCRIBED 1 files
+=== ITEM un59 https://archive.org/download/1959-03-05_Big_3_and_Berlin/1959-03-05_Big_3_and_Berlin_512kb.mp4
+DOWNLOAD  exit 0
+73.7% of    6.52MiB at  142.18KiB/s ETA 00:12
+[download]  75.9% of    6.52MiB at  140.68KiB/s ETA 00:11
+[download]  77.4% of    6.52MiB at  139.04KiB/s ETA 00:10
+[download]  78.8% of    6.52MiB at  138.08KiB/s ETA 00:10
+[download]  80.2% of    6.52MiB at  137.59KiB/s ETA 00:09
+[download]  82.0% of    6.52MiB at  135.88KiB/s ETA 00:08
+[download]  83.3% of    6.52MiB at  136.17KiB/s ETA 00:08
+[download]  85.6% of    6.52MiB at  135.19KiB/s ETA 00:07
+[download]  87.2% of    6.52MiB at  135.01KiB/s ETA 00:06
+[download]  89.1% of    6.52MiB at  136.20KiB/s ETA 00:05
+[download]  92.6% of    6.52MiB at  139.36KiB/s ETA 00:03
+[download]  97.8% of    6.52MiB at  139.28KiB/s ETA 00:01
+[download] 100.0% of    6.52MiB at  140.10KiB/s ETA 00:00
+[download] 100% of    6.52MiB in 00:00:47 at 139.48KiB/s 
+
+FILES ['video.mp4']
+TRANSCRIBED 1 files
+=== ITEM jfk61 https://archive.org/download/yt_L3UnpIWG1mM/L3UnpIWG1mM.mp4
+DOWNLOAD  exit 0
+tion: output/zz6_voc/jfk61/video.mp4
+
+[download]   0.0% of    2.55MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    2.55MiB at  Unknown B/s ETA Unknown
+[download]   0.3% of    2.55MiB at  Unknown B/s ETA Unknown
+[download]   0.6% of    2.55MiB at   12.73MiB/s ETA 00:00  
+[download]   1.2% of    2.55MiB at   20.74MiB/s ETA 00:00
+[download]   2.4% of    2.55MiB at    1.17MiB/s ETA 00:02
+[download]   4.9% of    2.55MiB at    1.17MiB/s ETA 00:02
+[download]   9.8% of    2.55MiB at    1.56MiB/s ETA 00:01
+[download]  19.6% of    2.55MiB at    2.34MiB/s ETA 00:00
+[download]  39.2% of    2.55MiB at    3.75MiB/s ETA 00:00
+[download]  78.4% of    2.55MiB at    6.24MiB/s ETA 00:00
+[download] 100.0% of    2.55MiB at    7.92MiB/s ETA 00:00
+[download] 100% of    2.55MiB in 00:00:00 at 3.81MiB/s   
+
+FILES ['video.mp4']
+TRANSCRIBED 1 files
+=== ITEM b61 https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4
+DOWNLOAD  exit 0
+99.4% of  156.15MiB at   85.67KiB/s ETA 00:10
+[download]  99.5% of  156.15MiB at   85.66KiB/s ETA 00:09
+[download]  99.5% of  156.15MiB at   85.65KiB/s ETA 00:09
+[download]  99.6% of  156.15MiB at   85.65KiB/s ETA 00:08
+[download]  99.6% of  156.15MiB at   85.62KiB/s ETA 00:07
+[download]  99.7% of  156.15MiB at   85.63KiB/s ETA 00:06
+[download]  99.7% of  156.15MiB at   85.61KiB/s ETA 00:05
+[download]  99.8% of  156.15MiB at   85.61KiB/s ETA 00:04
+[download]  99.8% of  156.15MiB at   85.61KiB/s ETA 00:03
+[download]  99.9% of  156.15MiB at   85.62KiB/s ETA 00:02
+[download]  99.9% of  156.15MiB at   85.59KiB/s ETA 00:01
+[download] 100.0% of  156.15MiB at   85.60KiB/s ETA 00:00
+[download] 100.0% of  156.15MiB at   85.61KiB/s ETA 00:00
+[download] 100% of  156.15MiB in 00:31:08 at 85.60KiB/s  
+
+split into 1155s parts
+FILES ['part_000.mp4', 'part_001.mp4']
+TRANSCRIBED 2 files
+=== ITEM strug https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4
+DOWNLOAD  exit 0
+98.7% of  118.55MiB at  131.20KiB/s ETA 00:12
+[download]  98.8% of  118.55MiB at  131.27KiB/s ETA 00:10
+[download]  99.0% of  118.55MiB at  131.14KiB/s ETA 00:09
+[download]  99.1% of  118.55MiB at  131.15KiB/s ETA 00:08
+[download]  99.2% of  118.55MiB at  131.17KiB/s ETA 00:07
+[download]  99.3% of  118.55MiB at  131.16KiB/s ETA 00:06
+[download]  99.4% of  118.55MiB at  131.14KiB/s ETA 00:05
+[download]  99.5% of  118.55MiB at  131.13KiB/s ETA 00:04
+[download]  99.6% of  118.55MiB at  131.15KiB/s ETA 00:03
+[download]  99.8% of  118.55MiB at  131.16KiB/s ETA 00:02
+[download]  99.9% of  118.55MiB at  131.14KiB/s ETA 00:01
+[download] 100.0% of  118.55MiB at  131.19KiB/s ETA 00:00
+[download] 100.0% of  118.55MiB at  131.21KiB/s ETA 00:00
+[download] 100% of  118.55MiB in 00:15:25 at 131.18KiB/s 
+
+split into 1162s parts
+FILES ['part_000.mp4', 'part_001.mp4']
+TRANSCRIBED 2 files
+=== ITEM lbj19 https://archive.org/download/111-lc-44719/111-lc-44719.mp4
+DOWNLOAD  exit 0
+66.4% of  138.52MiB at   37.77MiB/s ETA 00:01
+[download]  69.3% of  138.52MiB at   38.16MiB/s ETA 00:01
+[download]  72.2% of  138.52MiB at   38.24MiB/s ETA 00:01
+[download]  75.1% of  138.52MiB at   37.75MiB/s ETA 00:00
+[download]  78.0% of  138.52MiB at   37.08MiB/s ETA 00:00
+[download]  80.9% of  138.52MiB at   35.62MiB/s ETA 00:00
+[download]  83.7% of  138.52MiB at   34.02MiB/s ETA 00:00
+[download]  86.6% of  138.52MiB at   31.27MiB/s ETA 00:00
+[download]  89.5% of  138.52MiB at   29.17MiB/s ETA 00:00
+[download]  92.4% of  138.52MiB at   27.55MiB/s ETA 00:00
+[download]  95.3% of  138.52MiB at   26.24MiB/s ETA 00:00
+[download]  98.2% of  138.52MiB at   25.10MiB/s ETA 00:00
+[download] 100.0% of  138.52MiB at   24.40MiB/s ETA 00:00
+[download] 100% of  138.52MiB in 00:00:06 at 22.76MiB/s  
+
+split into 308s parts
+FILES ['part_000.mp4', 'part_001.mp4']
+TRANSCRIBED 2 files
