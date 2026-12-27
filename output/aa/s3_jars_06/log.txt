@@ -1,0 +1,76 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT jars 361 47.7
+RT jars 362 47.6
+RT jars 363 47.7
+RT jars 364 47.8
+RT jars 365 47.7
+RT jars 366 47.8
+RT jars 367 47.7
+RT jars 368 47.6
+RT jars 369 47.6
+RT jars 370 47.6
+RT jars 371 47.8
+RT jars 372 47.9
+RT jars 373 47.8
+RT jars 374 47.6
+RT jars 375 47.5
+RT jars 376 47.7
+RT jars 377 47.8
+RT jars 378 47.8
+RT jars 379 47.6
+RT jars 380 47.5
+RT jars 381 47.9
+RT jars 382 48.0
+RT jars 383 48.0
+RT jars 384 47.9
+RT jars 385 48.1
+RT jars 386 47.8
+RT jars 387 47.7
+RT jars 388 47.9
+RT jars 389 47.7
+RT jars 390 47.8
+RT jars 391 48.0
+RT jars 392 48.0
+RT jars 393 48.3
+RT jars 394 48.2
+RT jars 395 48.0
+RT jars 396 48.3
+RT jars 397 48.2
+RT jars 398 48.3
+RT jars 399 48.1
+RT jars 400 47.9
+RT jars 401 48.1
+RT jars 402 48.2
+RT jars 403 48.3
+RT jars 404 48.2
+RT jars 405 48.3
+RT jars 406 48.3
+RT jars 407 48.2
+RT jars 408 48.1
+RT jars 409 47.9/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 361 -i /tmp/f/jars_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_jars_06/jars_0361.mp4; ls -l output/aa/s3_jars_06
+total 760
+-rw-r--r-- 1 runner runner 773209 Dec 27 15:24 jars_0361.mp4
+-rw-r--r-- 1 runner runner    743 Dec 27 14:45 log.txt
+
