@@ -1,0 +1,11 @@
+$ curl -sL --retry 5 -o /tmp/v 'https://archive.org/download/87354ThoughTheEarthBeMovedRexfer/87354%20Though%20The%20Earth%20Be%20Moved_rexfer.mp4'
+
+$ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v
+stream|codec_name=h264|width=640|height=360|sample_aspect_ratio=N/A|r_frame_rate=1199/50
+stream|codec_name=aac|r_frame_rate=0/0
+format|duration=2730.608841
+
+$ ffmpeg -v error -y -i /tmp/v -vf "fps=1/4,scale=240:-2,drawtext=text='%{pts\:flt}':fontsize=20:fontcolor=yellow:box=1:boxcolor=black:x=3:y=3,tile=12x12" -q:v 4 output/aa/sv_qk1/s%02d.jpg
+
+$ ffmpeg -v error -y -i /tmp/v -ac 1 -ar 16000 -f f32le /tmp/a.raw; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k output/aa/sv_qk1/a.mp3
+
