@@ -1,0 +1,56 @@
+b52KeyError('query')
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/b52b0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Crested_Ice_Tank_Loading.jpg/500px-Crested_Ice_Tank_Loading.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinf
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/b52b1.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Thule_AFB_B-52_Crash_Site.jpg/500px-Thule_AFB_B-52_Crash_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imagei
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/b52b2.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Documents_Concerning_Thule_Accident.pdf/page1-500px-Documents_Concerning_Thule_Accident.pdf.jpg?utm_source=commons.wik
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/b52b3.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Thule_AFB_B-52_Gunner_Rescue.jpg/500px-Thule_AFB_B-52_Gunner_Rescue.jpg?utm_source=commons.wikimedia.org&utm_campaign=
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/b52b4.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Auckland_Museum_Annual_Report%2C_1881%E2%80%931882.pdf/page1-500px-Auckland_Museum_Annual_Report%2C_1881%E2%80%931882.
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/b52b5.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/New_school_history_of_the_United_States_of_America%2C_from_the_earliest_discoveries_to_the_present_time_%28IA_newschoo
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/b52b6.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/A_glimpse_of_Great_Salt_Lake%2C_Utah_.._%28IA_glimpseofgreatsa00uni%29.pdf/page1-500px-A_glimpse_of_Great_Salt_Lake%2C
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/b52b7.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/The_Georgics_of_Virgil%2C_in_four_books_%28IA_cu31924026571731%29.pdf/page1-500px-The_Georgics_of_Virgil%2C_in_four_bo
+
+kerkKeyError('query')
+uavKeyError('query')
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ucore0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/CRREL_engineers_capture_an_ice_core_in_Greenland_-_USACE-p15141coll5-654.jpeg/500px-CRREL_engineers_capture_an_ice_co
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ucore1.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/CRREL%2C_30_years-_Retrospective%2C_1986-1991_-_USACE-p16021coll4-133.pdf/page1-500px-CRREL%2C_30_years-_Retrospectiv
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ucore2.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Summit_Station_skiway_review_-_USACE-p266001coll1-4352.pdf/page1-500px-Summit_Station_skiway_review_-_USACE-p266001co
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ucore3.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Elevated_building_lift_systems_on_permanent_snowfields-_A_report_on_the_Elevated_Building_Lift_Systems_in_Polar_Envir
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ucore4.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Using_firn_air_for_facility_cooling_at_the_WAIS_Divide_site_-_USACE-p266001coll1-3726.pdf/page1-500px-Using_firn_air_
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ucore5.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Bibliography_on_cold_regions_science_and_technology%2C_volume_52%2C_part_1%2C_1998_-_USACE-p266001coll1-5016.pdf/page
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ucore6.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Engineer_update_-_USACE-p16021coll8-2253.pdf/page1-500px-Engineer_update_-_USACE-p16021coll8-2253.pdf.jpg?utm_source=
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ucore7.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Engineer_update_-_USACE-p16021coll8-2259.pdf/page1-500px-Engineer_update_-_USACE-p16021coll8-2259.pdf.jpg?utm_source=
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ueda0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/CRREL_engineers_capture_an_ice_core_in_Greenland_-_USACE-p15141coll5-654.jpeg/500px-CRREL_engineers_capture_an_ice_cor
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ueda1.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Rotary_drilling_and_coring_in_permafrost-_Part_III-_Deep_core_drilling%2C_core_analysis_and_bore_hole_thermometry_at_C
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ueda2.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/An_investigation_of_core_drilling_in_perennially_frozen_gravels_and_rock_-_USACE-p266001coll1-6255.pdf/page1-500px-An_
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ueda3.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Commanders_Digest_1966-09-28-_Vol_2_Iss_78_%28IA_sim_commanders-digest_1966-09-28_2_78%29.pdf/page1-500px-Commanders_D
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ueda4.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Approach_roads_Greenland_1956-1957_Program_-_USACE-p266001coll1-2353.pdf/page1-500px-Approach_roads_Greenland_1956-195
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ueda5.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/USA_CRREL_snow_and_ice_testing_equipment_-_USACE-p266001coll1-6334.pdf/page1-500px-USA_CRREL_snow_and_ice_testing_equi
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ueda6.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Temporal_and_spatial_distributions_of_Arctic_sea_ice_thickness_and_pressure_ridging_statistics_%28IA_temporalspatiald0
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w3/ueda7.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Rock%2C_frozen_soil_and_ice_breakage_by_high-frequency_electromagnetic_radiation-_A_review_-_USACE-p266001coll1-6295.p
+
+iwKeyError('query')
+folkKeyError('query')
+cphKeyError('query')
+thuKeyError('query')
+nk<HTTPError 429: 'Too Many Requests'>
