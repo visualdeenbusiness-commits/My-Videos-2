@@ -75,7 +75,7 @@ if J['kind']=='batch':
 if J['kind']=='usgs':
     subprocess.run([sys.executable,'-m','pip','install','-q','numpy','opencv-python-headless']);sh(f"{sys.executable} tools/aa/usgs.py {O}; ls -l {O}")
 if J['kind']=='wiki':
-    import urllib.request,urllib.parse
+    import urllib.request,urllib.parse,time
     H={'User-Agent':'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)'}
     def api(**q):return json.load(urllib.request.urlopen(urllib.request.Request('https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(dict(q,format='json',action='query')),headers=H),timeout=60))
     out=[]
@@ -118,3 +118,21 @@ if J['kind']=='b3d':  # cinematic 3D frames
     a,b=J['fr'];p=subprocess.run(['/tmp/v/bin/python','tools/aa/b3/b3.py',J['scene'],'tools/aa/b3/keys.json','/tmp/btex',str(J.get('w',1088)),str(J.get('h',612)),str(J.get('spp',24)),f'{a}:{b}','/tmp/f'],capture_output=True,text=True)
     log.write('\n'.join(l for l in (p.stdout+p.stderr).split('\n') if l.startswith('RT') or 'rror' in l)[-6000:]+(p.stderr[-1500:]))
     sh(f"ffmpeg -v error -y -framerate 30 -start_number {a} -i /tmp/f/{J['scene']}_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p {O}/{J['scene']}_{a:04d}.mp4; ls -l {O}")
+if J['kind']=='find':  # search archive.org for footage and list files, licence, description
+    import urllib.request,urllib.parse,time
+    def get(u):
+        for _ in range(3):
+            try:return json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ArchiveAmerica/1.0'}),timeout=90))
+            except Exception as e:err=repr(e);time.sleep(4)
+        log.write(u+err+'\n');return {}
+    R={}
+    for name,qs in J['q'].items():
+        seen={}
+        for q in qs:
+            d=get('https://archive.org/advancedsearch.php?'+urllib.parse.urlencode([('q',f'({q}) AND mediatype:movies'),('rows','14'),('output','json'),('sort[]','downloads desc')]+[('fl[]',f) for f in('identifier','title','date','creator','collection','licenseurl','downloads','runtime')]))
+            for x in d.get('response',{}).get('docs',[]):seen[x['identifier']]=x
+        for k,x in seen.items():
+            m=get('https://archive.org/metadata/'+k);x['desc']=re.sub('<[^>]+>',' ',str(m.get('metadata',{}).get('description','')))[:500];x['rights']=str(m.get('metadata',{}).get('rights',''))[:150]
+            x['files']=[(f['name'],round(float(f.get('size',0))/1e6),f.get('length'),f.get('height')) for f in m.get('files',[]) if f['name'].lower().endswith(('.mpeg','.mpg','.mp4','.mov','.avi','.mkv','.webm','.ogv'))][:6]
+        R[name]=seen
+    json.dump(R,open(O+'/found.json','w'),indent=0)
