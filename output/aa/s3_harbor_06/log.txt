@@ -1,0 +1,86 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT harbor 361 19.9
+RT harbor 362 19.2
+RT harbor 363 18.3
+RT harbor 364 18.2
+RT harbor 365 18.2
+RT harbor 366 18.2
+RT harbor 367 18.9
+RT harbor 368 18.3
+RT harbor 369 18.7
+RT harbor 370 18.2
+RT harbor 371 18.7
+RT harbor 372 18.3
+RT harbor 373 18.8
+RT harbor 374 18.6
+RT harbor 375 18.1
+RT harbor 376 18.8
+RT harbor 377 18.6
+RT harbor 378 18.1
+RT harbor 379 18.6
+RT harbor 380 18.7
+RT harbor 381 18.3
+RT harbor 382 18.1
+RT harbor 383 18.0
+RT harbor 384 18.4
+RT harbor 385 18.3
+RT harbor 386 18.0
+RT harbor 387 18.2
+RT harbor 388 18.1
+RT harbor 389 18.0
+RT harbor 390 18.2
+RT harbor 391 17.8
+RT harbor 392 18.1
+RT harbor 393 17.7
+RT harbor 394 18.1
+RT harbor 395 18.3
+RT harbor 396 17.7
+RT harbor 397 17.9
+RT harbor 398 18.4
+RT harbor 399 17.5
+RT harbor 400 17.6
+RT harbor 401 17.5
+RT harbor 402 18.0
+RT harbor 403 17.5
+RT harbor 404 17.8
+RT harbor 405 17.8
+RT harbor 406 17.4
+RT harbor 407 18.2
+RT harbor 408 17.5
+RT harbor 409 17.4
+RT harbor 410 18.1
+RT harbor 411 17.1
+RT harbor 412 17.6
+RT harbor 413 17.4
+RT harbor 414 17.7
+RT harbor 415 17.2
+RT harbor 416 17.5
+RT harbor 417 17.8
+RT harbor 418 17.1
+RT harbor 419 17.1/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 361 -i /tmp/f/harbor_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_harbor_06/harbor_0361.mp4; ls -l output/aa/s3_harbor_06
+total 3420
+-rw-r--r-- 1 runner runner 3497307 Dec 27 15:04 harbor_0361.mp4
+-rw-r--r-- 1 runner runner     743 Dec 27 14:46 log.txt
+
