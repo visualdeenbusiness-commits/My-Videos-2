@@ -191,7 +191,7 @@ def S_jars(D,K):
     so=layered('soil',[(0,(.020,.010,.005)),(.06,(.062,.032,.014)),(.10,(.034,.018,.009)),(.17,(.10,.060,.034))],wob=.012,wsc=22,rough=.95,fine=9);tw=mat('tw',(.10,.06,.03),.9);R=random.Random(7)
     for k,(x,y) in enumerate(((-.42,.12),(-.18,.07),(.06,.11),(.31,.06),(.55,.14))):
         cyl('j',.072,.21,g,48,(x,y,.107));cyl('s',.066,.135-.018*(k%3),so,40,(x,y,.07-.009*(k%3)));cyl('l',.075,.022,lid,48,(x,y,.222));cyl('fz',.0735,.05,fr,48,(x,y,.026)) if k%2 else None
-        for q in range(7):a=R.uniform(0,6.28);cyl('t',.0014,R.uniform(.02,.05),tw,6,(x+.068*math.cos(a),y-abs(.068*math.sin(a)),R.uniform(.05,.12)),(R.uniform(.4,2.6),R.uniform(-.8,.8),a))
+        for q in range(8):a=-R.uniform(.25,2.9);cyl('t',.0013,R.uniform(.016,.034),tw,6,(x+.0672*math.cos(a),y+.0672*math.sin(a),R.uniform(.035,.115-.018*(k%3))),(R.uniform(.5,2.6),0,a))
     bx=mat('box',(.22,.15,.085),.85,bumpn=.1,scale=30);boxes('bx',[(-.80,.16,.10,.24,.28,.2),(-.80,.18,.255,.22,.24,.10),(.83,.20,.13,.20,.22,.26)],bx,.004);l=light('SPOT',(-.5,-1.1,.55),13,(1,.93,.80),.02,(0,0,0),26,.5);l.rotation_mode='QUATERNION'
     for f_ in range(0,int(D*FPS)+3):
         t=f_/FPS;u=sm((t-.2)/(K['find']-.2));p=V((-.75+.9*u+.02*math.sin(t*2.3),.1,.13+.05*(1-u)+.012*math.sin(t*3.1)));l.location=(-.45+.45*u,-1.05,.50);l.rotation_quaternion=(p-l.location).to_track_quat('-Z','Y');l.keyframe_insert('location',frame=f_+1);l.keyframe_insert('rotation_quaternion',frame=f_+1)
@@ -205,7 +205,7 @@ def S_secret(D,K):
 def slabs(D,K,water=True):
     """cut through the coast (x to the right = inland). returns nothing; everything moves by hook"""
     snap=K['snap'];st0=K.get('stick',0);d0,d1=-9,9;up=lambda t:out((t-snap)/.55) if t>snap else 0;pre=lambda t:sm((t-st0)/(snap-st0-.1)) if t<snap else 1
-    Lx,Rx=-60.,62.;nx=122;xs=[Lx+(Rx-Lx)*i/nx for i in range(nx+1)];trench=-16.
+    Lx,Rx=-60.,100.;nx=160;xs=[Lx+(Rx-Lx)*i/nx for i in range(nx+1)];trench=-16.
     top0=lambda x:-7.5 if x<trench else -7.5+4.6*sm((x-trench)/16)+3.6*sm((x-4)/10)+ (6.2*max(0,NZ.noise(V((x*.11,3.3,0)))+.32)*sm((x-15)/12))
     def lift(x,t):
         b=math.exp(-((x-(trench+7))/8.5)**2);s=math.exp(-((x-(trench+27))/10.)**2);p=pre(t);u=up(t);wob=(.10*math.sin(t*46+x*.7)*math.exp(-(t-snap)*1.1) if t>snap else 0)*(1 if x>trench else .4);return (-1.7*b+.9*s)*p*(1-u)+(2.3*b-.8*s)*u+wob
@@ -235,13 +235,13 @@ def slabs(D,K,water=True):
     for nd in t_.nodes:
         if nd.type=='MAPPING':nd.inputs['Location'].default_value=(0,0,0);val(nd.inputs['Location'],D,lambda t:(-.5*mv(t),0,0))
     # heat and mantle
-    hm=layered('mant',[(-60,(.9,.16,.02)),(-34,(.30,.035,.012)),(-20,(.05,.014,.01))],wob=3,wsc=.10,rough=.9,emit=.35);boxes('mant',[(0,d0+2.2+7,-44,130,14,60)],hm)
+    hm=layered('mant',[(-60,(.9,.16,.02)),(-34,(.30,.035,.012)),(-20,(.05,.014,.01))],wob=3,wsc=.10,rough=.9,emit=.35);boxes('mant',[(20,d0+2.2+7,-44,230,14,60)],hm)
     gl=mat('fault',(0,0,0),emit=(1,.22,.03),strength=0);fx=[x for x in xs if trench-1<x<30];Vf=[];Ff=[]
     for x in fx:Vf+=[(x,d0-.03,plate(x)-.10),(x,d0-.03,plate(x)+.16)]
     for i in range(len(fx)-1):a=i*2;Ff.append((a,a+2,a+3,a+1))
     fo=mesh('fault',Vf,Ff,gl,False);val(nodes(gl)[1].inputs['Emission Strength'],D,lambda t:1.0*pre(t)**2 if t<snap else 5*math.exp(-(t-snap)*1.3)+.9)
     if water:
-        wx=170;W0,W1=-60.,16.;H=lambda x,t:(0 if t<snap else (lambda q:2.5*math.exp(-((x-(trench+7+0*q))/8.)**2)*math.exp(-q*1.9)+1.55*sm(q/.8)*math.exp(-((x-(trench+4-8.5*q))/5.)**2)+(1.55+.55*sm(q/2.6))*sm(q/.8)*math.exp(-((x-(trench+10+6.4*q))/(4.6-.7*min(2,q)))**2)-.55*sm(q/.8)*math.exp(-((x-(trench+7))/9)**2))(t-snap));wm=foamy(seawater('sea',(.010,.055,.075),.45,.30),.8,2.4,1.6);ws=mat('side',(.012,.075,.10),.12,spec=.5);nodes(ws)[1].inputs['Alpha'].default_value=.80;ny=20;Vw=[];Fw=[];n1=wx+1
+        wx=170;W0,W1=-60.,16.;H=lambda x,t:(0 if t<snap else (lambda q:2.5*math.exp(-((x-(trench+7+0*q))/8.)**2)*math.exp(-q*1.9)+1.55*sm(q/.8)*math.exp(-((x-(trench+4-8.5*q))/5.)**2)+(1.55+.55*sm(q/2.6))*sm(q/.8)*math.exp(-((x-(trench+10+6.4*q))/(4.6-.7*min(2,q)))**2)-.55*sm(q/.8)*math.exp(-((x-(trench+7))/9)**2))(t-snap));wm=foamy(seawater('sea',(.010,.055,.075),.45,.30),.8,2.4,1.6);ws=mat('side',(.012,.075,.10),.12,spec=.5);nodes(ws)[1].inputs['Alpha'].default_value=1.0;ny=20;Vw=[];Fw=[];n1=wx+1
         for j in range(ny+1):
             for i in range(n1):x=W0+(W1-W0)*i/wx;Vw.append((x,d0+(d1-d0)*j/ny,0))
         for j in range(ny):
