@@ -1,0 +1,51 @@
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/plan 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Camp_Century_layout_plan.png'; ls -l /tmp/plan; ffmpeg -v error -y -i /tmp/plan -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w5/plan.jpg; ls -l output/aa/w5
+-rw-r--r-- 1 runner runner 57961 Dec 27 13:48 /tmp/plan
+total 472
+-rw-r--r-- 1 runner runner      0 Dec 27 13:48 log.txt
+-rw-r--r-- 1 runner runner 482347 Dec 27 13:48 plan.jpg
+
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/pm 'https://upload.wikimedia.org/wikipedia/commons/f/fa/Drawing_of_PM-2A_in_Greenland_-_USACE-p15141coll5-4153.jpeg'; ls -l /tmp/pm; ffmpeg -v error -y -i /tmp/pm -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w5/pm.jpg; ls -l output/aa/w5
+-rw-r--r-- 1 runner runner 1816028 Dec 27 13:48 /tmp/pm
+total 1820
+-rw-r--r-- 1 runner runner     451 Dec 27 13:48 log.txt
+-rw-r--r-- 1 runner runner  482347 Dec 27 13:48 plan.jpg
+-rw-r--r-- 1 runner runner 1376117 Dec 27 13:48 pm.jpg
+
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/b0 'https://upload.wikimedia.org/wikipedia/commons/2/23/Crested_Ice_Tank_Loading.jpg'; ls -l /tmp/b0; ffmpeg -v error -y -i /tmp/b0 -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w5/b0.jpg; ls -l output/aa/w5
+-rw-r--r-- 1 runner runner 85845 Dec 27 13:48 /tmp/b0
+total 1916
+-rw-r--r-- 1 runner runner   97631 Dec 27 13:48 b0.jpg
+-rw-r--r-- 1 runner runner     983 Dec 27 13:48 log.txt
+-rw-r--r-- 1 runner runner  482347 Dec 27 13:48 plan.jpg
+-rw-r--r-- 1 runner runner 1376117 Dec 27 13:48 pm.jpg
+
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/b1 'https://upload.wikimedia.org/wikipedia/commons/4/4d/Thule_AFB_B-52_Crash_Site.jpg'; ls -l /tmp/b1; ffmpeg -v error -y -i /tmp/b1 -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w5/b1.jpg; ls -l output/aa/w5
+-rw-r--r-- 1 runner runner 161682 Dec 27 13:48 /tmp/b1
+total 2056
+-rw-r--r-- 1 runner runner   97631 Dec 27 13:48 b0.jpg
+-rw-r--r-- 1 runner runner  140538 Dec 27 13:48 b1.jpg
+-rw-r--r-- 1 runner runner    1537 Dec 27 13:48 log.txt
+-rw-r--r-- 1 runner runner  482347 Dec 27 13:48 plan.jpg
+-rw-r--r-- 1 runner runner 1376117 Dec 27 13:48 pm.jpg
+
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/b3 'https://upload.wikimedia.org/wikipedia/commons/6/62/Thule_AFB_B-52_Gunner_Rescue.jpg'; ls -l /tmp/b3; ffmpeg -v error -y -i /tmp/b3 -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w5/b3.jpg; ls -l output/aa/w5
+-rw-r--r-- 1 runner runner 136428 Dec 27 13:48 /tmp/b3
+total 2212
+-rw-r--r-- 1 runner runner   97631 Dec 27 13:48 b0.jpg
+-rw-r--r-- 1 runner runner  140538 Dec 27 13:48 b1.jpg
+-rw-r--r-- 1 runner runner  159135 Dec 27 13:48 b3.jpg
+-rw-r--r-- 1 runner runner    2148 Dec 27 13:48 log.txt
+-rw-r--r-- 1 runner runner  482347 Dec 27 13:48 plan.jpg
+-rw-r--r-- 1 runner runner 1376117 Dec 27 13:48 pm.jpg
+
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/core 'https://upload.wikimedia.org/wikipedia/commons/1/1c/CRREL_engineers_capture_an_ice_core_in_Greenland_-_USACE-p15141coll5-654.jpeg'; ls -l /tmp/core; ffmpeg -v error -y -i /tmp/core -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w5/core.jpg;
+-rw-r--r-- 1 runner runner 255117 Dec 27 13:48 /tmp/core
+total 2536
+-rw-r--r-- 1 runner runner   97631 Dec 27 13:48 b0.jpg
+-rw-r--r-- 1 runner runner  140538 Dec 27 13:48 b1.jpg
+-rw-r--r-- 1 runner runner  159135 Dec 27 13:48 b3.jpg
+-rw-r--r-- 1 runner runner  331620 Dec 27 13:48 core.jpg
+-rw-r--r-- 1 runner runner    2817 Dec 27 13:48 log.txt
+-rw-r--r-- 1 runner runner  482347 Dec 27 13:48 plan.jpg
+-rw-r--r-- 1 runner runner 1376117 Dec 27 13:48 pm.jpg
+
