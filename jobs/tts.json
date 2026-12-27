@@ -1,17 +1,17 @@
 {
- "id": "ic_v2",
+ "id": "ic_v3",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "They cut long trenches into the snow, deeper than a house. They covered each one with arches of steel. Then they blew the snow back on top, and it froze as hard as concrete.",
-  "From the air, there was almost nothing to see. But down below, a city was growing.",
-  "The longest tunnel was called Main Street. It was more than a thousand feet long, and wide enough for trucks to drive through.",
-  "Inside the tunnels, they put up wooden buildings, one after another. Each one had to stand above the ice, so that its own warmth would not melt the floor.",
-  "Even the drinking water was ice. They melted a well with hot steam, 120 feet straight down.",
-  "But the thing they feared most was not the cold.",
-  "Now the city needed power. Diesel generators would have burned about a million gallons of fuel. And every gallon had to cross the ice.",
-  "So the Army decided to do something that nobody had ever done. It would carry a nuclear reactor to Greenland in pieces, and put it together under the snow."
+  "In the summer of 1960, the ship arrived. 400 tons of machinery. One piece alone weighed more than 21 tons.",
+  "And in this cold, steel becomes as weak as glass.",
+  "Then, only a few hours after they set out, the weather turned.",
+  "They made it. And in October 1960, the reactor was ready to be switched on. The officer in charge was Captain Jim Barnett.",
+  "For nine hours, they lowered the uranium into the water, one bar at a time.",
+  "In the film, the men shake hands, and the story moves on. But the film leaves something out.",
+  "The reactor was leaking. Radiation was coming through the wall, into the place where the men were working. They had to shut it down almost at once.",
+  "The Army built new shields around it, out of lead, and out of fuel drums packed with ice and sawdust. The film never says a word about it."
  ]
 }
