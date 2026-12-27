@@ -1,15 +1,17 @@
 {
- "id": "ic_v7",
+ "id": "qk_v0",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "And the frozen soil from under the ice? It was forgotten too. In 2017, somebody found it in a freezer in Copenhagen, inside glass cookie jars.",
-  "When a scientist looked at it under a microscope, he could not believe it. There were twigs and leaves. Where the city once stood, there had been a green land, with no ice at all.",
-  "And in April 2024, a NASA plane was flying over Greenland, and looking through the ice with a radar. On the screen, deep in the ice, something appeared that did not belong there. Straight lines.",
-  "It was the city.",
-  "It is still down there tonight. More than a hundred feet under the snow. Every winter buries it a little deeper. With the streets, the empty rooms, and the waste that nobody ever took away.",
-  "The Army wanted to hide something from the whole world, inside the ice. In the end, the ice hid everything."
+  "March 27th, 1964. A small harbor town in Alaska. A ship has just come in, and the children are running down to the dock to meet it.",
+  "In a few minutes, the sea is going to leave this harbor. And then, it is going to come back.",
+  "Two sailors on that ship had a small movie camera. And when it happened, they did not stop filming.",
+  "It was the strongest earthquake ever recorded in North America. But it was not the shaking that killed most of the people. It was the water.",
+  "This is the story of the day the sea disappeared.",
+  "Alaska had been a state for only five years. It was full of young families, new houses, and big plans.",
+  "And this was Good Friday. The schools were closed. The offices were almost empty. Everybody was going home for Easter.",
+  "In Anchorage, the biggest city, a woman named Blanche Clark was making her last stop of the day, at a brand new department store."
  ]
 }
