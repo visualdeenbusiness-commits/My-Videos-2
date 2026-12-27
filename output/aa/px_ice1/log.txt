@@ -1,0 +1,16 @@
+$ curl -sL --retry 5 -C - -o /tmp/v 'https://archive.org/download/TheU.S.ArmysTopSecretArcticCityUnderTheIceCampCenturyRestoredClassifiedFilm/The%20U.S.%20Army%27s%20Top%20Secret%20Arctic%20City%20Under%20the%20Ice%21%20_Camp%20Century_%20Restored%20Classified%20Film.mp4'; ls -l /tmp/v
+-rw-r--r-- 1 runner runner 172408186 Dec 27 11:23 /tmp/v
+
+$ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v
+stream|codec_name=h264|width=640|height=480|sample_aspect_ratio=1:1|r_frame_rate=30000/1001
+stream|codec_name=aac|r_frame_rate=0/0
+format|duration=1908.573333
+
+$ ffmpeg -v error -y -i /tmp/v -vf scale=-2:270 -an -c:v libx264 -preset fast -crf 27 -pix_fmt yuv420p output/aa/px_ice1/p.mp4; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k output/aa/px_ice1/a.mp3; ls -l output/aa/px_ice1
+total 66028
+-rw-r--r-- 1 runner runner 30540005 Dec 27 11:25 a.mp3
+-rw-r--r-- 1 runner runner      637 Dec 27 11:23 log.txt
+-rw-r--r-- 1 runner runner 37062014 Dec 27 11:25 p.mp4
+
+$ ffmpeg -v error -y -i /tmp/v -ac 1 -ar 16000 -f f32le /tmp/a.raw
+
