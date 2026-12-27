@@ -1,0 +1,90 @@
+barKeyError('query')
+monKeyError('query')
+cre2KeyError('query')
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/cre30.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Pier_B_crescent_harbor%2C_Crescent_City%2C_California.jpg/500px-Pier_B_crescent_harbor%2C_Crescent_City%2C_California.
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/cre31.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Crescent_Harbor_low_tide_Crescent_City%2C_California.jpg/500px-Crescent_Harbor_low_tide_Crescent_City%2C_California.jp
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/cre32.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Round_Rock_at_Crescent_Harbor%2C_Crescent_City%2C_California.jpg/500px-Round_Rock_at_Crescent_Harbor%2C_Crescent_City%
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/cre33.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Crescent_City_Harbor.jpg/500px-Crescent_City_Harbor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_co
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/cre34.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Inner_Harbor_Monument_Crescent_City_CA.jpg/500px-Inner_Harbor_Monument_Crescent_City_CA.jpg?utm_source=commons.wikimed
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/cre35.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Crescent_City_California_harbor_aerial_view.jpg/500px-Crescent_City_California_harbor_aerial_view.jpg?utm_source=commo
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/cre36.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Crescent_City_Harbor_-_panoramio.jpg/500px-Crescent_City_Harbor_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_c
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/cre37.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Inner_Harbor_Dedicated_Crescent_City_CA.jpg/500px-Inner_Harbor_Dedicated_Crescent_City_CA.jpg?utm_source=commons.wikim
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/val90.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/The_Valdez-Fairbanks_trail_-_the_story_of_a_great_highway_-_the_Tanana_Valley_-_Valdez%2C_the_gateway_to_an_empire_-_a
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/val91.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Town_of_Kodiak%2C_Alaska%2C_between_1880_and_1890_%28AL%2BCA_433%29.jpg/500px-Town_of_Kodiak%2C_Alaska%2C_between_1880
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/val92.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Crude_oil_transportation_system%2C_Valdez%2C_Alaska_to_Midland%2C_Texas_%3B_%28as_proposed_by_SOHIO_Transportation_Com
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/val93.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Crude_oil_transportation_system%2C_Valdez%2C_Alaska_to_Midland%2C_Texas_%3B_%28as_proposed_by_SOHIO_Transportation_Com
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/val94.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Orders_Affecting_Public_Lands_in_Alaska%2C_1959.pdf/page1-500px-Orders_Affecting_Public_Lands_in_Alaska%2C_1959.pdf.jp
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/val95.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Alaska_and_the_Klondike_%28IA_alaskaklondike00mcla%29.pdf/page1-500px-Alaska_and_the_Klondike_%28IA_alaskaklondike00mc
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/val96.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Alaska%2C_the_great_country_%28IA_alaskathegreatco00higg%29.pdf/page1-500px-Alaska%2C_the_great_country_%28IA_alaskath
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/val97.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Alaska%2C_the_great_country_%28IA_alaskagreatcountr00higg%29.pdf/page1-500px-Alaska%2C_the_great_country_%28IA_alaskag
+
+memKeyError('query')
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/siren0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Tsunami_Animation-_Hawaii_1975.webm/500px-Tsunami_Animation-_Hawaii_1975.webm.jpg?utm_source=commons.wikimedia.org&ut
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/siren1.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Hilo_Bay%2C_Hilo%2C_Hawaii_%284528499805%29.jpg/500px-Hilo_Bay%2C_Hilo%2C_Hawaii_%284528499805%29.jpg?utm_source=comm
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/siren2.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Saving_lives_with_an_all-hazard_warning_network_%28IA_CAT11084454%29.pdf/page1-500px-Saving_lives_with_an_all-hazard_
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/siren3.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Engineer_update_-_USACE-p16021coll8-252.pdf/page1-500px-Engineer_update_-_USACE-p16021coll8-252.pdf.jpg?utm_source=co
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/siren4.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/FORECASTING_SUCCESS-_ACHIEVING_U.S._WEATHER_READINESS_FOR_THE_LONG_TERM_%28IA_gov.gpo.fdsys.CHRG-113shrg93659%29.pdf/
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/siren5.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Pacific_connection_-_USACE-p16021coll8-793.pdf/page1-500px-Pacific_connection_-_USACE-p16021coll8-793.pdf.jpg?utm_sou
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/siren6.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/East_gate_edition_-_USACE-p16021coll8-970.pdf/page1-500px-East_gate_edition_-_USACE-p16021coll8-970.pdf.jpg?utm_sourc
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/siren7.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/RL34506_%28IA_RL34506-crs%29.pdf/page1-500px-RL34506_%28IA_RL34506-crs%29.pdf.jpg?utm_source=commons.wikimedia.org&ut
+
+ntKeyError('query')
+egan2KeyError('query')
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/s640.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Earthquake-March-27-1964-Alaska-Government-Hill-School.jpg/500px-Earthquake-March-27-1964-Alaska-Government-Hill-School
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/s641.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Alaska_Railroad_tracks_damaged_in_the_1964_earthquake.jpg/500px-Alaska_Railroad_tracks_damaged_in_the_1964_earthquake.j
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/s642.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/1964_Quake_-_The_Great_Alaska_Earthquake_-_Good_Friday_Earthquake.webm/500px-1964_Quake_-_The_Great_Alaska_Earthquake_-
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/s643.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Great_Alaska_Earthquake_Fourth_Ave_Anchorage.jpg/500px-Great_Alaska_Earthquake_Fourth_Ave_Anchorage.jpg?utm_source=comm
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/s644.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/1964_Alaska_Quake_L_Street_Slide.jpg/500px-1964_Alaska_Quake_L_Street_Slide.jpg?utm_source=commons.wikimedia.org&utm_ca
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/s645.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/1964_Alaska_Quake_Portage_Townsite.jpg/500px-1964_Alaska_Quake_Portage_Townsite.jpg?utm_source=commons.wikimedia.org&ut
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/s646.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/1964_Alaska_Quake_Penney_Bldg.jpg/500px-1964_Alaska_Quake_Penney_Bldg.jpg?utm_source=commons.wikimedia.org&utm_campaign
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/s647.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/1964_Alaska_Quake_L_Street_Apartments.jpg/500px-1964_Alaska_Quake_L_Street_Apartments.jpg?utm_source=commons.wikimedia.
+
+ttKeyError('query')
+ftKeyError('query')
+govKeyError('query')
+beachKeyError('query')
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/pl0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/1964_Quake_-_The_Great_Alaska_Earthquake_-_Good_Friday_Earthquake.webm/500px-1964_Quake_-_The_Great_Alaska_Earthquake_-_
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/pl1.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Magnitude_9.2-_The_1964_Great_Alaska_Earthquake.webm/500px-Magnitude_9.2-_The_1964_Great_Alaska_Earthquake.webm.jpg?utm_
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/pl2.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/1964_Quake-_The_Great_Alaska_Earthquake.webm/500px-1964_Quake-_The_Great_Alaska_Earthquake.webm.jpg?utm_source=commons.w
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/pl3.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Guatemala1976Earthquake14ct.jpg/500px-Guatemala1976Earthquake14ct.jpg?utm_source=commons.wikimedia.org&utm_campaign=imag
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/pl4.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/List_of_Registered_Voters_in_New_York_City%2C_1924_-_Brooklyn_Assembly_District_05.djvu/page1-500px-List_of_Registered_V
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/pl5.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Alaska_Good_Friday_earthquake_of_1964_-_USACE-p266001coll1-6093.pdf/page1-500px-The_Alaska_Good_Friday_earthquake_of
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/pl6.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/List_of_publications_1969-1991_%28IA_listofpublicatio835toki%29.pdf/page1-500px-List_of_publications_1969-1991_%28IA_lis
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w4/pl7.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/State_of_the_art_assessing_earthquake_hazards_in_the_United_States-_Report_2-_Fault_assessment_in_earthquake_engineering
+
