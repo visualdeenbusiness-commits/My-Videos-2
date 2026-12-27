@@ -1,17 +1,17 @@
 {
- "id": "qk_v0",
+ "id": "qk_v1",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "March 27th, 1964. A small harbor town in Alaska. A ship has just come in, and the children are running down to the dock to meet it.",
-  "In a few minutes, the sea is going to leave this harbor. And then, it is going to come back.",
-  "Two sailors on that ship had a small movie camera. And when it happened, they did not stop filming.",
-  "It was the strongest earthquake ever recorded in North America. But it was not the shaking that killed most of the people. It was the water.",
-  "This is the story of the day the sea disappeared.",
-  "Alaska had been a state for only five years. It was full of young families, new houses, and big plans.",
-  "And this was Good Friday. The schools were closed. The offices were almost empty. Everybody was going home for Easter.",
-  "In Anchorage, the biggest city, a woman named Blanche Clark was making her last stop of the day, at a brand new department store."
+  "And 120 miles to the east, in the little town of Valdez, the steamship Chena was tied up at the dock.",
+  "The crew always threw oranges and candy down to the children. That afternoon, twenty-eight people were standing on the dock. Fathers, who had come to unload the ship. And their sons and daughters.",
+  "Up on the deck, the two sailors pointed their camera at the kids, and at the dogs.",
+  "It started here, under Prince William Sound. And from there, the crust of the Earth tore open, for six hundred miles.",
+  "Most earthquakes are over in a few seconds. This one went on for more than four minutes.",
+  "And in Valdez, the ground under the harbor let go. A huge piece of the shore slid down into the deep water. And the dock went with it.",
+  "These are the real pictures, from the deck of the Chena. This is a harbor, with the sea sucked out of it.",
+  "The ship was longer than a football field. The water threw it up thirty feet, and dropped it on the bottom of the bay. Then it rolled over on its side, and the water threw it up again."
  ]
 }
