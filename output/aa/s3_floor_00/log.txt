@@ -1,0 +1,86 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT floor 1 99.1
+RT floor 2 91.4
+RT floor 3 91.0
+RT floor 4 91.1
+RT floor 5 91.0
+RT floor 6 91.5
+RT floor 7 91.1
+RT floor 8 92.0
+RT floor 9 91.2
+RT floor 10 91.7
+RT floor 11 90.9
+RT floor 12 91.3
+RT floor 13 91.2
+RT floor 14 91.1
+RT floor 15 91.3
+RT floor 16 91.3
+RT floor 17 91.3
+RT floor 18 95.5
+RT floor 19 91.2
+RT floor 20 91.3
+RT floor 21 91.3
+RT floor 22 90.9
+RT floor 23 91.1
+RT floor 24 91.1
+RT floor 25 91.4
+RT floor 26 91.0
+RT floor 27 91.3
+RT floor 28 91.1
+RT floor 29 91.4
+RT floor 30 91.1
+RT floor 31 91.3
+RT floor 32 91.1
+RT floor 33 91.4
+RT floor 34 91.8
+RT floor 35 91.3
+RT floor 36 91.4
+RT floor 37 91.1
+RT floor 38 91.4
+RT floor 39 91.1
+RT floor 40 91.4
+RT floor 41 91.1
+RT floor 42 91.4
+RT floor 43 91.5
+RT floor 44 91.7
+RT floor 45 91.5
+RT floor 46 91.7
+RT floor 47 91.2
+RT floor 48 91.6
+RT floor 49 91.4
+RT floor 50 91.6
+RT floor 51 91.4
+RT floor 52 91.7
+RT floor 53 91.4
+RT floor 54 91.8
+RT floor 55 91.6
+RT floor 56 91.5
+RT floor 57 91.9
+RT floor 58 91.6
+RT floor 59 91.8/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 1 -i /tmp/f/floor_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_floor_00/floor_0001.mp4; ls -l output/aa/s3_floor_00
+total 1036
+-rw-r--r-- 1 runner runner 1054707 Dec 27 16:38 floor_0001.mp4
+-rw-r--r-- 1 runner runner     743 Dec 27 15:08 log.txt
+
