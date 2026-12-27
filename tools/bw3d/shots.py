@@ -221,6 +221,29 @@ def men():
     def up(u,t,f):
         us(t); bt.location.z=.04*math.sin(t*1.1); bt.rotation_euler=(math.radians(1.6*math.sin(t*.9)),0,0); dv.reset(); dv.x('head',-26); dv.x('neck01',-10); dv.apply((-3.25,-3.6,-1.44+.03*math.sin(t*1.7)),(0,2*math.sin(t),182),(0,0,0)); a=lv((-3.55,1.35,3.15),(-3.15,.95,3.05),sm(u)); aim(c,a,(-2.55,-2.6,.75)); c.data.dof.focus_distance=lerp(2.6,(dv.world('head')-V(a)).length,sm((t-.8)/1.6))
     return up
+@shot('sailors',7)
+def sailors():
+    "seen from the water: three figures at the rail, high above him, looking straight down"
+    lib.MURK.update(DAWN,k=.028,top=(.215,.250,.285),mid=(.13,.155,.18),low=(.03,.04,.052),z0=-.15,z1=.60); dv=Diver(); st=mat('steel',(.11,.12,.125),.5,bump=[(1.6,.25),(14,.12)],var=((.055,.045,.038),1.1,.50,.74)); dk=mat('dk',(.05,.055,.058),.55)
+    n=60; mesh('side',[(-16+32*i/n,-.75-.10*(1-z/3.1)-.35*max(0,abs(i/n-.5)*2-.8),z) for z in(-1,.3,1.6,3.1) for i in range(n+1)],[(j_*(n+1)+i,j_*(n+1)+i+1,(j_+1)*(n+1)+i+1,(j_+1)*(n+1)+i) for j_ in range(3) for i in range(n)],st); box((0,1.9,3.05),(32,5.2,.12),dk); box((0,-.74,3.14),(32,.08,.12),st)
+    em=mat('port',(1,.7,.35),.4); bn=em.node_tree.nodes['Principled BSDF']; bn.inputs['Emission Color'].default_value=(1,.60,.26,1); bn.inputs['Emission Strength'].default_value=5
+    for x in(-6.4,-3.9,3.5,6.2):
+        bpy.ops.mesh.primitive_cylinder_add(radius=.15,depth=.05,location=(x,-.83,1.95),rotation=(math.pi/2,0,0),vertices=40); bpy.context.object.data.materials.append(em); bpy.ops.mesh.primitive_torus_add(major_radius=.17,minor_radius=.03,location=(x,-.86,1.95),rotation=(math.pi/2,0,0)); bpy.context.object.data.materials.append(st)
+    for h in(3.55,3.95,4.32): tube('rail',[(-16,-.68,h),(0,-.68,h-.012),(16,-.68,h)],.017 if h<4.3 else .026,st)
+    for i in range(-8,9): tube('post',[(i*1.9+.95,-.68,3.1),(i*1.9+.95,-.68,4.33)],.024,st)
+    M=[]
+    for x,y,a in((-1.25,-.22,14),(-.25,-.25,2),(.85,-.18,-16)):
+        m,rg=man(); m.location=(x,y,3.11); m.rotation_euler=(math.radians(9),0,math.radians(a)); M.append(m)
+    for o in list(bpy.data.objects):
+        if o.name.startswith('peak'): bpy.data.objects.remove(o)
+    tube('mast',[(3.2,2.4,3),(3.2,2.4,17)],.12,st); tube('yard',[(1.2,2.4,12),(5.2,2.4,12)],.05,st)
+    for x in(-9,9): tube('wire',[(3.2,2.4,16.5),(x,1.2,4)],.012,st)
+    s,us=sea(col=(.004,.010,.012),scale=1.5); rp=ripple(s.data.materials[0]); refog(); murk_world(1.0); light('AREA',(-3,-8.4,3.4),150,(.75,.88,1),1.2,(0,-6,.2)).visible_glossy=False; light('AREA',(2.6,-4.4,1.3),60,(1,.70,.42),.5,(0,-6.1,.1)).visible_glossy=False; c=cam((0,-6,.2),(0,0,3),25,1.6,3.5)
+    def up(u,t,f):
+        us(t); rp(t,5.6); dv.reset(); dv.x('head',-24*sm(t/2.0)+4); dv.x('neck01',-9*sm(t/2.0))
+        for sd,sx in (('L',1),('R',-1)): dv.point('upperarm01.'+sd,(sx*.7,-.5,-.35)); dv.point('lowerarm01.'+sd,(sx*.15,-.95,.05))
+        d=max(0,t-4.4); dv.apply((.12,-6.10,-1.47+.018*math.sin(t*1.5)-.16*d**1.7),(3,2*math.sin(t),180),(0,0,0)); a=lv((-.55,-7.95,.30),(-.40,-7.62,.28),sm(u)); aim(c,a,a+V((.10,1,lerp(.262,.278,sm(u))))); c.data.dof.focus_distance=lerp(1.5,6.4,sm((t-1.4)/1.3))
+    return up
 def desk():
     lib.MURK.update(k=.0001); wd=mat('wood',(.055,.026,.012),.32,bump=[(30,.10)],coat=.4); nt=wd.node_tree; b=nt.nodes['Principled BSDF']; tc=nt.nodes.new('ShaderNodeTexCoord'); mp=nt.nodes.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value=(2.2,34,1); nt.links.new(tc.outputs['Object'],mp.inputs[0]); n=N(nt,'ShaderNodeTexNoise'); n.inputs['Scale'].default_value=2.4; n.inputs['Detail'].default_value=9; n.inputs['Distortion'].default_value=.6; nt.links.new(mp.outputs[0],n.inputs[0]); r=nt.nodes.new('ShaderNodeValToRGB'); r.color_ramp.elements[0].color=(.018,.008,.004,1); r.color_ramp.elements[1].color=(.10,.046,.02,1); r.color_ramp.elements[0].position=.35; r.color_ramp.elements[1].position=.68; nt.links.new(n.outputs[0],r.inputs[0]); nt.links.new(r.outputs[0],b.inputs['Base Color']); mesh('desk',[(-2,-2,0),(2,-2,0),(2,2,0),(-2,2,0)],[(0,1,2,3)],wd,False); world(None,(.010,.014,.020),1)
 def sheet(w,h,loc,rot,m,curl=.0004,seed=0):
@@ -263,6 +286,6 @@ def run(name,frames,out,w,h,spp,prefix='',sec=None):
 if __name__=='__main__':
     if sys.argv[1]=='still':
         us=[float(x) for x in (sys.argv[3] if len(sys.argv)>3 else '.1,.5,.9').split(',')]
-        for n in sys.argv[2].split(','): run(n,lambda T:[int(x*(T-1)) for x in us],R+'/st',960,402,16)
+        for n in sys.argv[2].split(','): run(n,lambda T:[int(x*(T-1)) for x in us],R+'/st',960,540,12)
     else: # name sec a b out
-        n,sec,a,b,o=sys.argv[1:6]; os.makedirs(o,exist_ok=True); run(n,lambda T:range(int(a),min(int(b),T)),o,int(sys.argv[7]),{1600:670,1280:536}[int(sys.argv[7])],int(sys.argv[6]),sec=float(sec))
+        n,sec,a,b,o=sys.argv[1:6]; os.makedirs(o,exist_ok=True); run(n,lambda T:range(int(a),min(int(b),T)),o,int(sys.argv[7]),int(sys.argv[7])*9//16,int(sys.argv[6]),sec=float(sec))

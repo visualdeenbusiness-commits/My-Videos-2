@@ -123,7 +123,7 @@ def particles(n,box,m,rmin=.001,rmax=.004,seed=1):
 def setup(w=1280,h=536,spp=24,bounces=3,fps=24):
     s=bpy.context.scene; s.render.engine='CYCLES'; c=s.cycles; c.device='CPU'; c.samples=spp; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.denoising_input_passes='RGB_ALBEDO_NORMAL'
     c.use_adaptive_sampling=True; c.adaptive_threshold=.04; c.max_bounces=bounces; c.diffuse_bounces=1; c.glossy_bounces=2; c.transmission_bounces=4; c.transparent_max_bounces=12; c.caustics_reflective=False; c.caustics_refractive=False; c.sample_clamp_indirect=3
-    s.render.resolution_x=w; s.render.resolution_y=h; s.render.fps=fps; s.render.use_persistent_data=True; s.render.use_motion_blur=False; s.view_settings.view_transform='AgX'; s.view_settings.look='AgX - Medium High Contrast'; s.render.image_settings.file_format='PNG'; s.render.threads_mode='FIXED'; s.render.threads=2
+    s.render.resolution_x=w; s.render.resolution_y=h; s.render.fps=fps; s.render.use_persistent_data=True; s.render.use_motion_blur=False; s.view_settings.view_transform='AgX'; s.view_settings.look='AgX - Medium High Contrast'; s.render.image_settings.file_format='PNG'; s.render.threads_mode='AUTO'
 def shoot(name,frames,update,total):
     "render given frame numbers; update(u,t,f) poses the scene"
     import os,time
