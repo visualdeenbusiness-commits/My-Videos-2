@@ -1,0 +1,86 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT secret 1 20.0
+RT secret 2 19.5
+RT secret 3 19.6
+RT secret 4 19.7
+RT secret 5 19.5
+RT secret 6 19.6
+RT secret 7 19.6
+RT secret 8 19.6
+RT secret 9 19.8
+RT secret 10 19.8
+RT secret 11 20.2
+RT secret 12 20.0
+RT secret 13 20.0
+RT secret 14 20.3
+RT secret 15 20.2
+RT secret 16 20.3
+RT secret 17 20.3
+RT secret 18 20.3
+RT secret 19 20.4
+RT secret 20 20.2
+RT secret 21 20.4
+RT secret 22 20.4
+RT secret 23 20.2
+RT secret 24 20.3
+RT secret 25 20.2
+RT secret 26 20.0
+RT secret 27 20.0
+RT secret 28 20.1
+RT secret 29 20.0
+RT secret 30 20.0
+RT secret 31 20.1
+RT secret 32 20.0
+RT secret 33 20.0
+RT secret 34 20.1
+RT secret 35 20.1
+RT secret 36 20.1
+RT secret 37 20.2
+RT secret 38 20.0
+RT secret 39 20.1
+RT secret 40 20.1
+RT secret 41 20.0
+RT secret 42 20.0
+RT secret 43 20.1
+RT secret 44 20.1
+RT secret 45 20.1
+RT secret 46 20.2
+RT secret 47 20.1
+RT secret 48 20.1
+RT secret 49 20.3
+RT secret 50 20.2
+RT secret 51 20.2
+RT secret 52 20.2
+RT secret 53 20.2
+RT secret 54 20.3
+RT secret 55 20.2
+RT secret 56 20.2
+RT secret 57 20.1
+RT secret 58 20.2
+RT secret 59 20.0/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 1 -i /tmp/f/secret_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_secret_00/secret_0001.mp4; ls -l output/aa/s3_secret_00
+total 2036
+-rw-r--r-- 1 runner runner     743 Dec 27 14:24 log.txt
+-rw-r--r-- 1 runner runner 2080132 Dec 27 14:44 secret_0001.mp4
+
