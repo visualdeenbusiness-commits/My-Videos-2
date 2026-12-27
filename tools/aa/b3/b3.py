@@ -359,6 +359,7 @@ def S_size(D,K):
     c0=look((-2.0,-2.5,.42),(-2.15,-1.2,.16));c1=look((-1.95,-2.65,.44),(-2.1,-1.2,.2));c2=look((-1.0,-11.2,1.7),(-.05,1.2,2.75));camera(D,[(0,c0),(T-.1,c1),(T+1.45,c2,'io'),(D,look((-.9,-11.0,1.75),(0,1.2,2.8)))],30,f=4,focus=lambda t,p:max(.4,-1.2-p.y))
 def S_name(D,K):
     table(tint=(.36,.30,.28));deskprops();desklight(9);dust(D,(-.3,-.3,.05,.4,.3,.4),60,.0007,2.5,v=.01);P=photo('trailp',.24,16/9,still=True,seed=4);P.location=(0,.045,.001);P.rotation_euler=(0,0,.045);L=paper('lab_yulia',.235,.044,curl=.0007);drop(L,D,K['at'],(.005,-.062,.006),-.02,h=.14,dx=(.04,-.14),spin=-.3);L2=paper('lab_teacher',.085,.024,curl=.0005);drop(L2,D,K['sub'],(-.07,-.103,.007),.03,h=.10,dx=(.04,-.12),spin=.4);camera(D,[(0,look((-.08,-.36,.36),(0,.0,0))),(D,look((.0,-.25,.29),(.0,-.012,0)),'sm')],35,f=5.6)
+exec(compile(open(os.path.join(HERE,'scenes2.py')).read(),'scenes2.py','exec'))
 SC_={k[2:]:v for k,v in list(globals().items()) if k.startswith('S_')}
 if __name__=='__main__':
     n,kj,TEX,w,h,spp,fr,O=sys.argv[1:9];w,h,spp=int(w),int(h),int(spp);K=json.load(open(kj))[n];D=K['D'];random.seed(1);reset(w,h,spp);SC_[n](D,K)
@@ -371,4 +372,4 @@ if __name__=='__main__':
     F=range(*map(int,fr.split(':'))) if ':' in fr else [int(float(x)*FPS)+1 for x in fr.split(',')]
     for f in F:
         if f>round(D*FPS):break
-        t=time.time();tick(f);S.frame_set(f);S.render.filepath=f'{O}/{n}_{f:04d}.jpg';bpy.ops.render.render(write_still=True);print('RT',n,f,round(time.time()-t,1),flush=True)
+        t=time.time();tick(f);S.frame_set(f);run_hooks(f);S.render.filepath=f'{O}/{n}_{f:04d}.jpg';bpy.ops.render.render(write_still=True);print('RT',n,f,round(time.time()-t,1),flush=True)
