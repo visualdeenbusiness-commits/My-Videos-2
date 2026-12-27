@@ -1,17 +1,17 @@
 {
- "id": "ic_v5",
+ "id": "ic_v6",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "Eleven thousand soldiers would live under the ice, in secret, with sixty control centers. And the city you have just seen was the test.",
-  "If men could live here, then missiles could live here too.",
-  "There was only one problem. This was Danish ground. And Denmark did not allow nuclear weapons on its soil.",
-  "So the Danish government was told about a science camp. It was never told about the missiles.",
-  "But there was one enemy that no secret could stop. And it was all around them.",
-  "Ice looks solid. But it is not. A glacier is always moving, very slowly, like thick honey. And it closes every hole that you make in it.",
-  "The Army knew that. It thought that you could simply shave the walls.",
-  "But the ice was moving much faster than anyone had planned. The walls came in. The ceilings came down. Every month, the men had to cut away more than 120 tons of snow and ice, just to keep the tunnels open."
+  "In the summer of 1962, the roof above the reactor had sunk so low, that they had to lift it by five feet.",
+  "The scientists did the numbers, and the answer was terrible. In a few years, the missile tunnels would be crushed. Imagine a train, full of nuclear missiles, slowly being squeezed by the ice.",
+  "In 1963, the reactor was switched off. The next year, it was taken out, piece by piece. And Project Iceworm was quietly cancelled. Not one missile was ever hidden under the ice.",
+  "But the scientists stayed a little longer. They had been drilling, down and down, for years. And in 1966, almost a mile below the city, the drill touched the ground. Nobody had ever done that before.",
+  "Then the last men packed their bags, and walked out. They left the buildings, the fuel, and the waste behind. The snow closed the door.",
+  "For years, almost nobody asked about it. Then, in January 1968, an American bomber crashed on the sea ice near Thule. There were four hydrogen bombs on board.",
+  "Now the people of Denmark wanted to know. What else had been brought to Greenland? It took almost thirty years to get an answer.",
+  "In 1997, a Danish investigation published the secret papers. And for the first time, the world read the name, Iceworm."
  ]
 }
