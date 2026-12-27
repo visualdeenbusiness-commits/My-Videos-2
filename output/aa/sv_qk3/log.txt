@@ -1,0 +1,9 @@
+$ curl -sL --retry 5 -o /tmp/v 'https://archive.org/download/rpalaskaearthquakedamage0011/RP-Alaska_Earthquake_Damage_001-1.ogv'
+
+$ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v
+stream|codec_name=theora|width=400|height=300|sample_aspect_ratio=1:1|r_frame_rate=24/1
+stream|codec_name=vorbis|r_frame_rate=0/0
+format|duration=2332.833333
+
+$ ffmpeg -v error -y -i /tmp/v -vf "fps=1/4,scale=240:-2,drawtext=text='%{pts\:flt}':fontsize=20:fontcolor=yellow:box=1:boxcolor=black:x=3:y=3,tile=12x12" -q:v 4 output/aa/sv_qk3/s%02d.jpg
+
