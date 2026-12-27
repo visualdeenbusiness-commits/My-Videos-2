@@ -146,12 +146,10 @@ if J['kind']=='proxy':  # small viewing copy with exact frame times, sound and t
         from faster_whisper import WhisperModel
         json.dump([[round(w.start,2),round(w.end,2),w.word.strip()] for s in WhisperModel('small.en',device='cpu',compute_type='int8').transcribe(np.fromfile('/tmp/a.raw',np.float32),word_timestamps=True,condition_on_previous_text=False)[0] for w in s.words],open(O+'/words.json','w'))
 if J['kind']=='tex3':  # regional crops of the NASA Blue Marble (public domain): name -> lon0,lon1,lat0,lat1
-    subprocess.run([sys.executable,'-m','pip','install','-q','pillow'])
-    sh(f"curl -L --retry 4 -m 900 -o /tmp/g.jpg https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/{J.get('rec','73776/world.topo.bathy.200408')}.3x21600x10800.jpg 2>&1 | tail -c 200; ls -l /tmp/g.jpg")
-    from PIL import Image
-    Image.MAX_IMAGE_PIXELS=None;g=Image.open('/tmp/g.jpg').convert('RGB')
-    for n,(a,b,c,d) in J['r'].items():g.crop((int((a+180)*60),int((90-d)*60),int((b+180)*60),int((90-c)*60))).save(f'{O}/{n}.jpg',quality=93)
-    g.resize((6144,3072),Image.LANCZOS).save(O+'/globe.jpg',quality=92)
+    for n,(a,b,c,d) in J['r'].items():
+        for lay in('BlueMarble_ShadedRelief_Bathymetry','BlueMarble_NextGeneration'):
+            sh(f"curl -sL --retry 4 -m 300 -o {O}/{n}.jpg 'https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS={lay}&STYLES=&FORMAT=image/jpeg&SRS=EPSG:4326&BBOX={a},{c},{b},{d}&WIDTH={int((b-a)*56)}&HEIGHT={int((d-c)*56)}'; file {O}/{n}.jpg; ls -l {O}/{n}.jpg")
+            if os.path.exists(f'{O}/{n}.jpg') and os.path.getsize(f'{O}/{n}.jpg')>200000:break
 if J['kind']=='restore':  # exact pieces of a film, cleaned and sharpened
     P=[sys.executable,'-m','pip','install','-q'];subprocess.run(P+['torch','--index-url','https://download.pytorch.org/whl/cpu']);subprocess.run(P+['numpy','opencv-python-headless','openvino'])
     import time
