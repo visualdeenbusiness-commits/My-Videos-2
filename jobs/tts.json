@@ -1,17 +1,17 @@
 {
- "id": "qk_v4",
+ "id": "qk_v5",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "So ordinary people did it themselves. Radio amateurs drove into the streets, with transmitters in their cars.",
-  "And a young reporter named Genie Chance went on the air. She read out names. Who was safe. Who was missing. Who was looking for whom. She stayed on duty for 59 hours.",
-  "And all through the night, the ground would not stop.",
-  "But the wave had not stopped either. It was already out in the open Pacific, moving as fast as a jet plane.",
-  "A few hours later, it reached Oregon. A family was camping on the beach. Their four children were swept away in the dark.",
-  "Around midnight, it came to Crescent City, in California. The first wave was small, and people thought it was over. One family went back to their tavern, to clean up, and to drink to the father's birthday.",
-  "But there was a fourth wave. And it was the biggest one of all.",
-  "Five people from that tavern drowned. In Crescent City, eleven people died that night, more than fifteen hundred miles from the earthquake."
+  "The whole planet felt it. In Texas, the sea moved in the harbors. In Australia, the water jumped inside the wells.",
+  "In the morning, the people of Alaska finally saw what had happened to them.",
+  "The Army flew in with food, water, and medicine. That weekend, soldiers cooked 55,000 meals, out in the snow.",
+  "On Sunday, it was Easter. The churches were open. And the ground was still shaking.",
+  "And Blanche Clark? She was alive. Strangers had cut her out of the car, with a broken neck. And a few days later, a reporter came to her bed.",
+  "About 130 people died. For an earthquake that strong, it could have been thousands. But it was a holiday, and the schools and the shops were almost empty.",
+  "For the town of Valdez, though, it was the end. Engineers drilled into the ground, and they found that it could slide again.",
+  "So they moved the whole town, four miles away. Some buildings were carried to the new place. Many of the others were burned down."
  ]
 }
