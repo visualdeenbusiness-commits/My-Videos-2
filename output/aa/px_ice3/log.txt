@@ -1,0 +1,16 @@
+$ curl -sL --retry 5 -C - -o /tmp/v 'https://archive.org/download/youtube-Qb77YXWBIzI/Qb77YXWBIzI.mp4'; ls -l /tmp/v
+-rw-r--r-- 1 runner runner 96793863 Dec 27 11:23 /tmp/v
+
+$ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v
+stream|codec_name=h264|width=640|height=480|sample_aspect_ratio=1:1|r_frame_rate=30000/1001
+stream|codec_name=aac|r_frame_rate=0/0
+format|duration=1630.690975
+
+$ ffmpeg -v error -y -i /tmp/v -vf scale=-2:270 -an -c:v libx264 -preset fast -crf 27 -pix_fmt yuv420p output/aa/px_ice3/p.mp4; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k output/aa/px_ice3/a.mp3; ls -l output/aa/px_ice3
+total 42412
+-rw-r--r-- 1 runner runner 26092084 Dec 27 11:24 a.mp3
+-rw-r--r-- 1 runner runner      466 Dec 27 11:23 log.txt
+-rw-r--r-- 1 runner runner 17327345 Dec 27 11:24 p.mp4
+
+$ ffmpeg -v error -y -i /tmp/v -ac 1 -ar 16000 -f f32le /tmp/a.raw
+
