@@ -1,17 +1,17 @@
 {
- "id": "qk_v3",
+ "id": "qk_v4",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "The houses stood on a high cliff, with a view over the water. But deep under the gardens, there was a layer of soft, wet clay. And when you shake wet clay for four minutes, it stops being solid.",
-  "The whole neighborhood began to slide towards the sea. Seventy-five homes were torn to pieces, with families still inside.",
-  "And the worst was still on its way. Far out under the ocean, the sea floor had jumped. And when the floor of the sea jumps, all the water above it jumps too.",
-  "The first places it reached were the small villages. In Chenega, sixty-eight people lived beside the water. They ran for the hill. The wave climbed up after them.",
-  "Twenty-three of them died. Only the school, high up on the hill, was still standing.",
-  "In the town of Seward, the oil tanks blew up. And then the wave came in, with the oil burning on top of it.",
-  "In Kodiak, the sea picked up the fishing boats, and carried them into the streets.",
-  "Then it got dark. The telephones were dead. Outside Alaska, nobody knew how bad it was, or who was still alive."
+  "So ordinary people did it themselves. Radio amateurs drove into the streets, with transmitters in their cars.",
+  "And a young reporter named Genie Chance went on the air. She read out names. Who was safe. Who was missing. Who was looking for whom. She stayed on duty for 59 hours.",
+  "And all through the night, the ground would not stop.",
+  "But the wave had not stopped either. It was already out in the open Pacific, moving as fast as a jet plane.",
+  "A few hours later, it reached Oregon. A family was camping on the beach. Their four children were swept away in the dark.",
+  "Around midnight, it came to Crescent City, in California. The first wave was small, and people thought it was over. One family went back to their tavern, to clean up, and to drink to the father's birthday.",
+  "But there was a fourth wave. And it was the biggest one of all.",
+  "Five people from that tavern drowned. In Crescent City, eleven people died that night, more than fifteen hundred miles from the earthquake."
  ]
 }
