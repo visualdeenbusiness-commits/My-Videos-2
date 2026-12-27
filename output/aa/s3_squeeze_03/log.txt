@@ -1,0 +1,86 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT squeeze 181 58.1
+RT squeeze 182 57.8
+RT squeeze 183 58.2
+RT squeeze 184 57.6
+RT squeeze 185 56.7
+RT squeeze 186 57.5
+RT squeeze 187 57.8
+RT squeeze 188 58.0
+RT squeeze 189 58.4
+RT squeeze 190 56.1
+RT squeeze 191 56.3
+RT squeeze 192 57.5
+RT squeeze 193 57.8
+RT squeeze 194 57.7
+RT squeeze 195 57.9
+RT squeeze 196 58.1
+RT squeeze 197 57.8
+RT squeeze 198 57.5
+RT squeeze 199 57.5
+RT squeeze 200 57.3
+RT squeeze 201 57.9
+RT squeeze 202 57.6
+RT squeeze 203 57.4
+RT squeeze 204 57.4
+RT squeeze 205 57.3
+RT squeeze 206 57.5
+RT squeeze 207 57.0
+RT squeeze 208 57.6
+RT squeeze 209 57.4
+RT squeeze 210 58.0
+RT squeeze 211 58.2
+RT squeeze 212 58.1
+RT squeeze 213 58.4
+RT squeeze 214 58.4
+RT squeeze 215 57.9
+RT squeeze 216 57.4
+RT squeeze 217 57.7
+RT squeeze 218 58.6
+RT squeeze 219 58.0
+RT squeeze 220 58.1
+RT squeeze 221 57.6
+RT squeeze 222 58.0
+RT squeeze 223 58.1
+RT squeeze 224 57.8
+RT squeeze 225 57.8
+RT squeeze 226 57.9
+RT squeeze 227 57.8
+RT squeeze 228 57.5
+RT squeeze 229 57.7
+RT squeeze 230 57.8
+RT squeeze 231 58.0
+RT squeeze 232 58.2
+RT squeeze 233 58.0
+RT squeeze 234 58.1
+RT squeeze 235 57.8
+RT squeeze 236 57.6
+RT squeeze 237 57.5
+RT squeeze 238 57.7
+RT squeeze 239 57.8/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 181 -i /tmp/f/squeeze_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_squeeze_03/squeeze_0181.mp4; ls -l output/aa/s3_squeeze_03
+total 3304
+-rw-r--r-- 1 runner runner     743 Dec 27 14:54 log.txt
+-rw-r--r-- 1 runner runner 3376315 Dec 27 15:50 squeeze_0181.mp4
+
