@@ -1,0 +1,86 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT net 61 11.7
+RT net 62 11.6
+RT net 63 11.6
+RT net 64 11.6
+RT net 65 11.7
+RT net 66 11.7
+RT net 67 11.7
+RT net 68 11.7
+RT net 69 11.8
+RT net 70 11.7
+RT net 71 11.8
+RT net 72 11.8
+RT net 73 11.8
+RT net 74 11.9
+RT net 75 11.9
+RT net 76 12.0
+RT net 77 12.0
+RT net 78 12.0
+RT net 79 12.1
+RT net 80 12.1
+RT net 81 12.1
+RT net 82 11.9
+RT net 83 12.0
+RT net 84 12.0
+RT net 85 12.0
+RT net 86 12.2
+RT net 87 12.2
+RT net 88 12.2
+RT net 89 12.2
+RT net 90 12.3
+RT net 91 12.2
+RT net 92 12.3
+RT net 93 12.4
+RT net 94 12.4
+RT net 95 12.4
+RT net 96 12.6
+RT net 97 12.7
+RT net 98 12.8
+RT net 99 12.8
+RT net 100 12.9
+RT net 101 13.1
+RT net 102 13.1
+RT net 103 13.2
+RT net 104 13.1
+RT net 105 13.2
+RT net 106 13.2
+RT net 107 13.3
+RT net 108 13.3
+RT net 109 13.4
+RT net 110 13.5
+RT net 111 13.5
+RT net 112 13.5
+RT net 113 13.6
+RT net 114 13.6
+RT net 115 13.6
+RT net 116 13.6
+RT net 117 13.7
+RT net 118 13.7
+RT net 119 13.7/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 61 -i /tmp/f/net_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_net_01/net_0061.mp4; ls -l output/aa/s3_net_01
+total 2364
+-rw-r--r-- 1 runner runner     743 Dec 27 13:51 log.txt
+-rw-r--r-- 1 runner runner 2416259 Dec 27 14:04 net_0061.mp4
+
