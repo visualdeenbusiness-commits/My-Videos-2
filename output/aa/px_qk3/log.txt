@@ -1,0 +1,14 @@
+$ curl -sL --retry 5 -C - -o /tmp/v 'https://archive.org/download/rpalaskaearthquakedamage0011/RP-Alaska_Earthquake_Damage_001-1.ogv'; ls -l /tmp/v
+-rw-r--r-- 1 runner runner 173254478 Dec 27 11:24 /tmp/v
+
+$ ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_aspect_ratio:format=duration -of compact /tmp/v
+stream|codec_name=theora|width=400|height=300|sample_aspect_ratio=1:1|r_frame_rate=24/1
+stream|codec_name=vorbis|r_frame_rate=0/0
+format|duration=2332.833333
+
+$ ffmpeg -v error -y -i /tmp/v -vf scale=-2:270 -an -c:v libx264 -preset fast -crf 27 -pix_fmt yuv420p output/aa/px_qk3/p.mp4; ffmpeg -v error -y -i /tmp/v -vn -ac 1 -b:a 128k output/aa/px_qk3/a.mp3; ls -l output/aa/px_qk3
+total 78792
+-rw-r--r-- 1 runner runner 37325887 Dec 27 11:25 a.mp3
+-rw-r--r-- 1 runner runner      497 Dec 27 11:24 log.txt
+-rw-r--r-- 1 runner runner 43348812 Dec 27 11:25 p.mp4
+
