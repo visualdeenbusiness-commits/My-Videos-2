@@ -1,0 +1,8 @@
+$ curl -sL --retry 4 -m 300 -o output/aa/t_reg2/green.jpg 'https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=BlueMarble_ShadedRelief_Bathymetry&STYLES=&FORMAT=image/jpeg&SRS=EPSG:4326&BBOX=-85,56,-10,85&WIDTH=4200&HEIGHT=1624'; file output/aa/t_r
+output/aa/t_reg2/green.jpg: JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 4200x1624, components 3
+-rw-r--r-- 1 runner runner 684901 Dec 27 13:48 output/aa/t_reg2/green.jpg
+
+$ curl -sL --retry 4 -m 300 -o output/aa/t_reg2/alaska.jpg 'https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=BlueMarble_ShadedRelief_Bathymetry&STYLES=&FORMAT=image/jpeg&SRS=EPSG:4326&BBOX=-175,36,-115,68&WIDTH=3360&HEIGHT=1792'; file output/aa/
+output/aa/t_reg2/alaska.jpg: JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 3360x1792, components 3
+-rw-r--r-- 1 runner runner 565440 Dec 27 13:48 output/aa/t_reg2/alaska.jpg
+
