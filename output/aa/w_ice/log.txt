@@ -1,0 +1,76 @@
+ccKeyError('query')
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/core0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/CRREL_engineers_capture_an_ice_core_in_Greenland_-_USACE-p15141coll5-654.jpeg/500px-CRREL_engineers_capture_an_ice_
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/core1.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Construction_of_the_Army_nuclear_power_plant_PM-2A_at_Camp_Century%2C_Greenland-_Final_report_-_USACE-p266001coll1-
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/core2.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_century_illustrated_monthly_magazine_%28IA_centuryillustratv37newy%29.pdf/page1-500px-The_century_illustrated_m
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/core3.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Tarzan_at_the_Earths_Core.pdf/page1-500px-Tarzan_at_the_Earths_Core.pdf.jpg?utm_source=commons.wikimedia.org&utm_ca
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/core4.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/The_Century_illustrated_monthly_magazine_%28IA_centuryillustrat39newyuoft%29.pdf/page1-500px-The_Century_illustrate
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/core5.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/The_Century_illustrated_monthly_magazine_%28IA_centuryillustrat23newyuoft%29.pdf/page1-500px-The_Century_illustrate
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/core6.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Naval_Hospital_Camp_Lejeune_Scuttlebutt_Vol_2_Issue_6_%28IA_JuneEdition2012%29.pdf/page1-500px-Naval_Hospital_Camp_
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/core7.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/A_century_of_emblems_%28IA_centuryofemblems00cautiala%29.pdf/page1-500px-A_century_of_emblems_%28IA_centuryofemblem
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/ice0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/WMA_Globe_Arctic.png/500px-WMA_Globe_Arctic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/ice1.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Camp_Century_layout_plan.png/500px-Camp_Century_layout_plan.png?utm_source=commons.wikimedia.org&utm_campaign=imagei
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/ice2.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/A_forest_born_of_ice_-_Chugach_National_Forest_Alaska_%28IA_CAT10663770%29.pdf/page1-500px-A_forest_born_of_ice_-_Ch
+
+radarKeyError('query')
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/pm0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Drawing_of_PM-2A_in_Greenland_-_USACE-p15141coll5-4153.jpeg/500px-Drawing_of_PM-2A_in_Greenland_-_USACE-p15141coll5-4
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/pm1.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Construction_of_the_Army_nuclear_power_plant_PM-2A_at_Camp_Century%2C_Greenland-_Final_report_-_USACE-p266001coll1-39
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/pm2.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Search_for_short_lived_isotopes_in_volatile_reactor_fuel_products._%28IA_searchforshortli00faga%29.pdf/page1-500px-Se
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/pm3.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Predicted_behaviour_of_the_AGN_201_reactor_at_high_power_levels_%28IA_predictedbehavio00cook%29.pdf/page1-500px-Predi
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/pm4.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/A_study_of_reactivity_changes_in_the_AGN-20l_reactor_using_perturbation_theory_%28IA_studyofreactivit00sage%29.pdf/pa
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/pm5.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Thermal-hydraulic_transient_analysis_of_a_packed_particle_bed_reactor_fuel_element_%28IA_thermalhydraulic00case%29.pd
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/pm6.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/An_interactive_code_for_a_pressurized_water_reactor_incorporating_temperature_and_Xenon_feedback._%28IA_interactiveco
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/pm7.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Effective_methods_for_solution_of_nonlinear_reactor_dynamics_problems_using_finite_elements._%28IA_effectivemethods00
+
+thuleKeyError('query')
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/minute0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/MINUTEMAN_SILO_INTERIOR_%28MARCH_1961%29._Looking_down_a_silo._-_Edwards_Air_Force_Base%2C_Air_Force_Rocket_Propu
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/minute1.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2ND_UNMANNED_GEMINI_CAPSULE_LAUNCH_-_19_January_1965.jpg/500px-2ND_UNMANNED_GEMINI_CAPSULE_LAUNCH_-_19_January_19
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/minute2.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/To_defend_and_deter-_The_legacy_of_the_United_States_Cold_War_Missile_Program_-_USACE-p16021coll4-186.pdf/page1-5
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/minute3.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/TITAN_IIIC_AND_GANTRY_ON_PAD_40_-_23_May_1965.jpg/500px-TITAN_IIIC_AND_GANTRY_ON_PAD_40_-_23_May_1965.jpg?utm_sou
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/minute4.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/NIE_11-8_1-61_Supplements%2C_21_Sept_61%2C_Strength_and_Deployment_of_Soviet_Long_Range_Ballistic_Missile_Forces.
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/minute5.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/An_analysis_on_the_impact_of_the_1972_ABM_Treaty_and_its_affect_on_the_procurement_of_a_National_Missile_Defense_
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/minute6.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/HAER_Level_II_documentation_of_launch_complexes_1%2C2%2C_3%2C4%2C_9%2C10%2C_14%2C_and_34_at_Cape_Canaveral_Air_Fo
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/minute7.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Project_Blue_Book_report_-_1967-09-7415080-VanNuys-California.pdf/page1-500px-Project_Blue_Book_report_-_1967-09-
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/hansen0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/HC_Hansen.png/500px-HC_Hansen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail'
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/hansen1.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Hans_Christian_Svane_Hansen.jpg/500px-Hans_Christian_Svane_Hansen.jpg?utm_source=commons.wikimedia.org&utm_campai
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/hansen2.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Indian_Prime_Minister_Jawaharlal_Nehru_with_Denmark_Prime_Minister_H._C._Hansen_in_a_Bumper_Toy_Car_-_Copenhagen%
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/hansen3.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Hans_Christian_Svane_Hansen_in_Kranj._1958.jpg/500px-Hans_Christian_Svane_Hansen_in_Kranj._1958.jpg?utm_source=co
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/hansen4.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/URN_NBN_no-nb_digifoto_20241023_00007_blds_11845_QUISLING_55_%C3%85R_Gimle_Bygd%C3%B8y_Oslo_1942-07-18_WW2_German
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/hansen5.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bet%C3%A6nkning_afgivet_af_Forfatningskommissionen_af_1937.pdf/page1-500px-Bet%C3%A6nkning_afgivet_af_Forfatnings
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/hansen6.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Danmarks_adel_aarbog_%28IA_danmarksadelaarb17unse%29.pdf/page1-500px-Danmarks_adel_aarbog_%28IA_danmarksadelaarb1
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/w_ice/hansen7.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Oversigt_over_det_Kongelige_Danske_videnskabernes_selskabs_forhandlinger_%3D_Bulletin_de_l%27Acad%C3%A9mie_royale
+
+dansgaardKeyError('query')
+pituKeyError('query')
+iscapKeyError('query')
