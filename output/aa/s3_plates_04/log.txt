@@ -1,0 +1,86 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT plates 241 26.3
+RT plates 242 25.1
+RT plates 243 24.7
+RT plates 244 24.9
+RT plates 245 25.0
+RT plates 246 24.6
+RT plates 247 25.0
+RT plates 248 24.6
+RT plates 249 24.8
+RT plates 250 24.6
+RT plates 251 24.6
+RT plates 252 25.0
+RT plates 253 24.7
+RT plates 254 24.9
+RT plates 255 24.7
+RT plates 256 24.7
+RT plates 257 25.1
+RT plates 258 24.8
+RT plates 259 25.2
+RT plates 260 24.7
+RT plates 261 25.6
+RT plates 262 25.4
+RT plates 263 25.4
+RT plates 264 25.8
+RT plates 265 25.4
+RT plates 266 25.7
+RT plates 267 25.3
+RT plates 268 25.4
+RT plates 269 25.6
+RT plates 270 25.3
+RT plates 271 25.8
+RT plates 272 25.4
+RT plates 273 25.8
+RT plates 274 25.4
+RT plates 275 25.5
+RT plates 276 25.8
+RT plates 277 25.4
+RT plates 278 25.8
+RT plates 279 25.5
+RT plates 280 25.7
+RT plates 281 25.5
+RT plates 282 25.4
+RT plates 283 25.8
+RT plates 284 25.5
+RT plates 285 25.8
+RT plates 286 25.4
+RT plates 287 25.8
+RT plates 288 25.5
+RT plates 289 25.6
+RT plates 290 25.9
+RT plates 291 25.6
+RT plates 292 26.0
+RT plates 293 25.6
+RT plates 294 25.8
+RT plates 295 25.6
+RT plates 296 25.6
+RT plates 297 26.0
+RT plates 298 25.6
+RT plates 299 26.0/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 241 -i /tmp/f/plates_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_plates_04/plates_0241.mp4; ls -l output/aa/s3_plates_04
+total 968
+-rw-r--r-- 1 runner runner    743 Dec 27 15:55 log.txt
+-rw-r--r-- 1 runner runner 986875 Dec 27 16:20 plates_0241.mp4
+
