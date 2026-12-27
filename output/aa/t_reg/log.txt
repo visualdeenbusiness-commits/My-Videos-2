@@ -1,0 +1,8 @@
+$ curl -L --retry 4 -m 900 -o /tmp/g.jpg https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73776/world.topo.bathy.200408.3x21600x10800.jpg 2>&1 | tail -c 200; ls -l /tmp/g.jpg
+
+  0      0   0      0   0      0      0      0           02:13              0
+  0      0   0      0   0      0      0      0           02:14              0
+  0      0   0      0   0      0      0      0           02:15              0
+curl: (28) Failed to connect to eoimages.gsfc.nasa.gov port 443 after 135358 ms: Could not connect to server
+ls: cannot access '/tmp/g.jpg': No such file or directory
+
