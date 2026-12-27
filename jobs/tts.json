@@ -1,17 +1,15 @@
 {
- "id": "ic_v6",
+ "id": "ic_v7",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "In the summer of 1962, the roof above the reactor had sunk so low, that they had to lift it by five feet.",
-  "The scientists did the numbers, and the answer was terrible. In a few years, the missile tunnels would be crushed. Imagine a train, full of nuclear missiles, slowly being squeezed by the ice.",
-  "In 1963, the reactor was switched off. The next year, it was taken out, piece by piece. And Project Iceworm was quietly cancelled. Not one missile was ever hidden under the ice.",
-  "But the scientists stayed a little longer. They had been drilling, down and down, for years. And in 1966, almost a mile below the city, the drill touched the ground. Nobody had ever done that before.",
-  "Then the last men packed their bags, and walked out. They left the buildings, the fuel, and the waste behind. The snow closed the door.",
-  "For years, almost nobody asked about it. Then, in January 1968, an American bomber crashed on the sea ice near Thule. There were four hydrogen bombs on board.",
-  "Now the people of Denmark wanted to know. What else had been brought to Greenland? It took almost thirty years to get an answer.",
-  "In 1997, a Danish investigation published the secret papers. And for the first time, the world read the name, Iceworm."
+  "And the frozen soil from under the ice? It was forgotten too. In 2017, somebody found it in a freezer in Copenhagen, inside glass cookie jars.",
+  "When a scientist looked at it under a microscope, he could not believe it. There were twigs and leaves. Where the city once stood, there had been a green land, with no ice at all.",
+  "And in April 2024, a NASA plane was flying over Greenland, and looking through the ice with a radar. On the screen, deep in the ice, something appeared that did not belong there. Straight lines.",
+  "It was the city.",
+  "It is still down there tonight. More than a hundred feet under the snow. Every winter buries it a little deeper. With the streets, the empty rooms, and the waste that nobody ever took away.",
+  "The Army wanted to hide something from the whole world, inside the ice. In the end, the ice hid everything."
  ]
 }
