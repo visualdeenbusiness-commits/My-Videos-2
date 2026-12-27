@@ -1,17 +1,17 @@
 {
- "id": "qk_v2",
+ "id": "qk_v3",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "A man on the shore saw all of it.",
-  "The captain said that his ship was rolled from side to side, like a rag doll. And somehow, when it was over, the Chena was still floating.",
-  "But the dock was gone. And so was everyone who had been standing on it.",
-  "At the same moment, Anchorage was being pulled apart.",
-  "This is Fourth Avenue, the main street. One whole side of it fell more than ten feet. The shops went down with it, with their signs still hanging on.",
-  "At the airport, the control tower came down, and killed the man who was working at the top.",
-  "And at the new department store, the walls broke off, and fell into the street. One slab landed on the car of Blanche Clark. And she was inside.",
-  "But the strangest thing happened in the best neighborhood in town. It was called Turnagain by the Sea."
+  "The houses stood on a high cliff, with a view over the water. But deep under the gardens, there was a layer of soft, wet clay. And when you shake wet clay for four minutes, it stops being solid.",
+  "The whole neighborhood began to slide towards the sea. Seventy-five homes were torn to pieces, with families still inside.",
+  "And the worst was still on its way. Far out under the ocean, the sea floor had jumped. And when the floor of the sea jumps, all the water above it jumps too.",
+  "The first places it reached were the small villages. In Chenega, sixty-eight people lived beside the water. They ran for the hill. The wave climbed up after them.",
+  "Twenty-three of them died. Only the school, high up on the hill, was still standing.",
+  "In the town of Seward, the oil tanks blew up. And then the wave came in, with the oil burning on top of it.",
+  "In Kodiak, the sea picked up the fishing boats, and carried them into the streets.",
+  "Then it got dark. The telephones were dead. Outside Alaska, nobody knew how bad it was, or who was still alive."
  ]
 }
