@@ -157,7 +157,9 @@ if J['kind']=='restore':  # exact pieces of a film, cleaned and sharpened
     for f,x in J['film'].items():
         p=f'/tmp/{f}.src'
         if '.mov' not in x['url']:
-            r=subprocess.run(['curl','-sL','--retry','5','-m','1500','-o',p,x['url']]);loc[f]=p if r.returncode==0 and os.path.getsize(p)>5e6 else x['url']
+            r=[subprocess.run(['curl','-sL','-f','-C','-','--connect-timeout','15','--speed-limit','400000','--speed-time','12','-m','600','-o',p,x['url']]) for _ in [0]][0];n_=0
+            while r.returncode and n_<60:n_+=1;time.sleep(2);r=subprocess.run(['curl','-sL','-f','-C','-','--connect-timeout','15','--speed-limit','400000','--speed-time','12','-m','600','-o',p,x['url']])
+            log.write(f'{f} tries {n_}\n');log.flush();r=r;loc[f]=p if r.returncode==0 and os.path.getsize(p)>5e6 else x['url']
         else:loc[f]=x['url']
     for f,a,b in J['spans']:
         x=J['film'][f];o=O+'/'+f;os.makedirs(o,exist_ok=True);n=f'g{round(a*100):07d}_{round(b*100):07d}';t=time.time()
