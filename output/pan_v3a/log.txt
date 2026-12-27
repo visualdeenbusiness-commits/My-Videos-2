@@ -1,0 +1,325 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM crowd https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:55.5% L1:39.1% BI: 5.4%
+[libx264 @ 0x5632b4da12c0] 8x8 transform intra:84.7% inter:85.8%
+[libx264 @ 0x5632b4da12c0] coded y,uvDC,uvAC intra: 53.7% 0.0% 0.0% inter: 19.9% 0.0% 0.0%
+[libx264 @ 0x5632b4da12c0] i16 v,h,dc,p: 47% 31%  8% 14%
+[libx264 @ 0x5632b4da12c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 16% 24%  3%  5%  6%  4%  5%  5%
+[libx264 @ 0x5632b4da12c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 37% 16% 13%  4%  7%  8%  5%  6%  4%
+[libx264 @ 0x5632b4da12c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5632b4da12c0] Weighted P-Frames: Y:46.7% UV:0.0%
+[libx264 @ 0x5632b4da12c0] ref P L0: 45.8% 15.3% 20.0% 13.4%  5.5%
+[libx264 @ 0x5632b4da12c0] ref B L0: 81.5% 14.5%  4.0%
+[libx264 @ 0x5632b4da12c0] ref B L1: 98.7%  1.3%
+[libx264 @ 0x5632b4da12c0] kb/s:2967.00
+[aac @ 0x5632b4c93100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM setting https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:49.1% L1:41.4% BI: 9.5%
+[libx264 @ 0x5646dbffc2c0] 8x8 transform intra:85.4% inter:85.0%
+[libx264 @ 0x5646dbffc2c0] coded y,uvDC,uvAC intra: 67.5% 0.0% 0.0% inter: 27.4% 0.0% 0.0%
+[libx264 @ 0x5646dbffc2c0] i16 v,h,dc,p: 55% 24%  9% 12%
+[libx264 @ 0x5646dbffc2c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 13% 16%  3%  7% 10%  6%  7%  6%
+[libx264 @ 0x5646dbffc2c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 12%  8%  5%  9% 13%  7%  8%  5%
+[libx264 @ 0x5646dbffc2c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5646dbffc2c0] Weighted P-Frames: Y:61.1% UV:0.0%
+[libx264 @ 0x5646dbffc2c0] ref P L0: 38.7% 15.2% 22.5% 15.6%  8.0%
+[libx264 @ 0x5646dbffc2c0] ref B L0: 78.2% 16.0%  5.8%
+[libx264 @ 0x5646dbffc2c0] ref B L1: 97.0%  3.0%
+[libx264 @ 0x5646dbffc2c0] kb/s:4749.32
+[aac @ 0x5646dbeee100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM blow https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:61.5% L1:33.3% BI: 5.1%
+[libx264 @ 0x56312adf02c0] 8x8 transform intra:83.0% inter:89.2%
+[libx264 @ 0x56312adf02c0] coded y,uvDC,uvAC intra: 62.0% 0.0% 0.0% inter: 21.0% 0.0% 0.0%
+[libx264 @ 0x56312adf02c0] i16 v,h,dc,p: 36% 27% 13% 24%
+[libx264 @ 0x56312adf02c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 17% 19%  3%  6%  9%  5%  5%  6%
+[libx264 @ 0x56312adf02c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 15% 13%  4%  8%  9%  5%  5%  4%
+[libx264 @ 0x56312adf02c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x56312adf02c0] Weighted P-Frames: Y:27.2% UV:0.0%
+[libx264 @ 0x56312adf02c0] ref P L0: 54.1% 10.0% 20.5% 12.7%  2.7%
+[libx264 @ 0x56312adf02c0] ref B L0: 80.3% 14.8%  4.9%
+[libx264 @ 0x56312adf02c0] ref B L1: 99.2%  0.8%
+[libx264 @ 0x56312adf02c0] kb/s:3624.47
+[aac @ 0x56312ace2100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM lasttracks https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:60.4% L1:30.3% BI: 9.4%
+[libx264 @ 0x55e4a1ff32c0] 8x8 transform intra:88.5% inter:85.4%
+[libx264 @ 0x55e4a1ff32c0] coded y,uvDC,uvAC intra: 77.6% 0.0% 0.0% inter: 23.3% 0.0% 0.0%
+[libx264 @ 0x55e4a1ff32c0] i16 v,h,dc,p: 47% 29%  5% 20%
+[libx264 @ 0x55e4a1ff32c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 14% 13%  4% 10% 13%  8%  7%  7%
+[libx264 @ 0x55e4a1ff32c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 15%  9%  4% 10% 12%  7%  7%  5%
+[libx264 @ 0x55e4a1ff32c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55e4a1ff32c0] Weighted P-Frames: Y:60.6% UV:0.0%
+[libx264 @ 0x55e4a1ff32c0] ref P L0: 41.2% 15.9% 19.2% 14.4%  9.4%
+[libx264 @ 0x55e4a1ff32c0] ref B L0: 79.0% 16.7%  4.2%
+[libx264 @ 0x55e4a1ff32c0] ref B L1: 99.2%  0.8%
+[libx264 @ 0x55e4a1ff32c0] kb/s:4067.40
+[aac @ 0x55e4a1ee5100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM wreck https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:56.3% L1:39.3% BI: 4.3%
+[libx264 @ 0x55f7105302c0] 8x8 transform intra:90.6% inter:89.7%
+[libx264 @ 0x55f7105302c0] coded y,uvDC,uvAC intra: 65.4% 0.0% 0.0% inter: 15.0% 0.0% 0.0%
+[libx264 @ 0x55f7105302c0] i16 v,h,dc,p: 48% 21% 13% 18%
+[libx264 @ 0x55f7105302c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 16% 19%  4%  8%  9%  7%  6%  6%
+[libx264 @ 0x55f7105302c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 17% 10%  5% 11% 11%  7%  6%  5%
+[libx264 @ 0x55f7105302c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55f7105302c0] Weighted P-Frames: Y:25.7% UV:0.0%
+[libx264 @ 0x55f7105302c0] ref P L0: 52.1% 13.2% 20.0% 12.3%  2.4%
+[libx264 @ 0x55f7105302c0] ref B L0: 76.1% 19.3%  4.6%
+[libx264 @ 0x55f7105302c0] ref B L1: 97.4%  2.6%
+[libx264 @ 0x55f7105302c0] kb/s:2975.24
+[aac @ 0x55f710422100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM spray https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:57.1% L1:31.9% BI:11.0%
+[libx264 @ 0x55e19dcbf2c0] 8x8 transform intra:88.9% inter:86.5%
+[libx264 @ 0x55e19dcbf2c0] coded y,uvDC,uvAC intra: 78.0% 0.0% 0.0% inter: 36.5% 0.0% 0.0%
+[libx264 @ 0x55e19dcbf2c0] i16 v,h,dc,p: 45% 19% 13% 23%
+[libx264 @ 0x55e19dcbf2c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 12% 10%  4% 10% 13%  8%  9%  7%
+[libx264 @ 0x55e19dcbf2c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 12%  7%  5% 13% 15%  9%  8%  5%
+[libx264 @ 0x55e19dcbf2c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55e19dcbf2c0] Weighted P-Frames: Y:64.7% UV:0.0%
+[libx264 @ 0x55e19dcbf2c0] ref P L0: 35.7% 16.6% 20.4% 17.1% 10.2%
+[libx264 @ 0x55e19dcbf2c0] ref B L0: 77.7% 15.9%  6.4%
+[libx264 @ 0x55e19dcbf2c0] ref B L1: 99.2%  0.8%
+[libx264 @ 0x55e19dcbf2c0] kb/s:6262.26
+[aac @ 0x55e19dbb1100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM ditch https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:56.6% L1:35.2% BI: 8.1%
+[libx264 @ 0x55771343e2c0] 8x8 transform intra:87.7% inter:83.1%
+[libx264 @ 0x55771343e2c0] coded y,uvDC,uvAC intra: 60.4% 0.0% 0.0% inter: 22.4% 0.0% 0.0%
+[libx264 @ 0x55771343e2c0] i16 v,h,dc,p: 55% 28% 11%  7%
+[libx264 @ 0x55771343e2c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 19% 19%  3%  7%  7%  8%  5%  7%
+[libx264 @ 0x55771343e2c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 17%  9%  5% 11% 12% 10%  7%  6%
+[libx264 @ 0x55771343e2c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55771343e2c0] Weighted P-Frames: Y:65.5% UV:0.0%
+[libx264 @ 0x55771343e2c0] ref P L0: 40.6% 17.3% 19.4% 13.8%  8.9%
+[libx264 @ 0x55771343e2c0] ref B L0: 76.9% 17.4%  5.7%
+[libx264 @ 0x55771343e2c0] ref B L1: 98.0%  2.0%
+[libx264 @ 0x55771343e2c0] kb/s:3772.92
+[aac @ 0x557713330100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM shovel https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:56.4% L1:35.0% BI: 8.6%
+[libx264 @ 0x557f4f9452c0] 8x8 transform intra:87.7% inter:87.3%
+[libx264 @ 0x557f4f9452c0] coded y,uvDC,uvAC intra: 75.8% 0.0% 0.0% inter: 25.5% 0.0% 0.0%
+[libx264 @ 0x557f4f9452c0] i16 v,h,dc,p: 40% 27% 11% 22%
+[libx264 @ 0x557f4f9452c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 15% 12%  4% 10% 12%  9%  8%  8%
+[libx264 @ 0x557f4f9452c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 15%  8%  5% 12% 13%  8%  7%  5%
+[libx264 @ 0x557f4f9452c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x557f4f9452c0] Weighted P-Frames: Y:32.8% UV:0.0%
+[libx264 @ 0x557f4f9452c0] ref P L0: 41.0% 13.9% 23.0% 16.2%  6.0%
+[libx264 @ 0x557f4f9452c0] ref B L0: 80.1% 14.9%  5.0%
+[libx264 @ 0x557f4f9452c0] ref B L1: 98.8%  1.2%
+[libx264 @ 0x557f4f9452c0] kb/s:5096.10
+[aac @ 0x557f4f837100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM drill https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:58.8% L1:34.3% BI: 6.9%
+[libx264 @ 0x5598ae5fc2c0] 8x8 transform intra:89.8% inter:89.5%
+[libx264 @ 0x5598ae5fc2c0] coded y,uvDC,uvAC intra: 71.3% 0.0% 0.0% inter: 24.9% 0.0% 0.0%
+[libx264 @ 0x5598ae5fc2c0] i16 v,h,dc,p: 27% 23%  6% 45%
+[libx264 @ 0x5598ae5fc2c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 15% 12%  5%  9% 11%  8%  9%  8%
+[libx264 @ 0x5598ae5fc2c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 15%  8%  5%  9% 11%  7%  7%  5%
+[libx264 @ 0x5598ae5fc2c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5598ae5fc2c0] Weighted P-Frames: Y:38.9% UV:0.0%
+[libx264 @ 0x5598ae5fc2c0] ref P L0: 45.3% 13.4% 21.0% 14.2%  6.2%
+[libx264 @ 0x5598ae5fc2c0] ref B L0: 80.8% 15.3%  3.9%
+[libx264 @ 0x5598ae5fc2c0] ref B L1: 99.4%  0.6%
+[libx264 @ 0x5598ae5fc2c0] kb/s:4452.52
+[aac @ 0x5598ae4ee100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM blast2 https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:57.5% L1:35.6% BI: 6.9%
+[libx264 @ 0x5608eafc62c0] 8x8 transform intra:92.3% inter:87.8%
+[libx264 @ 0x5608eafc62c0] coded y,uvDC,uvAC intra: 79.7% 0.0% 0.0% inter: 30.0% 0.0% 0.0%
+[libx264 @ 0x5608eafc62c0] i16 v,h,dc,p: 37% 13%  9% 41%
+[libx264 @ 0x5608eafc62c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 13% 14%  5%  9% 11%  7%  8%  8%
+[libx264 @ 0x5608eafc62c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 14% 10%  6% 10% 11%  7%  7%  5%
+[libx264 @ 0x5608eafc62c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5608eafc62c0] Weighted P-Frames: Y:32.7% UV:0.0%
+[libx264 @ 0x5608eafc62c0] ref P L0: 48.7% 14.7% 20.0% 12.6%  4.0%
+[libx264 @ 0x5608eafc62c0] ref B L0: 78.7% 16.4%  5.0%
+[libx264 @ 0x5608eafc62c0] ref B L1: 98.7%  1.3%
+[libx264 @ 0x5608eafc62c0] kb/s:5094.87
+[aac @ 0x5608eaeb8100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM hillside https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:54.1% L1:36.4% BI: 9.4%
+[libx264 @ 0x5624896a92c0] 8x8 transform intra:88.4% inter:80.9%
+[libx264 @ 0x5624896a92c0] coded y,uvDC,uvAC intra: 64.3% 0.0% 0.0% inter: 27.9% 0.0% 0.0%
+[libx264 @ 0x5624896a92c0] i16 v,h,dc,p: 58% 21%  9% 12%
+[libx264 @ 0x5624896a92c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 13% 21%  4%  8%  9%  8%  6%  7%
+[libx264 @ 0x5624896a92c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 14%  9%  5% 12% 12% 10%  7%  6%
+[libx264 @ 0x5624896a92c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5624896a92c0] Weighted P-Frames: Y:71.5% UV:0.0%
+[libx264 @ 0x5624896a92c0] ref P L0: 39.6% 20.2% 17.3% 13.7%  9.2%
+[libx264 @ 0x5624896a92c0] ref B L0: 76.2% 18.3%  5.5%
+[libx264 @ 0x5624896a92c0] ref B L1: 98.4%  1.6%
+[libx264 @ 0x5624896a92c0] kb/s:4252.94
+[aac @ 0x56248959b100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM shifters https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:47.8% L1:40.5% BI:11.7%
+[libx264 @ 0x5619ae02b2c0] 8x8 transform intra:89.9% inter:83.3%
+[libx264 @ 0x5619ae02b2c0] coded y,uvDC,uvAC intra: 80.9% 0.0% 0.0% inter: 27.0% 0.0% 0.0%
+[libx264 @ 0x5619ae02b2c0] i16 v,h,dc,p: 65% 26%  2%  6%
+[libx264 @ 0x5619ae02b2c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 12% 13%  6%  8% 11%  7% 11% 10%
+[libx264 @ 0x5619ae02b2c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 13%  8%  6%  9% 12%  7% 10%  6%
+[libx264 @ 0x5619ae02b2c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x5619ae02b2c0] Weighted P-Frames: Y:59.3% UV:0.0%
+[libx264 @ 0x5619ae02b2c0] ref P L0: 37.8% 16.9% 16.5% 16.3% 12.5%
+[libx264 @ 0x5619ae02b2c0] ref B L0: 81.1% 14.2%  4.7%
+[libx264 @ 0x5619ae02b2c0] ref B L1: 95.7%  4.3%
+[libx264 @ 0x5619ae02b2c0] kb/s:4676.67
+[aac @ 0x5619adf1d100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM payday https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:55.4% L1:39.0% BI: 5.6%
+[libx264 @ 0x556fe10e82c0] 8x8 transform intra:85.1% inter:87.0%
+[libx264 @ 0x556fe10e82c0] coded y,uvDC,uvAC intra: 63.8% 0.0% 0.0% inter: 20.9% 0.0% 0.0%
+[libx264 @ 0x556fe10e82c0] i16 v,h,dc,p: 54% 24%  5% 17%
+[libx264 @ 0x556fe10e82c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 34% 15% 16%  3%  6% 10%  5%  6%  5%
+[libx264 @ 0x556fe10e82c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 40% 15%  9%  4%  8% 10%  5%  6%  3%
+[libx264 @ 0x556fe10e82c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x556fe10e82c0] Weighted P-Frames: Y:30.7% UV:0.0%
+[libx264 @ 0x556fe10e82c0] ref P L0: 43.9% 15.7% 23.1% 14.1%  3.2%
+[libx264 @ 0x556fe10e82c0] ref B L0: 77.1% 16.9%  6.0%
+[libx264 @ 0x556fe10e82c0] ref B L1: 96.0%  4.0%
+[libx264 @ 0x556fe10e82c0] kb/s:3719.98
+[aac @ 0x556fe0fda100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM gang https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:52.7% L1:38.2% BI: 9.1%
+[libx264 @ 0x555cf249e2c0] 8x8 transform intra:87.1% inter:88.0%
+[libx264 @ 0x555cf249e2c0] coded y,uvDC,uvAC intra: 75.5% 0.0% 0.0% inter: 26.8% 0.0% 0.0%
+[libx264 @ 0x555cf249e2c0] i16 v,h,dc,p: 43% 19% 16% 22%
+[libx264 @ 0x555cf249e2c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 15% 14%  4% 10% 11% 10%  8%  8%
+[libx264 @ 0x555cf249e2c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 14%  8%  5% 13% 13% 11%  7%  5%
+[libx264 @ 0x555cf249e2c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x555cf249e2c0] Weighted P-Frames: Y:58.0% UV:0.0%
+[libx264 @ 0x555cf249e2c0] ref P L0: 43.5% 14.7% 19.9% 13.3%  8.5%
+[libx264 @ 0x555cf249e2c0] ref B L0: 79.9% 14.9%  5.2%
+[libx264 @ 0x555cf249e2c0] ref B L1: 98.5%  1.5%
+[libx264 @ 0x555cf249e2c0] kb/s:4886.70
+[aac @ 0x555cf2390100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM soil https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:51.1% L1:41.0% BI: 7.8%
+[libx264 @ 0x55d89fadf2c0] 8x8 transform intra:88.5% inter:84.6%
+[libx264 @ 0x55d89fadf2c0] coded y,uvDC,uvAC intra: 60.1% 0.0% 0.0% inter: 21.1% 0.0% 0.0%
+[libx264 @ 0x55d89fadf2c0] i16 v,h,dc,p: 45% 33%  6% 16%
+[libx264 @ 0x55d89fadf2c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 14% 19%  4%  7%  8%  7%  6%  6%
+[libx264 @ 0x55d89fadf2c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 17%  9%  5% 10% 10%  8%  6%  5%
+[libx264 @ 0x55d89fadf2c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55d89fadf2c0] Weighted P-Frames: Y:56.5% UV:0.0%
+[libx264 @ 0x55d89fadf2c0] ref P L0: 43.0% 18.0% 18.8% 12.4%  7.8%
+[libx264 @ 0x55d89fadf2c0] ref B L0: 79.5% 15.3%  5.2%
+[libx264 @ 0x55d89fadf2c0] ref B L1: 96.3%  3.7%
+[libx264 @ 0x55d89fadf2c0] kb/s:3469.74
+[aac @ 0x55d89f9d1100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM water https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:57.8% L1:35.5% BI: 6.7%
+[libx264 @ 0x55965c3a32c0] 8x8 transform intra:87.5% inter:89.1%
+[libx264 @ 0x55965c3a32c0] coded y,uvDC,uvAC intra: 72.0% 0.0% 0.0% inter: 19.5% 0.0% 0.0%
+[libx264 @ 0x55965c3a32c0] i16 v,h,dc,p: 43% 29%  9% 19%
+[libx264 @ 0x55965c3a32c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 22% 14%  3%  6%  8%  7%  6%  7%
+[libx264 @ 0x55965c3a32c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 24%  7%  4%  8%  9%  8%  6%  5%
+[libx264 @ 0x55965c3a32c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55965c3a32c0] Weighted P-Frames: Y:44.3% UV:0.0%
+[libx264 @ 0x55965c3a32c0] ref P L0: 48.5% 12.2% 20.4% 13.6%  5.3%
+[libx264 @ 0x55965c3a32c0] ref B L0: 78.7% 16.4%  4.8%
+[libx264 @ 0x55965c3a32c0] ref B L1: 98.6%  1.4%
+[libx264 @ 0x55965c3a32c0] kb/s:4107.03
+[aac @ 0x55965c295100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM oldrail https://archive.org/details/loc-film-mp76000330-the-story-of-the-panama-canal-no-1
+DOWNLOAD  exit 0
+  L0:55.9% L1:38.9% BI: 5.2%
+[libx264 @ 0x55acd8a0c2c0] 8x8 transform intra:87.8% inter:86.8%
+[libx264 @ 0x55acd8a0c2c0] coded y,uvDC,uvAC intra: 54.7% 0.0% 0.0% inter: 12.4% 0.0% 0.0%
+[libx264 @ 0x55acd8a0c2c0] i16 v,h,dc,p: 56% 23% 10% 11%
+[libx264 @ 0x55acd8a0c2c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 15% 25%  3%  7%  8%  7%  5%  6%
+[libx264 @ 0x55acd8a0c2c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 16%  8%  6% 13% 12%  9%  7%  6%
+[libx264 @ 0x55acd8a0c2c0] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55acd8a0c2c0] Weighted P-Frames: Y:45.9% UV:0.0%
+[libx264 @ 0x55acd8a0c2c0] ref P L0: 48.2% 16.6% 18.0% 11.3%  5.8%
+[libx264 @ 0x55acd8a0c2c0] ref B L0: 80.1% 16.0%  3.9%
+[libx264 @ 0x55acd8a0c2c0] ref B L1: 97.0%  3.0%
+[libx264 @ 0x55acd8a0c2c0] kb/s:2504.93
+[aac @ 0x55acd88fe100] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM blow2 https://archive.org/details/yt_rA9kPfDM2gs
+DOWNLOAD  exit 0
+%  L0:51.7% L1:45.2% BI: 3.1%
+[libx264 @ 0x564db5d13700] 8x8 transform intra:71.5% inter:97.4%
+[libx264 @ 0x564db5d13700] coded y,uvDC,uvAC intra: 23.3% 0.0% 0.0% inter: 8.3% 0.0% 0.0%
+[libx264 @ 0x564db5d13700] i16 v,h,dc,p: 31% 33% 17% 19%
+[libx264 @ 0x564db5d13700] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 29% 25%  2%  2%  2%  3%  2%  2%
+[libx264 @ 0x564db5d13700] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 35% 25% 16%  4%  5%  4%  5%  3%  3%
+[libx264 @ 0x564db5d13700] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x564db5d13700] Weighted P-Frames: Y:12.0% UV:0.0%
+[libx264 @ 0x564db5d13700] ref P L0: 56.0%  6.7% 22.3% 13.6%  1.3%
+[libx264 @ 0x564db5d13700] ref B L0: 69.7% 24.3%  6.1%
+[libx264 @ 0x564db5d13700] ref B L1: 94.5%  5.5%
+[libx264 @ 0x564db5d13700] kb/s:2520.78
+[aac @ 0x564db6751800] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM wait2 https://archive.org/details/yt_rA9kPfDM2gs
+DOWNLOAD  exit 0
+%  L0:49.3% L1:48.3% BI: 2.5%
+[libx264 @ 0x564c0fa27700] 8x8 transform intra:70.8% inter:95.7%
+[libx264 @ 0x564c0fa27700] coded y,uvDC,uvAC intra: 26.6% 0.0% 0.0% inter: 8.3% 0.0% 0.0%
+[libx264 @ 0x564c0fa27700] i16 v,h,dc,p: 33% 33% 16% 17%
+[libx264 @ 0x564c0fa27700] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 27% 27%  3%  3%  3%  3%  2%  2%
+[libx264 @ 0x564c0fa27700] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 21% 12%  4%  8%  7%  5%  4%  3%
+[libx264 @ 0x564c0fa27700] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x564c0fa27700] Weighted P-Frames: Y:10.6% UV:0.0%
+[libx264 @ 0x564c0fa27700] ref P L0: 63.2% 11.4% 16.0%  8.4%  1.0%
+[libx264 @ 0x564c0fa27700] ref B L0: 73.5% 21.8%  4.6%
+[libx264 @ 0x564c0fa27700] ref B L1: 96.5%  3.5%
+[libx264 @ 0x564c0fa27700] kb/s:2419.49
+[aac @ 0x564c10465800] Qavg: 65536.000
+
+FILES ['video.mp4']
