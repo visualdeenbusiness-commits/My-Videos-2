@@ -1,17 +1,17 @@
 {
- "id": "qk_v5",
+ "id": "qk_v6",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "The whole planet felt it. In Texas, the sea moved in the harbors. In Australia, the water jumped inside the wells.",
-  "In the morning, the people of Alaska finally saw what had happened to them.",
-  "The Army flew in with food, water, and medicine. That weekend, soldiers cooked 55,000 meals, out in the snow.",
-  "On Sunday, it was Easter. The churches were open. And the ground was still shaking.",
-  "And Blanche Clark? She was alive. Strangers had cut her out of the car, with a broken neck. And a few days later, a reporter came to her bed.",
-  "About 130 people died. For an earthquake that strong, it could have been thousands. But it was a holiday, and the schools and the shops were almost empty.",
-  "For the town of Valdez, though, it was the end. Engineers drilled into the ground, and they found that it could slide again.",
-  "So they moved the whole town, four miles away. Some buildings were carried to the new place. Many of the others were burned down."
+  "And one man was still looking for an answer. He was a young geologist named George Plafker. High on the rocks, far above the sea, he found a strange white line. It was made of dead barnacles.",
+  "Barnacles can only live in sea water. So the sea had not gone down here. The land had been pushed up. In one place, by thirty-eight feet.",
+  "And from that white line, he worked out the truth. The floor of the Pacific Ocean is sliding underneath Alaska. For hundreds of years, it had been stuck. And on Good Friday, it broke free.",
+  "That idea helped to change the way we understand the Earth. And we know now that it will happen again.",
+  "After 1964, America built a warning center, to watch the sea, day and night. When you hear a tsunami siren today, it began here.",
+  "And there was one more man on the Chena that you should know about. Jack King was working deep inside the ship, when the cargo crushed him. He lost both of his feet. But he made a promise.",
+  "The old town of Valdez is gone now. There is only grass there, and a stone with the names of the people who died.",
+  "But they left us one lesson. If you are ever standing on a beach, and the sea suddenly goes away, do not go and look. Run."
  ]
 }
