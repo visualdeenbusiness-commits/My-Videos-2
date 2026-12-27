@@ -1,0 +1,65 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT net 481 16.3
+RT net 482 16.4
+RT net 483 16.4
+RT net 484 16.5
+RT net 485 16.2
+RT net 486 16.2
+RT net 487 16.1
+RT net 488 16.3
+RT net 489 16.4
+RT net 490 16.3
+RT net 491 16.2
+RT net 492 16.0
+RT net 493 16.4
+RT net 494 16.6
+RT net 495 16.5
+RT net 496 16.4
+RT net 497 16.5
+RT net 498 16.4
+RT net 499 16.3
+RT net 500 16.6
+RT net 501 16.9
+RT net 502 16.7
+RT net 503 16.5
+RT net 504 16.0
+RT net 505 16.0
+RT net 506 16.4
+RT net 507 16.7
+RT net 508 16.6
+RT net 509 16.8
+RT net 510 16.6
+RT net 511 16.7
+RT net 512 16.5
+RT net 513 16.3
+RT net 514 16.1
+RT net 515 16.2
+RT net 516 16.4
+RT net 517 16.4
+RT net 518 16.2/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 481 -i /tmp/f/net_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_net_08/net_0481.mp4; ls -l output/aa/s3_net_08
+total 2464
+-rw-r--r-- 1 runner runner     743 Dec 27 14:22 log.txt
+-rw-r--r-- 1 runner runner 2516353 Dec 27 14:33 net_0481.mp4
+
