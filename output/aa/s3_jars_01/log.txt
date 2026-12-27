@@ -1,0 +1,86 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT jars 61 22.0
+RT jars 62 22.0
+RT jars 63 21.7
+RT jars 64 21.9
+RT jars 65 21.9
+RT jars 66 22.0
+RT jars 67 22.0
+RT jars 68 22.1
+RT jars 69 22.1
+RT jars 70 22.0
+RT jars 71 22.1
+RT jars 72 22.0
+RT jars 73 22.1
+RT jars 74 22.0
+RT jars 75 22.0
+RT jars 76 22.0
+RT jars 77 22.1
+RT jars 78 22.0
+RT jars 79 22.1
+RT jars 80 22.1
+RT jars 81 22.0
+RT jars 82 22.1
+RT jars 83 22.2
+RT jars 84 22.3
+RT jars 85 22.4
+RT jars 86 22.3
+RT jars 87 22.3
+RT jars 88 22.3
+RT jars 89 22.5
+RT jars 90 22.4
+RT jars 91 22.5
+RT jars 92 22.6
+RT jars 93 22.6
+RT jars 94 22.6
+RT jars 95 22.7
+RT jars 96 22.7
+RT jars 97 22.6
+RT jars 98 22.7
+RT jars 99 22.7
+RT jars 100 22.7
+RT jars 101 22.7
+RT jars 102 22.8
+RT jars 103 22.8
+RT jars 104 22.9
+RT jars 105 22.8
+RT jars 106 22.9
+RT jars 107 22.8
+RT jars 108 22.7
+RT jars 109 22.8
+RT jars 110 22.6
+RT jars 111 22.7
+RT jars 112 22.5
+RT jars 113 23.2
+RT jars 114 22.8
+RT jars 115 22.8
+RT jars 116 22.8
+RT jars 117 23.0
+RT jars 118 22.9
+RT jars 119 22.8/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 61 -i /tmp/f/jars_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_jars_01/jars_0061.mp4; ls -l output/aa/s3_jars_01
+total 1328
+-rw-r--r-- 1 runner runner 1351796 Dec 27 15:33 jars_0061.mp4
+-rw-r--r-- 1 runner runner     743 Dec 27 15:11 log.txt
+
