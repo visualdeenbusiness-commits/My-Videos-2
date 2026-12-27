@@ -1,17 +1,17 @@
 {
- "id": "ic_v3",
+ "id": "ic_v4",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "In the summer of 1960, the ship arrived. 400 tons of machinery. One piece alone weighed more than 21 tons.",
-  "And in this cold, steel becomes as weak as glass.",
-  "Then, only a few hours after they set out, the weather turned.",
-  "They made it. And in October 1960, the reactor was ready to be switched on. The officer in charge was Captain Jim Barnett.",
-  "For nine hours, they lowered the uranium into the water, one bar at a time.",
-  "In the film, the men shake hands, and the story moves on. But the film leaves something out.",
-  "The reactor was leaking. Radiation was coming through the wall, into the place where the men were working. They had to shut it down almost at once.",
-  "The Army built new shields around it, out of lead, and out of fuel drums packed with ice and sawdust. The film never says a word about it."
+  "But after that, it worked. And the lights came on, in the strangest town in the world.",
+  "Up to two hundred men lived down here. In winter, they did not see the sun for months. But they had hot showers, a library, a theater, and fresh bread every day.",
+  "Even two Boy Scouts lived here for a whole winter. Kent, from Kansas, and Soren, from Denmark. Newspapers printed their letters home.",
+  "Reporters came. Television came. A city under the ice, with its own atomic power. It looked like the future.",
+  "But in Washington, a very different plan was already on paper. It was top secret. And it had a name. Project Iceworm.",
+  "The plan was to dig 2,500 miles of tunnels under Greenland. They would lie under an area three times bigger than Denmark.",
+  "And inside those tunnels, there would be trains. On the trains, up to six hundred nuclear missiles. Always moving. So Moscow could never know where to aim.",
+  "It sounds impossible. But the Army had already tried the first step. Listen to this film, from the 1950s."
  ]
 }
