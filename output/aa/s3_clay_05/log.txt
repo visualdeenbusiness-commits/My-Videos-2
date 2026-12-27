@@ -1,0 +1,86 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT clay 301 18.5
+RT clay 302 17.5
+RT clay 303 17.2
+RT clay 304 17.1
+RT clay 305 17.0
+RT clay 306 17.1
+RT clay 307 17.3
+RT clay 308 17.0
+RT clay 309 17.0
+RT clay 310 17.1
+RT clay 311 17.2
+RT clay 312 17.0
+RT clay 313 17.0
+RT clay 314 16.9
+RT clay 315 16.9
+RT clay 316 16.9
+RT clay 317 16.9
+RT clay 318 17.0
+RT clay 319 17.0
+RT clay 320 17.0
+RT clay 321 17.1
+RT clay 322 17.0
+RT clay 323 17.0
+RT clay 324 17.0
+RT clay 325 17.0
+RT clay 326 17.1
+RT clay 327 17.0
+RT clay 328 17.1
+RT clay 329 17.0
+RT clay 330 17.1
+RT clay 331 17.1
+RT clay 332 17.0
+RT clay 333 17.0
+RT clay 334 17.1
+RT clay 335 17.2
+RT clay 336 17.1
+RT clay 337 17.1
+RT clay 338 17.1
+RT clay 339 16.8
+RT clay 340 16.9
+RT clay 341 16.9
+RT clay 342 16.9
+RT clay 343 16.8
+RT clay 344 16.7
+RT clay 345 16.8
+RT clay 346 16.8
+RT clay 347 16.8
+RT clay 348 16.8
+RT clay 349 16.7
+RT clay 350 16.8
+RT clay 351 16.8
+RT clay 352 16.8
+RT clay 353 16.8
+RT clay 354 16.8
+RT clay 355 16.9
+RT clay 356 16.8
+RT clay 357 16.9
+RT clay 358 16.8
+RT clay 359 16.9/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 301 -i /tmp/f/clay_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_clay_05/clay_0301.mp4; ls -l output/aa/s3_clay_05
+total 2144
+-rw-r--r-- 1 runner runner 2187777 Dec 27 15:17 clay_0301.mp4
+-rw-r--r-- 1 runner runner     743 Dec 27 15:00 log.txt
+
