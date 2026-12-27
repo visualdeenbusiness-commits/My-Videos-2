@@ -1,0 +1,86 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT drill 361 18.7
+RT drill 362 18.7
+RT drill 363 18.6
+RT drill 364 18.6
+RT drill 365 18.6
+RT drill 366 18.5
+RT drill 367 18.1
+RT drill 368 18.2
+RT drill 369 18.2
+RT drill 370 18.3
+RT drill 371 18.2
+RT drill 372 18.1
+RT drill 373 18.2
+RT drill 374 18.1
+RT drill 375 18.2
+RT drill 376 18.0
+RT drill 377 18.0
+RT drill 378 18.1
+RT drill 379 18.1
+RT drill 380 18.1
+RT drill 381 18.0
+RT drill 382 18.1
+RT drill 383 18.1
+RT drill 384 18.0
+RT drill 385 18.1
+RT drill 386 18.1
+RT drill 387 18.0
+RT drill 388 17.9
+RT drill 389 17.9
+RT drill 390 17.9
+RT drill 391 17.9
+RT drill 392 17.9
+RT drill 393 17.9
+RT drill 394 17.9
+RT drill 395 17.9
+RT drill 396 18.0
+RT drill 397 18.2
+RT drill 398 18.2
+RT drill 399 18.2
+RT drill 400 18.1
+RT drill 401 18.1
+RT drill 402 18.1
+RT drill 403 18.1
+RT drill 404 18.0
+RT drill 405 18.0
+RT drill 406 18.0
+RT drill 407 18.0
+RT drill 408 18.1
+RT drill 409 17.9
+RT drill 410 17.9
+RT drill 411 17.9
+RT drill 412 17.9
+RT drill 413 17.9
+RT drill 414 17.9
+RT drill 415 17.9
+RT drill 416 17.9
+RT drill 417 17.9
+RT drill 418 17.9
+RT drill 419 17.9/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 361 -i /tmp/f/drill_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_drill_06/drill_0361.mp4; ls -l output/aa/s3_drill_06
+total 788
+-rw-r--r-- 1 runner runner 800667 Dec 27 14:53 drill_0361.mp4
+-rw-r--r-- 1 runner runner    743 Dec 27 14:35 log.txt
+
