@@ -1,0 +1,62 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT harbor 541 20.7
+RT harbor 542 19.4
+RT harbor 543 19.3
+RT harbor 544 19.3
+RT harbor 545 19.3
+RT harbor 546 19.3
+RT harbor 547 19.3
+RT harbor 548 19.3
+RT harbor 549 19.3
+RT harbor 550 19.3
+RT harbor 551 19.1
+RT harbor 552 19.3
+RT harbor 553 19.0
+RT harbor 554 19.1
+RT harbor 555 19.1
+RT harbor 556 19.1
+RT harbor 557 19.1
+RT harbor 558 18.8
+RT harbor 559 18.8
+RT harbor 560 18.6
+RT harbor 561 18.6
+RT harbor 562 18.6
+RT harbor 563 18.6
+RT harbor 564 18.6
+RT harbor 565 18.5
+RT harbor 566 18.5
+RT harbor 567 18.5
+RT harbor 568 18.5
+RT harbor 569 18.6
+RT harbor 570 18.5
+RT harbor 571 18.5
+RT harbor 572 18.5
+RT harbor 573 18.5
+RT harbor 574 18.5
+RT harbor 575 18.6/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 541 -i /tmp/f/harbor_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_harbor_09/harbor_0541.mp4; ls -l output/aa/s3_harbor_09
+total 1700
+-rw-r--r-- 1 runner runner 1733387 Dec 27 15:01 harbor_0541.mp4
+-rw-r--r-- 1 runner runner     743 Dec 27 14:50 log.txt
+
