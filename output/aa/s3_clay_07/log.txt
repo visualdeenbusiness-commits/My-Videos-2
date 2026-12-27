@@ -1,0 +1,46 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT clay 421 28.9
+RT clay 422 27.6
+RT clay 423 27.6
+RT clay 424 27.7
+RT clay 425 27.8
+RT clay 426 27.8
+RT clay 427 27.8
+RT clay 428 27.8
+RT clay 429 28.0
+RT clay 430 27.8
+RT clay 431 27.8
+RT clay 432 27.9
+RT clay 433 28.1
+RT clay 434 27.9
+RT clay 435 28.1
+RT clay 436 28.0
+RT clay 437 28.0
+RT clay 438 28.5
+RT clay 439 28.0/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+$ ffmpeg -v error -y -framerate 30 -start_number 421 -i /tmp/f/clay_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_clay_07/clay_0421.mp4; ls -l output/aa/s3_clay_07
+total 740
+-rw-r--r-- 1 runner runner 753119 Dec 27 14:58 clay_0421.mp4
+-rw-r--r-- 1 runner runner    743 Dec 27 14:49 log.txt
+
