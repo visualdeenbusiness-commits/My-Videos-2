@@ -1,1 +1,57 @@
-{"id": "cb_mus3", "download_only": true, "items": [{"name": "s0", "url": "https://archive.org/download/freepd/horror/Horror%20Suspense.mp3"}, {"name": "s1", "url": "https://archive.org/download/freepd/Page2/Hidden%20Danger%20A.mp3"}, {"name": "s2", "url": "https://archive.org/download/freepd/Page2/Thinking%20Tension%20A.mp3"}, {"name": "s3", "url": "https://archive.org/download/freepd/epic/Behind%20Enemy%20Lines.mp3"}, {"name": "s4", "url": "https://archive.org/download/freepd/epic/Night%20Vigil.mp3"}, {"name": "s5", "url": "https://archive.org/download/freepd/horror/Hidden%20Truth.mp3"}, {"name": "s6", "url": "https://archive.org/download/freepd/Page2/Tension.mp3"}]}
+{
+ "id": "zz6_voc",
+ "download_only": true,
+ "transcribe": true,
+ "items": [
+  {
+   "name": "w62",
+   "url": "https://archive.org/download/the_wall_1962/the_wall_1962_512kb.mp4",
+   "transcribe": true
+  },
+  {
+   "name": "road",
+   "url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
+   "transcribe": true
+  },
+  {
+   "name": "un62",
+   "url": "https://archive.org/download/1962-08-16_The_Wall/1962-08-16_The_Wall_512kb.mp4",
+   "transcribe": true
+  },
+  {
+   "name": "un48",
+   "url": "https://archive.org/download/1948-07-22_Berlin_Siege/1948-07-22_Berlin_Siege_512kb.mp4",
+   "transcribe": true
+  },
+  {
+   "name": "un53",
+   "url": "https://archive.org/download/1953_anniversary_of_1953_East_Berlin_uprising/1953_anniversary_of_1953_East_Berlin_uprising_512kb.mp4",
+   "transcribe": true
+  },
+  {
+   "name": "un59",
+   "url": "https://archive.org/download/1959-03-05_Big_3_and_Berlin/1959-03-05_Big_3_and_Berlin_512kb.mp4",
+   "transcribe": true
+  },
+  {
+   "name": "jfk61",
+   "url": "https://archive.org/download/yt_L3UnpIWG1mM/L3UnpIWG1mM.mp4",
+   "transcribe": true
+  },
+  {
+   "name": "b61",
+   "url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
+   "transcribe": true
+  },
+  {
+   "name": "strug",
+   "url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
+   "transcribe": true
+  },
+  {
+   "name": "lbj19",
+   "url": "https://archive.org/download/111-lc-44719/111-lc-44719.mp4",
+   "transcribe": true
+  }
+ ]
+}
