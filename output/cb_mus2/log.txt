@@ -1,0 +1,37 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM s0 https://freepd.com/music/Horror%20Suspense.mp3
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://freepd.com/music/Horror%20Suspense.mp3
+[generic] Horror Suspense: Downloading webpage
+ERROR: [generic] Horror Suspense: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+
+FILES none
+=== ITEM s1 https://freepd.com/music/Horror%20Mystery.mp3
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://freepd.com/music/Horror%20Mystery.mp3
+[generic] Horror Mystery: Downloading webpage
+ERROR: [generic] Horror Mystery: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+
+FILES none
+=== ITEM s2 https://freepd.com/music/Hidden%20Truth.mp3
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://freepd.com/music/Hidden%20Truth.mp3
+[generic] Hidden Truth: Downloading webpage
+ERROR: [generic] Hidden Truth: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+
+FILES none
+=== ITEM s3 https://freepd.com/music/Mysterious%20Lights.mp3
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://freepd.com/music/Mysterious%20Lights.mp3
+[generic] Mysterious Lights: Downloading webpage
+ERROR: [generic] Mysterious Lights: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+
+FILES none
+=== ITEM s4 https://freepd.com/music/Dawn%20of%20the%20Apocalypse.mp3
+DOWNLOAD  exit 1
+[generic] Extracting URL: https://freepd.com/music/Dawn%20of%20the%20Apocalypse.mp3
+[generic] Dawn of the Apocalypse: Downloading webpage
+ERROR: [generic] Dawn of the Apocalypse: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+
+FILES none
