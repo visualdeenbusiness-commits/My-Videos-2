@@ -1,17 +1,15 @@
 {
- "id": "qk_x",
+ "id": "ic_x",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "Speak like a calm, serious documentary narrator: clear, steady, warm, natural pace with no long pauses.",
  "lines": [
-  "In a town of less than a thousand people, everybody knew somebody on that dock.",
-  "And in those first minutes, many people had the same terrible thought. This was the Cold War. And Alaska is right next to Russia.",
-  "Some of the scenes you are watching now were filmed again, a few months later. The government asked the people of Alaska to show what they did that night. And they played themselves.",
-  "On the first day alone, there were eleven more earthquakes, stronger than magnitude six.",
-  "In the other forty-nine states, thousands of people were waiting for one message. Are you alive?",
-  "For two weeks, planes landed day and night. They brought more than a million and a half pounds of supplies.",
-  "But the people of Alaska did not lose their sense of humor.",
-  "And on Monday evening, the governor, William Egan, spoke to his people on the radio."
+  "Outside, in winter, it could fall to seventy degrees below zero. A man who got lost in a storm would be dead in a few hours.",
+  "Years later, historians found out that many of the soldiers were afraid of that reactor. But at the time, nobody spoke about it in public.",
+  "Why did the Army want this so badly? Because there was a fight inside the Pentagon. The Air Force had its bombers, and its big missiles. The Navy had its submarines. And the Army was being left behind.",
+  "A few years before, the Danish prime minister had been asked, very quietly, about American nuclear weapons in Greenland. He answered with a secret letter. He did not say yes. But he did not say no.",
+  "In 2016, scientists made a list of what is still buried there. About fifty thousand gallons of diesel fuel. Toxic chemicals. And radioactive waste water. If the ice melts far enough, one day it could all come back to the surface.",
+  "The engineers had planned for everything. Fire, storms, and cold. They had even brought ice cream."
  ]
 }
