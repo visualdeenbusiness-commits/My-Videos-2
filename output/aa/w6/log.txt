@@ -1,0 +1,51 @@
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/school 'https://upload.wikimedia.org/wikipedia/commons/1/1b/Earthquake-March-27-1964-Alaska-Government-Hill-School.jpg'; ls -l /tmp/school; ffmpeg -v error -y -i /tmp/school -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w6/school.jpg; ls -l outp
+-rw-r--r-- 1 runner runner 69790 Dec 27 17:53 /tmp/school
+total 76
+-rw-r--r-- 1 runner runner     0 Dec 27 17:53 log.txt
+-rw-r--r-- 1 runner runner 74740 Dec 27 17:53 school.jpg
+
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/rail 'https://upload.wikimedia.org/wikipedia/commons/0/0a/Alaska_Railroad_tracks_damaged_in_the_1964_earthquake.jpg'; ls -l /tmp/rail; ffmpeg -v error -y -i /tmp/rail -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w6/rail.jpg; ls -l output/aa/w6
+-rw-r--r-- 1 runner runner 2611526 Dec 27 17:53 /tmp/rail
+total 2456
+-rw-r--r-- 1 runner runner     482 Dec 27 17:53 log.txt
+-rw-r--r-- 1 runner runner 2429651 Dec 27 17:53 rail.jpg
+-rw-r--r-- 1 runner runner   74740 Dec 27 17:53 school.jpg
+
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/fourth 'https://upload.wikimedia.org/wikipedia/commons/b/ba/Great_Alaska_Earthquake_Fourth_Ave_Anchorage.jpg'; ls -l /tmp/fourth; ffmpeg -v error -y -i /tmp/fourth -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w6/fourth.jpg; ls -l output/aa/w6
+-rw-r--r-- 1 runner runner 434587 Dec 27 17:53 /tmp/fourth
+total 2896
+-rw-r--r-- 1 runner runner  450234 Dec 27 17:53 fourth.jpg
+-rw-r--r-- 1 runner runner    1026 Dec 27 17:53 log.txt
+-rw-r--r-- 1 runner runner 2429651 Dec 27 17:53 rail.jpg
+-rw-r--r-- 1 runner runner   74740 Dec 27 17:53 school.jpg
+
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/lslide 'https://upload.wikimedia.org/wikipedia/commons/9/91/1964_Alaska_Quake_L_Street_Slide.jpg'; ls -l /tmp/lslide; ffmpeg -v error -y -i /tmp/lslide -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w6/lslide.jpg; ls -l output/aa/w6
+-rw-r--r-- 1 runner runner 4137554 Dec 27 17:53 /tmp/lslide
+total 3808
+-rw-r--r-- 1 runner runner  450234 Dec 27 17:53 fourth.jpg
+-rw-r--r-- 1 runner runner    1629 Dec 27 17:53 log.txt
+-rw-r--r-- 1 runner runner  930169 Dec 27 17:53 lslide.jpg
+-rw-r--r-- 1 runner runner 2429651 Dec 27 17:53 rail.jpg
+-rw-r--r-- 1 runner runner   74740 Dec 27 17:53 school.jpg
+
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/portage 'https://upload.wikimedia.org/wikipedia/commons/6/6d/1964_Alaska_Quake_Portage_Townsite.jpg'; ls -l /tmp/portage; ffmpeg -v error -y -i /tmp/portage -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w6/portage.jpg; ls -l output/aa/w6
+-rw-r--r-- 1 runner runner 5393092 Dec 27 17:53 /tmp/portage
+total 9108
+-rw-r--r-- 1 runner runner  450234 Dec 27 17:53 fourth.jpg
+-rw-r--r-- 1 runner runner    2280 Dec 27 17:53 log.txt
+-rw-r--r-- 1 runner runner  930169 Dec 27 17:53 lslide.jpg
+-rw-r--r-- 1 runner runner 5426236 Dec 27 17:53 portage.jpg
+-rw-r--r-- 1 runner runner 2429651 Dec 27 17:53 rail.jpg
+-rw-r--r-- 1 runner runner   74740 Dec 27 17:53 school.jpg
+
+$ curl -sL --retry 4 -A 'ArchiveAmericaBot/1.0' -o /tmp/penney 'https://upload.wikimedia.org/wikipedia/commons/7/76/1964_Alaska_Quake_Penney_Bldg.jpg'; ls -l /tmp/penney; ffmpeg -v error -y -i /tmp/penney -vf "scale='min(3600,iw)':-2" -q:v 2 output/aa/w6/penney.jpg; ls -l output/aa/w6
+-rw-r--r-- 1 runner runner 3266058 Dec 27 17:53 /tmp/penney
+total 12036
+-rw-r--r-- 1 runner runner  450234 Dec 27 17:53 fourth.jpg
+-rw-r--r-- 1 runner runner    2998 Dec 27 17:53 log.txt
+-rw-r--r-- 1 runner runner  930169 Dec 27 17:53 lslide.jpg
+-rw-r--r-- 1 runner runner 2995020 Dec 27 17:53 penney.jpg
+-rw-r--r-- 1 runner runner 5426236 Dec 27 17:53 portage.jpg
+-rw-r--r-- 1 runner runner 2429651 Dec 27 17:53 rail.jpg
+-rw-r--r-- 1 runner runner   74740 Dec 27 17:53 school.jpg
+
