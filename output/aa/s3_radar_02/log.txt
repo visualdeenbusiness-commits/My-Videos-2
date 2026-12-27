@@ -1,0 +1,88 @@
+$ sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 >/dev/null
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3 -m venv /tmp/v; /tmp/v/bin/pip install -q bpy==5.1.2 numpy 2>&1 | tail -2; mkdir -p /tmp/f; bash tools/aa/b3/ext.sh /tmp/btex
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /tmp/v/bin/python3 -m pip install --upgrade pip
+
+RT radar 121 33.1
+RT radar 122 33.0
+RT radar 123 33.0
+RT radar 124 33.1
+RT radar 125 33.0
+RT radar 126 33.1
+RT radar 127 33.1
+RT radar 128 32.9
+RT radar 129 33.0
+RT radar 130 32.8
+RT radar 131 32.9
+RT radar 132 32.8
+RT radar 133 32.8
+RT radar 134 32.8
+RT radar 135 32.7
+RT radar 136 32.6
+RT radar 137 32.7
+RT radar 138 32.7
+RT radar 139 32.7
+RT radar 140 32.5
+RT radar 141 32.5
+RT radar 142 32.6
+RT radar 143 32.5
+RT radar 144 32.4
+RT radar 145 32.3
+RT radar 146 32.4
+RT radar 147 32.4
+RT radar 148 32.2
+RT radar 149 32.1
+RT radar 150 32.1
+RT radar 151 32.0
+RT radar 152 32.0
+RT radar 153 31.9
+RT radar 154 32.0
+RT radar 155 31.7
+RT radar 156 31.8
+RT radar 157 31.6
+RT radar 158 31.5
+RT radar 159 31.5
+RT radar 160 31.4
+RT radar 161 31.3
+RT radar 162 31.2
+RT radar 163 31.2
+RT radar 164 30.9
+RT radar 165 31.1
+RT radar 166 31.0
+RT radar 167 30.9
+RT radar 168 30.8
+RT radar 169 30.7
+RT radar 170 30.5
+RT radar 171 31.1
+RT radar 172 30.3
+RT radar 173 30.3
+RT radar 174 30.2
+RT radar 175 30.1
+RT radar 176 30.0
+RT radar 177 30.0
+RT radar 178 29.8
+RT radar 179 29.8/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;W.node_tree.nodes['Background'].inputs[0].default_value=(*world,1)
+/home/runner/work/My-Videos-2/My-Videos-2/tools/aa/b3/b3.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*col,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;b.inputs['Specular IOR Level'].default_value=spec
+scenes2.py:156: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new('scan');m.use_nodes=True;t=m.node_tree;t.nodes.clear();o=t.nodes.new('ShaderNodeOutputMaterial');tr=t.nodes.new('ShaderNodeBsdfTransparent');em=t.nodes.new('ShaderNodeEmission');em.inputs[0].default_value=(.25,.85,1,1);em.inputs[1].default_value=.10;ad=t.nodes.new('ShaderNodeAddShader');t.links.new(tr.outputs[0],ad.inputs[0]);t.links.new(em.outputs[0],ad.inputs[1]);t.links.new(ad.outputs[0],o.inputs[0])
+$ ffmpeg -v error -y -framerate 30 -start_number 121 -i /tmp/f/radar_%04d.jpg -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p output/aa/s3_radar_02/radar_0121.mp4; ls -l output/aa/s3_radar_02
+total 4292
+-rw-r--r-- 1 runner runner     743 Dec 27 13:58 log.txt
+-rw-r--r-- 1 runner runner 4390882 Dec 27 14:30 radar_0121.mp4
+
