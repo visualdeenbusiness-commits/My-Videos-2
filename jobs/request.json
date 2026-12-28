@@ -1,32 +1,7 @@
 {
-"id": "cb_ft2769c",
+"id": "cb_ft2769d",
 "exact": true,
 "items": [
-{
-"name": "s2769",
-"url": "https://commons.wikimedia.org/wiki/File:The_Enemy_Agent_and_You_(1964).webm",
-"section": "0:00:21.60-0:00:51.00"
-},
-{
-"name": "s2770",
-"url": "https://commons.wikimedia.org/wiki/File:Rx_innovations_.webm",
-"section": "0:05:20.60-0:05:38.80"
-},
-{
-"name": "s2771",
-"url": "https://commons.wikimedia.org/wiki/File:Why_We_Fight_Divide_and_Conquer.webm",
-"section": "0:51:53.50-0:52:03.50"
-},
-{
-"name": "s2772",
-"url": "https://commons.wikimedia.org/wiki/File:Why_We_Fight_Divide_and_Conquer.webm",
-"section": "0:52:05.50-0:52:18.80"
-},
-{
-"name": "s2773",
-"url": "https://commons.wikimedia.org/wiki/File:SIR_HENRY_DETERDING-PGM4011557.webm",
-"section": "0:02:33.40-0:02:57.00"
-},
 {
 "name": "s2774",
 "url": "https://commons.wikimedia.org/wiki/File:Roswell_Reports,_Volume_1.ogv",
@@ -56,16 +31,6 @@
 "name": "s2779",
 "url": "https://commons.wikimedia.org/wiki/File:Soviet_Union_Welcomes_Nasser.ogv",
 "section": "0:00:19.40-0:00:53.00"
-},
-{
-"name": "s2780",
-"url": "https://images-assets.nasa.gov/video/AFRC_2023_13906_01_ER2_IMPACTS_BROLL_4KMASTER/AFRC_2023_13906_01_ER2_IMPACTS_BROLL_4KMASTER~medium.mp4",
-"section": "0:07:48.00-0:08:13.00"
-},
-{
-"name": "s2781",
-"url": "https://commons.wikimedia.org/wiki/File:Reineveld_Delft_Holland_derde_deel.webm",
-"section": "0:07:06.30-0:07:30.00"
 }
 ]
 }
