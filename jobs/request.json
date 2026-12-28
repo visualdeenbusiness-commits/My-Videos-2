@@ -1,36 +1,97 @@
 {
-"id": "cb_ft2769d",
+"id": "cb_ftuni",
 "exact": true,
+"transcribe": true,
 "items": [
 {
-"name": "s2774",
-"url": "https://commons.wikimedia.org/wiki/File:Roswell_Reports,_Volume_1.ogv",
-"section": "0:05:51.30-0:06:01.50"
+"name": "uTito",
+"url": "https://archive.org/details/1956-06-07_Red_Carpet_for_Tito",
+"section": "0:00-0:53"
 },
 {
-"name": "s2775",
-"url": "https://commons.wikimedia.org/wiki/File:VIJF_EEUWEN_SCHAAK_-_DE_MINISTER_VAN_OKW_BEZOEKT_DE_TENTOONSTELLING_IN_HET_-_RIJKSMUSEUM_VOOR_VOLKENKUNDE-PGM4011905.webm",
-"section": "0:00:33.50-0:00:56.00"
+"name": "uSpy",
+"url": "https://archive.org/details/1960-05-09_spy_story_of_the_year",
+"section": "0:00-2:40"
 },
 {
-"name": "s2776",
-"url": "https://commons.wikimedia.org/wiki/File:US_Navy_SEAL_Part_7.ogv",
-"section": "0:07:58.30-0:08:36.70"
+"name": "uTrial",
+"url": "https://archive.org/details/1960-08-18_u2_spy_trial",
+"section": "0:00-1:50"
 },
 {
-"name": "s2777",
-"url": "https://commons.wikimedia.org/wiki/File:The_Distant_Drummer_-_Flowers_of_Darkness_(1972).webm",
-"section": "0:33:02.60-0:33:21.30"
+"name": "uCrisis",
+"url": "https://archive.org/details/1960-05-16_summit_crisis",
+"section": "0:00-2:30"
 },
 {
-"name": "s2778",
-"url": "https://commons.wikimedia.org/wiki/File:A_Point_in_Time_-_The_CORONA_Story_-_NRO_document_about_Corona_project.ogv",
-"section": "0:04:11.30-0:04:44.80"
+"name": "uDown",
+"url": "https://archive.org/details/1960-05-19_down_from_summit",
+"section": "0:00-2:30"
 },
 {
-"name": "s2779",
-"url": "https://commons.wikimedia.org/wiki/File:Soviet_Union_Welcomes_Nasser.ogv",
-"section": "0:00:19.40-0:00:53.00"
+"name": "uNixon",
+"url": "https://archive.org/details/1959-07-27_Nixon_In_USSR",
+"section": "0:00-2:20"
+},
+{
+"name": "uMac",
+"url": "https://archive.org/details/1959-02-26_Kremlin_Visit",
+"section": "0:00-1:40"
+},
+{
+"name": "uThreat",
+"url": "https://archive.org/details/1960-10-03_khrushchev_threatens_dag_un",
+"section": "0:00-2:00"
+},
+{
+"name": "uResign",
+"url": "https://archive.org/details/1964-10-15_Khrushchev_Resigns",
+"section": "0:00-2:00"
+},
+{
+"name": "uBerlin",
+"url": "https://archive.org/details/1961-08-31_Berlin",
+"section": "0:00-2:00"
+},
+{
+"name": "uWall",
+"url": "https://archive.org/details/1962-08-16_The_Wall",
+"section": "0:00-2:00"
+},
+{
+"name": "uMay",
+"url": "https://archive.org/details/1961-05-05_Reds_Celebrate_May_Day",
+"section": "0:00-1:30"
+},
+{
+"name": "uSuez",
+"url": "https://archive.org/details/1956-08-06_Suez_Crisis",
+"section": "0:00-1:40"
+},
+{
+"name": "uFleet",
+"url": "https://archive.org/details/1956-09-17_Fleet_Review",
+"section": "0:00-1:20"
+},
+{
+"name": "uColonel",
+"url": "https://archive.org/details/1957-08-12_Red_Colonel",
+"section": "0:00-1:20"
+},
+{
+"name": "uNasser",
+"url": "https://archive.org/details/gov.archives.arc.1688040",
+"section": "0:15-0:56"
+},
+{
+"name": "uDrum",
+"url": "https://archive.org/details/DistantD1972",
+"section": "33:00-33:24"
+},
+{
+"name": "uRos",
+"url": "https://archive.org/details/gov.archives.341-roswell-1",
+"section": "5:51-6:02"
 }
 ]
 }
