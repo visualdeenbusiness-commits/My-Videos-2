@@ -1,0 +1,9 @@
+f35KeyError('query')
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/n24_vid/scr0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Portuguese_and_Romanian_jets_assigned_to_Baltic_Air_Policing_fly_over_Lithuania.webm/500px-Portuguese_and_Romanian
+
+f9KeyError('query')
+kyivKeyError('query')
+tankKeyError('query')
+shipKeyError('query')
+chipKeyError('query')
+twKeyError('query')
