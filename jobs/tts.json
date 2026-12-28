@@ -1,17 +1,33 @@
 {
- "id": "n24_v2",
- "speaker": "Ryan",
+ "id": "n24_vt",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
- "instruct": "Speak like a serious, confident breaking-news narrator. Brisk, urgent pace, clear and authoritative, controlled tension, no long pauses.",
  "lines": [
-  "Here's what could happen in the next 24 hours of geopolitics.",
-  "Here's what could happen in the next 24 hours of geo-politics.",
-  "Here is what could happen in the next 24 hours of geopolitics.",
-  "Finally, in the Middle East, the next ship through the Strait of Hormuz could be the next one hit.",
-  "Finally, in the Middle East, the next ship through the Strait of Hormuz could be the next one hit.",
-  "That could come as early as tomorrow, but an attack on Taiwan, which Trump now calls inevitable, remains very unlikely this week.",
-  "Vessels have been struck there twice since Christmas Day, and Iran refuses to talk until America ends its naval blockade.",
-  "And if it comes, NATO could be scrambling its fighter jets again."
+  "Breaking news: American jets have just bombed Cuba, and the next 24 hours could decide whether this becomes a war.",
+  "Finally, in the Middle East, the next ship through the Strait of Hormuz could be the next one hit."
+ ],
+ "variants": [
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+   "speaker": "Aiden",
+   "instruct": "Loud, powerful, high-energy professional TV breaking-news anchor. Fast, direct, hard-hitting delivery with punchy emphasis on key words. No pauses, no slow words, confident and urgent."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+   "speaker": "Ryan",
+   "instruct": "Loud, powerful, high-energy professional TV breaking-news anchor. Fast, direct, hard-hitting delivery with punchy emphasis on key words. No pauses, no slow words, confident and urgent."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "A deep, powerful American male news anchor in his forties. Loud, authoritative broadcast voice, fast and direct, urgent breaking-news delivery, crisp diction, no pauses."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "A strong, commanding British male news presenter in his forties. High volume, rapid, sharp and direct headline delivery, crisp diction, urgent, no pauses."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "An energetic American male documentary and news narrator in his thirties. Bold, resonant, intense, quick pace, punchy emphasis, very clear, no pauses."
+  }
  ]
 }
