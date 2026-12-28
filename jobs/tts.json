@@ -1,33 +1,22 @@
 {
- "id": "n24_vt",
+ "id": "n24_v3",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
  "lines": [
-  "Breaking news: American jets have just bombed Cuba, and the next 24 hours could decide whether this becomes a war.",
-  "Finally, in the Middle East, the next ship through the Strait of Hormuz could be the next one hit."
+  "Here's what could happen in the next twenty-four hours of geopolitics. Breaking news: American jets have just bombed Cuba, and the next twenty-four hours could decide whether this becomes a war. Trump warns that if Cuba hits back, a far more powerful attack will follow. Cuba's president says he doesn't want war, but he doesn't fear it. So a second American strike is unlikely tomorrow, unless Havana retaliates. In Europe, Ukraine could be hours away from a massive Russian attack. A ceasefire begins on Wednesday, and Zelensky says his spies have clear information that Moscow is preparing new strikes. That makes tomorrow the last full day, so a major attack is likely. And if it comes, NATO could scramble its fighter jets again. Russia is suspected of breaching NATO airspace three times in four days, and there's a fifty-fifty chance it happens again tomorrow. Tomorrow evening, America plans to launch something it won't explain. A SpaceX rocket is due to lift off from California, carrying classified cargo for the US Space Force. We know the rocket, and we know the time, but not what's inside. In Asia, China could reveal its revenge. A new American law will soon cut Beijing off from the most powerful AI chips, and China has promised to respond. That could come tomorrow, but an attack on Taiwan, which Trump now calls inevitable, remains very unlikely this week. Finally, in the Middle East, the next ship through the Strait of Hormuz could be the next one hit. Vessels have been struck there twice since Christmas Day, and Iran won't talk until America ends its naval blockade. Another attack tomorrow is a real possibility, and oil prices could jump with it. Come back tomorrow to see what we got right, and what we got wrong. And follow us, to stay one day ahead."
  ],
  "variants": [
   {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Aiden",
-   "instruct": "Loud, powerful, high-energy professional TV breaking-news anchor. Fast, direct, hard-hitting delivery with punchy emphasis on key words. No pauses, no slow words, confident and urgent."
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Ryan",
-   "instruct": "Loud, powerful, high-energy professional TV breaking-news anchor. Fast, direct, hard-hitting delivery with punchy emphasis on key words. No pauses, no slow words, confident and urgent."
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "A deep, low-pitched, powerful American male TV news anchor in his forties. Loud, strong, authoritative broadcast voice. Fast and direct breaking-news delivery, punchy emphasis, crisp diction, steady energy from start to end, no long pauses."
   },
   {
    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A deep, powerful American male news anchor in his forties. Loud, authoritative broadcast voice, fast and direct, urgent breaking-news delivery, crisp diction, no pauses."
+   "design": "A deep, strong, commanding British male news presenter in his forties. High volume, fast, sharp and direct headline delivery, crisp diction, urgent, steady energy from start to end, no long pauses."
   },
   {
    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A strong, commanding British male news presenter in his forties. High volume, rapid, sharp and direct headline delivery, crisp diction, urgent, no pauses."
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "An energetic American male documentary and news narrator in his thirties. Bold, resonant, intense, quick pace, punchy emphasis, very clear, no pauses."
+   "design": "A deep, low-pitched, powerful American male TV news anchor in his forties. Loud, strong, authoritative broadcast voice. Fast and direct breaking-news delivery, punchy emphasis, crisp diction, steady energy from start to end, no long pauses."
   }
  ]
 }
