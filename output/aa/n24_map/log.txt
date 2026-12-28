@@ -1,0 +1,6 @@
+$ curl -sL --retry 4 -m 900 -o output/aa/n24_map/w.jpg 'https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73776/world.topo.bathy.200408.3x21600x10800.jpg'; ls -l output/aa/n24_map/w.jpg
+ls: cannot access 'output/aa/n24_map/w.jpg': No such file or directory
+
+$ curl -sL --retry 4 -o output/aa/n24_map/w.jpg 'https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73776/world.topo.bathy.200408.3x21600x10800.jpg'; ls -l output/aa/n24_map/w.jpg
+ls: cannot access 'output/aa/n24_map/w.jpg': No such file or directory
+
