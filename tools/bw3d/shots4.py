@@ -248,8 +248,7 @@ def fnet(v):
     for z,y in((.55,-.86),(.40,-.96),(.25,-1.03),(.10,-1.08)): N_.append(tube('nh',[(-.95,y,z),(-.1,y-.03,z-.02),(.9,y,z)],.006,ro,10))
     for i in range(6): N_.append(ball((-.8+.32*i,-.90,.56),(.05,.05,.035),mat('cork',(.20,.12,.06),.8),2))
     [setattr(q,'parent',F) for q in N_]; dk=None
-    if v in('surf','night'): rb=mat('drk',(.004,.0045,.005),.62,bump=[(5,.9),(22,.6)],spec=.15); dk=ball((0,0,0),(.55,.20,.13),rb,5)
-        for q in dk.data.vertices: x,y,z=q.co; q.co*=1+.16*math.sin(x*7+y*5)+.10*math.sin(y*11-x*9+z*6)
+    if v in('surf','night'): rb=mat('drk',(.004,.0045,.005),.62,bump=[(5,.9),(22,.6)],spec=.15); dk=ball((0,0,0),(.55,.20,.13),rb,5); [setattr(q,'co',q.co*(1+.16*math.sin(q.co.x*7+q.co.y*5)+.10*math.sin(q.co.y*11-q.co.x*9+q.co.z*6))) for q in dk.data.vertices]
     if night: lm=emat('nl',(1,.68,.34),45); q=ball((1.4,0,1.25),(.05,.05,.07),lm,2); q.parent=F; p=light('POINT',(1.4,0,1.35),60,(1,.68,.34),.08); p.parent=F; z=cyl((1.4,0,.4),(1.4,0,1.2),.02,ro); z.parent=F
     refog(); murk_world(1.0); light('AREA',(-30,-60,60),16000 if not night else 1500,(.9,.95,1),40,(0,0,0)); c=cam((0,-6,1),(0,0,.5),38)
     def up(u,t):
