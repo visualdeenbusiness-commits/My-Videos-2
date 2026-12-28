@@ -1,29 +1,37 @@
 {
- "id": "story_titanic",
+ "id": "wyrd_voices",
  "speaker": "Ryan",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "Speak like a cinematic documentary narrator: deep, calm, serious and clear, steady unhurried pace without long pauses, quietly ominous, gentle emphasis on the key words.",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+ "instruct": "",
+ "whisper": "small.en",
  "lines": [
-  "You were never told how terrifying the Titanic's last night really was.",
-  "You're asleep at the bottom of the ship. At eleven forty, an iceberg opens the side, and all you feel is a small bump.",
-  "Up on deck, people kick the ice around like a football.",
-  "But under your feet, freezing water is filling the ship, room by room.",
-  "There are over two thousand people on board, and lifeboats for only half.",
-  "The first boat is made for sixty five people. It leaves with about twenty eight, because nobody believes the ship is sinking.",
-  "You climb through a maze of stairs, as the floor tilts under you.",
-  "Rockets light up the sky. A nearby ship sees them, and never comes.",
-  "By two o'clock, almost every boat is gone. The back of the ship rises out of the sea. The lights go out. And it snaps in half.",
-  "The water is minus two degrees. Most people last less than thirty minutes.",
-  "Today it lies almost four kilometres down. And pairs of shoes still lie side by side, where people came to rest."
+  "This was the biggest man-made explosion before the atomic bomb, and it started with a small bump. Halifax, Canada, nineteen seventeen. Two ships hit each other, and one catches fire. Nobody on shore knows it's full of explosives. The crew row for their lives, while people come to watch."
  ],
  "variants": [
   {
-   "speaker": "Ryan"
+   "speaker": "Ryan",
+   "instruct": "Professional documentary narrator with a brisk, confident pace. Smooth, fluent and engaging, clear diction, natural energy, short pauses only. Not calm, not sleepy, not slow."
   },
   {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Ryan"
+   "speaker": "Aiden",
+   "instruct": "Professional documentary narrator with a brisk, confident pace. Smooth, fluent and engaging, clear diction, natural energy, short pauses only. Not calm, not sleepy, not slow."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "Male American narrator, about 40, deep warm baritone, clean studio sound. Brisk, confident, fluent pace like a premium streaming documentary trailer. Smooth and professional, engaging, short pauses."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "Male British narrator, about 45, rich polished voice, clean studio sound. Quick, crisp, intelligent delivery like a top history documentary. Smooth and professional, slightly dramatic, short pauses."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "Male American storyteller, about 30, clear bright mid-range voice, clean studio sound. Fast, lively, gripping delivery like a viral history video. Smooth, natural and professional, never shouting, short pauses."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "Male narrator, about 50, deep gravelly voice with authority, clean studio sound. Fast-moving, tense and gripping like a true crime documentary. Smooth, professional, short pauses."
   }
  ]
 }
