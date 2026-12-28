@@ -1,106 +1,206 @@
 {
-"id": "cb_ft2606",
+"id": "cb_ft2626",
 "exact": true,
 "items": [
 {
-"name": "s2606",
-"url": "https://archive.org/details/gov.dod.dimoc.25317",
-"section": "0:10:08.00-0:10:14.30"
+"name": "s2626",
+"url": "https://archive.org/details/428-npc-1260",
+"section": "0:05:08.80-0:05:17.80"
 },
 {
-"name": "s2607",
-"url": "https://archive.org/details/111-adc-9083",
-"section": "0:03:43.50-0:03:50.90"
+"name": "s2627",
+"url": "https://archive.org/details/428-npc-1260",
+"section": "0:00:51.50-0:01:02.50"
 },
 {
-"name": "s2608",
-"url": "https://archive.org/details/un-un-v26-r511",
-"section": "0:01:37.40-0:01:44.90"
+"name": "s2628",
+"url": "https://archive.org/details/gov.dod.dimoc.24841",
+"section": "0:03:20.80-0:03:32.40"
 },
 {
-"name": "s2609",
-"url": "https://archive.org/details/334-nato-4-r1",
-"section": "0:30:28.30-0:30:32.70"
+"name": "s2629",
+"url": "https://archive.org/details/428-npc-1587",
+"section": "0:04:41.50-0:04:48.80"
 },
 {
-"name": "s2610",
-"url": "https://archive.org/details/FortheLi1949",
-"section": "0:07:36.00-0:07:43.10"
+"name": "s2630",
+"url": "https://archive.org/details/428-npc-1816",
+"section": "0:01:24.50-0:01:34.30"
 },
 {
-"name": "s2611",
-"url": "https://archive.org/details/FortheLi1949",
-"section": "0:07:49.00-0:07:54.60"
-},
-{
-"name": "s2612",
-"url": "https://archive.org/details/fc-fc-4692",
-"section": "0:00:52.90-0:00:57.30"
-},
-{
-"name": "s2613",
-"url": "https://archive.org/details/county_government",
-"section": "0:10:25.70-0:10:37.60"
-},
-{
-"name": "s2614",
-"url": "https://archive.org/details/fc-fc-4958",
-"section": "0:41:07.20-0:41:15.60"
-},
-{
-"name": "s2615",
-"url": "https://archive.org/details/borrowed_power",
-"section": "0:05:45.80-0:05:54.50"
-},
-{
-"name": "s2616",
-"url": "https://archive.org/details/BigManOnCamp",
-"section": "0:09:41.20-0:09:45.30"
-},
-{
-"name": "s2617",
-"url": "https://archive.org/details/ThatBoyJ1944",
-"section": "0:15:38.50-0:15:48.20"
-},
-{
-"name": "s2618",
-"url": "https://archive.org/details/428-npc-800",
-"section": "0:05:19.10-0:05:31.20"
-},
-{
-"name": "s2619",
-"url": "https://archive.org/details/gov.dod.dimoc.20274",
-"section": "0:15:22.50-0:15:27.10"
-},
-{
-"name": "s2620",
-"url": "https://archive.org/details/428-npc-10132",
-"section": "0:07:31.70-0:07:36.40"
-},
-{
-"name": "s2621",
-"url": "https://archive.org/details/FreedomC1944",
-"section": "0:02:45.00-0:02:49.80"
-},
-{
-"name": "s2622",
-"url": "https://archive.org/details/FreedomC1944",
-"section": "0:00:42.50-0:00:57.80"
-},
-{
-"name": "s2623",
+"name": "s2631",
 "url": "https://archive.org/details/gov.archives.arc.2835",
 "section": "0:20:50.60-0:20:58.50"
 },
 {
-"name": "s2624",
-"url": "https://archive.org/details/fc-fc-1770",
-"section": "0:03:32.00-0:03:43.40"
+"name": "s2632",
+"url": "https://archive.org/details/gov.dod.dimoc.20347",
+"section": "0:33:09.40-0:33:14.40"
 },
 {
-"name": "s2625",
-"url": "https://archive.org/details/fc-fc-2541",
-"section": "0:02:58.50-0:03:03.10"
+"name": "s2633",
+"url": "https://archive.org/details/gov.archives.arc.65702",
+"section": "0:04:56.00-0:05:08.20"
+},
+{
+"name": "s2634",
+"url": "https://archive.org/details/CombatAm1945_3",
+"section": "0:15:01.20-0:15:06.20"
+},
+{
+"name": "s2635",
+"url": "https://archive.org/details/gov.dod.dimoc.24543",
+"section": "0:11:17.60-0:11:23.10"
+},
+{
+"name": "s2636",
+"url": "https://archive.org/details/gov.dod.dimoc.25245",
+"section": "0:08:21.70-0:08:29.50"
+},
+{
+"name": "s2637",
+"url": "https://archive.org/details/gov.dod.dimoc.25452",
+"section": "0:41:42.90-0:41:52.20"
+},
+{
+"name": "s2638",
+"url": "https://archive.org/details/gov.ntis.ava20413vnb1",
+"section": "0:01:28.00-0:01:49.40"
+},
+{
+"name": "s2639",
+"url": "https://archive.org/details/USNewsRe00",
+"section": "0:17:37.90-0:17:46.10"
+},
+{
+"name": "s2640",
+"url": "https://archive.org/details/428-npc-21409",
+"section": "0:04:23.60-0:04:29.40"
+},
+{
+"name": "s2641",
+"url": "https://archive.org/details/428-npc-21409",
+"section": "0:07:07.50-0:07:33.00"
+},
+{
+"name": "s2642",
+"url": "https://archive.org/details/111-adc-2055",
+"section": "0:07:02.20-0:07:09.60"
+},
+{
+"name": "s2643",
+"url": "https://archive.org/details/111-adc-2055",
+"section": "0:07:09.00-0:07:14.40"
+},
+{
+"name": "s2644",
+"url": "https://archive.org/details/428-npc-4241",
+"section": "0:05:57.30-0:06:02.30"
+},
+{
+"name": "s2645",
+"url": "https://archive.org/details/gov.dod.dimoc.23740",
+"section": "0:06:28.20-0:06:39.00"
+},
+{
+"name": "s2646",
+"url": "https://archive.org/details/gov.archives.arc.35956",
+"section": "0:25:29.00-0:25:36.30"
+},
+{
+"name": "s2647",
+"url": "https://archive.org/details/111-adc-1554",
+"section": "0:01:57.70-0:02:05.80"
+},
+{
+"name": "s2648",
+"url": "https://archive.org/details/111-adc-2055",
+"section": "0:08:24.00-0:08:29.60"
+},
+{
+"name": "s2649",
+"url": "https://archive.org/details/WhiteAmm1942",
+"section": "0:01:41.90-0:01:49.90"
+},
+{
+"name": "s2650",
+"url": "https://archive.org/details/428-npc-8994",
+"section": "0:04:14.20-0:04:41.50"
+},
+{
+"name": "s2651",
+"url": "https://archive.org/details/428-npc-5153",
+"section": "0:02:39.70-0:02:57.80"
+},
+{
+"name": "s2652",
+"url": "https://archive.org/details/gov.dod.dimoc.25452",
+"section": "0:02:51.90-0:02:57.20"
+},
+{
+"name": "s2653",
+"url": "https://archive.org/details/FreedomC1944",
+"section": "0:10:34.70-0:10:39.80"
+},
+{
+"name": "s2654",
+"url": "https://archive.org/details/gov.dod.dimoc.30127",
+"section": "0:08:28.00-0:08:32.90"
+},
+{
+"name": "s2655",
+"url": "https://archive.org/details/428-npc-4851",
+"section": "0:05:59.30-0:06:05.50"
+},
+{
+"name": "s2656",
+"url": "https://archive.org/details/428-npc-21184",
+"section": "0:07:15.40-0:07:21.50"
+},
+{
+"name": "s2657",
+"url": "https://archive.org/details/428-npc-15864",
+"section": "0:03:22.50-0:03:30.80"
+},
+{
+"name": "s2658",
+"url": "https://archive.org/details/gov.archives.arc.40099.bs",
+"section": "0:27:24.00-0:27:28.80"
+},
+{
+"name": "s2659",
+"url": "https://archive.org/details/428-npc-5790",
+"section": "0:00:30.30-0:00:39.20"
+},
+{
+"name": "s2660",
+"url": "https://archive.org/details/428-npc-8951",
+"section": "0:01:21.50-0:01:31.80"
+},
+{
+"name": "s2661",
+"url": "https://archive.org/details/gov.dod.dimoc.23423",
+"section": "0:05:06.40-0:05:11.30"
+},
+{
+"name": "s2662",
+"url": "https://archive.org/details/gov.archives.arc.1151850",
+"section": "0:18:38.50-0:18:43.70"
+},
+{
+"name": "s2663",
+"url": "https://archive.org/details/gov.dod.dimoc.30294",
+"section": "0:23:55.20-0:24:05.00"
+},
+{
+"name": "s2664",
+"url": "https://archive.org/details/gov.dod.dimoc.23014",
+"section": "0:07:20.10-0:07:29.40"
+},
+{
+"name": "s2665",
+"url": "https://archive.org/details/428-npc-3862",
+"section": "0:04:42.90-0:04:56.80"
 }
 ]
 }
