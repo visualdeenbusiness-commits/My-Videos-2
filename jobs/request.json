@@ -1,57 +1,206 @@
 {
- "id": "zz6_voc",
- "download_only": true,
- "transcribe": true,
- "items": [
-  {
-   "name": "w62",
-   "url": "https://archive.org/download/the_wall_1962/the_wall_1962_512kb.mp4",
-   "transcribe": true
-  },
-  {
-   "name": "road",
-   "url": "https://archive.org/download/gov.archives.arc.2569795/gov.archives.arc.2569795_512kb.mp4",
-   "transcribe": true
-  },
-  {
-   "name": "un62",
-   "url": "https://archive.org/download/1962-08-16_The_Wall/1962-08-16_The_Wall_512kb.mp4",
-   "transcribe": true
-  },
-  {
-   "name": "un48",
-   "url": "https://archive.org/download/1948-07-22_Berlin_Siege/1948-07-22_Berlin_Siege_512kb.mp4",
-   "transcribe": true
-  },
-  {
-   "name": "un53",
-   "url": "https://archive.org/download/1953_anniversary_of_1953_East_Berlin_uprising/1953_anniversary_of_1953_East_Berlin_uprising_512kb.mp4",
-   "transcribe": true
-  },
-  {
-   "name": "un59",
-   "url": "https://archive.org/download/1959-03-05_Big_3_and_Berlin/1959-03-05_Big_3_and_Berlin_512kb.mp4",
-   "transcribe": true
-  },
-  {
-   "name": "jfk61",
-   "url": "https://archive.org/download/yt_L3UnpIWG1mM/L3UnpIWG1mM.mp4",
-   "transcribe": true
-  },
-  {
-   "name": "b61",
-   "url": "https://archive.org/download/gov.archives.arc.49511/gov.archives.arc.49511_512kb.mp4",
-   "transcribe": true
-  },
-  {
-   "name": "strug",
-   "url": "https://archive.org/download/gov.archives.arc.2569836/gov.archives.arc.2569836_512kb.mp4",
-   "transcribe": true
-  },
-  {
-   "name": "lbj19",
-   "url": "https://archive.org/download/111-lc-44719/111-lc-44719.mp4",
-   "transcribe": true
-  }
- ]
+"id": "cb_ft2500",
+"exact": true,
+"items": [
+{
+"name": "s2500",
+"url": "https://archive.org/details/Fishfrom1945_2",
+"section": "0:12:26.90-0:12:32.30"
+},
+{
+"name": "s2501",
+"url": "https://archive.org/details/Fishfrom1945",
+"section": "0:05:10.20-0:05:14.90"
+},
+{
+"name": "s2502",
+"url": "https://archive.org/details/dialogue_with_life_1",
+"section": "0:09:24.80-0:09:31.70"
+},
+{
+"name": "s2503",
+"url": "https://archive.org/details/Doctorin1946",
+"section": "0:08:37.60-0:08:43.60"
+},
+{
+"name": "s2504",
+"url": "https://archive.org/details/i_am_a_doctor_1",
+"section": "0:10:54.00-0:11:01.90"
+},
+{
+"name": "s2505",
+"url": "https://archive.org/details/time_is_life",
+"section": "0:04:38.90-0:04:43.50"
+},
+{
+"name": "s2506",
+"url": "https://archive.org/details/swingin_six",
+"section": "0:03:39.30-0:03:43.70"
+},
+{
+"name": "s2507",
+"url": "https://archive.org/details/gov.archives.arc.92091",
+"section": "0:15:37.50-0:15:41.90"
+},
+{
+"name": "s2508",
+"url": "https://archive.org/details/111-adc-2825",
+"section": "0:01:29.70-0:01:45.50"
+},
+{
+"name": "s2509",
+"url": "https://archive.org/details/428-npc-13087",
+"section": "0:05:09.10-0:05:18.00"
+},
+{
+"name": "s2510",
+"url": "https://archive.org/details/know_the_cause",
+"section": "0:09:29.00-0:09:41.60"
+},
+{
+"name": "s2511",
+"url": "https://archive.org/details/428-npc-21409",
+"section": "0:10:45.20-0:10:50.10"
+},
+{
+"name": "s2512",
+"url": "https://archive.org/details/428-npc-1635",
+"section": "0:08:31.60-0:08:37.10"
+},
+{
+"name": "s2513",
+"url": "https://archive.org/details/428-npc-3378",
+"section": "0:17:35.50-0:17:54.50"
+},
+{
+"name": "s2514",
+"url": "https://archive.org/details/HereIsCh1944_2",
+"section": "0:01:28.30-0:01:34.30"
+},
+{
+"name": "s2515",
+"url": "https://archive.org/details/428-npc-15864",
+"section": "0:02:13.90-0:02:21.20"
+},
+{
+"name": "s2516",
+"url": "https://archive.org/details/111-m-600e-r5",
+"section": "0:06:49.50-0:06:53.60"
+},
+{
+"name": "s2517",
+"url": "https://archive.org/details/SafeRoad1935",
+"section": "0:02:00.80-0:02:05.00"
+},
+{
+"name": "s2518",
+"url": "https://archive.org/details/0053_Great_Train_Robbery_The",
+"section": "0:05:42.00-0:06:01.80"
+},
+{
+"name": "s2519",
+"url": "https://archive.org/details/SafeRoad1935",
+"section": "0:00:23.20-0:00:27.10"
+},
+{
+"name": "s2520",
+"url": "https://archive.org/details/428-npc-2704",
+"section": "0:08:08.80-0:08:20.10"
+},
+{
+"name": "s2521",
+"url": "https://archive.org/details/gov.archives.arc.38198",
+"section": "0:16:45.50-0:16:53.60"
+},
+{
+"name": "s2522",
+"url": "https://archive.org/details/gov.dod.dimoc.800824",
+"section": "0:03:57.70-0:04:02.70"
+},
+{
+"name": "s2523",
+"url": "https://archive.org/details/gov.archives.arc.63894",
+"section": "0:05:55.20-0:06:11.30"
+},
+{
+"name": "s2524",
+"url": "https://archive.org/details/428-npc-16017",
+"section": "0:05:06.30-0:05:17.00"
+},
+{
+"name": "s2525",
+"url": "https://archive.org/details/gov.dod.dimoc.20330",
+"section": "0:03:36.90-0:03:44.40"
+},
+{
+"name": "s2526",
+"url": "https://archive.org/details/111-adc-2926",
+"section": "0:01:32.90-0:01:53.80"
+},
+{
+"name": "s2527",
+"url": "https://archive.org/details/428-npc-782",
+"section": "0:05:58.60-0:06:20.70"
+},
+{
+"name": "s2528",
+"url": "https://archive.org/details/428-npc-31461",
+"section": "0:12:15.30-0:12:24.80"
+},
+{
+"name": "s2529",
+"url": "https://archive.org/details/111-adc-2251",
+"section": "0:01:07.70-0:01:18.90"
+},
+{
+"name": "s2530",
+"url": "https://archive.org/details/Pa2106Foreig",
+"section": "0:04:28.30-0:04:34.80"
+},
+{
+"name": "s2531",
+"url": "https://archive.org/details/fc-fc-4238",
+"section": "0:04:17.20-0:04:27.70"
+},
+{
+"name": "s2532",
+"url": "https://archive.org/details/Nonefort1957",
+"section": "0:11:17.70-0:11:28.40"
+},
+{
+"name": "s2533",
+"url": "https://archive.org/details/111-lc-37074",
+"section": "0:08:52.30-0:09:02.30"
+},
+{
+"name": "s2534",
+"url": "https://archive.org/details/fc-fc-166",
+"section": "0:05:35.50-0:05:40.60"
+},
+{
+"name": "s2535",
+"url": "https://archive.org/details/AutoLite1940",
+"section": "0:01:09.70-0:01:13.80"
+},
+{
+"name": "s2536",
+"url": "https://archive.org/details/tornado",
+"section": "0:00:06.70-0:00:10.70"
+},
+{
+"name": "s2537",
+"url": "https://archive.org/details/428-npc-43434",
+"section": "0:08:14.10-0:08:25.90"
+},
+{
+"name": "s2538",
+"url": "https://archive.org/details/gov.ntis.ava11983vnb1",
+"section": "0:06:44.30-0:06:48.80"
+},
+{
+"name": "s2539",
+"url": "https://archive.org/details/Hoteland",
+"section": "0:07:14.50-0:07:19.50"
+}
+]
 }
