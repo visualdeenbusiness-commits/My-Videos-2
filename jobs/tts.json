@@ -1,9 +1,19 @@
 {
- "id": "n24_v3",
+ "id": "story_titanic",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
  "lines": [
-  "Here's what could happen in the next twenty-four hours of geopolitics. Breaking news: American jets have just bombed Cuba, and the next twenty-four hours could decide whether this becomes a war. Trump warns that if Cuba hits back, a far more powerful attack will follow. Cuba's president says he doesn't want war, but he doesn't fear it. So a second American strike is unlikely tomorrow, unless Havana retaliates. In Europe, Ukraine could be hours away from a massive Russian attack. A ceasefire begins on Wednesday, and Zelensky says his spies have clear information that Moscow is preparing new strikes. That makes tomorrow the last full day, so a major attack is likely. And if it comes, NATO could scramble its fighter jets again. Russia is suspected of breaching NATO airspace three times in four days, and there's a fifty-fifty chance it happens again tomorrow. Tomorrow evening, America plans to launch something it won't explain. A SpaceX rocket is due to lift off from California, carrying classified cargo for the US Space Force. We know the rocket, and we know the time, but not what's inside. In Asia, China could reveal its revenge. A new American law will soon cut Beijing off from the most powerful AI chips, and China has promised to respond. That could come tomorrow, but an attack on Taiwan, which Trump now calls inevitable, remains very unlikely this week. Finally, in the Middle East, the next ship through the Strait of Hormuz could be the next one hit. Vessels have been struck there twice since Christmas Day, and Iran won't talk until America ends its naval blockade. Another attack tomorrow is a real possibility, and oil prices could jump with it. Come back tomorrow to see what we got right, and what we got wrong. And follow us, to stay one day ahead."
+  "You were never told how terrifying the Titanic's last night really was.",
+  "You're asleep at the bottom of the ship. At eleven forty, an iceberg opens the side, and all you feel is a small bump.",
+  "Up on deck, people kick the ice around like a football.",
+  "But under your feet, freezing water is filling the ship, room by room.",
+  "There are over two thousand people on board, and lifeboats for only half.",
+  "The first boat is made for sixty five people. It leaves with about twenty eight, because nobody believes the ship is sinking.",
+  "You climb through a maze of stairs, as the floor tilts under you.",
+  "Rockets light up the sky. A nearby ship sees them, and never comes.",
+  "By two o'clock, almost every boat is gone. The back of the ship rises out of the sea. The lights go out. And it snaps in half.",
+  "The water is minus two degrees. Most people last less than thirty minutes.",
+  "Today it lies almost four kilometres down. And pairs of shoes still lie side by side, where people came to rest."
  ],
  "variants": [
   {
@@ -18,5 +28,7 @@
    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
    "design": "A deep, low-pitched, powerful American male TV news anchor in his forties. Loud, strong, authoritative broadcast voice. Fast and direct breaking-news delivery, punchy emphasis, crisp diction, steady energy from start to end, no long pauses."
   }
- ]
+ ],
+ "speaker": "Ryan",
+ "instruct": "Speak like a cinematic documentary narrator: deep, calm, serious and clear, steady unhurried pace without long pauses, quietly ominous, gentle emphasis on the key words."
 }
