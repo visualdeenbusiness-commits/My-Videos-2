@@ -1,30 +1,17 @@
 {
- "id": "n24_vo",
+ "id": "n24_v2",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
  "instruct": "Speak like a serious, confident breaking-news narrator. Brisk, urgent pace, clear and authoritative, controlled tension, no long pauses.",
  "lines": [
   "Here's what could happen in the next 24 hours of geopolitics.",
-  "Breaking news: American jets have just bombed Cuba, and the next 24 hours could decide whether this becomes a war.",
-  "Trump warns that if Cuba hits back, a far more powerful attack will follow.",
-  "Cuba's president says he doesn't want war, but he doesn't fear it.",
-  "A second American strike looks unlikely for now, but if Havana retaliates, that changes overnight.",
-  "Over in Europe, Ukraine could be hours away from a massive Russian attack.",
-  "A New Year ceasefire begins on Wednesday, and President Zelensky says his spies have clear information that Moscow will strike before it starts.",
-  "That leaves tomorrow as the last full day, so a major attack is likely.",
-  "And if it comes, NATO could be scrambling its fighter jets again.",
-  "Russia is suspected of breaching its airspace three times in just four days, and there's roughly a fifty-fifty chance it happens again tomorrow.",
-  "Then, tomorrow evening, America plans to launch something it won't explain.",
-  "A SpaceX rocket is due to lift off from California, carrying a classified cargo for the US Space Force.",
-  "We know the rocket, and we know the time, but not what's inside.",
-  "Over in Asia, China could reveal its revenge.",
-  "Within days, a new American law will cut Beijing off from the most powerful AI chips, and China has promised to respond.",
-  "That could come as early as tomorrow, but an attack on Taiwan, which Trump now calls inevitable, remains very unlikely this week.",
+  "Here's what could happen in the next 24 hours of geo-politics.",
+  "Here is what could happen in the next 24 hours of geopolitics.",
   "Finally, in the Middle East, the next ship through the Strait of Hormuz could be the next one hit.",
+  "Finally, in the Middle East, the next ship through the Strait of Hormuz could be the next one hit.",
+  "That could come as early as tomorrow, but an attack on Taiwan, which Trump now calls inevitable, remains very unlikely this week.",
   "Vessels have been struck there twice since Christmas Day, and Iran refuses to talk until America ends its naval blockade.",
-  "Another attack tomorrow is a real possibility, and oil prices could jump with it.",
-  "Come back tomorrow to see what we got right, and what we got wrong.",
-  "And make sure you're following us, to stay one day ahead."
+  "And if it comes, NATO could be scrambling its fighter jets again."
  ]
 }
