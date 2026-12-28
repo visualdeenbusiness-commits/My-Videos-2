@@ -1,7 +1,9 @@
 {
  "id": "story_titanic",
+ "speaker": "Ryan",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "instruct": "Speak like a cinematic documentary narrator: deep, calm, serious and clear, steady unhurried pace without long pauses, quietly ominous, gentle emphasis on the key words.",
  "lines": [
   "You were never told how terrifying the Titanic's last night really was.",
   "You're asleep at the bottom of the ship. At eleven forty, an iceberg opens the side, and all you feel is a small bump.",
@@ -17,18 +19,11 @@
  ],
  "variants": [
   {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A deep, low-pitched, powerful American male TV news anchor in his forties. Loud, strong, authoritative broadcast voice. Fast and direct breaking-news delivery, punchy emphasis, crisp diction, steady energy from start to end, no long pauses."
+   "speaker": "Ryan"
   },
   {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A deep, strong, commanding British male news presenter in his forties. High volume, fast, sharp and direct headline delivery, crisp diction, urgent, steady energy from start to end, no long pauses."
-  },
-  {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-   "design": "A deep, low-pitched, powerful American male TV news anchor in his forties. Loud, strong, authoritative broadcast voice. Fast and direct breaking-news delivery, punchy emphasis, crisp diction, steady energy from start to end, no long pauses."
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+   "speaker": "Ryan"
   }
- ],
- "speaker": "Ryan",
- "instruct": "Speak like a cinematic documentary narrator: deep, calm, serious and clear, steady unhurried pace without long pauses, quietly ominous, gentle emphasis on the key words."
+ ]
 }
