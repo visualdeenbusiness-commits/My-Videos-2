@@ -1,0 +1,182 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM aj_havana https://www.tiktok.com/@aljazeeraenglish/video/7724271508171853087
+DOWNLOAD  exit 0
+    2.14MiB at   10.92MiB/s ETA 00:00
+[download]   1.4% of    2.14MiB at   14.33MiB/s ETA 00:00
+[download]   2.9% of    2.14MiB at    3.68MiB/s ETA 00:00
+[download]   5.8% of    2.14MiB at    4.10MiB/s ETA 00:00
+[download]  11.6% of    2.14MiB at    5.79MiB/s ETA 00:00
+[download]  23.3% of    2.14MiB at    8.71MiB/s ETA 00:00
+[download]  46.7% of    2.14MiB at   13.82MiB/s ETA 00:00
+[download]  93.5% of    2.14MiB at   23.08MiB/s ETA 00:00
+[download] 100.0% of    2.14MiB at   24.41MiB/s ETA 00:00
+[download] 100% of    2.14MiB in 00:00:00 at 8.96MiB/s   
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
+=== ITEM aj_trump https://www.tiktok.com/@aljazeeraenglish/video/7724257868370791710
+DOWNLOAD  exit 0
+    2.41MiB at   10.84MiB/s ETA 00:00
+[download]   1.3% of    2.41MiB at    1.26MiB/s ETA 00:01
+[download]   2.6% of    2.41MiB at    1.64MiB/s ETA 00:01
+[download]   5.2% of    2.41MiB at    2.43MiB/s ETA 00:00
+[download]  10.4% of    2.41MiB at    3.37MiB/s ETA 00:00
+[download]  20.7% of    2.41MiB at    5.02MiB/s ETA 00:00
+[download]  41.5% of    2.41MiB at    8.11MiB/s ETA 00:00
+[download]  83.1% of    2.41MiB at   13.61MiB/s ETA 00:00
+[download] 100.0% of    2.41MiB at   16.03MiB/s ETA 00:00
+[download] 100% of    2.41MiB in 00:00:00 at 6.49MiB/s   
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
+=== ITEM nbc_cuba https://www.tiktok.com/@nbcnews/video/7724282080661753101
+DOWNLOAD  exit 0
+    3.02MiB at   10.45MiB/s ETA 00:00
+[download]   1.0% of    3.02MiB at   18.51MiB/s ETA 00:00
+[download]   2.0% of    3.02MiB at    3.75MiB/s ETA 00:00
+[download]   4.1% of    3.02MiB at    3.86MiB/s ETA 00:00
+[download]   8.2% of    3.02MiB at    5.26MiB/s ETA 00:00
+[download]  16.5% of    3.02MiB at    8.07MiB/s ETA 00:00
+[download]  33.1% of    3.02MiB at   12.93MiB/s ETA 00:00
+[download]  66.2% of    3.02MiB at   21.64MiB/s ETA 00:00
+[download] 100.0% of    3.02MiB at   29.83MiB/s ETA 00:00
+[download] 100% of    3.02MiB in 00:00:00 at 14.59MiB/s  
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
+=== ITEM sky_cuba https://www.tiktok.com/@skynews/video/7724253286534253826
+DOWNLOAD  exit 0
+    2.95MiB at   11.75MiB/s ETA 00:00
+[download]   1.0% of    2.95MiB at   11.85MiB/s ETA 00:00
+[download]   2.1% of    2.95MiB at    3.50MiB/s ETA 00:00
+[download]   4.2% of    2.95MiB at    4.02MiB/s ETA 00:00
+[download]   8.4% of    2.95MiB at    5.70MiB/s ETA 00:00
+[download]  16.9% of    2.95MiB at    8.51MiB/s ETA 00:00
+[download]  33.9% of    2.95MiB at   13.69MiB/s ETA 00:00
+[download]  67.8% of    2.95MiB at   22.71MiB/s ETA 00:00
+[download] 100.0% of    2.95MiB at   30.64MiB/s ETA 00:00
+[download] 100% of    2.95MiB in 00:00:00 at 13.65MiB/s  
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
+=== ITEM cnn_ship https://www.tiktok.com/@cnn/video/7723535986881301773
+DOWNLOAD  exit 0
+    7.29MiB at    9.04MiB/s ETA 00:00
+[download]   0.8% of    7.29MiB at    3.73MiB/s ETA 00:01
+[download]   1.7% of    7.29MiB at    3.99MiB/s ETA 00:01
+[download]   3.4% of    7.29MiB at    5.43MiB/s ETA 00:01
+[download]   6.8% of    7.29MiB at    8.12MiB/s ETA 00:00
+[download]  13.7% of    7.29MiB at   13.05MiB/s ETA 00:00
+[download]  27.4% of    7.29MiB at   21.88MiB/s ETA 00:00
+[download]  54.9% of    7.29MiB at   37.73MiB/s ETA 00:00
+[download] 100.0% of    7.29MiB at   60.56MiB/s ETA 00:00
+[download] 100% of    7.29MiB in 00:00:00 at 35.18MiB/s  
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
+=== ITEM bbc_kyiv https://www.tiktok.com/@bbcnews/video/7722460413702507798
+DOWNLOAD  exit 0
+1.37KiB at  Unknown B/s ETA Unknown
+[download]   0.9% of  761.37KiB at    5.63MiB/s ETA 00:00  
+[download]   2.0% of  761.37KiB at    8.79MiB/s ETA 00:00
+[download]   4.1% of  761.37KiB at   14.11MiB/s ETA 00:00
+[download]   8.3% of  761.37KiB at    4.04MiB/s ETA 00:00
+[download]  16.7% of  761.37KiB at    3.97MiB/s ETA 00:00
+[download]  33.5% of  761.37KiB at    5.62MiB/s ETA 00:00
+[download]  67.1% of  761.37KiB at    8.33MiB/s ETA 00:00
+[download] 100.0% of  761.37KiB at   11.01MiB/s ETA 00:00
+[download] 100% of  761.37KiB in 00:00:00 at 4.06MiB/s   
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
+=== ITEM aj_kyiv https://www.tiktok.com/@aljazeeraenglish/video/7723457490398022926
+DOWNLOAD  exit 0
+1.17MiB at  Unknown B/s ETA Unknown
+[download]   1.3% of    1.17MiB at   12.30MiB/s ETA 00:00  
+[download]   2.6% of    1.17MiB at   15.90MiB/s ETA 00:00
+[download]   5.3% of    1.17MiB at    3.79MiB/s ETA 00:00
+[download]  10.6% of    1.17MiB at    4.01MiB/s ETA 00:00
+[download]  21.3% of    1.17MiB at    5.77MiB/s ETA 00:00
+[download]  42.7% of    1.17MiB at    8.52MiB/s ETA 00:00
+[download]  85.5% of    1.17MiB at   13.54MiB/s ETA 00:00
+[download] 100.0% of    1.17MiB at   15.14MiB/s ETA 00:00
+[download] 100% of    1.17MiB in 00:00:00 at 6.74MiB/s   
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
+=== ITEM arab_kyiv https://www.tiktok.com/@alarabiya_eng/video/7722401704464878855
+DOWNLOAD  exit 0
+9.86KiB at  Unknown B/s ETA Unknown
+[download]   0.8% of  849.86KiB at    6.03MiB/s ETA 00:00  
+[download]   1.8% of  849.86KiB at   10.65MiB/s ETA 00:00
+[download]   3.6% of  849.86KiB at   14.79MiB/s ETA 00:00
+[download]   7.4% of  849.86KiB at    3.96MiB/s ETA 00:00
+[download]  14.9% of  849.86KiB at    4.17MiB/s ETA 00:00
+[download]  30.0% of  849.86KiB at    5.84MiB/s ETA 00:00
+[download]  60.1% of  849.86KiB at    8.51MiB/s ETA 00:00
+[download] 100.0% of  849.86KiB at   11.84MiB/s ETA 00:00
+[download] 100% of  849.86KiB in 00:00:00 at 1.73MiB/s   
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
+=== ITEM bbc_fin https://www.tiktok.com/@bbcnews/video/7722569331460050198
+DOWNLOAD  exit 0
+6.39KiB at  Unknown B/s ETA Unknown
+[download]   0.9% of  786.39KiB at    6.44MiB/s ETA 00:00  
+[download]   1.9% of  786.39KiB at   10.38MiB/s ETA 00:00
+[download]   3.9% of  786.39KiB at  338.58KiB/s ETA 00:02
+[download]   8.0% of  786.39KiB at  599.25KiB/s ETA 00:01
+[download]  16.1% of  786.39KiB at  680.03KiB/s ETA 00:00
+[download]  32.4% of  786.39KiB at  912.30KiB/s ETA 00:00
+[download]  65.0% of  786.39KiB at    1.34MiB/s ETA 00:00
+[download] 100.0% of  786.39KiB at    1.92MiB/s ETA 00:00
+[download] 100% of  786.39KiB in 00:00:00 at 824.63KiB/s 
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
+=== ITEM sun_nato https://www.tiktok.com/@thesunwarnews/video/7722485717099891990
+DOWNLOAD  exit 0
+  1.73MiB at  Unknown B/s ETA 00:00  
+[download]   0.8% of    1.73MiB at   11.85MiB/s ETA 00:00
+[download]   1.8% of    1.73MiB at  338.86KiB/s ETA 00:05
+[download]   3.6% of    1.73MiB at  600.62KiB/s ETA 00:02
+[download]   7.2% of    1.73MiB at  673.87KiB/s ETA 00:02
+[download]  14.4% of    1.73MiB at  908.23KiB/s ETA 00:01
+[download]  28.8% of    1.73MiB at    1.34MiB/s ETA 00:00
+[download]  57.8% of    1.73MiB at    2.15MiB/s ETA 00:00
+[download] 100.0% of    1.73MiB at    3.11MiB/s ETA 00:00
+[download] 100% of    1.73MiB in 00:00:01 at 1.45MiB/s   
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
+=== ITEM aj_hormuz https://www.tiktok.com/@aljazeeraenglish/video/7724004667880918303
+DOWNLOAD  exit 0
+   18.58MiB at    3.61MiB/s ETA 00:05
+[download]   2.7% of   18.58MiB at    5.54MiB/s ETA 00:03
+[download]   5.4% of   18.58MiB at    8.97MiB/s ETA 00:01
+[download]  10.8% of   18.58MiB at   14.95MiB/s ETA 00:01
+[download]  21.5% of   18.58MiB at   25.40MiB/s ETA 00:00
+[download]  43.1% of   18.58MiB at   37.76MiB/s ETA 00:00
+[download]  64.6% of   18.58MiB at   50.83MiB/s ETA 00:00
+[download]  86.1% of   18.58MiB at   57.88MiB/s ETA 00:00
+[download] 100.0% of   18.58MiB at   65.34MiB/s ETA 00:00
+[download] 100% of   18.58MiB in 00:00:00 at 29.09MiB/s  
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
+=== ITEM cgtn_hormuz https://www.tiktok.com/@cgtnamerica/video/7720709602433568014
+DOWNLOAD  exit 0
+  3.55MiB at   12.02MiB/s ETA 00:00  
+[download]   0.9% of    3.55MiB at   15.49MiB/s ETA 00:00
+[download]   1.7% of    3.55MiB at    3.74MiB/s ETA 00:00
+[download]   3.5% of    3.55MiB at    3.88MiB/s ETA 00:00
+[download]   7.0% of    3.55MiB at    5.71MiB/s ETA 00:00
+[download]  14.0% of    3.55MiB at    8.38MiB/s ETA 00:00
+[download]  28.1% of    3.55MiB at   13.44MiB/s ETA 00:00
+[download]  56.3% of    3.55MiB at   22.28MiB/s ETA 00:00
+[download] 100.0% of    3.55MiB at   34.65MiB/s ETA 00:00
+[download] 100% of    3.55MiB in 00:00:00 at 16.29MiB/s  
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+FILES ['video.mp4']
