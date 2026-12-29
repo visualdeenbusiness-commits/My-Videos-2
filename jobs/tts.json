@@ -1,8 +1,8 @@
 {
- "id": "wyrd_cal2a",
+ "id": "wyrd_cal2b",
  "speaker": "Ryan",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
  "instruct": "",
  "whisper": "none",
  "lines": [
@@ -20,13 +20,10 @@
  ],
  "variants": [
   {
-   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
+   "instruct": "Very excited, high-energy viral storyteller telling a friend an unbelievable funny story. Fast, lively and amused, big ups and downs in the voice, punchy emphasis on the crazy words, building to each punchline. No pauses, never flat, never calm."
   },
   {
-   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
-  },
-  {
-   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
+   "instruct": "Very excited, high-energy viral storyteller telling a friend an unbelievable funny story. Fast, lively and amused, big ups and downs in the voice, punchy emphasis on the crazy words, building to each punchline. No pauses, never flat, never calm."
   }
  ]
 }
