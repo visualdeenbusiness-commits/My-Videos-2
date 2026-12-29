@@ -19,6 +19,7 @@ jobs:
           for s in d['shots']:
               n=round((T[s]['D']+d['handle'])*24); k=max(1,round(n/d['chunk'])); e=[round(i*n/k) for i in range(k+1)]
               m+=[{'s':s,'a':e[i],'b':e[i+1],'w':d['w'],'h':d['h'],'q':d['spp']} for i in range(k)]
+          if d.get('list'): m=[{'s':s,'a':a,'b':b,'w':d['w'],'h':d['h'],'q':d['spp']} for s,a,b in d['list']]
           print('m='+json.dumps(m)); print('id='+d['id'])
           P
   render:
