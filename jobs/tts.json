@@ -1,21 +1,21 @@
 {
- "id": "wyrd_cat",
+ "id": "wyrd_extra4",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "",
  "whisper": "none",
  "lines": [
-  "The CIA spent millions of dollars turning a cat into a spy. And it went exactly how you think!",
-  "It was the nineteen sixties, and America wanted to hear Russian secrets. Then somebody said, nobody ever looks at a cat!",
-  "So they gave it a tiny microphone in its ear, and a hidden radio, and trained it for years!",
-  "The plan was simple. The cat walks up to two spies, sits down, and listens. There was just one problem. It was a cat!",
-  "It got bored. It got hungry. And it walked off whenever it wanted!",
-  "Finally, the big day came. Secret agents sat in a van, opened the door, and sent the cat to two men in a park!",
-  "One story says it walked straight into the road, and a taxi ended the mission in seconds!",
-  "But another CIA man says that's not true. The cat was fine. It just never listened to anybody!",
-  "So after five years, and up to twenty million dollars, the CIA wrote a secret report. It basically said, cats don't follow orders!",
-  "Every cat owner on Earth could have told them that for free!"
+  "The road was pure dust, and cars drove right next to the runners, so everybody was coughing like crazy!",
+  "Out of thirty two runners, only fourteen even finished!",
+  "He ate about two pounds of metal every single day. That's like eating a hammer for breakfast!",
+  "One shopping cart took him about four days. Imagine being the supermarket!",
+  "And he even ate a waterbed. With the water still inside!",
+  "The executioner even got a brand new pair of gloves for the job!",
+  "In another town, some bugs got sued for eating the vineyards. So the people offered them their own piece of land, if they promised to leave!",
+  "They tested it, and it actually worked. They could hear everything! So now they only had to train the cat.",
+  "Dogs want to make you happy. Cats think you work for them!",
+  "The first spy in history to leave a mission for a snack!"
  ],
  "variants": [
   {
