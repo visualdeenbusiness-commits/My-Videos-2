@@ -1,6 +1,0 @@
-$ curl -sL --retry 4 -m 900 -o output/aa/d30_nl/n.jpg 'https://eoimages.gsfc.nasa.gov/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg'; ls -l output/aa/d30_nl/n.jpg
-ls: cannot access 'output/aa/d30_nl/n.jpg': No such file or directory
-
-$ curl -sL --retry 4 -o output/aa/d30_nl/n.jpg 'https://eoimages.gsfc.nasa.gov/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg'; ls -l output/aa/d30_nl/n.jpg
-ls: cannot access 'output/aa/d30_nl/n.jpg': No such file or directory
-
