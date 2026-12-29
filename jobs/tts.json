@@ -1,9 +1,9 @@
 {
- "id": "d30_r3",
+ "id": "d30_r4",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
- "instruct": "Friendly, confident news storyteller talking to one viewer. Brisk, lively pace, warm and natural, open clear voice, crisp words, short pauses only. Not sleepy, not whispering, not dramatic.",
+ "instruct": "Friendly, professional news presenter. Quick, bright and confident, natural smile in the voice, clear open diction, steady energy from start to end, short pauses only.",
  "whisper": "small.en",
  "lines": [
   "Here's what could happen in the next 24 hours of geopolitics. Breaking news: Cuba has just cut diplomatic ties with America, and Trump says phase one is not the end. So tomorrow comes down to one question: does phase two begin? Yesterday, we said a second American strike was unlikely, and so far, that call is holding. It's still unlikely tomorrow, but if Cuba fires back, Trump promises a force they've never seen.",
