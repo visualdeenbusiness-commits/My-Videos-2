@@ -1,5 +1,5 @@
 {
- "id": "vdvoice1_c",
+ "id": "vdvoice1_d",
  "language": "English",
  "whisper": "none",
  "lines": [
@@ -8,10 +8,10 @@
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
  "variants": [
   {
-   "design": "A male narrator, about forty five, with a very deep, slightly husky, cinematic voice. Dark, tense, suspenseful film narration, controlled and serious, each sentence pulling the listener into the next, with subtle sorrow underneath. Steady flowing pace without long pauses, clean studio recording."
+   "design": "A male narrator, about thirty five, with a clear, confident, natural medium-low voice and a neutral accent. Modern YouTube documentary explainer: engaging, intelligent, expressive but never exaggerated, easy to understand for listeners from every country. Moderate flowing pace without long pauses, clean studio recording."
   },
   {
-   "design": "A male narrator, about forty five, with a very deep, slightly husky, cinematic voice. Dark, tense, suspenseful film narration, controlled and serious, each sentence pulling the listener into the next, with subtle sorrow underneath. Steady flowing pace without long pauses, clean studio recording."
+   "design": "A male narrator, about thirty five, with a clear, confident, natural medium-low voice and a neutral accent. Modern YouTube documentary explainer: engaging, intelligent, expressive but never exaggerated, easy to understand for listeners from every country. Moderate flowing pace without long pauses, clean studio recording."
   }
  ]
 }
