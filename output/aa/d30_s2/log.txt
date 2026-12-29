@@ -1,0 +1,72 @@
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/hav_a.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-85.3500,20.7200,-79.3500,25.5200&width=3000&height=2400'; ls -l output/aa/d30_s2/hav_a.jpg
+-rw-r--r-- 1 runner runner 518840 Dec 29 05:55 output/aa/d30_s2/hav_a.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/hav_b.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-82.9500,22.6400,-81.7500,23.6000&width=3000&height=2400'; ls -l output/aa/d30_s2/hav_b.jpg
+-rw-r--r-- 1 runner runner 870452 Dec 29 05:55 output/aa/d30_s2/hav_b.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/hav_c.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-82.4900,23.0080,-82.2100,23.2320&width=3000&height=2400'; ls -l output/aa/d30_s2/hav_c.jpg
+-rw-r--r-- 1 runner runner 1226877 Dec 29 05:56 output/aa/d30_s2/hav_c.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/kyi_a.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=27.5200,48.0300,33.5200,52.8300&width=3000&height=2400'; ls -l output/aa/d30_s2/kyi_a.jpg
+-rw-r--r-- 1 runner runner 1422412 Dec 29 05:56 output/aa/d30_s2/kyi_a.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/kyi_b.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=29.9200,49.9500,31.1200,50.9100&width=3000&height=2400'; ls -l output/aa/d30_s2/kyi_b.jpg
+-rw-r--r-- 1 runner runner 1335493 Dec 29 05:56 output/aa/d30_s2/kyi_b.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/kyi_c.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=30.3800,50.3180,30.6600,50.5420&width=3000&height=2400'; ls -l output/aa/d30_s2/kyi_c.jpg
+-rw-r--r-- 1 runner runner 1522172 Dec 29 05:56 output/aa/d30_s2/kyi_c.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/hor_a.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=53.4500,23.9500,59.4500,28.7500&width=3000&height=2400'; ls -l output/aa/d30_s2/hor_a.jpg
+-rw-r--r-- 1 runner runner 1168724 Dec 29 05:57 output/aa/d30_s2/hor_a.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/hor_b.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=55.8500,25.8700,57.0500,26.8300&width=3000&height=2400'; ls -l output/aa/d30_s2/hor_b.jpg
+-rw-r--r-- 1 runner runner 503715 Dec 29 05:57 output/aa/d30_s2/hor_b.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/hor_c.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=56.3100,26.2380,56.5900,26.4620&width=3000&height=2400'; ls -l output/aa/d30_s2/hor_c.jpg
+-rw-r--r-- 1 runner runner 507473 Dec 29 05:57 output/aa/d30_s2/hor_c.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/was_a.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-80.0400,36.4900,-74.0400,41.2900&width=3000&height=2400'; ls -l output/aa/d30_s2/was_a.jpg
+-rw-r--r-- 1 runner runner 1615954 Dec 29 05:57 output/aa/d30_s2/was_a.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/was_b.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-77.6400,38.4100,-76.4400,39.3700&width=3000&height=2400'; ls -l output/aa/d30_s2/was_b.jpg
+-rw-r--r-- 1 runner runner 1679918 Dec 29 05:57 output/aa/d30_s2/was_b.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s2/was_c.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-77.1800,38.7780,-76.9000,39.0020&width=3000&height=2400'; ls -l output/aa/d30_s2/was_c.jpg
+-rw-r--r-- 1 runner runner 1687546 Dec 29 05:58 output/aa/d30_s2/was_c.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/hav_a.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-85.3500,20.7200,-79.3500,25.5200&width=3000&height=2400'; ls -l output/aa/d30_s2/hav_a.jpg
+-rw-r--r-- 1 runner runner 518840 Dec 29 05:58 output/aa/d30_s2/hav_a.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/hav_b.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-82.9500,22.6400,-81.7500,23.6000&width=3000&height=2400'; ls -l output/aa/d30_s2/hav_b.jpg
+-rw-r--r-- 1 runner runner 870452 Dec 29 05:58 output/aa/d30_s2/hav_b.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/hav_c.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-82.4900,23.0080,-82.2100,23.2320&width=3000&height=2400'; ls -l output/aa/d30_s2/hav_c.jpg
+-rw-r--r-- 1 runner runner 1226877 Dec 29 05:58 output/aa/d30_s2/hav_c.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/kyi_a.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=27.5200,48.0300,33.5200,52.8300&width=3000&height=2400'; ls -l output/aa/d30_s2/kyi_a.jpg
+-rw-r--r-- 1 runner runner 1422412 Dec 29 05:59 output/aa/d30_s2/kyi_a.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/kyi_b.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=29.9200,49.9500,31.1200,50.9100&width=3000&height=2400'; ls -l output/aa/d30_s2/kyi_b.jpg
+-rw-r--r-- 1 runner runner 1335493 Dec 29 05:59 output/aa/d30_s2/kyi_b.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/kyi_c.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=30.3800,50.3180,30.6600,50.5420&width=3000&height=2400'; ls -l output/aa/d30_s2/kyi_c.jpg
+-rw-r--r-- 1 runner runner 1522172 Dec 29 05:59 output/aa/d30_s2/kyi_c.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/hor_a.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=53.4500,23.9500,59.4500,28.7500&width=3000&height=2400'; ls -l output/aa/d30_s2/hor_a.jpg
+-rw-r--r-- 1 runner runner 1168724 Dec 29 05:59 output/aa/d30_s2/hor_a.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/hor_b.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=55.8500,25.8700,57.0500,26.8300&width=3000&height=2400'; ls -l output/aa/d30_s2/hor_b.jpg
+-rw-r--r-- 1 runner runner 503715 Dec 29 05:59 output/aa/d30_s2/hor_b.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/hor_c.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=56.3100,26.2380,56.5900,26.4620&width=3000&height=2400'; ls -l output/aa/d30_s2/hor_c.jpg
+-rw-r--r-- 1 runner runner 507473 Dec 29 05:59 output/aa/d30_s2/hor_c.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/was_a.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-80.0400,36.4900,-74.0400,41.2900&width=3000&height=2400'; ls -l output/aa/d30_s2/was_a.jpg
+-rw-r--r-- 1 runner runner 1615954 Dec 29 06:00 output/aa/d30_s2/was_a.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/was_b.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-77.6400,38.4100,-76.4400,39.3700&width=3000&height=2400'; ls -l output/aa/d30_s2/was_b.jpg
+-rw-r--r-- 1 runner runner 1679918 Dec 29 06:00 output/aa/d30_s2/was_b.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s2/was_c.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=-77.1800,38.7780,-76.9000,39.0020&width=3000&height=2400'; ls -l output/aa/d30_s2/was_c.jpg
+-rw-r--r-- 1 runner runner 1687546 Dec 29 06:00 output/aa/d30_s2/was_c.jpg
+
