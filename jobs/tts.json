@@ -1,31 +1,14 @@
 {
- "id": "wyrd_peter",
+ "id": "wyrd_peter_b",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "",
+ "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
  "whisper": "none",
  "lines": [
-  "This Russian ruler hated beards so much, he made people pay for having one!",
-  "His name was Peter the Great, and he was almost seven feet tall. One night, he pulled out a razor, and started shaving his own nobles himself!",
-  "If you wanted to keep your beard, you had to pay a tax, and carry a little token to prove it!",
-  "But it gets weirder! He also thought he was a dentist. If you had a toothache near him, he'd pull your tooth out himself, and keep it in a bag!",
-  "He once travelled across Europe in disguise, pretending to be a normal worker. But again, he was almost seven feet tall. Everybody knew!",
-  "In England, he borrowed a rich man's beautiful house. And his friends reportedly shot at the paintings, and burned the chairs for firewood!",
-  "Then they raced wheelbarrows, straight through the poor man's favourite hedge!",
-  "He threw huge parties too, and if you came late, you had to empty a giant cup in one go!",
-  "He even opened a museum full of strange things. But nobody wanted to go, so he gave every visitor free vodka!",
-  "And when he died, they reportedly found his bag. It was full of other people's teeth!"
- ],
- "variants": [
-  {
-   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
-  },
-  {
-   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
-  },
-  {
-   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
-  }
+  "He hated long coats too! So his guards stood at the city gates with scissors, and cut people's coats short, right there on the street!",
+  "He hated long coats too! So his guards stood at the city gates with scissors, and cut people's coats short, right there on the street!",
+  "He hated long coats too! So his guards stood at the city gates with scissors, and cut people's coats short, right there on the street!",
+  "He hated long coats too! So his guards stood at the city gates with scissors, and cut people's coats short, right there on the street!"
  ]
 }
