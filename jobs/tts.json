@@ -1,21 +1,21 @@
 {
- "id": "wyrd_marathon",
+ "id": "wyrd_plane",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "",
  "whisper": "none",
  "lines": [
-  "This was the dumbest race in Olympic history, and the winner was full of rat poison!",
-  "In nineteen oh four, thirty two men started a marathon in America, in crazy heat, with almost no water!",
-  "One runner was a mailman from Cuba. He lost all his money gambling on the way, so he ran in his normal clothes!",
-  "Then he got hungry, so he stopped to eat some apples. But they were rotten! So in the middle of the race, he lay down and took a nap!",
-  "Another runner was doing great, until angry dogs chased him a mile in the wrong direction!",
-  "But it gets weirder! One guy got tired, so he just got into a car! He rode for eleven miles, waving at everybody!",
-  "Then the car broke down, so he jogged into the stadium, and the whole crowd thought he had won!",
-  "They were about to give him the prize, when somebody said, wait, wasn't he in a car?",
-  "So who really won? A man whose team gave him rat poison, raw eggs and brandy, just to keep him going! He was seeing things, and they almost carried him over the line!",
-  "And the mailman? He woke up from his nap, and still finished fourth!"
+  "This man ate an entire airplane. And no, that's not a joke!",
+  "His name was Michel Lotito, from France, and he started eating metal when he was just nine years old!",
+  "Doctors didn't believe him, so they took an X-ray. And there it was, dinner!",
+  "Soon he was eating on stage. He ate eighteen bicycles, fifteen shopping carts, and seven TVs!",
+  "He even ate six chandeliers, two beds, and a coffin. Handles included!",
+  "His trick? He cut everything into tiny pieces, and drank oil, so it would slide right down!",
+  "But it gets crazier! In nineteen seventy eight, he looked at a real airplane, and thought, lunch!",
+  "He ate it piece by piece. The wings, the seats, even the wheels! It reportedly took him two years! And he said the tires tasted the worst.",
+  "So what could possibly make this man sick? Bananas! Metal was fine, but one soft little banana, and his stomach was finished!",
+  "Then the world record people gave him a shiny metal award, for the strangest diet on Earth. He looked at it. He smelled it. And of course, he ate that too!"
  ],
  "variants": [
   {
