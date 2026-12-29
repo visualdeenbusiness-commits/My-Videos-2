@@ -1,0 +1,24 @@
+fedKeyError('query')
+fedpKeyError('query')
+nyseKeyError('query')
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/d30_md/nysep0.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wall_Street_-_New_York_Stock_Exchange.jpg/500px-Wall_Street_-_New_York_Stock_Exchange.jpg?utm_source=commons.wiki
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/d30_md/nysep1.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/New_York_City_%28New_York%2C_USA%29%2C_Wall_Street_--_2012_--_6614.jpg/500px-New_York_City_%28New_York%2C_USA%29%
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/d30_md/nysep2.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/500px-New_York_Stock_Exchange_Facade_2015.jpg?utm_source=commons.wikimedi
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/d30_md/nysep3.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/New_York_Stock_Exchange_June_2024_002.jpg/500px-New_York_Stock_Exchange_June_2024_002.jpg?utm_source=commons.wiki
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/d30_md/nysep4.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/New_York_Stock_Exchange_Facade_-_New_York_City%2C_USA.jpg/500px-New_York_Stock_Exchange_Facade_-_New_York_City%2C
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/d30_md/nysep5.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2004_-_United_States_-_Manhattan_-_New_York_City_-_New_York_-_New_York_Stock_Exchange_copy_4887745328.jpg/500px-2
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/d30_md/nysep6.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Facade_of_New_York_Stock_Exchange.jpg/500px-Facade_of_New_York_Stock_Exchange.jpg?utm_source=commons.wikimedia.or
+
+$ curl -sL --retry 3 -A 'ArchiveAmericaBot/1.0 (github.com/visualdeenbusiness-commits/My-Videos-2)' -o output/aa/d30_md/nysep7.jpg 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/New_York_Stock_Exchange_Facade.JPG/500px-New_York_Stock_Exchange_Facade.JPG?utm_source=commons.wikimedia.org&utm_
+
+chipKeyError('query')
+rareKeyError('query')
+mineKeyError('query')
+usvKeyError('query')
+kyivKeyError('query')
