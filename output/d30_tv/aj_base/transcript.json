@@ -1,0 +1,37 @@
+[
+ {
+  "file": "video.mp4",
+  "segments": [
+   {
+    "start": 30.67,
+    "end": 35.11,
+    "text": "I think that the transformation is something that is important to me."
+   },
+   {
+    "start": 35.11,
+    "end": 38.33,
+    "text": "The transformation is something that I want to do,"
+   },
+   {
+    "start": 39.51,
+    "end": 41.97,
+    "text": "and it's something that I want to do."
+   },
+   {
+    "start": 43.79,
+    "end": 47.33,
+    "text": "I want to be a part of the world,"
+   },
+   {
+    "start": 47.33,
+    "end": 48.75,
+    "text": "and I want to be a part of the world,"
+   },
+   {
+    "start": 48.93,
+    "end": 49.37,
+    "text": "and I want to be a part of it."
+   }
+  ]
+ }
+]
