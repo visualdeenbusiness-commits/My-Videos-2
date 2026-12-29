@@ -1,0 +1,27 @@
+name: collect-mini
+on:
+  push:
+    paths: ["jobs/mini_collect.json"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "jobs" }
+      - id: p
+        run: |
+          python3 -c "import json;d=json.load(open('jobs/mini_collect.json'));print('run='+str(d['run']));print('id='+d['id'])" >> $GITHUB_OUTPUT
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/parts, run-id: "${{ steps.p.outputs.run }}", github-token: "${{ github.token }}" }
+      - run: |
+          ID=${{ steps.p.outputs.id }}; git config user.name mini-bot; git config user.email bot@users.noreply.github.com
+          for i in $(seq 1 20); do
+            git fetch -q origin main && git reset -q --hard origin/main && mkdir -p output/$ID
+            for d in /tmp/parts/*/; do cp $d/out.mp4 output/$ID/$(basename $d).mp4; done
+            git add --sparse output/$ID && git commit -q -m "mini parts $ID" && git push -q origin HEAD:main && exit 0
+            sleep 8
+          done; exit 1
