@@ -1,19 +1,11 @@
 {
- "id": "avd_vb",
- "speaker": "Aiden",
+ "id": "d30_r1",
+ "speaker": "Ryan",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
- "instruct": "",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+ "instruct": "Friendly, confident news storyteller talking to one viewer. Brisk, lively pace, warm and natural, open clear voice, crisp words, short pauses only. Not sleepy, not whispering, not dramatic.",
  "whisper": "small.en",
  "lines": [
-  "It's late at night, and in this whole town, only one window is still lit. Behind it are two people. Nobody forced them. Nobody lied to them. They both agree. And before anything happens, one of them asks the question you've probably asked too. Who are we hurting? So count them. How many people are in that room? You'll say two. Keep that number in your head, because by the end of this video, it's going to be wrong. Now, that house is only a story. But what happens next is real. One day, a young man came to the Prophet, peace be upon him, in front of everyone. And he said out loud, what most people only type into a phone at night. O Messenger of Allah, give me permission to commit zinaa. The people turned on him at once. Quiet! Quiet! And now, everyone was waiting for one thing. What would the Prophet, peace be upon him, say to him?"
- ],
- "variants": [
-  {
-   "design": "Male British narrator, about 38, deep smooth authoritative voice, clean studio sound. Loud, energetic and quick, suspenseful storytelling, crisp words, very short pauses. Premium cinema documentary quality."
-  },
-  {
-   "design": "Male narrator, about 30, bright full mid-low voice, light Middle Eastern warmth but clear neutral English, clean studio sound. Loud, lively, quick, emotional storytelling with intensity, very short pauses. Professional audiobook thriller quality."
-  }
+  "Here's what could happen in the next 24 hours of geopolitics. Breaking news: Cuba has just cut diplomatic ties with America, and Trump says phase one is not the end. So tomorrow comes down to one question: does phase two begin? Yesterday, we said a second American strike was unlikely, and so far, that call is holding. It's still unlikely tomorrow, but if Cuba fires back, Trump promises a force they've never seen. In Ukraine, the clock is running out. A New Year truce begins tomorrow night, at one minute past eleven. But Ukraine's spies believe Russia could fire around seventy missiles before it does. So a massive strike in those final hours is likely. And the truce itself? The last one ended, and Kyiv was hit about an hour later. Then, at two in the afternoon in Washington, a secret could move your money. America's central bank will publish the notes from its last meeting, and markets see an eighty-five percent chance of another rate hike in January. If those notes sound tough, stocks, gold and Bitcoin could all fall together. In Asia, China is choosing its payback. America's new chip law takes effect within days, and Beijing has promised to hit back. But expect threats tomorrow, not action, because China will probably wait until the law is official. And in the Strait of Hormuz, Iran says five tankers hit mines and caught fire. America says it just destroyed another drone laying mines there, and naval experts warn more attacks are highly likely. And Trump has named his next possible target in Iran: a nuclear site buried inside Pickaxe Mountain, though he's given no date. So, phase two in Cuba, seventy missiles in Ukraine, or a shock from the Fed: which comes first? Follow us, and find out tomorrow."
  ]
 }
