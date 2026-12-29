@@ -1,21 +1,21 @@
 {
- "id": "wyrd_court",
+ "id": "wyrd_cat",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "",
  "whisper": "none",
  "lines": [
-  "Hundreds of years ago, animals had to go to court. With real judges, and real lawyers!",
-  "In thirteen eighty six, a French court found a pig guilty of murder! They even dressed it in human clothes for the big day!",
-  "Some sparrows got in trouble for chatting too loudly in church!",
-  "And in Switzerland, a rooster went on trial for laying an egg! People thought it was the devil's work!",
-  "But it gets weirder! One town in France took its rats to court, for eating all the grain!",
-  "The rats even got their own lawyer! On the big day, everybody waited. But the rats never came!",
-  "So the lawyer said, you only invited some of them. You have to invite every single rat! So they announced it in every village!",
-  "Still, no rats! So the lawyer stood up again. Of course they didn't come. The road is full of cats!",
-  "And by law, if the trip could kill you, you didn't have to show up. The judge had no idea what to say!",
-  "So the case fell apart, the rats went free, and their lawyer became one of the most famous in France!"
+  "The CIA spent millions of dollars turning a cat into a spy. And it went exactly how you think!",
+  "It was the nineteen sixties, and America wanted to hear Russian secrets. Then somebody said, nobody ever looks at a cat!",
+  "So they gave it a tiny microphone in its ear, and a hidden radio, and trained it for years!",
+  "The plan was simple. The cat walks up to two spies, sits down, and listens. There was just one problem. It was a cat!",
+  "It got bored. It got hungry. And it walked off whenever it wanted!",
+  "Finally, the big day came. Secret agents sat in a van, opened the door, and sent the cat to two men in a park!",
+  "One story says it walked straight into the road, and a taxi ended the mission in seconds!",
+  "But another CIA man says that's not true. The cat was fine. It just never listened to anybody!",
+  "So after five years, and up to twenty million dollars, the CIA wrote a secret report. It basically said, cats don't follow orders!",
+  "Every cat owner on Earth could have told them that for free!"
  ],
  "variants": [
   {
