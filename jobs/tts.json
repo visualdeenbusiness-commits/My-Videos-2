@@ -1,29 +1,17 @@
 {
- "id": "wyrd_cal2d",
- "speaker": "Ryan",
+ "id": "vdvoice1_a",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
- "instruct": "",
  "whisper": "none",
  "lines": [
-  "Emperor Caligula was easily the strangest ruler in history!",
-  "First off, he loved his horse more than people, giving it a marble stable, a jewelled collar, and its own house with servants!",
-  "He even reportedly planned to make it one of the top politicians in Rome!",
-  "But it gets weirder! He once marched his whole army to the beach, and went to war with the sea!",
-  "His soldiers stood there completely confused, until he ordered them to fill their helmets with seashells, and took them home as treasure!",
-  "He was also going bald, but had a very hairy body. So even saying the word goat near him could get you killed!",
-  "Then someone joked he'd become emperor when he rode a horse across the sea. So he lined up ships for miles, covered them in dirt, and rode straight across!",
-  "He loved money so much, he'd pour gold on the floor and roll around in it! He even served his guests bread and meat made of gold. Good luck chewing that!",
-  "He told everyone he was a god, cutting the heads off famous statues and putting his own on top!",
-  "And when the arena ran out of criminals for the lions, he reportedly just threw in part of the crowd!",
-  "In the end, he made fun of one guard too many times. And that guard finished him!"
+  "This is Makkah, before the Hijrah. It is the middle of the day, and the sand is hot enough to burn the skin. A man is lying on his back in the open valley. Two men come towards him, carrying a rock, and they put it down on his chest. Another man is standing over him. He is rich, and he is not in a hurry. He says, \"You will stay like this until you die, or until you leave Muhammad.\" The man under the rock is a slave. He has no money, and no family that can come for him. He takes the little breath he has left, and he says one word. It is not the word they are waiting for."
  ],
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
  "variants": [
   {
-   "instruct": "Very excited, high-energy viral storyteller telling a friend an unbelievable funny story. Fast, lively and amused, big ups and downs in the voice, punchy emphasis on the crazy words, building to each punchline. No pauses, never flat, never calm."
+   "design": "A mature male narrator, about fifty years old, with a deep, warm, resonant baritone and a refined British accent. Prestige history documentary narration: calm authority, quiet suspense, restrained but real emotion, natural breathing. Steady flowing pace without long pauses, crisp studio recording."
   },
   {
-   "instruct": "Energetic, cheeky comedy-history narrator. Quick, expressive and animated, voice rising with surprise and disbelief, strong emphasis on key words, clear diction, no pauses between phrases."
+   "design": "A mature male narrator, about fifty years old, with a deep, warm, resonant baritone and a refined British accent. Prestige history documentary narration: calm authority, quiet suspense, restrained but real emotion, natural breathing. Steady flowing pace without long pauses, crisp studio recording."
   }
  ]
 }
