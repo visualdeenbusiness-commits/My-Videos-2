@@ -1,23 +1,22 @@
 {
- "id": "wyrd_titanic_fast",
- "speaker": "Ryan",
+ "id": "d30_v",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
- "instruct": "Professional documentary narrator with a brisk, confident pace. Smooth, fluent and engaging, clear diction, natural energy, short pauses only. Not calm, not sleepy, not slow.",
- "whisper": "small.en",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
  "lines": [
-  "You were never told how terrifying the Titanic's last night really was. You're asleep at the bottom of the ship. At eleven forty, an iceberg opens the side, and all you feel is a small bump. Up on deck, people kick the ice around like a football. But under your feet, freezing water is filling the ship, room by room.",
-  "There are over two thousand people on board, and lifeboats for only half. The first boat is made for sixty five people. It leaves with about twenty eight, because nobody believes the ship is sinking.",
-  "You climb through a maze of stairs, as the floor tilts under you. Rockets light up the sky. A nearby ship sees them, and never comes. By two o'clock, almost every boat is gone. The back of the ship rises out of the sea. The lights go out. And it snaps in half.",
-  "The water is minus two degrees. Most people last less than thirty minutes. Today it lies almost four kilometres down. And pairs of shoes still lie side by side, where people came to rest."
+  "Here's what could happen in the next twenty-four hours of geopolitics. Breaking news: Cuba has just cut diplomatic ties with America, and Trump says phase one is not the end. So tomorrow comes down to one question: does phase two begin? Yesterday, we said a second American strike was unlikely, and so far, that call is holding. It's still unlikely tomorrow, but if Cuba fires back, Trump promises a force they've never seen. In Ukraine, the clock is running out. A New Year truce begins tomorrow night, at one minute past eleven. But Ukraine's spies believe Russia could fire around seventy missiles before it does. So a massive strike in those final hours is likely. And the truce itself? The last one ended, and Kyiv was hit about an hour later. Then, at two in the afternoon in Washington, a secret could move your money. America's central bank will publish the notes from its last meeting, and markets see an eighty-five percent chance of another rate hike in January. If those notes sound tough, stocks, gold and Bitcoin could all fall together. In Asia, China is choosing its payback. America's new chip law takes effect within days, and Beijing has promised to hit back. But expect threats tomorrow, not action, because China will probably wait until the law is official. And in the Strait of Hormuz, Iran says five tankers hit mines and caught fire. America says it just destroyed another drone laying mines there, and naval experts warn more attacks are highly likely. So, phase two in Cuba, seventy missiles in Ukraine, or a shock from the Fed: which comes first? Follow us, and find out tomorrow."
  ],
  "variants": [
   {
-   "speaker": "Ryan"
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "A deep, low-pitched, powerful American male TV news anchor in his forties. Loud, strong, authoritative broadcast voice. Fast and direct breaking-news delivery, punchy emphasis, crisp diction, steady energy from start to end, no long pauses."
   },
   {
-   "speaker": "Ryan",
-   "instruct": "Professional documentary narrator with a brisk, confident pace. Smooth, fluent and engaging, clear diction, natural energy, short pauses only. Not calm, not sleepy, not slow. Keep the same quick pace on every word, never stretch a word, never turn emotional."
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "A deep, low-pitched, powerful American male TV news anchor in his forties. Loud, strong, authoritative broadcast voice. Fast and direct breaking-news delivery, punchy emphasis, crisp diction, steady energy from start to end, no long pauses."
+  },
+  {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "design": "A deep, low-pitched, powerful American male TV news anchor in his forties. Loud, strong, authoritative broadcast voice. Fast and direct breaking-news delivery, punchy emphasis, crisp diction, steady energy from start to end, no long pauses."
   }
  ]
 }
