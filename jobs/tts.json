@@ -1,26 +1,19 @@
 {
- "id": "wyrd_titanic_brit",
- "speaker": "Ryan",
+ "id": "avd_va",
+ "speaker": "Aiden",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
  "instruct": "",
  "whisper": "small.en",
  "lines": [
-  "You were never told how terrifying the Titanic's last night really was. You're asleep at the bottom of the ship. At eleven forty, an iceberg opens the side, and all you feel is a small bump. Up on deck, people kick the ice around like a football. But under your feet, freezing water is filling the ship, room by room. There are over two thousand people on board, and lifeboats for only half. The first boat is made for sixty five people. It leaves with about twenty eight, because nobody believes the ship is sinking. You climb through a maze of stairs, as the floor tilts under you. Rockets light up the sky. A nearby ship sees them, and never comes. By two o'clock, almost every boat is gone. The back of the ship rises out of the sea. The lights go out. And it snaps in half. The water is minus two degrees. Most people last less than thirty minutes. Today it lies almost four kilometres down. And pairs of shoes still lie side by side, where people came to rest."
+  "It's late at night, and in this whole town, only one window is still lit. Behind it are two people. Nobody forced them. Nobody lied to them. They both agree. And before anything happens, one of them asks the question you've probably asked too. Who are we hurting? So count them. How many people are in that room? You'll say two. Keep that number in your head, because by the end of this video, it's going to be wrong. Now, that house is only a story. But what happens next is real. One day, a young man came to the Prophet, peace be upon him, in front of everyone. And he said out loud, what most people only type into a phone at night. O Messenger of Allah, give me permission to commit zinaa. The people turned on him at once. Quiet! Quiet! And now, everyone was waiting for one thing. What would the Prophet, peace be upon him, say to him?"
  ],
  "variants": [
   {
-   "design": "Male British narrator, about 45, rich polished voice, clean studio sound. Quick, crisp, intelligent delivery like a top history documentary. Smooth and professional, slightly dramatic, short pauses."
+   "design": "Male narrator, about 35, deep warm resonant voice, neutral international English accent, clean studio sound. Loud, strong and close to the microphone. Quick confident pace, gripping storyteller, clear diction, very short pauses. Professional film trailer quality, natural, not robotic."
   },
   {
-   "design": "Male British narrator, about 45, rich polished voice, clean studio sound. Very quick, crisp, clearly articulated delivery like a fast-paced history documentary. Smooth and professional, slightly dramatic, very short pauses."
-  },
-  {
-   "design": "Male British narrator, about 45, rich polished voice, clean studio sound. Very quick, crisp, clearly articulated delivery like a fast-paced history documentary. Smooth and professional, slightly dramatic, very short pauses.",
-   "lines": [
-    "You were never told how terrifying the Titanic's last night really was. You're asleep at the bottom of the ship. At eleven forty, an iceberg opens the side, and all you feel is a small bump. Up on deck, people kick the ice around like a football. But under your feet, freezing water is filling the ship, room by room. There are over two thousand people on board, and lifeboats for only half. The first boat is made for sixty five people. It leaves with about twenty eight, because nobody believes the ship is sinking.",
-    "You climb through a maze of stairs, as the floor tilts under you. Rockets light up the sky. A nearby ship sees them, and never comes. By two o'clock, almost every boat is gone. The back of the ship rises out of the sea. The lights go out. And it snaps in half. The water is minus two degrees. Most people last less than thirty minutes. Today it lies almost four kilometres down. And pairs of shoes still lie side by side, where people came to rest."
-   ]
+   "design": "Male American storyteller, about 40, rich textured baritone with a slight rasp, clean studio sound. Loud and powerful, fast flowing delivery that builds suspense, very short pauses, crystal clear words. Premium streaming documentary quality."
   }
  ]
 }
