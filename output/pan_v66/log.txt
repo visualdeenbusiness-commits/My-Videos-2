@@ -1,0 +1,53 @@
+COOKIES file present: 16 lines, 11 youtube lines, header ok: True
+COOKIE NAMES (no values): ['GPS', 'PREF', 'VISITOR_INFO1_LIVE', 'VISITOR_PRIVACY_METADATA', 'YSC', '__Secure-1PSIDTS', '__Secure-3PAPISID', '__Secure-3PSID', '__Secure-3PSIDCC', '__Secure-3PSIDTS', '__Secure-YNID']
+=== ITEM orefilm https://archive.org/download/loc-film-00694001-u-s-battleship-oregon/00048492.mp4
+DOWNLOAD  exit 0
+%  L0:59.5% L1:37.6% BI: 2.9%
+[libx264 @ 0x563691363fc0] 8x8 transform intra:83.7% inter:90.3%
+[libx264 @ 0x563691363fc0] coded y,uvDC,uvAC intra: 55.9% 2.3% 0.1% inter: 14.0% 1.4% 0.0%
+[libx264 @ 0x563691363fc0] i16 v,h,dc,p: 29% 22% 18% 30%
+[libx264 @ 0x563691363fc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 21% 23%  4%  5%  5%  5%  4%  5%
+[libx264 @ 0x563691363fc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 23% 12%  4%  6%  6%  6%  4%  3%
+[libx264 @ 0x563691363fc0] i8c dc,h,v,p: 97%  1%  2%  0%
+[libx264 @ 0x563691363fc0] Weighted P-Frames: Y:16.4% UV:0.5%
+[libx264 @ 0x563691363fc0] ref P L0: 55.3% 10.0% 20.7% 12.1%  1.9%
+[libx264 @ 0x563691363fc0] ref B L0: 78.1% 13.2%  8.7%
+[libx264 @ 0x563691363fc0] ref B L1: 99.0%  1.0%
+[libx264 @ 0x563691363fc0] kb/s:2789.65
+[aac @ 0x56369107a080] Qavg: 65536.000
+
+FILES ['video.mp4']
+=== ITEM mapfilm https://archive.org/download/fc-fc-2476/fc-fc-2476.mp4
+DOWNLOAD  exit 0
+.9%  L0:44.6% L1:52.5% BI: 2.9%
+[libx264 @ 0x55b865377400] 8x8 transform intra:51.4% inter:69.2%
+[libx264 @ 0x55b865377400] coded y,uvDC,uvAC intra: 23.7% 0.0% 0.0% inter: 9.8% 0.0% 0.0%
+[libx264 @ 0x55b865377400] i16 v,h,dc,p: 36% 22% 20% 22%
+[libx264 @ 0x55b865377400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 18% 37%  3%  2%  2%  2%  2%  3%
+[libx264 @ 0x55b865377400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 21% 24%  4%  6%  5%  5%  5%  5%
+[libx264 @ 0x55b865377400] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x55b865377400] Weighted P-Frames: Y:30.7% UV:0.0%
+[libx264 @ 0x55b865377400] ref P L0: 60.4% 16.2% 14.5%  6.7%  2.2%
+[libx264 @ 0x55b865377400] ref B L0: 88.2%  7.5%  4.3%
+[libx264 @ 0x55b865377400] ref B L1: 98.5%  1.5%
+[libx264 @ 0x55b865377400] kb/s:926.93
+[aac @ 0x55b864daef00] Qavg: 2514.407
+
+FILES ['video.mp4']
+=== ITEM wound https://archive.org/download/fc-fc-2476/fc-fc-2476.mp4
+DOWNLOAD  exit 0
+8%  L0:37.1% L1:56.7% BI: 6.1%
+[libx264 @ 0x56490f096400] 8x8 transform intra:62.3% inter:63.7%
+[libx264 @ 0x56490f096400] coded y,uvDC,uvAC intra: 44.0% 0.0% 0.0% inter: 14.0% 0.0% 0.0%
+[libx264 @ 0x56490f096400] i16 v,h,dc,p: 22% 48% 15% 15%
+[libx264 @ 0x56490f096400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 30% 25%  2%  3%  4%  5%  2%  5%
+[libx264 @ 0x56490f096400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 39% 12%  3%  4%  4%  7%  4%  6%
+[libx264 @ 0x56490f096400] i8c dc,h,v,p: 100%  0%  0%  0%
+[libx264 @ 0x56490f096400] Weighted P-Frames: Y:32.7% UV:0.0%
+[libx264 @ 0x56490f096400] ref P L0: 63.7% 20.4% 11.9%  2.9%  1.1%
+[libx264 @ 0x56490f096400] ref B L0: 93.8%  5.0%  1.2%
+[libx264 @ 0x56490f096400] ref B L1: 98.9%  1.1%
+[libx264 @ 0x56490f096400] kb/s:1346.42
+[aac @ 0x56490eacdf00] Qavg: 374.345
+
+FILES ['video.mp4']
