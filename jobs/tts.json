@@ -1,21 +1,21 @@
 {
- "id": "wyrd_plane",
+ "id": "wyrd_court",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "",
  "whisper": "none",
  "lines": [
-  "This man ate an entire airplane. And no, that's not a joke!",
-  "His name was Michel Lotito, from France, and he started eating metal when he was just nine years old!",
-  "Doctors didn't believe him, so they took an X-ray. And there it was, dinner!",
-  "Soon he was eating on stage. He ate eighteen bicycles, fifteen shopping carts, and seven TVs!",
-  "He even ate six chandeliers, two beds, and a coffin. Handles included!",
-  "His trick? He cut everything into tiny pieces, and drank oil, so it would slide right down!",
-  "But it gets crazier! In nineteen seventy eight, he looked at a real airplane, and thought, lunch!",
-  "He ate it piece by piece. The wings, the seats, even the wheels! It reportedly took him two years! And he said the tires tasted the worst.",
-  "So what could possibly make this man sick? Bananas! Metal was fine, but one soft little banana, and his stomach was finished!",
-  "Then the world record people gave him a shiny metal award, for the strangest diet on Earth. He looked at it. He smelled it. And of course, he ate that too!"
+  "Hundreds of years ago, animals had to go to court. With real judges, and real lawyers!",
+  "In thirteen eighty six, a French court found a pig guilty of murder! They even dressed it in human clothes for the big day!",
+  "Some sparrows got in trouble for chatting too loudly in church!",
+  "And in Switzerland, a rooster went on trial for laying an egg! People thought it was the devil's work!",
+  "But it gets weirder! One town in France took its rats to court, for eating all the grain!",
+  "The rats even got their own lawyer! On the big day, everybody waited. But the rats never came!",
+  "So the lawyer said, you only invited some of them. You have to invite every single rat! So they announced it in every village!",
+  "Still, no rats! So the lawyer stood up again. Of course they didn't come. The road is full of cats!",
+  "And by law, if the trip could kill you, you didn't have to show up. The judge had no idea what to say!",
+  "So the case fell apart, the rats went free, and their lawyer became one of the most famous in France!"
  ],
  "variants": [
   {
