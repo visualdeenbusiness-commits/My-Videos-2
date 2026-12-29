@@ -1,5 +1,5 @@
 {
- "id": "wyrd_cal2c",
+ "id": "wyrd_cal2d",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
@@ -20,7 +20,7 @@
  ],
  "variants": [
   {
-   "instruct": "Energetic, cheeky comedy-history narrator. Quick, expressive and animated, voice rising with surprise and disbelief, strong emphasis on key words, clear diction, no pauses between phrases."
+   "instruct": "Very excited, high-energy viral storyteller telling a friend an unbelievable funny story. Fast, lively and amused, big ups and downs in the voice, punchy emphasis on the crazy words, building to each punchline. No pauses, never flat, never calm."
   },
   {
    "instruct": "Energetic, cheeky comedy-history narrator. Quick, expressive and animated, voice rising with surprise and disbelief, strong emphasis on key words, clear diction, no pauses between phrases."
