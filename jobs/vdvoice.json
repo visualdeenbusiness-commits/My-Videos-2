@@ -1,5 +1,5 @@
 {
- "id": "vdp1",
+ "id": "vdp1b",
  "takes": 3,
  "groups": [
   "This is Makkah, before the Hijrah. It is the middle of the day, and the sand is hot enough to burn the skin. A man is lying on his back in the open valley.",
@@ -36,81 +36,8 @@
  ],
  "shards": [
   {
-   "voice": "v5",
-   "groups": [
-    14,
-    19,
-    24
-   ]
-  },
-  {
-   "voice": "v5",
-   "groups": [
-    5,
-    6,
-    8,
-    28
-   ]
-  },
-  {
-   "voice": "v5",
-   "groups": [
-    15,
-    17,
-    18,
-    30
-   ]
-  },
-  {
-   "voice": "v5",
-   "groups": [
-    11,
-    22,
-    25,
-    26
-   ]
-  },
-  {
-   "voice": "v5",
-   "groups": [
-    1,
-    12,
-    27,
-    29
-   ]
-  },
-  {
-   "voice": "v5",
-   "groups": [
-    2,
-    7,
-    9,
-    13
-   ]
-  },
-  {
-   "voice": "v5",
-   "groups": [
-    3,
-    4,
-    16,
-    21
-   ]
-  },
-  {
-   "voice": "v5",
-   "groups": [
-    0,
-    10,
-    20,
-    23
-   ]
-  },
-  {
    "voice": "ryan",
    "groups": [
-    14,
-    19,
     24
    ]
   },
@@ -118,76 +45,113 @@
    "voice": "ryan",
    "groups": [
     5,
-    6,
-    8,
-    28
-   ]
-  },
-  {
-   "voice": "ryan",
-   "groups": [
-    15,
-    17,
-    18,
-    30
-   ]
-  },
-  {
-   "voice": "ryan",
-   "groups": [
-    11,
-    22,
-    25,
-    26
-   ]
-  },
-  {
-   "voice": "ryan",
-   "groups": [
-    1,
-    12,
-    27,
-    29
+    25
    ]
   },
   {
    "voice": "ryan",
    "groups": [
     2,
-    7,
-    9,
-    13
+    17
    ]
   },
   {
    "voice": "ryan",
    "groups": [
-    3,
+    18,
+    26
+   ]
+  },
+  {
+   "voice": "ryan",
+   "groups": [
+    6,
+    27
+   ]
+  },
+  {
+   "voice": "ryan",
+   "groups": [
+    7,
+    10
+   ]
+  },
+  {
+   "voice": "ryan",
+   "groups": [
     4,
-    16,
-    21
+    16
    ]
   },
   {
    "voice": "ryan",
    "groups": [
     0,
-    10,
-    20,
+    29
+   ]
+  },
+  {
+   "voice": "ryan",
+   "groups": [
+    19,
+    20
+   ]
+  },
+  {
+   "voice": "ryan",
+   "groups": [
+    3,
+    28
+   ]
+  },
+  {
+   "voice": "ryan",
+   "groups": [
+    9,
+    15
+   ]
+  },
+  {
+   "voice": "ryan",
+   "groups": [
+    1,
+    12
+   ]
+  },
+  {
+   "voice": "ryan",
+   "groups": [
+    11,
+    13
+   ]
+  },
+  {
+   "voice": "ryan",
+   "groups": [
+    22,
+    30
+   ]
+  },
+  {
+   "voice": "ryan",
+   "groups": [
+    8,
+    21
+   ]
+  },
+  {
+   "voice": "ryan",
+   "groups": [
+    14,
     23
    ]
   }
  ],
  "voices": {
-  "v5": {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
-   "ref": "assets/vd/designed_voice5.wav",
-   "ref_text": "This is Makkah, before the Hijrah. It is the middle of the day, and the sand is hot enough to burn the skin. A man is lying on his back in the open valley. Two men come towards him, carrying a rock, and they put it down on his chest. Another man is standing over him. He is rich, and he is not in a hurry. He says, \"You will stay like this until you die, or until you leave Muhammad.\" The man under the rock is a slave. He has no money, and no family that can come for him. He takes the little breath he has left, and he says one word. It is not the word they are waiting for."
-  },
   "ryan": {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
-   "speaker": "Ryan",
-   "instruct": "Cinematic history documentary narrator, calm, deep and suspenseful, with quiet emotion. Steady flowing pace without long pauses."
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "ref": "assets/vd/ryan_tone.wav",
+   "ref_text": "This is Makkah, before the Hijrah. It is the middle of the day, and the sand is hot enough to burn the skin. A man is lying on his back in the open valley. Two men come towards him, carrying a rock, and they put it down on his chest. Another man is standing over him. He is rich, and he is not in a hurry. He says, \"You will stay like this until you die, or until you leave Muhammad.\" The man under the rock is a slave. He has no money, and no family that can come for him. He takes the little breath he has left, and he says one word. It is not the word they are waiting for."
   }
  }
 }
