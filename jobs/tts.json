@@ -1,17 +1,18 @@
 {
- "id": "vdvoice1_e",
+ "id": "vdvoice1_r",
  "language": "English",
  "whisper": "none",
  "lines": [
   "This is Makkah, before the Hijrah. It is the middle of the day, and the sand is hot enough to burn the skin. A man is lying on his back in the open valley. Two men come towards him, carrying a rock, and they put it down on his chest. Another man is standing over him. He is rich, and he is not in a hurry. He says, \"You will stay like this until you die, or until you leave Muhammad.\" The man under the rock is a slave. He has no money, and no family that can come for him. He takes the little breath he has left, and he says one word. It is not the word they are waiting for."
  ],
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+ "speaker": "Ryan",
  "variants": [
   {
-   "design": "A male narrator, about forty five, who speaks excellent, clear English with a soft, refined Arabic accent. Deep, dignified, respectful and gentle voice, telling a sacred history with heartfelt but restrained emotion. Pronounces Arabic names naturally. Steady flowing pace without long pauses, clean studio recording."
+   "instruct": "Cinematic history documentary narrator, calm, deep and suspenseful, with quiet emotion. Steady flowing pace without long pauses."
   },
   {
-   "design": "A male narrator, about forty five, who speaks excellent, clear English with a soft, refined Arabic accent. Deep, dignified, respectful and gentle voice, telling a sacred history with heartfelt but restrained emotion. Pronounces Arabic names naturally. Steady flowing pace without long pauses, clean studio recording."
+   "instruct": "Warm, serious storyteller, restrained emotion, natural flowing pace without long pauses."
   }
  ]
 }
