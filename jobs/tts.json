@@ -1,5 +1,5 @@
 {
- "id": "vdvoice1_d",
+ "id": "vdvoice1_e",
  "language": "English",
  "whisper": "none",
  "lines": [
@@ -8,10 +8,10 @@
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
  "variants": [
   {
-   "design": "A male narrator, about thirty five, with a clear, confident, natural medium-low voice and a neutral accent. Modern YouTube documentary explainer: engaging, intelligent, expressive but never exaggerated, easy to understand for listeners from every country. Moderate flowing pace without long pauses, clean studio recording."
+   "design": "A male narrator, about forty five, who speaks excellent, clear English with a soft, refined Arabic accent. Deep, dignified, respectful and gentle voice, telling a sacred history with heartfelt but restrained emotion. Pronounces Arabic names naturally. Steady flowing pace without long pauses, clean studio recording."
   },
   {
-   "design": "A male narrator, about thirty five, with a clear, confident, natural medium-low voice and a neutral accent. Modern YouTube documentary explainer: engaging, intelligent, expressive but never exaggerated, easy to understand for listeners from every country. Moderate flowing pace without long pauses, clean studio recording."
+   "design": "A male narrator, about forty five, who speaks excellent, clear English with a soft, refined Arabic accent. Deep, dignified, respectful and gentle voice, telling a sacred history with heartfelt but restrained emotion. Pronounces Arabic names naturally. Steady flowing pace without long pauses, clean studio recording."
   }
  ]
 }
