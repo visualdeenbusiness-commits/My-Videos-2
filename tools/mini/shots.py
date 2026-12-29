@@ -142,7 +142,7 @@ def DAY(haze=.42,back=False):
     mesh('g',*grid(44,44,120,120,lambda x,y:.045*noise.noise(Vector((x*.8,y*.8,0)))+.018*noise.noise(Vector((x*3,y*3,2)))),paint('dsand',(.56,.30,.15),.95,.14,0,scale=1.2,bump=.6),smooth=True)
     m=plaster(1)
     def wall(w,loc,yaw,h=3.1,s=1): o=mesh('w',*box(w,.42,h,14,.10,s,0,.03),m,loc=loc,rot=(0,0,yaw),smooth=True); b=o.modifiers.new('b','BEVEL'); b.width=.08; b.segments=3; b.limit_method='ANGLE'; b.angle_limit=.7
-    wall(16,(0,8.2,0),0,s=2); wall(6.0,(7.6,5.2,0),math.pi/2,s=3); wall(8.0,(7.6,-5.8,0),math.pi/2,s=4); wall(3.0,(7.6,0,3.2),math.pi/2,.75,s=5); wall(16,(0,-9.2,0),0,s=6)
+    wall(16,(0,8.2,0),0,s=2); wall(6.0,(7.6,5.2,0),math.pi/2,s=3); wall(8.0,(7.6,-5.8,0),math.pi/2,s=4); wall(16,(0,-9.2,0),0,s=6)
     for i,(x,y) in enumerate([(-6,6.9),(-2.4,6.9),(1.2,6.9),(4.8,6.9)]+[(-6,4.4),(-2.4,4.4),(1.2,4.4),(4.8,4.4)]): mesh('col',*join(*[tube((0,0,.36*k),(0,0,.36*(k+1)),.17,.205,9,.05,k+i) for k in range(8)]),wood('ptrunk',(.33,.21,.12),(.15,.09,.05)),loc=(x,y,0))
     mesh('lint',*join(tube((-7.5,4.4,2.95),(7.4,4.4,2.95),.15,.14,9,.05,1),tube((-7.5,6.9,2.95),(7.4,6.9,2.95),.15,.14,9,.05,2)),wood('beam',(.30,.16,.08)))
     r=random.Random(8); P=[]
