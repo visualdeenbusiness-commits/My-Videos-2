@@ -1,5 +1,0 @@
-MODEL Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice loaded in 29 s
-SPEAKERS dict_keys(['serena', 'vivian', 'uncle_fu', 'ryan', 'aiden', 'ono_anna', 'sohee', 'eric', 'dylan'])
-line 1: 116.0s audio in 701s
-TOTAL audio 116.0 s; time 730 s
-WORDS done
