@@ -1,0 +1,18 @@
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s3/pic_a.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=48.7100,31.3000,54.7100,36.1000&width=3000&height=2400'; ls -l output/aa/d30_s3/pic_a.jpg
+-rw-r--r-- 1 runner runner 1907277 Dec 29 06:03 output/aa/d30_s3/pic_a.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s3/pic_b.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=51.1100,33.2200,52.3100,34.1800&width=3000&height=2400'; ls -l output/aa/d30_s3/pic_b.jpg
+-rw-r--r-- 1 runner runner 1509709 Dec 29 06:03 output/aa/d30_s3/pic_b.jpg
+
+$ curl -sL --retry 4 -m 900 -o output/aa/d30_s3/pic_c.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=51.5700,33.5880,51.8500,33.8120&width=3000&height=2400'; ls -l output/aa/d30_s3/pic_c.jpg
+-rw-r--r-- 1 runner runner 1079021 Dec 29 06:04 output/aa/d30_s3/pic_c.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s3/pic_a.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=48.7100,31.3000,54.7100,36.1000&width=3000&height=2400'; ls -l output/aa/d30_s3/pic_a.jpg
+-rw-r--r-- 1 runner runner 1907277 Dec 29 06:04 output/aa/d30_s3/pic_a.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s3/pic_b.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=51.1100,33.2200,52.3100,34.1800&width=3000&height=2400'; ls -l output/aa/d30_s3/pic_b.jpg
+-rw-r--r-- 1 runner runner 1509709 Dec 29 06:04 output/aa/d30_s3/pic_b.jpg
+
+$ curl -sL --retry 4 -o output/aa/d30_s3/pic_c.jpg 'https://tiles.maps.eox.at/wms?service=WMS&request=GetMap&version=1.1.1&layers=s2cloudless&styles=&format=image/jpeg&srs=EPSG:4326&bbox=51.5700,33.5880,51.8500,33.8120&width=3000&height=2400'; ls -l output/aa/d30_s3/pic_c.jpg
+-rw-r--r-- 1 runner runner 1079021 Dec 29 06:04 output/aa/d30_s3/pic_c.jpg
+
