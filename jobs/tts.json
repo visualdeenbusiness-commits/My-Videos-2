@@ -1,5 +1,5 @@
 {
- "id": "vdvoice1_a",
+ "id": "vdvoice1_b",
  "language": "English",
  "whisper": "none",
  "lines": [
@@ -8,10 +8,10 @@
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
  "variants": [
   {
-   "design": "A mature male narrator, about fifty years old, with a deep, warm, resonant baritone and a refined British accent. Prestige history documentary narration: calm authority, quiet suspense, restrained but real emotion, natural breathing. Steady flowing pace without long pauses, crisp studio recording."
+   "design": "A male storyteller, about forty, with a warm, low, smooth voice and a neutral American accent. Intimate and sincere, as if telling a true story to one person at night. Gentle emotion, human warmth, natural rise and fall. Steady flowing pace without long pauses, close microphone studio recording."
   },
   {
-   "design": "A mature male narrator, about fifty years old, with a deep, warm, resonant baritone and a refined British accent. Prestige history documentary narration: calm authority, quiet suspense, restrained but real emotion, natural breathing. Steady flowing pace without long pauses, crisp studio recording."
+   "design": "A male storyteller, about forty, with a warm, low, smooth voice and a neutral American accent. Intimate and sincere, as if telling a true story to one person at night. Gentle emotion, human warmth, natural rise and fall. Steady flowing pace without long pauses, close microphone studio recording."
   }
  ]
 }
