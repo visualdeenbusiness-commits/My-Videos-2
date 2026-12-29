@@ -1,18 +1,32 @@
 {
- "id": "vdvoice1_r",
+ "id": "wyrd_jackson",
+ "speaker": "Ryan",
  "language": "English",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "instruct": "",
  "whisper": "none",
  "lines": [
-  "This is Makkah, before the Hijrah. It is the middle of the day, and the sand is hot enough to burn the skin. A man is lying on his back in the open valley. Two men come towards him, carrying a rock, and they put it down on his chest. Another man is standing over him. He is rich, and he is not in a hurry. He says, \"You will stay like this until you die, or until you leave Muhammad.\" The man under the rock is a slave. He has no money, and no family that can come for him. He takes the little breath he has left, and he says one word. It is not the word they are waiting for."
+  "This American president was so wild, even his parrot got kicked out of his funeral!",
+  "His name was Andrew Jackson. And when a man insulted him in the newspaper, he challenged him to a duel!",
+  "The problem? That man was one of the best shots in Tennessee. So Jackson just let him shoot first!",
+  "The bullet hit him right in the chest! But Jackson stayed standing, fired back, and won!",
+  "And that bullet stayed next to his heart for the rest of his life!",
+  "But it gets crazier! When he became president, he invited everybody to a party at the White House.",
+  "Thousands of people showed up, stood on the chairs in muddy boots, and smashed the dishes. So he sneaked out, and left them there!",
+  "Then somebody gave him a giant cheese, as heavy as a cow! It sat in the White House for two years, until he let everyone eat it. And the smell stayed for weeks!",
+  "One day, a man pulled a gun on him. Click! It didn't fire. So the man pulled out a second gun. Click! That one didn't fire either!",
+  "Now Jackson was sixty seven, and furious! He beat the man with his walking stick, until people reportedly had to pull him off!",
+  "And at his funeral, his pet parrot started swearing so loudly, they had to carry it out of the house!"
  ],
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
- "speaker": "Ryan",
  "variants": [
   {
-   "instruct": "Cinematic history documentary narrator, calm, deep and suspenseful, with quiet emotion. Steady flowing pace without long pauses."
+   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
   },
   {
-   "instruct": "Warm, serious storyteller, restrained emotion, natural flowing pace without long pauses."
+   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
+  },
+  {
+   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
   }
  ]
 }
