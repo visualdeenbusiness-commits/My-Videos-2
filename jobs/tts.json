@@ -1,9 +1,9 @@
 {
- "id": "d30_r5",
+ "id": "d30_r6",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
- "instruct": "Friendly, professional news presenter who speaks fast. Quick, energetic, flowing pace, bright and confident, natural smile in the voice, clear open diction, almost no pauses between sentences.",
+ "instruct": "Fast-talking friendly news host. Very quick, lively, fluent delivery, warm bright open voice, crisp words, words close together, no long pauses, same quick pace from start to end.",
  "whisper": "small.en",
  "lines": [
   "Here's what could happen in the next 24 hours of geopolitics. Breaking news: Cuba has just cut diplomatic ties with America, and Trump says phase one is not the end. So tomorrow comes down to one question: does phase two begin? Yesterday, we said a second American strike was unlikely, and so far, that call is holding. It's still unlikely tomorrow, but if Cuba fires back, Trump promises a force they've never seen. In Ukraine, the clock is running out. A New Year truce begins tomorrow night, at one minute past eleven. But Ukraine's spies believe Russia could fire around seventy missiles before it does. So a massive strike in those final hours is likely. And the truce itself? The last one ended, and Kyiv was hit about an hour later. Then, at two in the afternoon in Washington, a secret could move your money. America's central bank will publish the notes from its last meeting, and markets see an eighty-five percent chance of another rate hike in January. If those notes sound tough, stocks, gold and Bitcoin could all fall together. And in the Strait of Hormuz, Iran says five tankers hit mines and caught fire. America says it just destroyed another drone laying mines there, and naval experts warn more attacks are highly likely. And Trump has named his next possible target in Iran: a nuclear site buried inside Pickaxe Mountain, though he's given no date. So, phase two in Cuba, seventy missiles in Ukraine, or a shock from the Fed: which comes first? Follow us, and find out tomorrow."
