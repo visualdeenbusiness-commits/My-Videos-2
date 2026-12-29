@@ -1,14 +1,29 @@
 {
- "id": "wyrd_peter_b",
- "speaker": "Ryan",
- "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence.",
- "whisper": "none",
- "lines": [
-  "He hated long coats too! So his guards stood at the city gates with scissors, and cut people's coats short, right there on the street!",
-  "He hated long coats too! So his guards stood at the city gates with scissors, and cut people's coats short, right there on the street!",
-  "He hated long coats too! So his guards stood at the city gates with scissors, and cut people's coats short, right there on the street!",
-  "He hated long coats too! So his guards stood at the city gates with scissors, and cut people's coats short, right there on the street!"
- ]
+"id": "pan_fix2",
+"speaker": "Ryan",
+"language": "English",
+"model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+"instruct": "Speak clearly in a calm, confident history documentary narrator voice, steady medium pace, smooth continuous flow with only brief natural pauses, natural emphasis on names, dates and numbers.",
+"lines": [
+"Many in Latin America never forgot how the canal had begun.",
+"Many in Latin America never forgot how the canal had begun.",
+"In front of it, the land rises.",
+"In front of it, the land rises.",
+"It was built by ideas as well.",
+"It was built by ideas as well.",
+"What remained was a single date, the day the canal would officially open to the ships of the world.",
+"What remained was a single date, the day the canal would officially open to the ships of the world.",
+"The main reason was money.",
+"The main reason was money.",
+"It was a national necessity.",
+"It was a national necessity.",
+"He wanted to be a soldier, but he could not get into West Point, so he became an army doctor instead.",
+"He wanted to be a soldier, but he could not get into West Point, so he became an army doctor instead.",
+"Gustave Eiffel was also convicted at first, and that conviction too was later overturned.",
+"Gustave Eiffel was also convicted at first, and that conviction too was later overturned.",
+"In the peace treaty, Spain gave up Puerto Rico, Guam and the Philippines.",
+"In the peace treaty, Spain gave up Puerto Rico, Guam and the Philippines.",
+"At first there was no dry ground at all.",
+"At first there was no dry ground at all."
+]
 }
