@@ -1,5 +1,5 @@
 {
- "id": "avd_va",
+ "id": "avd_vb",
  "speaker": "Aiden",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
@@ -10,10 +10,10 @@
  ],
  "variants": [
   {
-   "design": "Male narrator, about 35, deep warm resonant voice, neutral international English accent, clean studio sound. Loud, strong and close to the microphone. Quick confident pace, gripping storyteller, clear diction, very short pauses. Professional film trailer quality, natural, not robotic."
+   "design": "Male British narrator, about 38, deep smooth authoritative voice, clean studio sound. Loud, energetic and quick, suspenseful storytelling, crisp words, very short pauses. Premium cinema documentary quality."
   },
   {
-   "design": "Male American storyteller, about 40, rich textured baritone with a slight rasp, clean studio sound. Loud and powerful, fast flowing delivery that builds suspense, very short pauses, crystal clear words. Premium streaming documentary quality."
+   "design": "Male narrator, about 30, bright full mid-low voice, light Middle Eastern warmth but clear neutral English, clean studio sound. Loud, lively, quick, emotional storytelling with intensity, very short pauses. Professional audiobook thriller quality."
   }
  ]
 }
