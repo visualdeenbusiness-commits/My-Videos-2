@@ -1,31 +1,65 @@
 {
- "id": "wyrd_extra4",
- "speaker": "Ryan",
+ "id": "ya_voices1",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
- "instruct": "",
- "whisper": "none",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "whisper": "small.en",
  "lines": [
-  "The road was pure dust, and cars drove right next to the runners, so everybody was coughing like crazy!",
-  "Out of thirty two runners, only fourteen even finished!",
-  "He ate about two pounds of metal every single day. That's like eating a hammer for breakfast!",
-  "One shopping cart took him about four days. Imagine being the supermarket!",
-  "And he even ate a waterbed. With the water still inside!",
-  "The executioner even got a brand new pair of gloves for the job!",
-  "In another town, some bugs got sued for eating the vineyards. So the people offered them their own piece of land, if they promised to leave!",
-  "They tested it, and it actually worked. They could hear everything! So now they only had to train the cat.",
-  "Dogs want to make you happy. Cats think you work for them!",
-  "The first spy in history to leave a mission for a snack!"
+  "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
  ],
  "variants": [
   {
-   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
+   "design": "A 68-year-old American man, warm deep baritone with a little gravel, like a trusted documentary narrator telling a true story to one friend. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
+   "lines": [
+    "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
+   ]
   },
   {
-   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
+   "design": "A 72-year-old American grandfather, soft, kind and slightly husky, gentle humor in the voice, telling a story at the kitchen table. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
+   "lines": [
+    "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
+   ]
   },
   {
-   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
+   "design": "A 66-year-old American radio man, strong, loud, clear and confident, rich chest voice, calm authority without hurry. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
+   "lines": [
+    "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
+   ]
+  },
+  {
+   "design": "A 70-year-old American retired professor, thoughtful, warm mid-low voice, precise words, quietly curious and caring. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
+   "lines": [
+    "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
+   ]
+  },
+  {
+   "design": "A 64-year-old American woman, warm, low, steady voice, like a trusted public radio storyteller, caring and clear. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
+   "lines": [
+    "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
+   ]
+  },
+  {
+   "design": "A 70-year-old American man, plain-spoken, husky, relaxed and good-humored; he sounds puzzled when he cannot find a word. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone. ",
+   "lines": [
+    "Morning. Smells good. ... The table one. The, the stobbly. ... Strawberry! Strawberry. I said strawberry. ... I'm fine, Ruth. I probably slept on my arm. ... Ruth, it's gone. I feel fine."
+   ]
+  },
+  {
+   "design": "A 71-year-old American man, deep, slightly rough voice, slow and easygoing; he sounds puzzled when he cannot find a word. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone. ",
+   "lines": [
+    "Morning. Smells good. ... The table one. The, the stobbly. ... Strawberry! Strawberry. I said strawberry. ... I'm fine, Ruth. I probably slept on my arm. ... Ruth, it's gone. I feel fine."
+   ]
+  },
+  {
+   "design": "A 68-year-old American woman, warm, lively, a little teasing at first, then worried and firm. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone. ",
+   "lines": [
+    "You want jam on that, Walt? ... The stobbly? ... Walt? Walt, look at me. Smile for me. ... It started at ten past eight. I'm calling. ... Good. Then you can tell them that yourself."
+   ]
+  },
+  {
+   "design": "A 70-year-old American woman, gentle, slightly husky, teasing at first, then worried and firm. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone. ",
+   "lines": [
+    "You want jam on that, Walt? ... The stobbly? ... Walt? Walt, look at me. Smile for me. ... It started at ten past eight. I'm calling. ... Good. Then you can tell them that yourself."
+   ]
   }
  ]
 }
