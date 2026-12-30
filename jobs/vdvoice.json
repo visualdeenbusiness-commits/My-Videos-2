@@ -1,157 +1,181 @@
 {
- "id": "vdp1b",
- "takes": 3,
+ "id": "vdp1c",
+ "takes": 2,
+ "seed": 7,
  "groups": [
-  "This is Makkah, before the Hijrah. It is the middle of the day, and the sand is hot enough to burn the skin. A man is lying on his back in the open valley.",
-  "Two men come towards him, carrying a rock, and they put it down on his chest. Another man is standing over him. He is rich, and he is not in a hurry.",
-  "He says, \"You will stay like this until you die, or until you leave Muhammad.\"",
-  "The man under the rock is a slave. He has no money, and no family that can come for him. To make this stop, he only has to say what they want to hear.",
-  "He takes the little breath he has left, and he says one word. It is not the word they are waiting for.",
-  "Years later, in the same city, the door of the Kaaba opens. Makkah is now under Muslim control. The Messenger of Allah, peace be upon him, goes inside, and only three men go in with him.",
-  "Then the door is locked behind them. One of those three is the man from under the rock.",
-  "The people of Makkah are standing outside, waiting. This is the city that watched him burn. Now he is inside the House of Allah, and they are the ones at the door.",
-  "His name is Bilal ibn Rabah, may Allah be pleased with him. The Prophet, peace be upon him, said that he had heard his footsteps in Paradise.",
-  "So how does a man get from under that rock to the other side of that door? It starts about ten years before he was born, with an army and an elephant.",
-  "The army was marching on Makkah to tear down the Kaaba, and the man who led it was called Abraha.",
-  "He came from Abyssinia, the land on the other side of the Red Sea, where Ethiopia and Eritrea are today. Bilal's family came from that same land.",
-  "Abraha had made himself the ruler of Yemen. He had built a great church there, and he wanted all the Arabs to come to it.",
-  "But year after year they went to a plain house of stone instead, in a valley where nothing grows. So he decided to take the house away.",
-  "The people of Makkah could not fight an army like that. They climbed up into the hills around the city and waited for the end of the Kaaba.",
-  "In the morning the elephant was turned towards it, and it went down on its knees. They beat it, and it would not get up.",
-  "The books of seerah say that when they turned it back towards Yemen, it stood up and ran, and when they turned it to Makkah again, it went down on the ground.",
-  "Then the sky filled with birds. The Quran says that Allah sent them in flocks, and they threw stones of hard clay at those men, until the whole army was like straw that has been chewed.",
-  "And the house was still standing. The Arabs named the whole year after that elephant.",
-  "In that same year a boy was born in Makkah, in one of its noblest families. He was Muhammad, peace be upon him.",
-  "And about ten years later another boy was born in the same city, and nobody wrote it down. His family came from the land of Abraha. That boy was Bilal.",
-  "His father was called Rabah, and his mother was called Hamamah. She was a slave, and she belonged to a clan of Quraysh called Banu Jumah.",
-  "In those days the child of a slave woman belonged to the people who owned her. So Bilal had an owner before he had even opened his eyes.",
-  "He grew up tall and thin, with very dark skin and thick hair, and he walked behind another man's sheep through the dry hills around Makkah.",
-  "For the first thirty years of his life, that is almost everything we know about him. The man who owned him was Umayya ibn Khalaf, one of the chiefs of that clan. He was rich, he was heavy, and he was used to being obeyed.",
-  "You have already seen him. He was the man standing over the rock.",
+  "This is Makkah, before the Hijrah. It is the middle of the day, and the sand is hot enough to burn the skin. A man is lying on his back in the open valley. Two men come towards him, carrying a rock, and they put it down on his chest. Another man is standing over him. He is rich, and he is not in a hurry.",
+  "He says, \"You will stay like this until you die, or until you leave Muhammad.\" The man under the rock is a slave. He has no money, and no family that can come for him. To make this stop, he only has to say what they want to hear.",
+  "He takes the little breath he has left, and he says one word. It is not the word they are waiting for. Years later, in the same city, the door of the Kaaba opens. Makkah is now under Muslim control. The Messenger of Allah, peace be upon him, goes inside, and only three men go in with him.",
+  "Then the door is locked behind them. One of those three is the man from under the rock. The people of Makkah are standing outside, waiting. This is the city that watched him burn. Now he is inside the House of Allah, and they are the ones at the door.",
+  "His name is Bilal ibn Rabah, may Allah be pleased with him. The Prophet, peace be upon him, said that he had heard his footsteps in Paradise. So how does a man get from under that rock to the other side of that door? It starts about ten years before he was born, with an army and an elephant.",
+  "The army was marching on Makkah to tear down the Kaaba, and the man who led it was called Abraha. He came from Abyssinia, the land on the other side of the Red Sea, where Ethiopia and Eritrea are today. Bilal's family came from that same land.",
+  "Abraha had made himself the ruler of Yemen. He had built a great church there, and he wanted all the Arabs to come to it. But year after year they went to a plain house of stone instead, in a valley where nothing grows. So he decided to take the house away.",
+  "The people of Makkah could not fight an army like that. They climbed up into the hills around the city and waited for the end of the Kaaba. In the morning the elephant was turned towards it, and it went down on its knees. They beat it, and it would not get up.",
+  "The books of seerah say that when they turned it back towards Yemen, it stood up and ran, and when they turned it to Makkah again, it went down on the ground. Then the sky filled with birds. The Quran says that Allah sent them in flocks, and they threw stones of hard clay at those men, until the whole army was like straw that has been chewed.",
+  "And the house was still standing. The Arabs named the whole year after that elephant. In that same year a boy was born in Makkah, in one of its noblest families. He was Muhammad, peace be upon him.",
+  "And about ten years later another boy was born in the same city, and nobody wrote it down. His family came from the land of Abraha. That boy was Bilal. His father was called Rabah, and his mother was called Hamamah. She was a slave, and she belonged to a clan of Quraysh called Banu Jumah.",
+  "In those days the child of a slave woman belonged to the people who owned her. So Bilal had an owner before he had even opened his eyes. He grew up tall and thin, with very dark skin and thick hair, and he walked behind another man's sheep through the dry hills around Makkah.",
+  "For the first thirty years of his life, that is almost everything we know about him. The man who owned him was Umayya ibn Khalaf, one of the chiefs of that clan. He was rich, he was heavy, and he was used to being obeyed. You have already seen him. He was the man standing over the rock.",
   "In those days Makkah had no king, no police and no prison. What kept a man safe was his clan. If somebody hurt him, his brothers and his cousins would come for revenge.",
-  "So a man in Makkah was as safe as the number of people who would be angry for him. Behind the son of a great family stood hundreds of men. Behind Bilal stood nobody.",
-  "He could be sold in the morning and beaten in the evening, and not one person in the city would raise his voice about it.",
-  "That was how Makkah counted a man, and everybody there had learned to live with it, the rich and the poor.",
-  "Then the child who was born in the year of the elephant, who was now a man of forty, began to say something that did not fit into the counting."
+  "So a man in Makkah was as safe as the number of people who would be angry for him. Behind the son of a great family stood hundreds of men. Behind Bilal stood nobody. He could be sold in the morning and beaten in the evening, and not one person in the city would raise his voice about it.",
+  "That was how Makkah counted a man, and everybody there had learned to live with it, the rich and the poor. Then the child who was born in the year of the elephant, who was now a man of forty, began to say something that did not fit into the counting."
  ],
  "shards": [
   {
-   "voice": "ryan",
+   "voices": [
+    "ra",
+    "rb"
+   ],
    "groups": [
-    24
+    0
    ]
   },
   {
-   "voice": "ryan",
+   "voices": [
+    "ra",
+    "rb"
+   ],
    "groups": [
-    5,
-    25
+    1
    ]
   },
   {
-   "voice": "ryan",
+   "voices": [
+    "ra",
+    "rb"
+   ],
    "groups": [
-    2,
-    17
+    2
    ]
   },
   {
-   "voice": "ryan",
+   "voices": [
+    "ra",
+    "rb"
+   ],
    "groups": [
-    18,
-    26
+    3
    ]
   },
   {
-   "voice": "ryan",
+   "voices": [
+    "ra",
+    "rb"
+   ],
    "groups": [
-    6,
-    27
+    4
    ]
   },
   {
-   "voice": "ryan",
+   "voices": [
+    "ra",
+    "rb"
+   ],
    "groups": [
-    7,
+    5
+   ]
+  },
+  {
+   "voices": [
+    "ra",
+    "rb"
+   ],
+   "groups": [
+    6
+   ]
+  },
+  {
+   "voices": [
+    "ra",
+    "rb"
+   ],
+   "groups": [
+    7
+   ]
+  },
+  {
+   "voices": [
+    "ra",
+    "rb"
+   ],
+   "groups": [
+    8
+   ]
+  },
+  {
+   "voices": [
+    "ra",
+    "rb"
+   ],
+   "groups": [
+    9
+   ]
+  },
+  {
+   "voices": [
+    "ra",
+    "rb"
+   ],
+   "groups": [
     10
    ]
   },
   {
-   "voice": "ryan",
+   "voices": [
+    "ra",
+    "rb"
+   ],
    "groups": [
-    4,
-    16
+    11
    ]
   },
   {
-   "voice": "ryan",
+   "voices": [
+    "ra",
+    "rb"
+   ],
    "groups": [
-    0,
-    29
-   ]
-  },
-  {
-   "voice": "ryan",
-   "groups": [
-    19,
-    20
-   ]
-  },
-  {
-   "voice": "ryan",
-   "groups": [
-    3,
-    28
-   ]
-  },
-  {
-   "voice": "ryan",
-   "groups": [
-    9,
-    15
-   ]
-  },
-  {
-   "voice": "ryan",
-   "groups": [
-    1,
     12
    ]
   },
   {
-   "voice": "ryan",
+   "voices": [
+    "ra",
+    "rb"
+   ],
    "groups": [
-    11,
     13
    ]
   },
   {
-   "voice": "ryan",
+   "voices": [
+    "ra",
+    "rb"
+   ],
    "groups": [
-    22,
-    30
+    14
    ]
   },
   {
-   "voice": "ryan",
+   "voices": [
+    "ra",
+    "rb"
+   ],
    "groups": [
-    8,
-    21
-   ]
-  },
-  {
-   "voice": "ryan",
-   "groups": [
-    14,
-    23
+    15
    ]
   }
  ],
  "voices": {
-  "ryan": {
-   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
-   "ref": "assets/vd/ryan_tone.wav",
-   "ref_text": "This is Makkah, before the Hijrah. It is the middle of the day, and the sand is hot enough to burn the skin. A man is lying on his back in the open valley. Two men come towards him, carrying a rock, and they put it down on his chest. Another man is standing over him. He is rich, and he is not in a hurry. He says, \"You will stay like this until you die, or until you leave Muhammad.\" The man under the rock is a slave. He has no money, and no family that can come for him. He takes the little breath he has left, and he says one word. It is not the word they are waiting for."
+  "ra": {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+   "speaker": "Ryan",
+   "instruct": "Clear, open, confident documentary storyteller. Bright and forward voice, crisp words, warm and friendly but serious, full steady energy from start to end, brisk flowing pace with short pauses only."
+  },
+  "rb": {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+   "speaker": "Ryan",
+   "instruct": "Professional documentary presenter speaking up to an audience. Open, bright, projected voice with crisp diction, engaged and expressive, real emotion in the important words, brisk flowing pace with short pauses only."
   }
  }
 }
