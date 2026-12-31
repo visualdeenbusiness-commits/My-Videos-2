@@ -1,0 +1,10 @@
+MODEL Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign loaded in 23 s
+SPEAKERS dict_keys([])
+v1_line 1: 51.1s audio in 431s
+v1_line 2: 37.8s audio in 316s
+v2_line 1: 61.8s audio in 525s
+v2_line 2: 42.4s audio in 358s
+v3_line 1: 8.3s audio in 71s
+v4_line 1: 10.0s audio in 84s
+TOTAL audio 211.4 s; time 1808 s
+WORDS done
