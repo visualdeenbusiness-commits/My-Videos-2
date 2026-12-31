@@ -1,64 +1,37 @@
 {
- "id": "ya_voices1",
+ "id": "ya_night1",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
  "whisper": "small.en",
  "lines": [
-  "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
+  "It's seven minutes past three in the morning. The house is quiet. The street is quiet. And you are wide awake. Again. You didn't hear a noise. You didn't have a bad dream. So who woke you up? Somebody inside. In fact, there are four of them. And one of them has been working on it since yesterday afternoon. Come down here. This is your left ankle. All day long, gravity has been parking water in here. You saw it last night. Your sock left a ring. When you were forty, your legs squeezed that water back up while you walked. Now, some of it waits. And at half past ten, you did the one thing it was waiting for. You lay down. Now nothing holds it. It slips into your blood, and it starts climbing home.",
+  "Your heart feels it first. The same old pump, suddenly fuller. So it sends a message to the kidneys. Too much water. Get rid of it. Now, your kidneys used to rest at night. At bedtime, your brain told them, hold the water until morning. With age, that signal often gets weaker. So at one in the morning, when the factory should be dark, every light is on. And drop by drop, it all arrives here. It used to wait politely until it was full. Now, it rings early."
  ],
  "variants": [
   {
-   "design": "A 68-year-old American man, warm deep baritone with a little gravel, like a trusted documentary narrator telling a true story to one friend. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
+   "design": "A 70-year-old American retired professor, thoughtful, warm mid-low voice, precise words, quietly curious and caring. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
    "lines": [
-    "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
-   ]
-  },
-  {
-   "design": "A 72-year-old American grandfather, soft, kind and slightly husky, gentle humor in the voice, telling a story at the kitchen table. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
-   "lines": [
-    "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
-   ]
-  },
-  {
-   "design": "A 66-year-old American radio man, strong, loud, clear and confident, rich chest voice, calm authority without hurry. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
-   "lines": [
-    "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
+    "It's seven minutes past three in the morning. The house is quiet. The street is quiet. And you are wide awake. Again. You didn't hear a noise. You didn't have a bad dream. So who woke you up? Somebody inside. In fact, there are four of them. And one of them has been working on it since yesterday afternoon. Come down here. This is your left ankle. All day long, gravity has been parking water in here. You saw it last night. Your sock left a ring. When you were forty, your legs squeezed that water back up while you walked. Now, some of it waits. And at half past ten, you did the one thing it was waiting for. You lay down. Now nothing holds it. It slips into your blood, and it starts climbing home.",
+    "Your heart feels it first. The same old pump, suddenly fuller. So it sends a message to the kidneys. Too much water. Get rid of it. Now, your kidneys used to rest at night. At bedtime, your brain told them, hold the water until morning. With age, that signal often gets weaker. So at one in the morning, when the factory should be dark, every light is on. And drop by drop, it all arrives here. It used to wait politely until it was full. Now, it rings early."
    ]
   },
   {
    "design": "A 70-year-old American retired professor, thoughtful, warm mid-low voice, precise words, quietly curious and caring. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
    "lines": [
-    "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
+    "It's seven minutes past three in the morning. The house is quiet. The street is quiet. And you are wide awake. Again. You didn't hear a noise. You didn't have a bad dream. So who woke you up? Somebody inside. In fact, there are four of them. And one of them has been working on it since yesterday afternoon. Come down here. This is your left ankle. All day long, gravity has been parking water in here. You saw it last night. Your sock left a ring. When you were forty, your legs squeezed that water back up while you walked. Now, some of it waits. And at half past ten, you did the one thing it was waiting for. You lay down. Now nothing holds it. It slips into your blood, and it starts climbing home.",
+    "Your heart feels it first. The same old pump, suddenly fuller. So it sends a message to the kidneys. Too much water. Get rid of it. Now, your kidneys used to rest at night. At bedtime, your brain told them, hold the water until morning. With age, that signal often gets weaker. So at one in the morning, when the factory should be dark, every light is on. And drop by drop, it all arrives here. It used to wait politely until it was full. Now, it rings early."
    ]
   },
   {
-   "design": "A 64-year-old American woman, warm, low, steady voice, like a trusted public radio storyteller, caring and clear. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
+   "design": "A 71-year-old American man, deep, slightly rough voice, slow and easygoing; he sounds puzzled when he cannot find a word. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone.  It is the middle of the night, so the voice is low, sleepy and soft.",
    "lines": [
-    "Your coffee is still hot. And that matters. Because before it goes cold, a stroke will start inside your head, and then disappear. The disappearing is the dangerous part. It's an ordinary Tuesday. Ruth is making toast, the same as every morning for forty-four years. You know the answer. Strawberry. But this is what comes out. She thinks you're being funny. So you try again. The word is right there. You just can't reach it. And then the spoon falls. You didn't drop it. Your right hand simply let go. Come inside. The trouble started lower than you'd think. Not in your brain. In your neck."
+    "Three. Go back to sleep. ... I'll be right back. ... I'm fine. ... I am now."
    ]
   },
   {
-   "design": "A 70-year-old American man, plain-spoken, husky, relaxed and good-humored; he sounds puzzled when he cannot find a word. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone. ",
+   "design": "A 68-year-old American woman, warm, lively, a little teasing at first, then worried and firm. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone.  It is the middle of the night, so the voice is low, sleepy and soft.",
    "lines": [
-    "Morning. Smells good. ... The table one. The, the stobbly. ... Strawberry! Strawberry. I said strawberry. ... I'm fine, Ruth. I probably slept on my arm. ... Ruth, it's gone. I feel fine."
-   ]
-  },
-  {
-   "design": "A 71-year-old American man, deep, slightly rough voice, slow and easygoing; he sounds puzzled when he cannot find a word. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone. ",
-   "lines": [
-    "Morning. Smells good. ... The table one. The, the stobbly. ... Strawberry! Strawberry. I said strawberry. ... I'm fine, Ruth. I probably slept on my arm. ... Ruth, it's gone. I feel fine."
-   ]
-  },
-  {
-   "design": "A 68-year-old American woman, warm, lively, a little teasing at first, then worried and firm. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone. ",
-   "lines": [
-    "You want jam on that, Walt? ... The stobbly? ... Walt? Walt, look at me. Smile for me. ... It started at ten past eight. I'm calling. ... Good. Then you can tell them that yourself."
-   ]
-  },
-  {
-   "design": "A 70-year-old American woman, gentle, slightly husky, teasing at first, then worried and firm. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone. ",
-   "lines": [
-    "You want jam on that, Walt? ... The stobbly? ... Walt? Walt, look at me. Smile for me. ... It started at ten past eight. I'm calling. ... Good. Then you can tell them that yourself."
+    "Walt? What time is it? ... Sit a minute first. ... Sit. ... Stop counting. ... Walt? Are you awake?"
    ]
   }
  ]
