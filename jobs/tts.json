@@ -1,15 +1,15 @@
 {
- "id": "wyrd_danceB",
+ "id": "wyrd_danceC",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "",
  "whisper": "none",
  "lines": [
-  "So the town asked the doctors. And the doctors said, easy, it's hot blood! The cure is, more dancing!",
-  "Yes, really! So the town built a big stage, and hired a whole band!",
-  "They even paid strong men, to hold up the tired people. And when they slowed down, the band just played faster!",
-  "And guess what? It got so much worse! People came to watch, and then they started dancing too! About four hundred people!"
+  "Some of them reportedly danced until they died. So the town finally said, okay, stop the music! And dancing was banned!",
+  "Then they put the dancers on wagons, drove them to a holy shrine, and gave them, special red shoes!",
+  "And somehow, the dancing stopped! And five hundred years later, nobody really knows why it started.",
+  "Maybe it was stress. Maybe it was bad bread. So if your foot starts moving right now, run!"
  ],
  "variants": [
   {
