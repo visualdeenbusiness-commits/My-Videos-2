@@ -1,16 +1,15 @@
 {
- "id": "wyrd_danceA",
+ "id": "wyrd_danceB",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "",
  "whisper": "none",
  "lines": [
-  "In fifteen eighteen, a whole town started dancing. And nobody could stop!",
-  "It began with one woman, in Strasbourg. She walked into the street and started to dance. There was no music. No party. Nothing!",
-  "She danced all day, until she fell down. Then she woke up, and she danced again! For almost a week!",
-  "But it gets weirder! About thirty neighbors joined her. And then it was hundreds!",
-  "They were crying. Their feet were bleeding. And they still kept dancing!"
+  "So the town asked the doctors. And the doctors said, easy, it's hot blood! The cure is, more dancing!",
+  "Yes, really! So the town built a big stage, and hired a whole band!",
+  "They even paid strong men, to hold up the tired people. And when they slowed down, the band just played faster!",
+  "And guess what? It got so much worse! People came to watch, and then they started dancing too! About four hundred people!"
  ],
  "variants": [
   {
