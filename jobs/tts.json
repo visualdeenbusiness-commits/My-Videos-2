@@ -1,37 +1,172 @@
 {
- "id": "ya_night1",
+ "id": "ya_s1d",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
  "whisper": "small.en",
  "lines": [
-  "It's seven minutes past three in the morning. The house is quiet. The street is quiet. And you are wide awake. Again. You didn't hear a noise. You didn't have a bad dream. So who woke you up? Somebody inside. In fact, there are four of them. And one of them has been working on it since yesterday afternoon. Come down here. This is your left ankle. All day long, gravity has been parking water in here. You saw it last night. Your sock left a ring. When you were forty, your legs squeezed that water back up while you walked. Now, some of it waits. And at half past ten, you did the one thing it was waiting for. You lay down. Now nothing holds it. It slips into your blood, and it starts climbing home.",
-  "Your heart feels it first. The same old pump, suddenly fuller. So it sends a message to the kidneys. Too much water. Get rid of it. Now, your kidneys used to rest at night. At bedtime, your brain told them, hold the water until morning. With age, that signal often gets weaker. So at one in the morning, when the factory should be dark, every light is on. And drop by drop, it all arrives here. It used to wait politely until it was full. Now, it rings early."
+  "Grandpa, your drum is weird. ... Grandma's goes boom, boom, boom. Yours goes boom. Boom-boom. Boom. It's playing jazz."
  ],
  "variants": [
   {
-   "design": "A 70-year-old American retired professor, thoughtful, warm mid-low voice, precise words, quietly curious and caring. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
+   "design": "A seven-year-old American girl, bright, curious and very serious about her game, talking to her grandfather. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
    "lines": [
-    "It's seven minutes past three in the morning. The house is quiet. The street is quiet. And you are wide awake. Again. You didn't hear a noise. You didn't have a bad dream. So who woke you up? Somebody inside. In fact, there are four of them. And one of them has been working on it since yesterday afternoon. Come down here. This is your left ankle. All day long, gravity has been parking water in here. You saw it last night. Your sock left a ring. When you were forty, your legs squeezed that water back up while you walked. Now, some of it waits. And at half past ten, you did the one thing it was waiting for. You lay down. Now nothing holds it. It slips into your blood, and it starts climbing home.",
-    "Your heart feels it first. The same old pump, suddenly fuller. So it sends a message to the kidneys. Too much water. Get rid of it. Now, your kidneys used to rest at night. At bedtime, your brain told them, hold the water until morning. With age, that signal often gets weaker. So at one in the morning, when the factory should be dark, every light is on. And drop by drop, it all arrives here. It used to wait politely until it was full. Now, it rings early."
+    "Grandpa, your drum is weird. ... Grandma's goes boom, boom, boom. Yours goes boom. Boom-boom. Boom. It's playing jazz."
    ]
   },
   {
-   "design": "A 70-year-old American retired professor, thoughtful, warm mid-low voice, precise words, quietly curious and caring. American accent. Natural human speech, not an announcer reading, clear words, medium-slow pace, short pauses, close microphone, clean studio sound. ",
+   "design": "A seven-year-old American girl, bright, curious and very serious about her game, talking to her grandfather. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
    "lines": [
-    "It's seven minutes past three in the morning. The house is quiet. The street is quiet. And you are wide awake. Again. You didn't hear a noise. You didn't have a bad dream. So who woke you up? Somebody inside. In fact, there are four of them. And one of them has been working on it since yesterday afternoon. Come down here. This is your left ankle. All day long, gravity has been parking water in here. You saw it last night. Your sock left a ring. When you were forty, your legs squeezed that water back up while you walked. Now, some of it waits. And at half past ten, you did the one thing it was waiting for. You lay down. Now nothing holds it. It slips into your blood, and it starts climbing home.",
-    "Your heart feels it first. The same old pump, suddenly fuller. So it sends a message to the kidneys. Too much water. Get rid of it. Now, your kidneys used to rest at night. At bedtime, your brain told them, hold the water until morning. With age, that signal often gets weaker. So at one in the morning, when the factory should be dark, every light is on. And drop by drop, it all arrives here. It used to wait politely until it was full. Now, it rings early."
+    "Grandpa, your drum is weird. ... Grandma's goes boom, boom, boom. Yours goes boom. Boom-boom. Boom. It's playing jazz."
    ]
   },
   {
-   "design": "A 71-year-old American man, deep, slightly rough voice, slow and easygoing; he sounds puzzled when he cannot find a word. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone.  It is the middle of the night, so the voice is low, sleepy and soft.",
+   "design": "A seven-year-old American girl, bright, curious and very serious about her game, talking to her grandfather. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
    "lines": [
-    "Three. Go back to sleep. ... I'll be right back. ... I'm fine. ... I am now."
+    "Grandpa, your drum is weird. ... Grandma's goes boom, boom, boom. Yours goes boom. Boom-boom. Boom. It's playing jazz."
    ]
   },
   {
-   "design": "A 68-year-old American woman, warm, lively, a little teasing at first, then worried and firm. American accent. Real conversation between a husband and wife at breakfast, natural and unrehearsed, clean close microphone.  It is the middle of the night, so the voice is low, sleepy and soft.",
+   "design": "An eleven-year-old American girl, clear, proud and friendly, explaining the drawing she made to her family. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
    "lines": [
-    "Walt? What time is it? ... Sit a minute first. ... Sit. ... Stop counting. ... Walt? Are you awake?"
+    "B is for balance. Grandpa leaned. E is for eyes, if they suddenly go blurry. F is for face. A is for arms. S is for speech. ... Exactly. And T is for time. You call nine one one."
+   ]
+  },
+  {
+   "design": "An eleven-year-old American girl, clear, proud and friendly, explaining the drawing she made to her family. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "B is for balance. Grandpa leaned. E is for eyes, if they suddenly go blurry. F is for face. A is for arms. S is for speech. ... Exactly. And T is for time. You call nine one one."
+   ]
+  },
+  {
+   "design": "An eleven-year-old American girl, clear, proud and friendly, explaining the drawing she made to her family. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "B is for balance. Grandpa leaned. E is for eyes, if they suddenly go blurry. F is for face. A is for arms. S is for speech. ... Exactly. And T is for time. You call nine one one."
+   ]
+  },
+  {
+   "design": "A 42-year-old American paramedic, male, calm, kind and quick, steady voice, asking questions in a family home in the early morning. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "When did it start? ... Okay. Then tell me this. When did you last see him normal? ... You're sure? ... The one about the book? ... Eleven fifty-two. Got it."
+   ]
+  },
+  {
+   "design": "A 42-year-old American paramedic, male, calm, kind and quick, steady voice, asking questions in a family home in the early morning. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "When did it start? ... Okay. Then tell me this. When did you last see him normal? ... You're sure? ... The one about the book? ... Eleven fifty-two. Got it."
+   ]
+  },
+  {
+   "design": "A 42-year-old American paramedic, male, calm, kind and quick, steady voice, asking questions in a family home in the early morning. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "When did it start? ... Okay. Then tell me this. When did you last see him normal? ... You're sure? ... The one about the book? ... Eleven fifty-two. Got it."
+   ]
+  },
+  {
+   "design": "A 50-year-old American nurse, female, soft, kind voice, speaking quietly next to a hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "Walt, did you have any warning signs before this? ... Take your time."
+   ]
+  },
+  {
+   "design": "A 50-year-old American nurse, female, soft, kind voice, speaking quietly next to a hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "Walt, did you have any warning signs before this? ... Take your time."
+   ]
+  },
+  {
+   "design": "A 50-year-old American nurse, female, soft, kind voice, speaking quietly next to a hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "Walt, did you have any warning signs before this? ... Take your time."
+   ]
+  },
+  {
+   "design": "A 76-year-old American man, lonely but dry-humored, thin, slightly cracked voice, quiet. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "You two are lucky. ... And who's going to count for me?"
+   ]
+  },
+  {
+   "design": "A 76-year-old American man, lonely but dry-humored, thin, slightly cracked voice, quiet. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "You two are lucky. ... And who's going to count for me?"
+   ]
+  },
+  {
+   "design": "A 76-year-old American man, lonely but dry-humored, thin, slightly cracked voice, quiet. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "You two are lucky. ... And who's going to count for me?"
+   ]
+  },
+  {
+   "design": "A 71-year-old American man, deep, slightly rough voice. He is having a stroke: half of his mouth is weak, he speaks slowly, slurred and unclear, searching for words, with effort. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "Ahm... fime. ... Glue... the... the... ... Fime."
+   ]
+  },
+  {
+   "design": "A 71-year-old American man, deep, slightly rough voice. He is having a stroke: half of his mouth is weak, he speaks slowly, slurred and unclear, searching for words, with effort. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "Ahm... fime. ... Glue... the... the... ... Fime."
+   ]
+  },
+  {
+   "design": "A 71-year-old American man, deep, slightly rough voice. He is having a stroke: half of his mouth is weak, he speaks slowly, slurred and unclear, searching for words, with effort. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "Ahm... fime. ... Glue... the... the... ... Fime."
+   ]
+  },
+  {
+   "design": "A 71-year-old American man, deep, slightly rough voice, weak and hoarse in a hospital bed, speaking very slowly, with long effort for each word, quiet and moved. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "F... ... Ruth. ... Why didn't you... say?"
+   ]
+  },
+  {
+   "design": "A 71-year-old American man, deep, slightly rough voice, weak and hoarse in a hospital bed, speaking very slowly, with long effort for each word, quiet and moved. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "F... ... Ruth. ... Why didn't you... say?"
+   ]
+  },
+  {
+   "design": "A 71-year-old American man, deep, slightly rough voice, weak and hoarse in a hospital bed, speaking very slowly, with long effort for each word, quiet and moved. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "F... ... Ruth. ... Why didn't you... say?"
+   ]
+  },
+  {
+   "design": "A 71-year-old American man, deep, slightly rough voice, slow and easygoing, at breakfast; he says a wrong word and is puzzled by it. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "The spoon is... Thursday. ... I said, I'm fine. ... You're calling them for a cup?"
+   ]
+  },
+  {
+   "design": "A 71-year-old American man, deep, slightly rough voice, slow and easygoing, at breakfast; he says a wrong word and is puzzled by it. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "The spoon is... Thursday. ... I said, I'm fine. ... You're calling them for a cup?"
+   ]
+  },
+  {
+   "design": "A 71-year-old American man, deep, slightly rough voice, slow and easygoing, at breakfast; he says a wrong word and is puzzled by it. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "The spoon is... Thursday. ... I said, I'm fine. ... You're calling them for a cup?"
+   ]
+  },
+  {
+   "design": "A 68-year-old American woman, warm voice, low and quiet, sad but loving, close to tears, sitting next to her husband's hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "I did, Walt. Every time. ... I had the phone in my hand. And I put it down. That one is mine."
+   ]
+  },
+  {
+   "design": "A 68-year-old American woman, warm voice, low and quiet, sad but loving, close to tears, sitting next to her husband's hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "I did, Walt. Every time. ... I had the phone in my hand. And I put it down. That one is mine."
+   ]
+  },
+  {
+   "design": "A 68-year-old American woman, warm voice, low and quiet, sad but loving, close to tears, sitting next to her husband's hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
+   "lines": [
+    "I did, Walt. Every time. ... I had the phone in my hand. And I put it down. That one is mine."
    ]
   }
  ]
