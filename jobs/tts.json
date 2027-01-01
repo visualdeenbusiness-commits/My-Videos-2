@@ -1,173 +1,26 @@
 {
- "id": "ya_s1d",
+ "id": "wyrd_danceA",
+ "speaker": "Ryan",
  "language": "English",
- "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
- "whisper": "small.en",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "instruct": "",
+ "whisper": "none",
  "lines": [
-  "Grandpa, your drum is weird. ... Grandma's goes boom, boom, boom. Yours goes boom. Boom-boom. Boom. It's playing jazz."
+  "In fifteen eighteen, a whole town started dancing. And nobody could stop!",
+  "It began with one woman, in Strasbourg. She walked into the street and started to dance. There was no music. No party. Nothing!",
+  "She danced all day, until she fell down. Then she woke up, and she danced again! For almost a week!",
+  "But it gets weirder! About thirty neighbors joined her. And then it was hundreds!",
+  "They were crying. Their feet were bleeding. And they still kept dancing!"
  ],
  "variants": [
   {
-   "design": "A seven-year-old American girl, bright, curious and very serious about her game, talking to her grandfather. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "Grandpa, your drum is weird. ... Grandma's goes boom, boom, boom. Yours goes boom. Boom-boom. Boom. It's playing jazz."
-   ]
+   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
   },
   {
-   "design": "A seven-year-old American girl, bright, curious and very serious about her game, talking to her grandfather. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "Grandpa, your drum is weird. ... Grandma's goes boom, boom, boom. Yours goes boom. Boom-boom. Boom. It's playing jazz."
-   ]
+   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
   },
   {
-   "design": "A seven-year-old American girl, bright, curious and very serious about her game, talking to her grandfather. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "Grandpa, your drum is weird. ... Grandma's goes boom, boom, boom. Yours goes boom. Boom-boom. Boom. It's playing jazz."
-   ]
-  },
-  {
-   "design": "An eleven-year-old American girl, clear, proud and friendly, explaining the drawing she made to her family. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "B is for balance. Grandpa leaned. E is for eyes, if they suddenly go blurry. F is for face. A is for arms. S is for speech. ... Exactly. And T is for time. You call nine one one."
-   ]
-  },
-  {
-   "design": "An eleven-year-old American girl, clear, proud and friendly, explaining the drawing she made to her family. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "B is for balance. Grandpa leaned. E is for eyes, if they suddenly go blurry. F is for face. A is for arms. S is for speech. ... Exactly. And T is for time. You call nine one one."
-   ]
-  },
-  {
-   "design": "An eleven-year-old American girl, clear, proud and friendly, explaining the drawing she made to her family. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "B is for balance. Grandpa leaned. E is for eyes, if they suddenly go blurry. F is for face. A is for arms. S is for speech. ... Exactly. And T is for time. You call nine one one."
-   ]
-  },
-  {
-   "design": "A 42-year-old American paramedic, male, calm, kind and quick, steady voice, asking questions in a family home in the early morning. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "When did it start? ... Okay. Then tell me this. When did you last see him normal? ... You're sure? ... The one about the book? ... Eleven fifty-two. Got it."
-   ]
-  },
-  {
-   "design": "A 42-year-old American paramedic, male, calm, kind and quick, steady voice, asking questions in a family home in the early morning. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "When did it start? ... Okay. Then tell me this. When did you last see him normal? ... You're sure? ... The one about the book? ... Eleven fifty-two. Got it."
-   ]
-  },
-  {
-   "design": "A 42-year-old American paramedic, male, calm, kind and quick, steady voice, asking questions in a family home in the early morning. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "When did it start? ... Okay. Then tell me this. When did you last see him normal? ... You're sure? ... The one about the book? ... Eleven fifty-two. Got it."
-   ]
-  },
-  {
-   "design": "A 50-year-old American nurse, female, soft, kind voice, speaking quietly next to a hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "Walt, did you have any warning signs before this? ... Take your time."
-   ]
-  },
-  {
-   "design": "A 50-year-old American nurse, female, soft, kind voice, speaking quietly next to a hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "Walt, did you have any warning signs before this? ... Take your time."
-   ]
-  },
-  {
-   "design": "A 50-year-old American nurse, female, soft, kind voice, speaking quietly next to a hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "Walt, did you have any warning signs before this? ... Take your time."
-   ]
-  },
-  {
-   "design": "A 76-year-old American man, lonely but dry-humored, thin, slightly cracked voice, quiet. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "You two are lucky. ... And who's going to count for me?"
-   ]
-  },
-  {
-   "design": "A 76-year-old American man, lonely but dry-humored, thin, slightly cracked voice, quiet. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "You two are lucky. ... And who's going to count for me?"
-   ]
-  },
-  {
-   "design": "A 76-year-old American man, lonely but dry-humored, thin, slightly cracked voice, quiet. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "You two are lucky. ... And who's going to count for me?"
-   ]
-  },
-  {
-   "design": "A 71-year-old American man, deep, slightly rough voice. He is having a stroke: half of his mouth is weak, he speaks slowly, slurred and unclear, searching for words, with effort. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "Ahm... fime. ... Glue... the... the... ... Fime."
-   ]
-  },
-  {
-   "design": "A 71-year-old American man, deep, slightly rough voice. He is having a stroke: half of his mouth is weak, he speaks slowly, slurred and unclear, searching for words, with effort. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "Ahm... fime. ... Glue... the... the... ... Fime."
-   ]
-  },
-  {
-   "design": "A 71-year-old American man, deep, slightly rough voice. He is having a stroke: half of his mouth is weak, he speaks slowly, slurred and unclear, searching for words, with effort. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "Ahm... fime. ... Glue... the... the... ... Fime."
-   ]
-  },
-  {
-   "design": "A 71-year-old American man, deep, slightly rough voice, weak and hoarse in a hospital bed, speaking very slowly, with long effort for each word, quiet and moved. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "F... ... Ruth. ... Why didn't you... say?"
-   ]
-  },
-  {
-   "design": "A 71-year-old American man, deep, slightly rough voice, weak and hoarse in a hospital bed, speaking very slowly, with long effort for each word, quiet and moved. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "F... ... Ruth. ... Why didn't you... say?"
-   ]
-  },
-  {
-   "design": "A 71-year-old American man, deep, slightly rough voice, weak and hoarse in a hospital bed, speaking very slowly, with long effort for each word, quiet and moved. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "F... ... Ruth. ... Why didn't you... say?"
-   ]
-  },
-  {
-   "design": "A 71-year-old American man, deep, slightly rough voice, slow and easygoing, at breakfast; he says a wrong word and is puzzled by it. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "The spoon is... Thursday. ... I said, I'm fine. ... You're calling them for a cup?"
-   ]
-  },
-  {
-   "design": "A 71-year-old American man, deep, slightly rough voice, slow and easygoing, at breakfast; he says a wrong word and is puzzled by it. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "The spoon is... Thursday. ... I said, I'm fine. ... You're calling them for a cup?"
-   ]
-  },
-  {
-   "design": "A 71-year-old American man, deep, slightly rough voice, slow and easygoing, at breakfast; he says a wrong word and is puzzled by it. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "The spoon is... Thursday. ... I said, I'm fine. ... You're calling them for a cup?"
-   ]
-  },
-  {
-   "design": "A 68-year-old American woman, warm voice, low and quiet, sad but loving, close to tears, sitting next to her husband's hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "I did, Walt. Every time. ... I had the phone in my hand. And I put it down. That one is mine."
-   ]
-  },
-  {
-   "design": "A 68-year-old American woman, warm voice, low and quiet, sad but loving, close to tears, sitting next to her husband's hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "I did, Walt. Every time. ... I had the phone in my hand. And I put it down. That one is mine."
-   ]
-  },
-  {
-   "design": "A 68-year-old American woman, warm voice, low and quiet, sad but loving, close to tears, sitting next to her husband's hospital bed. American accent. Real conversation, natural and unrehearsed, not an announcer, clean close microphone.",
-   "lines": [
-    "I did, Walt. Every time. ... I had the phone in my hand. And I put it down. That one is mine."
-   ]
+   "instruct": "Speak like a gripping true-story narrator: clear, confident, slightly mysterious, brisk pace with no long pauses, strong emphasis on the year and on the last sentence."
   }
  ]
 }
