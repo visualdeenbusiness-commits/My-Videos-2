@@ -1,16 +1,15 @@
 {
- "id": "wyrd_captA",
+ "id": "wyrd_captB",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "",
  "whisper": "none",
  "lines": [
-  "In nineteen oh six, a broke shoemaker robbed a whole city hall! And all he needed, was a costume!",
-  "His name was Wilhelm Voigt. He had spent half his life in prison, and nobody would give him a job.",
-  "So he went shopping! He bought an old army coat, a hat, and a sword. And boom! Now he was a captain!",
-  "Then he walked up to some real soldiers in Berlin, and yelled, follow me! And they did! Nobody asked him one single question!",
-  "He put them on a train, bought them beer and sausages, and marched them into a little town."
+  "They stormed the city hall! And he told the mayor, you are under arrest!",
+  "The mayor said, where is your warrant? And he just pointed at the soldiers!",
+  "He even ordered the real police, to keep the streets quiet, while he robbed the place!",
+  "Then he took all the money! And he was so polite, he even signed a receipt!"
  ],
  "variants": [
   {
