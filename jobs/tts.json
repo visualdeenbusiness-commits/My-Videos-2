@@ -1,15 +1,15 @@
 {
- "id": "wyrd_captB",
+ "id": "wyrd_captC",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "",
  "whisper": "none",
  "lines": [
-  "They stormed the city hall! And he told the mayor, you are under arrest!",
-  "The mayor said, where is your warrant? And he just pointed at the soldiers!",
-  "He even ordered the real police, to keep the streets quiet, while he robbed the place!",
-  "Then he took all the money! And he was so polite, he even signed a receipt!"
+  "He sent the mayor to Berlin as a prisoner, told the soldiers, stay right here, and walked back to the train!",
+  "Then he changed his clothes, and disappeared! And the soldiers were still standing there, guarding nothing!",
+  "It took ten days to catch him. But the whole world was laughing! Even the emperor laughed, and let him out early!",
+  "And then the shoemaker became a star! He went on tour, and sold signed photos. So remember, if you look important, nobody checks!"
  ],
  "variants": [
   {
