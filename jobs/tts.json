@@ -1,15 +1,16 @@
 {
- "id": "wyrd_danceC",
+ "id": "wyrd_captA",
  "speaker": "Ryan",
  "language": "English",
  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
  "instruct": "",
  "whisper": "none",
  "lines": [
-  "Some of them reportedly danced until they died. So the town finally said, okay, stop the music! And dancing was banned!",
-  "Then they put the dancers on wagons, drove them to a holy shrine, and gave them, special red shoes!",
-  "And somehow, the dancing stopped! And five hundred years later, nobody really knows why it started.",
-  "Maybe it was stress. Maybe it was bad bread. So if your foot starts moving right now, run!"
+  "In nineteen oh six, a broke shoemaker robbed a whole city hall! And all he needed, was a costume!",
+  "His name was Wilhelm Voigt. He had spent half his life in prison, and nobody would give him a job.",
+  "So he went shopping! He bought an old army coat, a hat, and a sword. And boom! Now he was a captain!",
+  "Then he walked up to some real soldiers in Berlin, and yelled, follow me! And they did! Nobody asked him one single question!",
+  "He put them on a train, bought them beer and sausages, and marched them into a little town."
  ],
  "variants": [
   {
